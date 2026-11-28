@@ -1,8 +1,30 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-11-28T17:16:45.801Z",
+ "actualitzat": "2026-11-28T21:54:58.983Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "d96652b46ffd",
+   "mitja": "Diari de Girona",
+   "font": "diaridegirona",
+   "icona": "/assets/premsa/diari-de-girona.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Emprenedors gironins, la IA i els consells per invertir",
+   "url": "https://www.diaridegirona.cat/opinio/2026/11/28/emprenedors-gironins-ia-els-consells-136962985.html",
+   "publicat": "2026-11-28T20:00:55.000Z"
+  },
+  {
+   "id": "cf05b1c514ff",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Qué es Espacio de ChatGPT y cómo sacarle partido",
+   "url": "https://cincodias.elpais.com/smartlife/lifestyle/2026-11-28/que-es-espacio-de-chatgpt-y-como-sacarle-partido.html",
+   "publicat": "2026-11-28T18:30:00.000Z"
+  },
   {
    "id": "80a1dc220e5f",
    "mitja": "El 9 Nou",
@@ -2766,28 +2788,6 @@
    "titol": "Bill Gates demana una cosa que incomoda els més rics: més impostos per als multimilionaris per culpa de la IA",
    "url": "https://www.elnacional.cat/ca/tecnologia/bill-gates-demana-cosa-incomoda-mes-rics-mes-impostos-multimilionaris-culpa-ia_1728350_102.html",
    "publicat": "2026-11-22T13:00:00.000Z"
-  },
-  {
-   "id": "5120c3dbffb1",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Los consejeros delegados moderan su previsión de crecimiento y priorizan la inversión en IA",
-   "url": "https://www.lavanguardia.com/economia/20261122/11690445/consejeros-delegados-moderan-prevision-crecimiento-priorizan-inversion-ia.html",
-   "publicat": "2026-11-22T13:00:00.000Z"
-  },
-  {
-   "id": "2d6b03259ccc",
-   "mitja": "Ara",
-   "font": "ara",
-   "icona": "/assets/premsa/ara.svg",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "La banca de Wall Street fa l’agost amb les sortides a la borsa de SpaceX i Anthropic",
-   "url": "https://www.ara.cat/economia/mercats/banca-wall-street-l-agost-sortides-borsa-spacex-anthropic_25_5919275.html",
-   "publicat": "2026-11-22T12:30:06.000Z"
   }
  ]
 }
