@@ -40,6 +40,8 @@ const ANALISI_ARXIU_MAX = 52;
 // guarden dos anys.
 const QUADERN_ARXIU_MAX = 104;
 
+// Titular: una idea i prou (29.11.2026). La resta va a l'entradeta.
+const TITULAR_MAX_PARAULES = 16;
 const REQUIRED_NEWS_FIELDS = [
   'category', 'read', 'slug', 'title', 'excerpt',
   'sourceName', 'sourceUrl', 'sourceDate', 'body'
@@ -249,6 +251,12 @@ function validateNews(payload) {
     const ortografia = corregeixOrtografiaPeca(item);
     if (ortografia.length) {
       process.stdout.write(`AVÍS: ortografia corregida a «${item.slug}»: ${[...new Set(ortografia)].join(', ')}.\n`);
+    }
+    // Titulars llargs (29.11.2026, en Rafael els troba confusos): no bloqueja,
+    // però en deixa constància al registre perquè es vegi el patró.
+    const paraulesTitular = item.title.split(/\s+/).filter(Boolean).length;
+    if (paraulesTitular > TITULAR_MAX_PARAULES) {
+      process.stdout.write(`AVÍS: titular llarg (${paraulesTitular} paraules, màxim ${TITULAR_MAX_PARAULES}) a «${item.slug}».\n`);
     }
     if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(item.slug)) {
       throw new Error(`Notícia ${index + 1}: l’slug només pot contenir minúscules, xifres i guions.`);
