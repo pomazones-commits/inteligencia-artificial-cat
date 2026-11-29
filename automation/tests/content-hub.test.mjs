@@ -2082,3 +2082,29 @@ test('sense --max-feed no es talla res', async () => {
   assert.equal(run(['ingest-news', '--input', input, '--public-dir', root, '--state-dir', join(root, 'state'), '--date', '2026-11-24'], root).status, 0);
   assert.equal(parseAssignment(await readFile(join(root, 'news.js'), 'utf8')).length, 6);
 });
+
+test('canvia-titol posa el titular nou a l’edició del dia, l’hemeroteca i el radar sense tocar l’slug (29.11.2026)', async () => {
+  const root = await mkdtemp(join(tmpdir(), 'ia-content-hub-'));
+  const state = join(root, 'state');
+  const input = join(root, 'lot.json');
+  const items = Array.from({ length: 5 }, (_, index) => story(index + 1));
+  items[0] = { ...items[0], title: 'Un titular massa llarg sobre Vic que ningú no entén a la primera lectura', seccio: 'catalunya', body: 'Una empresa de Vic, a Osona, fa servir la IA.' };
+  await writeFile(input, JSON.stringify(items), 'utf8');
+  assert.equal(run(['ingest-news', '--input', input, '--public-dir', root, '--state-dir', state], root).status, 0);
+  const slug = items[0].slug;
+  const result = run(['canvia-titol', '--slug', slug, '--title', 'Empreses de Vic expliquen com fan servir la IA', '--public-dir', root, '--state-dir', state], root);
+  assert.equal(result.status, 0, result.stderr);
+  const published = parseAssignment(await readFile(join(root, 'news.js'), 'utf8'));
+  const peca = published.find(item => item.slug === slug);
+  assert.equal(peca.title, 'Empreses de Vic expliquen com fan servir la IA');
+  assert.equal(peca.body, 'Una empresa de Vic, a Osona, fa servir la IA.');
+  const articles = JSON.parse(await readFile(join(root, 'data', 'articles.json'), 'utf8'));
+  assert.equal(articles.items.find(item => item.slug === slug).title, 'Empreses de Vic expliquen com fan servir la IA');
+  const radar = parseAssignment(await readFile(join(root, 'radar.js'), 'utf8'));
+  const senyal = radar.find(item => item.slug === slug);
+  if (senyal) assert.equal(senyal.title, 'Empreses de Vic expliquen com fan servir la IA');
+  const desat = JSON.parse(await readFile(join(state, 'news-state.json'), 'utf8'));
+  assert.equal(desat.items.find(item => item.slug === slug).title, 'Empreses de Vic expliquen com fan servir la IA');
+  const cap = run(['canvia-titol', '--slug', 'no-existeix', '--title', 'X', '--public-dir', root, '--state-dir', state], root);
+  assert.notEqual(cap.status, 0);
+});

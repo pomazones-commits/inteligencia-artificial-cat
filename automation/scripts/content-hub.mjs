@@ -1531,6 +1531,71 @@ async function canviaImatge(options) {
   process.stdout.write(`Imatge de ${slug} → ${imatge}${credit ? ` (${credit}, ${llicencia})` : ''}. Fitxers: ${tocats.join(', ')}.\n`);
 }
 
+// Canvia el titular d'una notícia ja publicada (29.11.2026). En Rafael troba
+// confusos alguns titulars i fins ara l'única sortida era retirar la notícia
+// sencera. Aquesta ordre posa el titular nou a tot arreu on surt (edició del
+// dia, hemeroteca, arxius, radar i butlletí) sense tocar l'slug, la URL ni el
+// cos. Opcionalment, --excerpt canvia també l'entradeta.
+async function canviaTitol(options) {
+  const slug = String(options.slug || '').trim();
+  if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) throw new Error('canvia-titol: cal --slug');
+  const titol = normalizeText(options.title);
+  if (!titol) throw new Error('canvia-titol: cal --title "<titular nou>"');
+  const entradeta = normalizeText(options.excerpt);
+  const publicDir = resolve(options['public-dir'] || '.');
+  const stateDir = resolve(options['state-dir'] || '.content-state');
+  let anterior = '';
+  let trobades = 0;
+  const corregeix = list => {
+    let canviat = false;
+    for (const story of Array.isArray(list) ? list : []) {
+      if (!story || typeof story !== 'object' || story.slug !== slug) continue;
+      trobades += 1;
+      if (!anterior) anterior = normalizeText(story.title);
+      if (story.title !== titol) { story.title = titol; canviat = true; }
+      // Al radar l'entradeta es diu `summary`; a la resta, `excerpt`.
+      if (entradeta) {
+        const camp = 'summary' in story && !('excerpt' in story) ? 'summary' : 'excerpt';
+        if (story[camp] !== entradeta) { story[camp] = entradeta; canviat = true; }
+      }
+    }
+    return canviat;
+  };
+  const tocats = await reescriuPublicat({ publicDir, stateDir, date: editionDate(), now: new Date().toISOString() }, corregeix);
+  if (!trobades) throw new Error(`canvia-titol: no he trobat cap notícia publicada amb l'slug ${slug}`);
+  // L'assumpte del butlletí repeteix el titular de la primera notícia.
+  const newsletterPath = join(publicDir, 'data', 'newsletter.json');
+  const newsletter = await readJson(newsletterPath, null);
+  if (anterior && typeof newsletter?.subject === 'string' && newsletter.subject.includes(anterior)) {
+    await atomicWrite(newsletterPath, `${JSON.stringify({ ...newsletter, subject: newsletter.subject.replace(anterior, titol) }, null, 2)}\n`);
+    if (!tocats.includes('data/newsletter.json')) tocats.push('data/newsletter.json');
+  }
+  // «La premsa en parla» i els vídeos guarden una còpia del titular
+  // (`noticiaTitol`) que els seus recolls no tornen a llegir mai.
+  for (const [fitxer, clau] of [['premsa.json', 'articles'], ['videos.json', 'videos']]) {
+    const ruta = join(publicDir, 'data', fitxer);
+    const dades = await readJson(ruta, null);
+    const llista = Array.isArray(dades?.[clau]) ? dades[clau] : null;
+    if (!llista) continue;
+    let canviat = false;
+    for (const peca of llista) {
+      if (peca?.noticia === slug && peca.noticiaTitol !== titol.slice(0, 220)) {
+        peca.noticiaTitol = titol.slice(0, 220);
+        canviat = true;
+      }
+    }
+    if (canviat) {
+      await atomicWrite(ruta, `${JSON.stringify(dades, null, 1)}\n`);
+      tocats.push(`data/${fitxer}`);
+    }
+  }
+  const paraules = titol.split(/\s+/).filter(Boolean).length;
+  if (paraules > TITULAR_MAX_PARAULES) {
+    process.stdout.write(`AVÍS: el titular nou també és llarg (${paraules} paraules, màxim ${TITULAR_MAX_PARAULES}).\n`);
+  }
+  process.stdout.write(`Titular de ${slug}: «${anterior}» → «${titol}». Fitxers: ${tocats.join(', ') || 'cap (ja hi era)'}.\n`);
+}
+
 // ── Enquadrament de les il·lustracions (31.10.2026) ─────────────────────────
 // En Rafael: «surten moltes fotos amb gent d'esquena; que surtin de cara en un
 // 70% de les ocasions, sempre que la notícia no parli de persones famoses».
@@ -1625,7 +1690,7 @@ function usage() {
   node content-hub.mjs ingest-daily-reflection --input daily-reflection.json --public-dir .
   node content-hub.mjs validate --type news|analysis|reflection|daily-reflection --input fitxer.json
   node content-hub.mjs pending --what news|daily-reflection --input fitxer.json --public-dir . --state-dir .content-state
-  node content-hub.mjs imatges-recents --state-dir .content-state [--dies 30] [--json]\n  node content-hub.mjs enquadraments --input incoming/news-batch.json [--retrats automation/retrats.json] [--json]\n  node content-hub.mjs retira --slug <slug> [--motiu "…"] --public-dir public --state-dir .content-state\n  node content-hub.mjs recategoritza --public-dir public --state-dir .content-state\n  node content-hub.mjs corregeix --public-dir public --state-dir .content-state   (el mateix: categoria i ortografia)\n  node content-hub.mjs canvia-imatge --slug <slug> --image ./assets/<fitxer> [--credit "…" --llicencia "…" --font <url>] --public-dir public --state-dir .content-state\n`;
+  node content-hub.mjs imatges-recents --state-dir .content-state [--dies 30] [--json]\n  node content-hub.mjs enquadraments --input incoming/news-batch.json [--retrats automation/retrats.json] [--json]\n  node content-hub.mjs retira --slug <slug> [--motiu "…"] --public-dir public --state-dir .content-state\n  node content-hub.mjs recategoritza --public-dir public --state-dir .content-state\n  node content-hub.mjs corregeix --public-dir public --state-dir .content-state   (el mateix: categoria i ortografia)\n  node content-hub.mjs canvia-imatge --slug <slug> --image ./assets/<fitxer> [--credit "…" --llicencia "…" --font <url>] --public-dir public --state-dir .content-state\n  node content-hub.mjs canvia-titol --slug <slug> --title "…" [--excerpt "…"] --public-dir public --state-dir .content-state\n`;
 }
 
 try {
@@ -1641,6 +1706,7 @@ try {
   else if (command === 'retira') await retiraNoticia(options);
   else if (command === 'recategoritza' || command === 'corregeix') await recategoritza(options);
   else if (command === 'canvia-imatge') await canviaImatge(options);
+  else if (command === 'canvia-titol') await canviaTitol(options);
   else {
     process.stdout.write(usage());
     process.exitCode = command ? 1 : 0;
