@@ -1,8 +1,52 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-11-29T09:15:34.648Z",
+ "actualitzat": "2026-11-29T13:16:08.635Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "83cc874a465f",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Cuatro años de ChatGPT: la IA que cambió el mundo aún pierde dinero",
+   "url": "https://www.elperiodico.com/es/tecnologia/20261129/4-anos-chatgpt-ia-dinero-bolsa-openai-136871874",
+   "publicat": "2026-11-29T12:28:25.000Z"
+  },
+  {
+   "id": "8c2cff4b2fd3",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "ChatGPT, el 'chatbot' que catapultó Nvidia casi un 1.000% y multiplicó por 22 la cotización de Palantir",
+   "url": "https://www.elperiodico.com/es/economia/20261129/chatgpt-chatbot-catapulto-nvidia-cotizacion-palantir-136982193",
+   "publicat": "2026-11-29T12:25:25.000Z"
+  },
+  {
+   "id": "837b7b4ab3e1",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Fernando Alonso, sobre la retirada de Márquez: “No sabía si era IA, me quedé un poco en shock”",
+   "url": "https://www.lavanguardia.com/clic/20261129/11696253/fernando-alonso-sobre-retirada-marquez-sabia-ia-me-quede-poco-shock-lol.html",
+   "publicat": "2026-11-29T11:56:30.000Z"
+  },
+  {
+   "id": "d739ed470769",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Humanismo algorítmico frente a la guerra fría de la IA: la hoja de ruta para Europa del experto Nourdine Bihmane",
+   "url": "https://www.levante-emv.com/tendencias21/2026/11/29/humanismo-algoritmico-frente-guerra-fria-136976311.html",
+   "publicat": "2026-11-29T09:17:47.000Z"
+  },
   {
    "id": "9682550e1872",
    "mitja": "Levante-EMV",
@@ -45,7 +89,9 @@
    "ambit": "catala",
    "titol": "La revolución de la IA en terreno educativo que se gesta en el IES Simarro de Xàtiva",
    "url": "https://www.levante-emv.com/costera/2026/11/29/revolucion-ia-terreno-educativo-gesta-136919642.html",
-   "publicat": "2026-11-29T05:01:19.000Z"
+   "publicat": "2026-11-29T05:01:19.000Z",
+   "noticia": "ies-simarro-xativa-model-ia-local",
+   "noticiaTitol": "L'institut Simarro de Xàtiva fa funcionar una IA pròpia als seus servidors"
   },
   {
    "id": "72bc167d6db2",
@@ -2744,52 +2790,6 @@
    "titol": "Un nuevo método matemático permite a la inteligencia artificial aprender con precisión de datos con ruido extremo",
    "url": "https://www.lasprovincias.es/tecnologia/nuevo-metodo-matematico-permite-rlt_arx-20261123071133-nt.html",
    "publicat": "2026-11-23T07:25:33.000Z"
-  },
-  {
-   "id": "e0402b729540",
-   "mitja": "Diari d'Andorra",
-   "font": "diariandorra",
-   "icona": "/assets/premsa/diari-d-andorra.ico",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Jordi Serrano: “La IA ajudarà a prevenir buscant riscos de salut adaptats a cada persona”",
-   "url": "https://www.diariandorra.ad/entrevista/261123/jordi-serrano-ia-ajudara-prevenir-buscant-riscos-salut-adaptats-persona_209420.html",
-   "publicat": "2026-11-23T05:59:22.000Z"
-  },
-  {
-   "id": "cdcaef7dcd6f",
-   "mitja": "Diari d'Andorra",
-   "font": "diariandorra",
-   "icona": "/assets/premsa/diari-d-andorra.ico",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Argila.ai: una IA jurídica creada al Principat per als advocats andorrans",
-   "url": "https://www.diariandorra.ad/nacional/261123/argila-ai-ia-juridica-creada-principat-per-als-advocats-andorrans_209419.html",
-   "publicat": "2026-11-23T05:56:11.000Z",
-   "noticia": "argila-ai-assistent-juridic-andorra",
-   "noticiaTitol": "Tres andorrans creen Argila.ai, un assistent d'IA que respon dubtes sobre les lleis d'Andorra amb el fragment literal de la norma que ho diu"
-  },
-  {
-   "id": "77cfe7ad8f99",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Alice Huang estaba en contacto con el espionaje chino durante su relación con el CEO de Nvidia",
-   "url": "https://www.lavanguardia.com/economia/20261123/11690803/alice-jensen-huang-espia-china-nvidia.html",
-   "publicat": "2026-11-23T05:12:50.000Z"
-  },
-  {
-   "id": "37ec0068ac39",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Los creadores de ‘El proyecto de la bruja de Blair’ reflexionan sobre el auge del terror en internet, la IA y la dificultad de asustar al público actual",
-   "url": "https://www.lavanguardia.com/neo/ciencia-ficcion/20261123/11687363/creadores-proyecto-bruja-blair-reflexionan-sobre-auge-terror-internet-ia-dificultad-asustar-publico-actual.html",
-   "publicat": "2026-11-23T05:00:00.000Z"
   }
  ]
 }
