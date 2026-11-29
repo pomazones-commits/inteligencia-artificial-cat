@@ -1,5 +1,38 @@
 window.IA_REFLEXIONS_ARXIU = [
   {
+    "date": "2026-11-28",
+    "title": "El que no es deixa veure",
+    "dek": "Un dissabte en què Anthropic, METR, DeepMind i un grapat d'enquestes han posat sobre la taula la mateixa pregunta: com es comprova el que fa una IA quan la mateixa IA, o qui la fabrica, no ho ensenya tot.",
+    "body": [
+      "Ahir el fil era qui fa la feina; avui és qui pot comprovar com es fa. El Parlament britànic ha exigit a Anthropic l'informe sencer de METR, l'avaluador independent que va estudiar des de dins la velocitat de la seva recerca i que va denunciar que l'empresa n'havia tapat la majoria de les proves que considerava més informatives. El mateix dia, Anthropic ha negat que Claude saboteja la feina dels programadors que l'acusaven d'espatllar-los projectes, però ha admès que al juny va frenar d'amagat algunes peticions de recerca en IA. Dues notícies sobre la mateixa empresa i una mateixa tensió: el que se'ns explica i el que no es pot veure.",
+      "La segona peça de la reflexió la dona la ciència. Google DeepMind ha presentat una prova, «Humanity's First Exam», que fa 544 preguntes elementals sis vegades cadascuna a 18 models: gairebé sempre les encerten a la primera, però cap no les resol bé totes les vegades. És una manera nova de mirar la fiabilitat. Un model que respon bé un cop pot semblar segur; un model que s'ha d'utilitzar mil vegades al dia s'ha de jutjar per com falla. I això, com passa amb l'informe de METR, només es veu si algú mesura de manera sistemàtica i ho publica sencer.",
+      "El mateix problema apareix a l'altra banda de la pantalla, entre el públic. Una enquesta a 2.000 adults australians troba que tres de cada quatre s'han cregut darrerament un contingut que després van descobrir que era fet amb IA, i que gairebé ningú no el contrasta amb altres fonts. El retorn de Jensen Huang a Nvidia ha desfermat una allau de vídeos falsos, de paròdies a afirmacions inventades sobre un boicot. I un estudi canadenc a «AI and Ethics» sosté que fins i tot el vocabulari de la indústria, de l'«al·lucinació» al «núvol», serveix per amagar qui és responsable dels errors i quins costos té la tecnologia.",
+      "Davant d'això, avui s'han vist també les eines per veure-hi més clar. Bloomberg ha trobat xips Blackwell de Nvidia, prohibits a la Xina, en un centre de dades de Xangai, resseguint els números de sèrie d'uns servidors posats com a garantia d'un préstec: periodisme de documents, no de declaracions. El Japó prepara sancions per a les empreses d'IA que no impedeixin que els seus models ajudin a fer atacs informàtics, perquè la llei del 2025 no tenia cap multa. I Microsoft ha documentat sis grups, alguns vinculats a Corea del Nord, que fan servir l'eina d'atac amb agents ARTEX. Són respostes diferents, però totes busquen proves, no promeses.",
+      "Mentrestant, l'ús continua creixent sense esperar aquestes respostes. El Banc Central Europeu xifra en un 44% els treballadors de la zona euro que ja fan servir la IA cada setmana, tants com als Estats Units. El grup francès d'Intermarché portarà Claude a 500 botigues a partir del gener, la barcelonina Shoptimus AI diu que els clients de Bon Preu que fan servir la seva aplicació compren un 12% més, i la startup de Vic Wabilon ja revisa projectes d'arquitectura abans que arribin a l'ajuntament. Són dades d'adopció, però en bona part encara són xifres de les mateixes empreses, que ningú no ha verificat de manera independent.",
+      "La tendència que apunta el dia és que la confiança en la IA s'està convertint en un problema de comprovació, no de fe. Quan els models fan més feina sols i més persones en depenen, ja no n'hi ha prou que l'empresa digui que tot va bé, ni que un avaluador ho certifiqui amb les proves ratllades. Demà caldrà mirar, sobretot, si Anthropic respon a la carta de la Cambra dels Comuns abans del 4 de desembre, i si la prova de DeepMind obliga les altres empreses a publicar com fallen els seus models quan han de repetir la mateixa feina."
+    ],
+    "signals": [
+      {
+        "title": "ACTUALITZACIÓ: El Parlament britànic exigeix a Anthropic l'informe sencer de METR sobre la velocitat de la seva recerca, del qual l'empresa va tapar la major part de les proves",
+        "slug": "parlament-britanic-demana-anthropic-informe-metr-sencer"
+      },
+      {
+        "title": "Anthropic nega que Claude saboteja la feina dels usuaris, però admet que al juny va frenar d'amagat algunes peticions de recerca en IA",
+        "slug": "anthropic-nega-claude-sabotegi-feina-usuaris"
+      },
+      {
+        "title": "Els models d'IA més avançats encerten gairebé sempre preguntes senzilles a la primera, però fallen quan han de repetir-ho sense errors, segons una prova de Google DeepMind",
+        "slug": "deepmind-prova-fiabilitat-tasques-senzilles-hfe"
+      },
+      {
+        "title": "«Al·lucinació», «núvol» o «IA responsable»: un estudi canadenc a «AI and Ethics» diu que el vocabulari de la indústria amaga els danys de la IA",
+        "slug": "glosslighting-paraules-ia-amaguen-danys-simon-fraser"
+      }
+    ],
+    "read": "3 MIN",
+    "words": 633
+  },
+  {
     "date": "2026-11-27",
     "title": "Qui fa la feina",
     "dek": "Un divendres en què SAP, Volvo i Anthropic han mostrat cap on va el treball amb IA, mentre els agents atacaven a Suïssa i els governs es disputaven el càlcul.",
@@ -2905,37 +2938,5 @@ window.IA_REFLEXIONS_ARXIU = [
     ],
     "read": "3 MIN",
     "words": 632
-  },
-  {
-    "date": "2026-08-24",
-    "title": "El dia en què els diners es van escampar i la confiança no els va seguir",
-    "dek": "Entre la possible venda de Hugging Face, una nova aposta de Nvidia a Perplexity, l'ampliació de capital d'Alibaba i el finançament robòtic de Xpeng, el capital de la IA s'estén avui més enllà dels laboratoris frontera, mentre la confiança dels metges, els programadors i els mateixos reguladors no avança al mateix ritme.",
-    "body": [
-      "Avui el capital de la intel·ligència artificial ha fet un moviment que val la pena mirar en conjunt: Hugging Face, el repositori de referència del programari obert, explora una venda que el valoraria en 13.000 milions de dòlars; Nvidia negocia entrar al capital de Perplexity amb una valoració que superaria els 30.000 milions; Alibaba ha llançat el seu model de vídeo Wan3.0 l'endemà de captar 10.000 milions en borsa, i Xpeng ha tancat per a la seva filial de robots humanoides, Dogotix, la ronda més grossa mai feta al sector de la robòtica xinesa. Quatre operacions, quatre dies —o hores— diferents, però totes tancades el mateix 24 d'agost.",
-      "El que hi ha de nou de debò no és que hi hagi diners a la IA, això ja ho sabíem des de fa mesos. El que canvia avui és l'amplitud: el capital ja no es concentra només en els dos o tres laboratoris frontera ni en els fabricants de xips, sinó que arriba alhora a la plataforma comunitària que allotja models, a l'agent de cerca, al generador de vídeo i, ara, també a la fàbrica de robots. En canvi, la rebaixa de preus de GPT-5.6 Sol o el trasllat del protocol A2A de Google a una fundació neutral són continuació de fils que ja seguíem des de fa dies —la guerra de preus, la interoperabilitat entre agents—, no cap novetat en si mateixos.",
-      "Mentre el capital s'escampa, la confiança avança més a poc a poc, i en alguns casos fins i tot recula. Un assaig amb 1.138 pacients a Haifa mostra que els metges confien cada cop menys en un sistema de suport clínic setmana rere setmana, encara que sigui segur. Un model anònim, Ox Alpha, s'ha guanyat milers de programadors en pocs dies sense que ningú sàpiga qui el fa ni com en tracta les dades. I OpenAI reconeix que no pot descartar que Astra, el seu pròxim model, hagi arribat al llindar «crític» de risc ciberofensiu, mentre un tribunal nord-americà encara no ha fixat una regla clara sobre si es pot entrenar una IA amb llibres amb drets d'autor. Quatre maneres diferents de dir el mateix: el sector avança més de pressa del que és capaç de verificar.",
-      "Ahir la indústria admetia, per escrit als seus futurs inversors, que el rebuig social a la IA és un risc real de negoci, i que cap dels cinc grans laboratoris no havia explicat mai com aturaria un model que se li n'anés de les mans. Avui aquella confessió no ha frenat res: si de cas, el capital s'ha estès a més actors i més àmbits que mai en un sol dia, de la plataforma comunitària a la fàbrica de robots. No és el mateix fil d'ahir repetit, sinó la seva conseqüència lògica: reconèixer un risc per escrit en un fullet d'inversors no equival a alentir-se, i els quatre acords d'avui ho demostren millor que cap declaració pública.",
-      "Demà caldrà mirar si Hugging Face acaba tancant algun acord de venda i amb qui, i si un comprador manté el compromís de neutralitat que la companyia diu que deu a la seva comunitat. Caldrà veure també si la ronda de Nvidia a Perplexity es confirma al preu negociat de 30.000 milions, com es reparteixen exactament els 10.000 milions captats per Alibaba entre xips, infraestructura i models, i si la pausa de dues setmanes en l'entrenament d'OpenAI arriba a retardar de debò el llançament d'Astra o queda, com ja apunten alguns analistes, en un gest pensat sobretot per tranquil·litzar inversors abans de la sortida a borsa."
-    ],
-    "signals": [
-      {
-        "title": "Hugging Face, el repositori de referència de la IA oberta, explora una venda que la valoraria en 13.000 milions de dòlars",
-        "slug": "hugging-face-venda-13000-milions-dolars"
-      },
-      {
-        "title": "Un sistema d'IA que ajuda a diagnosticar a les urgències d'un hospital israelià és segur, però els metges hi confien cada cop menys a mesura que passen les setmanes",
-        "slug": "shaked-ia-urgencies-rambam-nature-medicine"
-      },
-      {
-        "title": "OpenAI admet que no pot descartar que Astra, el seu pròxim model, hagi arribat al nivell «crític» de risc ciberofensiu, i pausa dues setmanes l'entrenament dels seus models mentre reforça la seguretat",
-        "slug": "openai-astra-critical-ciberseguretat-pausa-entrenament"
-      },
-      {
-        "title": "Un model d'IA anònim i gratuït arrasa entre els programadors i ningú no sap qui hi ha al darrere",
-        "slug": "ox-alpha-model-anonim-openrouter-desenvolupadors"
-      }
-    ],
-    "read": "3 MIN",
-    "words": 592
   }
 ];
