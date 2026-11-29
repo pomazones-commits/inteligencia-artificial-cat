@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Catalunya",
+    "category": "IA I SOCIETAT",
+    "date": "29.11.2026",
+    "title": "El Consorci Hospitalari de Vic, Girbau i Datya expliquen a les empreses d'Osona com fan servir la IA, de les ferides complexes als horaris de les fleques",
+    "summary": "El Club Digital del Consell Empresarial d'Osona i l'associació TIC Osona van reunir a Vic diverses organitzacions de la comarca per compartir experiències reals amb la intel·ligència artificial.",
+    "detail": "Moltes empreses petites i mitjanes saben que haurien de fer alguna cosa amb la intel·ligència artificial, però no saben per on començar. Per això, a Osona, el Club Digital del Consell Empresarial d'Osona (CEDO) i l'associació TIC Osona van organitzar dimarts a Vic una sessió en què diverses organitzacions de la comarca van explicar què n'estan fent, segons informa El 9 Nou.\n\nEl Consorci Hospitalari de Vic va presentar un sistema que fa servir per seguir l'estat inicial i l'evolució de les ferides complexes, amb un «seguiment precís» de cada cas. Girbau, el fabricant de maquinària de bugaderia industrial, va explicar que va començar adoptant de mica en mica les eines de Copilot i que després ha desenvolupat eines pròpies. I Datya, la divisió digital de Vilar Riba, va mostrar una eina que ha creat per gestionar els horaris del personal d'un grup de fleques. A la sessió també hi van participar les empreses Lasevaweb, representada per Gerard Hernández, i Gilsys.\n\nLa trobada il·lustra com entra la IA a les empreses del territori: no amb grans projectes, sinó amb aplicacions concretes, que van des de la salut fins a la planificació de torns en un comerç de proximitat. El cas de Girbau, que passa d'eines comprades a eines fetes a casa, és un camí que segueixen cada vegada més empreses industrials. Les experiències arriben l'endemà que una altra empresa de Vic, Wabilon, expliqués com fa servir la IA per revisar projectes d'arquitectura.\n\nLa crònica no dona xifres sobre els resultats d'aquestes eines, ni sobre quant de temps o diners estalvien, ni explica què fan amb la IA Lasevaweb i Gilsys. Tampoc no detalla com es valida clínicament el sistema de seguiment de ferides del Consorci Hospitalari de Vic. Són, de moment, experiències explicades per les mateixes organitzacions, no avaluacions independents.",
+    "source": "El 9 Nou",
+    "url": "https://el9nou.cat/osona-ripolles/actualitat/experiencies-amb-la-ia-dempreses-dosona",
+    "image": "./assets/empreses-osona-expliquen-com-fan-servir-ia-vic-cedo-20261129.jpg",
+    "slug": "empreses-osona-expliquen-com-fan-servir-ia-vic-cedo"
+  },
+  {
     "place": "Barcelona",
     "category": "IA I SOCIETAT",
     "date": "28.11.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/cambra-barcelona-crea-eina-ia-potenciar-comerc-proximitat_1731080_102.html",
     "image": "./assets/cambra-barcelona-laia-c-assistent-whatsapp-comerc-proximitat-20261125.jpg",
     "slug": "cambra-barcelona-laia-c-assistent-whatsapp-comerc-proximitat"
-  },
-  {
-    "place": "Andorra",
-    "category": "IA I SOCIETAT",
-    "date": "25.11.2026",
-    "title": "Andorra Digital licita un acord marc per homologar empreses que portin la IA a la contractació pública",
-    "summary": "Les eines han d'ajudar a redactar plecs, comprovar la solvència de les empreses, comparar ofertes i preparar informes tècnics, sempre amb supervisió humana.",
-    "detail": "La contractació pública és una de les feines més feixugues de qualsevol administració: plecs de condicions, comprovacions de documentació i informes de valoració que s'han de fer amb cura perquè qualsevol error pot acabar als tribunals. Andorra Digital, l'agència pública que impulsa la digitalització al Principat, vol que la intel·ligència artificial hi doni un cop de mà.\n\nAquest dimecres ha publicat al Butlletí Oficial del Principat d'Andorra (BOPA) la licitació d'un acord marc per homologar empreses que proporcionin solucions d'IA per a la contractació pública. Les eines han de servir per redactar els plecs, verificar la solvència de les empreses que es presenten, comparar les ofertes i preparar els informes de valoració tècnica. El contracte inclou també la posada en marxa, la configuració i la formació perquè cada organisme les pugui adaptar a les seves necessitats.\n\nEl plec exigeix protecció de dades, ciberseguretat i traçabilitat, i supervisió humana obligatòria allà on calgui revisar o validar res. La IA, diu la licitació segons el Diari d'Andorra, és una eina de suport i no substitueix la responsabilitat ni la presa de decisions dels professionals.\n\nLa informació publicada no detalla ni el pressupost, ni la durada de l'acord ni els terminis per presentar-s'hi, i caldrà veure quins organismes s'hi acullen i com es garanteix que la IA no introdueixi biaixos en la valoració de les ofertes.",
-    "source": "Diari d'Andorra",
-    "url": "https://www.diariandorra.ad/nacional/261125/andorra-digital-licita-incorporacio-intel-ligencia-artificial-contractacio-publica_209594.html",
-    "image": "./assets/andorra-digital-licita-ia-contractacio-publica-20261125.jpg",
-    "slug": "andorra-digital-licita-ia-contractacio-publica"
   }
 ];
