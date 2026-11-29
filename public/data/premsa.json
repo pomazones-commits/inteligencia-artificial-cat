@@ -1,8 +1,19 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-11-29T17:18:29.165Z",
+ "actualitzat": "2026-11-29T21:56:45.751Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "2fac105d612f",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Comu Action Pro, anàlisi: una gravadora de veu amb intel·ligència artificial i transcripció d'àudio",
+   "url": "https://www.elnacional.cat/ca/tecnologia/comu-action-pro-analisi-gravadora-veu-intelligencia-artificial-transcripcio-audio_1732961_102.html",
+   "publicat": "2026-11-29T18:53:16.000Z"
+  },
   {
    "id": "0822f463fda8",
    "mitja": "Regió7",
@@ -181,7 +192,7 @@
    "ambit": "catala",
    "titol": "Trece pronósticos sobre cómo la IA cambiará el mundo en 2027",
    "url": "https://www.ultimahora.es/noticias/local/2026/11/29/2759315/trece-pronosticos-sobre-como-cambiara-mundo-2027.html",
-   "publicat": "2026-11-29T02:59:01.000Z"
+   "publicat": "2026-11-29T02:59:00.000Z"
   },
   {
    "id": "217022d08ff2",
@@ -2779,17 +2790,6 @@
    "titol": "El Ibex 35 remonta un 1,70% y enfila los 19.200 puntos tras el regreso de Huang a Nvidia",
    "url": "https://www.elperiodico.com/es/economia/20261123/ibex-35-remonta-apertura-enfila-136738111",
    "publicat": "2026-11-23T08:24:44.000Z"
-  },
-  {
-   "id": "3dcbd2295661",
-   "mitja": "Segre",
-   "font": "segre",
-   "icona": "/assets/premsa/segre.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "La Guàrdia Urbana de Lleida estrenarà les càmeres de vigilància amb IA en la campanya de Nadal",
-   "url": "https://www.segre.com/ca/lleida/261123/la-gurdia-urbana-de-lleida-estrenar-les-cmeres-de-vigilncia-amb-ia-en-la-campanya-de-nadal_1407298.html",
-   "publicat": "2026-11-23T07:46:42.000Z"
   }
  ]
 }
