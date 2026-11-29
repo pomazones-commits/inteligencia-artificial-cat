@@ -1,8 +1,107 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-11-28T21:54:58.983Z",
+ "actualitzat": "2026-11-29T05:14:45.085Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "076253a1d015",
+   "mitja": "Diario de Mallorca",
+   "font": "diariodemallorca-totes",
+   "icona": "/assets/premsa/diario-de-mallorca.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Javier Echeverría, experto en IA: “Las inteligencias artificiales pueden generar una pandemia mental”",
+   "url": "https://www.diariodemallorca.es/mallorca/2026/11/29/javier-echeverria-experto-ia-inteligencias-136845937.html",
+   "publicat": "2026-11-29T05:01:33.000Z"
+  },
+  {
+   "id": "e6af1a5cae44",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La revolución de la IA en terreno educativo que se gesta en el IES Simarro de Xàtiva",
+   "url": "https://www.levante-emv.com/costera/2026/11/29/revolucion-ia-terreno-educativo-gesta-136919642.html",
+   "publicat": "2026-11-29T05:01:19.000Z"
+  },
+  {
+   "id": "72bc167d6db2",
+   "mitja": "Valencia Plaza",
+   "font": "valenciaplaza",
+   "icona": "/assets/premsa/valencia-plaza.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Plaza Innovación | Auro, la 'startup' valenciana que usa la IA para abaratar la factura de la luz",
+   "url": "https://valenciaplaza.com/valenciaplaza/plaza-innovacion/auro-la-startup-valenciana-que-usa-la-ia-para-abaratar-la-factura-de-la-luz",
+   "publicat": "2026-11-29T05:00:04.000Z"
+  },
+  {
+   "id": "091a94fe6ea5",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Sobre el desarme de la IA",
+   "url": "https://www.lavanguardia.com/vida/20261129/11694916/sobre-desarme-ia.html",
+   "publicat": "2026-11-29T05:00:00.000Z"
+  },
+  {
+   "id": "dd267d9e2636",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Conversar con el ADN: así es Carbon-X, la inteligencia artificial abierta que intenta traducir el código genético",
+   "url": "https://www.lavanguardia.com/neo/ia/20261129/11690945/conversar-adn-asi-carbon-x-inteligencia-artificial-abierta-intenta-traducir-codigo-genetico.html",
+   "publicat": "2026-11-29T05:00:00.000Z"
+  },
+  {
+   "id": "ee615b61bec0",
+   "mitja": "Segre",
+   "font": "segre",
+   "icona": "/assets/premsa/segre.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Integritat acadèmica amb IA",
+   "url": "https://www.segre.com/ca/opinio/lideratge/261129/integritat-acadmica-amb-ia_1414575.html",
+   "publicat": "2026-11-29T04:22:11.000Z"
+  },
+  {
+   "id": "7bd19eee16ea",
+   "mitja": "Última Hora",
+   "font": "ultimahora-totes",
+   "icona": "/assets/premsa/ultima-hora.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Trece pronósticos sobre cómo la IA cambiará el mundo en 2027",
+   "url": "https://www.ultimahora.es/noticias/local/2026/11/29/2759315/trece-pronosticos-sobre-como-cambiara-mundo-2027.html",
+   "publicat": "2026-11-29T02:59:01.000Z"
+  },
+  {
+   "id": "217022d08ff2",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Nvidia: el banco central de la IA",
+   "url": "https://www.lavanguardia.com/economia/20261129/11695855/nvidia-banco-central-ia.html",
+   "publicat": "2026-11-28T23:27:40.000Z"
+  },
+  {
+   "id": "d1adacce2b01",
+   "mitja": "VilaWeb",
+   "font": "vilaweb",
+   "icona": "/assets/premsa/vilaweb.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "La Xina exhibeix múscul tecnològic, l’electrificació avança i la IA origina més acomiadaments",
+   "url": "https://www.vilaweb.cat/noticies/la-xina-exhibeix-muscul-tecnologic-lelectrificacio-avanca-i-la-ia-origina-mes-acomiadaments",
+   "publicat": "2026-11-28T20:40:18.000Z"
+  },
   {
    "id": "d96652b46ffd",
    "mitja": "Diari de Girona",
@@ -34,7 +133,9 @@
    "ambit": "catala",
    "titol": "Experiències amb la IA d’empreses d’Osona",
    "url": "https://el9nou.cat/osona-ripolles/actualitat/experiencies-amb-la-ia-dempreses-dosona",
-   "publicat": "2026-11-28T14:56:00.000Z"
+   "publicat": "2026-11-28T14:56:00.000Z",
+   "noticia": "empreses-osona-expliquen-com-fan-servir-ia-vic-cedo",
+   "noticiaTitol": "El Consorci Hospitalari de Vic, Girbau i Datya expliquen a les empreses d'Osona com fan servir la IA, de les ferides complexes als horaris de les fleques"
   },
   {
    "id": "b2bd40ad5ec8",
@@ -124,7 +225,9 @@
    "ambit": "estatal",
    "titol": "Economía prepara una herramienta para que empresas y autónomos se relacionen con la Administración a través de la IA",
    "url": "https://elpais.com/economia/2026-11-28/economia-prepara-una-herramienta-para-que-empresas-y-autonomos-se-relacionen-con-la-administracion-a-traves-de-la-ia.html",
-   "publicat": "2026-11-28T04:30:01.000Z"
+   "publicat": "2026-11-28T04:30:01.000Z",
+   "noticia": "ministeri-economia-clara-assistent-ia-tramits-autonoms-pimes",
+   "noticiaTitol": "El Ministeri d'Economia prepara Clara, una finestreta única amb assistents d'IA que ajudaran autònoms i pimes a trobar ajuts i a omplir els tràmits"
   },
   {
    "id": "2e73f1ca116a",
@@ -2685,109 +2788,6 @@
    "titol": "El software que centraliza la gestión de las pymes y automatiza sus tareas diarias con IA: “Hemos reunido en una misma plataforma lo que funciona y lo que se puede automatizar en las empresas”",
    "url": "https://www.lavanguardia.com/empresas-de-vanguardia/historias-de-exito/20261123/11677704/software-centraliza-gestion-pymes-automatiza-tareas-diarias-ia-hemos-reunido-plataforma-funciona-automatizar-empresas.html",
    "publicat": "2026-11-23T05:00:00.000Z"
-  },
-  {
-   "id": "2f9c65df284d",
-   "mitja": "El País",
-   "font": "elpais-tec",
-   "icona": "/assets/premsa/el-pais.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Luciano Floridi, filósofo: “La teoría del apocalipsis de la IA es la suma de desinformación, propaganda, intereses y codicia”",
-   "url": "https://elpais.com/tecnologia/2026-11-23/luciano-floridi-filosofo-la-teoria-del-apocalipsis-de-la-ia-es-la-suma-de-desinformacion-propaganda-intereses-y-codicia.html",
-   "publicat": "2026-11-23T04:30:01.000Z"
-  },
-  {
-   "id": "01685da405a4",
-   "mitja": "El Nacional",
-   "font": "elnacional-oneconomia",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Els bancs neguen els ERO per la IA, però tots retallen plantilla el 2026",
-   "url": "https://www.elnacional.cat/oneconomia/ca/empreses/banca-nega-ero-ia-pero-tots-retallen-plantilla-2026_1728932_102.html",
-   "publicat": "2026-11-23T04:30:00.000Z"
-  },
-  {
-   "id": "abd7018e65da",
-   "mitja": "El Nacional",
-   "font": "elnacional-oneconomia",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "La catalana Inergy s'integra amb Linkener per impulsar la IA en la gestió energètica",
-   "url": "https://www.elnacional.cat/oneconomia/ca/economia/catalana-inergy-integra-linkener-impulsar-ia-en-gestio-energetica_1728695_102.html",
-   "publicat": "2026-11-23T04:30:00.000Z"
-  },
-  {
-   "id": "904281d58d07",
-   "mitja": "Segre",
-   "font": "segre",
-   "icona": "/assets/premsa/segre.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "La Guàrdia Urbana estrenarà les càmeres de vigilància amb IA en la campanya de Nadal",
-   "url": "https://www.segre.com/ca/lleida/261123/guardia-urbana-estrenara-les-cameres-vigilancia-amb-ia-campanya-nadal_1407298.html",
-   "publicat": "2026-11-23T04:22:34.000Z",
-   "noticia": "lleida-guardia-urbana-cameres-ia-nadal",
-   "noticiaTitol": "La Guàrdia Urbana de Lleida estrenarà aquest Nadal la IA en 70 càmeres de vigilància per triar les imatges que val la pena mirar"
-  },
-  {
-   "id": "df5576012a18",
-   "mitja": "Valencia Plaza",
-   "font": "valenciaplaza",
-   "icona": "/assets/premsa/valencia-plaza.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Plaza Innovación | La valenciana Linkener compra Inergy para reforzar su negocio de gestión energética con inteligencia artificial",
-   "url": "https://valenciaplaza.com/valenciaplaza/plaza-innovacion/la-valenciana-linkener-compra-inergy-para-reforzar-su-negocio-de-gestion-energetica-con-inteligencia-artificial",
-   "publicat": "2026-11-23T04:00:04.000Z",
-   "noticia": "linkener-compra-inergy-gestio-energetica-ia",
-   "noticiaTitol": "La valenciana Linkener compra la barcelonina Inergy per portar la IA a la gestió de l'energia de 600 ajuntaments i ens públics"
-  },
-  {
-   "id": "d1b4ab8968a1",
-   "mitja": "El Nacional",
-   "font": "elnacional-totes",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "La intel·ligència artificial ja s'utilitza per atacar governs: la Comissió Europea confirma un ciberatac",
-   "url": "https://www.elnacional.cat/ca/tecnologia/intelligencia-artificial-ja-utilitza-atacar-governs-comissio-europea-confirma-ciberatac_1729460_102.html",
-   "publicat": "2026-11-22T21:07:00.000Z"
-  },
-  {
-   "id": "950761885e5e",
-   "mitja": "Información",
-   "font": "informacion-totes",
-   "icona": "/assets/premsa/informacion.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Miguel Benito, abogado laboralista, advierte sobre los despidos por inteligencia artificial: \"El mercado la ha sustituido y el despido es procedente\"",
-   "url": "https://www.informacion.es/finanzas-personales/2026/11/22/miguel-benito-abogado-despido-inteligencia-artificual-sentencia-procedente-dv-loc-136730346.html",
-   "publicat": "2026-11-22T20:08:05.000Z"
-  },
-  {
-   "id": "1789632e61b5",
-   "mitja": "elDiario.es",
-   "font": "eldiario-tec",
-   "icona": "/assets/premsa/eldiario-es.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Ciberataques, IA y teorías de la conspiración: ¿qué está causando los colapsos informáticos?",
-   "url": "https://www.eldiario.es/tecnologia/ciberataques-boom-ia-teorias-conspiracion-esconde-detras-colapso-sistemas-mundo_1_13684598.html",
-   "publicat": "2026-11-22T17:54:59.000Z"
-  },
-  {
-   "id": "3b2f17c4a7be",
-   "mitja": "El Nacional",
-   "font": "elnacional-totes",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Bill Gates demana una cosa que incomoda els més rics: més impostos per als multimilionaris per culpa de la IA",
-   "url": "https://www.elnacional.cat/ca/tecnologia/bill-gates-demana-cosa-incomoda-mes-rics-mes-impostos-multimilionaris-culpa-ia_1728350_102.html",
-   "publicat": "2026-11-22T13:00:00.000Z"
   }
  ]
 }
