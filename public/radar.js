@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "València",
+    "category": "IA I SOCIETAT",
+    "date": "29.11.2026",
+    "title": "Tres joves de València creen Auro, que busca amb IA la tarifa de llum més barata",
+    "summary": "L'empresa, amb seu a la Marina de València, llegeix la factura de l'usuari i la compara amb les ofertes de més de 90 comercialitzadores. Diu que ja l'han fet servir 40.000 persones i que en facturació s'acosta al mig milió d'euros.",
+    "detail": "Triar la tarifa de llum és una de les gestions domèstiques que més costen d'entendre: hi ha desenes de comercialitzadores, preus diferents segons l'hora i ofertes que caduquen al cap d'un any. Moltes llars continuen pagant tarifes cares simplement perquè no tenen temps de comparar-les. Aquesta és l'oportunitat que han vist tres joves de 22 anys, Álvaro Pérez March, Álvaro Medina Gascón i Iván Rejas Cuevas, fundadors d'Auro AI, una empresa emergent instal·lada a la Marina de València.\n\nSegons explica Valencia Plaza, l'usuari puja la factura i un sistema d'IA en llegeix les dades del subministrament, recupera el consum dels últims dotze mesos, també per franges horàries, i calcula quant costaria el mateix consum amb les ofertes de més de 90 comercialitzadores. Si en troba una de més barata i l'usuari hi està d'acord, Auro s'encarrega del canvi. L'anàlisi és gratuïta: l'empresa cobra una comissió de la comercialitzadora quan hi porta un client, i avisa els usuaris quan s'acosta la renovació o quan apareix una oferta millor. Auro diu que ja l'han fet servir més de 40.000 persones, que unes 3.000 han canviat de tarifa o de companyia i que els usuaris s'han estalviat en conjunt més d'un milió d'euros.\n\nÉs un exemple de com la IA arriba a les empreses petites a través de feines concretes i poc vistoses, com llegir documents i comparar preus, més que no pas amb grans projectes. L'empresa, que té dotze treballadors, diu que ha facturat prop de 500.000 euros des que va intensificar l'activitat comercial al maig i que té beneficis d'explotació des del primer mes. Per al 2027 aspira a 1,5 milions d'euros de facturació i a superar els 10 milions d'euros d'estalvi per als usuaris, i ja ha començat a revisar també factures de gas i de telefonia i assegurances.\n\nTotes les xifres són de la mateixa empresa i el diari no les contrasta amb dades externes. Auro estudia una ronda de finançament de 500.000 euros per créixer a la resta de l'Estat. El model de negoci, basat en comissions de les comercialitzadores, és el mateix que fan servir altres comparadors, i l'empresa assegura que amaga les dades sensibles de les factures i que compleix la normativa europea de protecció de dades.",
+    "source": "Valencia Plaza",
+    "url": "https://valenciaplaza.com/valenciaplaza/plaza-innovacion/auro-la-startup-valenciana-que-usa-la-ia-para-abaratar-la-factura-de-la-luz",
+    "image": "./assets/auro-valencia-ia-tarifa-llum-mes-barata-20261129.jpg",
+    "slug": "auro-valencia-ia-tarifa-llum-mes-barata"
+  },
+  {
     "place": "Catalunya",
     "category": "IA I SOCIETAT",
     "date": "29.11.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en",
     "image": "./assets/gigafactoria-ia-mora-la-nova-termini-30-desembre-20261127.jpg",
     "slug": "gigafactoria-ia-mora-la-nova-termini-30-desembre"
-  },
-  {
-    "place": "Barcelona",
-    "category": "IA I SOCIETAT",
-    "date": "25.11.2026",
-    "title": "La Cambra de Comerç de Barcelona estrena LaIA C, un assistent d'IA al WhatsApp que recomana botigues i ofertes del comerç de proximitat",
-    "summary": "La prova comença a la Diagonal, a la Rambla de Catalunya i al centre de Mataró. L'assistent respon a qualsevol hora a partir de la informació de les botigues i els restaurants que hi participen.",
-    "detail": "Durant vint anys, la major part de la inversió tecnològica en el comerç ha anat a parar a la venda per internet, i les botigues de barri n'han quedat en gran part al marge. La Cambra de Comerç de Barcelona vol que la intel·ligència artificial no repeteixi aquesta història i ha presentat una eina pensada per al comerç de proximitat.\n\nL'eina es diu LaIA C i és un assistent conversacional que funciona per WhatsApp. L'ha desenvolupat l'empresa emergent ELEVA AI, que ja aplica la mateixa tecnologia en diversos centres comercials, i hi col·labora el Departament de la Presidència de la Generalitat. L'assistent respon a qualsevol hora preguntes sobre botigues, productes, serveis, restaurants, ofertes i activitats a partir de la informació que hi posen els establiments que hi participen: si algú pregunta per un producte, li recomana la botiga que el ven, i cada comerç hi té un espai per a les promocions de la setmana. Les converses comencen en català i continuen en la llengua de l'usuari. La primera fase es fa en tres zones: la Diagonal entre el passeig de Gràcia i la plaça de Francesc Macià, amb moda, llar i decoració; la Rambla de Catalunya, amb producte local i restaurants fora dels circuits habituals, i el centre de Mataró, amb ofertes per als veïns. «La intel·ligència artificial no pot ser un privilegi dels grans operadors», ha dit Agustí Filomeno, director de Comerç de la Cambra.\n\nLa iniciativa intenta donar a les botigues petites una cosa que fins ara només tenien les grans cadenes i les plataformes: un canal digital sempre actualitzat per arribar a clients nous, inclosos els turistes, sense haver de fer cap inversió tecnològica pròpia. Que l'assistent comenci en català i s'adapti després a l'idioma del visitant és també un gest en un sector on la llengua sovint queda en segon pla.\n\nLa notícia no diu quant costa ni quants establiments s'hi han apuntat, i l'èxit dependrà justament d'això: un assistent que recomana botigues només és útil si n'hi ha prou i si la informació que hi pengen és al dia. També caldrà veure com es tria quina botiga es recomana quan n'hi ha més d'una que ven el mateix, i fins a quin punt els usuaris prefereixen preguntar a un xat abans que passejar pel carrer.",
-    "source": "El Nacional (amb informació de l'ACN)",
-    "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/cambra-barcelona-crea-eina-ia-potenciar-comerc-proximitat_1731080_102.html",
-    "image": "./assets/cambra-barcelona-laia-c-assistent-whatsapp-comerc-proximitat-20261125.jpg",
-    "slug": "cambra-barcelona-laia-c-assistent-whatsapp-comerc-proximitat"
   }
 ];
