@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Comunitat Valenciana",
+    "category": "IA I SOCIETAT",
+    "date": "29.11.2026",
+    "title": "L'institut Simarro de Xàtiva fa funcionar una IA pròpia als seus servidors",
+    "summary": "El centre, un dels quatre d'excel·lència en big data i IA reconeguts a Espanya, va destinar a equips bona part d'un ajut d'un milió d'euros. Professors i alumnes ja l'usen per corregir exàmens, gravar classes o preparar exercicis.",
+    "detail": "La majoria de centres educatius que fan servir IA ho fan amb serveis de grans empreses, que processen les dades en servidors de fora. Això obre preguntes sobre la privacitat de professors i alumnes i sobre la dependència de proveïdors dels Estats Units o de la Xina. L'IES Simarro de Xàtiva, a la Costera, ha triat un altre camí: fer funcionar un model d'IA de codi obert als seus propis ordinadors.\n\nSegons explica Levante-EMV, l'institut és un dels quatre centres d'excel·lència en big data i intel·ligència artificial reconeguts a Espanya, al costat del Centre de Formació Somorrostro (País Basc), el CIFP Carlos III de Cartagena i l'IES Ribera del Tajo (Castella-la Manxa). El reconeixement, aconseguit al tercer intent, va venir amb un ajut d'un milió d'euros de fons estatals i europeus, que s'ha destinat sobretot a equipament i formació. En una petita sala hi ha un servidor professional i sis miniordinadors DGX Spark, pensats per fer córrer models d'IA en local. Des de l'octubre, el centre té en marxa un model de codi obert adaptat a les seves necessitats, obert a professors i alumnes amb permisos diferents. També ha posat sensors a gairebé 40 aules, en un projecte anomenat Centinela, i un sistema de ciberseguretat.\n\nEls professors ja l'han provat per corregir exàmens, gravar classes o preparar exercicis, i el volen fer servir per vigilar la calor a les aules, un problema que el centre arrossega, i per alleugerir la paperassa. «Crec que som l'únic que està desenvolupant un model d'IA local», diu Edu Torregrosa, del grup de deu docents que ha coordinat el projecte. És un exemple, poc habitual a la Comunitat Valenciana i a la resta de l'Estat, d'un centre públic que tria la sobirania de les dades en comptes de llogar el servei.\n\nEl projecte té poc més d'un mes de rodatge i no se'n coneixen encara resultats sobre l'aprenentatge. Els mateixos impulsors reconeixen que el sistema es pot saturar quan els alumnes li demanen feines pesades, com generar vídeo o àudio, i que l'equip els costaria ara molt més car per la pujada de preus de la memòria. Admeten també que dins del claustre hi ha docents que no hi estan d'acord, i que la correcció d'exàmens amb IA obre preguntes sobre la supervisió del professor que el reportatge no resol.",
+    "source": "Levante-EMV",
+    "url": "https://www.levante-emv.com/costera/2026/11/29/revolucion-ia-terreno-educativo-gesta-136919642.html",
+    "image": "./assets/ies-simarro-xativa-model-ia-local-20261129.jpg",
+    "slug": "ies-simarro-xativa-model-ia-local"
+  },
+  {
     "place": "València",
     "category": "IA I SOCIETAT",
     "date": "29.11.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://naciodigital.cat/economia/els-mossos-alerten-que-la-ia-permet-perfeccionar-ciberestafes-en-ple-black-friday.html",
     "image": "./assets/mossos-ia-perfecciona-ciberestafes-black-friday-20261127.jpg",
     "slug": "mossos-ia-perfecciona-ciberestafes-black-friday"
-  },
-  {
-    "place": "Catalunya",
-    "category": "IA I SOCIETAT",
-    "date": "27.11.2026",
-    "title": "ACTUALITZACIÓ: Brussel·les torna a allargar el termini de les grans gigafactories d'IA, i el projecte de Móra la Nova té fins al 30 de desembre per presentar-se",
-    "summary": "L'organisme europeu que gestiona la convocatòria ha ajornat quatre setmanes la data límit, que era el 3 de desembre. És el segon ajornament. El consorci, amb l'Estat, la Generalitat, Telefónica, Santander, ACS i Multiverse, es diu optimista.",
-    "detail": "La Unió Europea vol finançar fins a set gigafactories d'IA, grans centres de càlcul per entrenar models, i un dels candidats és el projecte espanyol que té la seu principal al polígon del Molló, a Móra la Nova (Ribera d'Ebre), i un segon emplaçament a San Fernando de Henares. El 19 de novembre vam explicar que la Comissió Territorial d'Urbanisme de les Terres de l'Ebre havia aprovat el planejament que el fa possible, i el Govern ha ordenat a l'Institut Català del Sòl que vengui directament al consorci els més de 132.000 metres quadrats del polígon.\n\nLa novetat és el calendari. L'EuroHPC, l'organisme europeu que gestiona la convocatòria, va publicar el 25 de novembre que amplia el termini per presentar ofertes al segon lot, el de les gigafactories de gran escala, fins al 30 de desembre a les 17.00, i que el termini per fer-hi preguntes acaba el 9 de desembre. Segons el diari Ara, la data prevista era el 3 de desembre, i ja s'havia endarrerit una vegada: l'original era el 12 de novembre. Un portaveu de la Comissió Europea va atribuir l'ajornament a les peticions de diversos consorcis i dels estats que hi inverteixen, i a les condicions del mercat.\n\nPer al projecte de les Terres de l'Ebre vol dir unes setmanes més per acabar l'oferta. Fonts del consorci van dir a l'Ara que és una simple pròrroga i que se senten optimistes, i fonts de la Generalitat asseguren que estaven a punt per presentar-la completa el 3 de desembre. El consorci és en un 47,99% de l'Estat, a través de la Societat Espanyola per a la Transformació Tecnològica; Telefónica, el Banco Santander i ACS en tenen un 15,67% cadascun; Multiverse, un 4%, i la Generalitat, un 1%.\n\nL'ajornament no diu res sobre les possibilitats de cap candidatura, i la decisió final de Brussel·les no arribarà fins després del nou termini. EuroHPC no explica a la seva pàgina quants consorcis s'hi presenten ni per què les condicions del mercat obliguen a esperar. El primer lot, el de les gigafactories mitjanes, ja s'havia allargat fins al 4 de febrer del 2027.",
-    "source": "EuroHPC Joint Undertaking",
-    "url": "https://eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en",
-    "image": "./assets/gigafactoria-ia-mora-la-nova-termini-30-desembre-20261127.jpg",
-    "slug": "gigafactoria-ia-mora-la-nova-termini-30-desembre"
   }
 ];
