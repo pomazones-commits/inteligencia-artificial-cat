@@ -1,8 +1,30 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-11-29T05:14:45.085Z",
+ "actualitzat": "2026-11-29T09:15:34.648Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "9682550e1872",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La Crónica explora cómo la inteligencia artificial está transformando el cine, la televisión y las redes sociales",
+   "url": "https://www.levante-emv.com/videos/levante-tv/2026/11/29/cronica-explora-inteligencia-artificial-transformando-136919403.html",
+   "publicat": "2026-11-29T07:01:09.000Z"
+  },
+  {
+   "id": "efcff0fe5349",
+   "mitja": "3CatInfo",
+   "font": "3catinfo",
+   "icona": "/assets/premsa/3catinfo.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Els exàmens recuperen pes amb la IA: com gestionar l'estrès i aprendre fent-los?",
+   "url": "https://www.3cat.cat/3catinfo/els-examens-recuperen-pes-amb-la-ia-com-gestionar-lestres-i-aprendre-fent-los/noticia/3441983",
+   "publicat": "2026-11-29T06:18:57.000Z"
+  },
   {
    "id": "076253a1d015",
    "mitja": "Diario de Mallorca",
@@ -34,7 +56,9 @@
    "ambit": "catala",
    "titol": "Plaza Innovación | Auro, la 'startup' valenciana que usa la IA para abaratar la factura de la luz",
    "url": "https://valenciaplaza.com/valenciaplaza/plaza-innovacion/auro-la-startup-valenciana-que-usa-la-ia-para-abaratar-la-factura-de-la-luz",
-   "publicat": "2026-11-29T05:00:04.000Z"
+   "publicat": "2026-11-29T05:00:04.000Z",
+   "noticia": "auro-valencia-ia-tarifa-llum-mes-barata",
+   "noticiaTitol": "Tres joves de València creen Auro, que busca amb IA la tarifa de llum més barata"
   },
   {
    "id": "091a94fe6ea5",
@@ -57,6 +81,28 @@
    "titol": "Conversar con el ADN: así es Carbon-X, la inteligencia artificial abierta que intenta traducir el código genético",
    "url": "https://www.lavanguardia.com/neo/ia/20261129/11690945/conversar-adn-asi-carbon-x-inteligencia-artificial-abierta-intenta-traducir-codigo-genetico.html",
    "publicat": "2026-11-29T05:00:00.000Z"
+  },
+  {
+   "id": "31d4e56123a3",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Prosus: las inversiones y la IA dan soporte a la recuperación desde mínimos en Bolsa",
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-11-29/prosus-las-inversiones-y-la-ia-dan-soporte-a-la-recuperacion-desde-minimos-en-bolsa.html",
+   "publicat": "2026-11-29T04:30:00.000Z"
+  },
+  {
+   "id": "a9b29f34d1b5",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "David Polak (Capital Group): “El gran riesgo para los mercados no es la IA sino una subida de impuestos”",
+   "url": "https://cincodias.elpais.com/fondos-y-planes/2026-11-29/david-polok-capital-group-el-gran-riesgo-para-los-mercados-no-es-la-ia-sino-una-subida-de-impuestos.html",
+   "publicat": "2026-11-29T04:30:00.000Z"
   },
   {
    "id": "ee615b61bec0",
@@ -2743,50 +2789,6 @@
    "ambit": "catala",
    "titol": "Los creadores de ‘El proyecto de la bruja de Blair’ reflexionan sobre el auge del terror en internet, la IA y la dificultad de asustar al público actual",
    "url": "https://www.lavanguardia.com/neo/ciencia-ficcion/20261123/11687363/creadores-proyecto-bruja-blair-reflexionan-sobre-auge-terror-internet-ia-dificultad-asustar-publico-actual.html",
-   "publicat": "2026-11-23T05:00:00.000Z"
-  },
-  {
-   "id": "8a3f3692f1fd",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La empresa de transporte que utiliza la IA para reducir el papeleo sin renunciar al trato humano: “Queremos hacer la vida más fácil a nuestros clientes”",
-   "url": "https://www.lavanguardia.com/empresas-de-vanguardia/historias-de-exito/20261123/11685793/empresa-transporte-utiliza-ia-reducir-papeleo-renunciar-trato-humano-queremos-vida-mas-facil-clientes.html",
-   "publicat": "2026-11-23T05:00:00.000Z"
-  },
-  {
-   "id": "ad2572f4c72d",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Fue víctima de un fraude, pero la IA de Google lo presenta como culpable: así se combate la desinformación",
-   "url": "https://www.lavanguardia.com/empresas-de-vanguardia/historias-de-exito/20261123/11688075/victima-fraude-ia-google-presenta-culpable-asi-combate-desinformacion.html",
-   "publicat": "2026-11-23T05:00:00.000Z"
-  },
-  {
-   "id": "d31b57b76ca0",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "¿Qué dice la IA de corrupción? PP y PSOE empatan en respuestas negativas",
-   "url": "https://www.lavanguardia.com/politica/20261123/11689405/ia-ve-limpios-partidos-esloganes-anticorrupcion.html",
-   "publicat": "2026-11-23T05:00:00.000Z"
-  },
-  {
-   "id": "e286d05e0a0d",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "El software que centraliza la gestión de las pymes y automatiza sus tareas diarias con IA: “Hemos reunido en una misma plataforma lo que funciona y lo que se puede automatizar en las empresas”",
-   "url": "https://www.lavanguardia.com/empresas-de-vanguardia/historias-de-exito/20261123/11677704/software-centraliza-gestion-pymes-automatiza-tareas-diarias-ia-hemos-reunido-plataforma-funciona-automatizar-empresas.html",
    "publicat": "2026-11-23T05:00:00.000Z"
   }
  ]
