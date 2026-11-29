@@ -1,18 +1,18 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-11-29T13:16:08.635Z",
+ "actualitzat": "2026-11-29T17:18:29.165Z",
  "fonts": 44,
  "articles": [
   {
-   "id": "83cc874a465f",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
+   "id": "0822f463fda8",
+   "mitja": "Regió7",
+   "font": "regio7",
+   "icona": "/assets/premsa/regio7.png",
+   "llengua": "ca",
    "ambit": "catala",
-   "titol": "Cuatro años de ChatGPT: la IA que cambió el mundo aún pierde dinero",
-   "url": "https://www.elperiodico.com/es/tecnologia/20261129/4-anos-chatgpt-ia-dinero-bolsa-openai-136871874",
-   "publicat": "2026-11-29T12:28:25.000Z"
+   "titol": "Qui és qui en la carrera pel domini de la intel·ligència artificial",
+   "url": "https://www.regio7.cat/ciencia-i-tecnologia/2026/11/29/carrera-domini-intelligencia-artificial-google-openai-anthropic-musk-ia-chatgpt-deepseek-meta-fable-131380024.html",
+   "publicat": "2026-11-29T16:03:25.000Z"
   },
   {
    "id": "8c2cff4b2fd3",
@@ -35,6 +35,17 @@
    "titol": "Fernando Alonso, sobre la retirada de Márquez: “No sabía si era IA, me quedé un poco en shock”",
    "url": "https://www.lavanguardia.com/clic/20261129/11696253/fernando-alonso-sobre-retirada-marquez-sabia-ia-me-quede-poco-shock-lol.html",
    "publicat": "2026-11-29T11:56:30.000Z"
+  },
+  {
+   "id": "f5411a01606b",
+   "mitja": "El Periódico",
+   "font": "elperiodico-tec",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Quatre anys de ChatGPT: La IA que va canviar el món encara perd diners",
+   "url": "https://www.elperiodico.cat/tecnologia/20261129/4-anys-chatgpt-ia-diners-borsa-openai-136871874",
+   "publicat": "2026-11-29T11:28:25.000Z"
   },
   {
    "id": "d739ed470769",
@@ -2779,17 +2790,6 @@
    "titol": "La Guàrdia Urbana de Lleida estrenarà les càmeres de vigilància amb IA en la campanya de Nadal",
    "url": "https://www.segre.com/ca/lleida/261123/la-gurdia-urbana-de-lleida-estrenar-les-cmeres-de-vigilncia-amb-ia-en-la-campanya-de-nadal_1407298.html",
    "publicat": "2026-11-23T07:46:42.000Z"
-  },
-  {
-   "id": "cc5e9b5ac1bd",
-   "mitja": "Las Provincias",
-   "font": "lasprovincias",
-   "icona": "/assets/premsa/las-provincias.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Un nuevo método matemático permite a la inteligencia artificial aprender con precisión de datos con ruido extremo",
-   "url": "https://www.lasprovincias.es/tecnologia/nuevo-metodo-matematico-permite-rlt_arx-20261123071133-nt.html",
-   "publicat": "2026-11-23T07:25:33.000Z"
   }
  ]
 }
