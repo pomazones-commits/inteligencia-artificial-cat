@@ -1,5 +1,5 @@
 {
-  "generat": "2026-11-28T09:12:55.513Z",
+  "generat": "2026-11-29T05:14:44.298Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -8,7 +8,7 @@
       "programa": "Revolució 4.0",
       "estat": "ok",
       "audios": 60,
-      "sobre_ia": 4
+      "sobre_ia": 2
     },
     {
       "font": "3cat",
@@ -136,7 +136,7 @@
       "emissora": "RAB Ràdio",
       "programa": "Món Digital",
       "estat": "ok",
-      "audios": 31,
+      "audios": 30,
       "sobre_ia": 1
     },
     {
@@ -155,7 +155,7 @@
       "nom_web": "Ràdio Capital. La ràdio de l'Empordà",
       "icona_web": "https://i0.wp.com/www.radiocapital.cat/wp-content/uploads/2014/09/cropped-logo_tune_in.png?fit=512%2C512&ssl=1",
       "estat": "ok",
-      "audios": 20,
+      "audios": 19,
       "sobre_ia": 0
     },
     {
@@ -177,5 +177,23 @@
       "sobre_ia": 3
     }
   ],
-  "candidats": []
+  "candidats": [
+    {
+      "id": "3cat-1298948",
+      "emissora": "Catalunya Ràdio",
+      "programa": "Revolució 4.0",
+      "programa_url": "https://www.3cat.cat/3cat/revolucio/",
+      "data": "2026-11-29",
+      "durada": "12 min",
+      "titol_original": "D'internet a la connectivitat i la intel·ligència artificial: 30 anys que han canviat el món digital",
+      "descripcio_original": "Repassem els 30 anys de transformació tecnològica i l'evolució de la digitalització fins a l'arribada de la intel·ligència artificial. Xantal Llavina conversa amb Raquel Pont, sòcia directora de la Regió del Mediterrani d'NTT Data, sobre com han canviat les empreses i quines competències necessitaran els professionals del futur. També analitzem com aquesta evolució tecnològica ha transformat els equips humans i quines noves habilitats seran imprescindibles en els anys vinents.",
+      "descripcio_curta": false,
+      "ia_al_titol": true,
+      "url": "https://www.3cat.cat/3cat/dinternet-a-la-connectivitat-i-la-intelligencia-artificial-30-anys-que-han-canvi/audio/1298948/",
+      "reproductor": {
+        "tipus": "3cat",
+        "id": "1298948"
+      }
+    }
+  ]
 }
