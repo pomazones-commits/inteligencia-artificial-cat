@@ -1,8 +1,74 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-11-30T05:14:27.083Z",
+ "actualitzat": "2026-11-30T09:15:59.218Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "3a212632110c",
+   "mitja": "Última Hora",
+   "font": "ultimahora-totes",
+   "icona": "/assets/premsa/ultima-hora.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "¿Cuándo debe un chatbot ceder el paso a una persona?",
+   "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/11/30/2760629/cuando-debe-chatbot-ceder-paso-persona.html",
+   "publicat": "2026-11-30T08:51:02.000Z"
+  },
+  {
+   "id": "8aaf2d91cf91",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "¿Ha roto la IA el cifrado de Internet? El rumor de una “revelación bomba” alarma a los expertos",
+   "url": "https://www.levante-emv.com/tendencias21/2026/11/30/roto-ia-cifrado-internet-rumor-137008422.html",
+   "publicat": "2026-11-30T08:40:10.000Z"
+  },
+  {
+   "id": "c2aea363fefc",
+   "mitja": "Ara",
+   "font": "ara",
+   "icona": "/assets/premsa/ara.svg",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Nvidia trontolla, però la borsa continua",
+   "url": "https://empreses.ara.cat/opinio/nvidia-trontolla-borsa-continua_129_5926844.html",
+   "publicat": "2026-11-30T06:00:57.000Z"
+  },
+  {
+   "id": "e88bcacdc82a",
+   "mitja": "Ara",
+   "font": "ara",
+   "icona": "/assets/premsa/ara.svg",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "La “cursa per quedar segon” de la Xina amb la intel·ligència artificial",
+   "url": "https://www.ara.cat/economia/tecnologia/cursa-quedar-segon-xina-intel-ligencia-artificial_1_5921707.html",
+   "publicat": "2026-11-30T06:00:54.000Z"
+  },
+  {
+   "id": "b7aa13209cb9",
+   "mitja": "Ara",
+   "font": "ara",
+   "icona": "/assets/premsa/ara.svg",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "El matemàtic que fa servir la IA per salvar mares i nadons a l’Àfrica",
+   "url": "https://www.ara.cat/ciencia-medi-ambient/matematic-servir-ia-salvar-mares-nadons-l-africa_1_5919815.html",
+   "publicat": "2026-11-30T06:00:53.000Z"
+  },
+  {
+   "id": "1f3ce11eb103",
+   "mitja": "Diari d'Andorra",
+   "font": "diariandorra",
+   "icona": "/assets/premsa/diari-d-andorra.ico",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Smoke Test: la trobada mensual per entendre què és real en IA",
+   "url": "https://www.diariandorra.ad/entreteniment/261130/smoke-test-trobada-mensual-per-entendre-real-ia_209982.html",
+   "publicat": "2026-11-30T05:46:12.000Z"
+  },
   {
    "id": "b81d1ba74fa9",
    "mitja": "Valencia Plaza",
@@ -45,7 +111,9 @@
    "ambit": "catala",
    "titol": "Una IA del hospital del Mar acelera los diagnósticos en las mamografías",
    "url": "https://www.lavanguardia.com/vida/20261130/11696362/ia-hospital-mar-acelera-diagnosticos-mamografias.html",
-   "publicat": "2026-11-30T05:00:00.000Z"
+   "publicat": "2026-11-30T05:00:00.000Z",
+   "noticia": "hospital-del-mar-ia-wavemar-mamografies-cribratge",
+   "noticiaTitol": "L'Hospital del Mar ja fa servir una IA pròpia per revisar les mamografies del cribratge"
   },
   {
    "id": "f2ac5db093a9",
@@ -2722,72 +2790,6 @@
    "titol": "Nvidia restitueix Jensen Huang com a president i director executiu",
    "url": "https://www.ara.cat/economia/nvidia-restitueix-jensen-huang-president-director-executiu_1_5920382.html",
    "publicat": "2026-11-23T14:13:04.000Z"
-  },
-  {
-   "id": "fc4bf18cd490",
-   "mitja": "El Nacional",
-   "font": "elnacional-oneconomia",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Nvidia restitueix Jensen Huang com a CEO",
-   "url": "https://www.elnacional.cat/oneconomia/ca/empreses/nvidia-restitueix-jensen-huang-com-ceo_1729859_102.html",
-   "publicat": "2026-11-23T14:13:00.000Z"
-  },
-  {
-   "id": "cbc3ebea0b05",
-   "mitja": "Diario de Mallorca",
-   "font": "diariodemallorca-totes",
-   "icona": "/assets/premsa/diario-de-mallorca.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Nvidia restituye a Jensen Huang como su presidente y director ejecutivo tras su relación con una presunta espía china",
-   "url": "https://www.diariodemallorca.es/economia/2026/11/23/nvidia-restituye-jensen-huang-presidente-136757772.html",
-   "publicat": "2026-11-23T14:10:28.000Z"
-  },
-  {
-   "id": "fa1ef1d512d7",
-   "mitja": "VilaWeb",
-   "font": "vilaweb",
-   "icona": "/assets/premsa/vilaweb.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Nvidia restitueix Jensen Huang com a director executiu després de l’escàndol pels afers extramatrimonials",
-   "url": "https://www.vilaweb.cat/noticies/nvidia-restitueix-jensen-huang-com-a-director-executiu-despres-de-lescandol-pels-afers-extramatrimonials",
-   "publicat": "2026-11-23T14:09:37.000Z"
-  },
-  {
-   "id": "5c0d81cd229f",
-   "mitja": "Diario de Mallorca",
-   "font": "diariodemallorca-totes",
-   "icona": "/assets/premsa/diario-de-mallorca.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La IA optimitza un sistema d’hidrogen que reforça l’autonomia energètica dels hospitals",
-   "url": "https://www.diariodemallorca.es/cronica-uib/2026/11/23/ia-optimitza-sistema-d-hidrogen-que-reforca-lautonomia-energetica-dels-hospitals-136754763.html",
-   "publicat": "2026-11-23T13:14:56.000Z"
-  },
-  {
-   "id": "29245630dadf",
-   "mitja": "El Periódico",
-   "font": "elperiodico",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Nvidia restitueix Jensen Huang com a president i director executiu després de la seva relació amb una presumpta espia xinesa",
-   "url": "https://www.elperiodico.cat/economia/20261123/nvidia-restitueix-jensen-huang-president-136757775",
-   "publicat": "2026-11-23T13:10:28.000Z"
-  },
-  {
-   "id": "330e7baa2ebe",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Un investigador de Anthropic advierte sobre el rápido avance de la IA: “Los humanos serán permanentemente inempleables y dependerán del Estado para subsistir”",
-   "url": "https://www.lavanguardia.com/neo/ia/20261123/11691078/investigador-anthropic-advierte-sobre-rapido-avance-ia-humanos-seran-permanentemente-inempleables-dependeran-subsistir.html",
-   "publicat": "2026-11-23T12:01:36.000Z"
   }
  ]
 }
