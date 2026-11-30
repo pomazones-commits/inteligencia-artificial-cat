@@ -120,6 +120,9 @@ RewriteRule ^premsa/?$ premsa.php [L,QSA]
 RewriteRule ^avui/?$ avui.php [L,QSA]
 RewriteRule ^club-de-lectura/([a-z0-9-]+)/?$ club-de-lectura.php?llibre=$1 [L,QSA]
 RewriteRule ^llengua/?$ llengua.php [L,QSA]
+# Els models d'IA (30.11.2026): la llista i la fitxa de cada model (data/models.json).
+RewriteRule ^models/?$ models.php [L,QSA]
+RewriteRule ^models/([a-z0-9-]+)/?$ models.php?model=$1 [L,QSA]
 RewriteRule ^correccions/?$ correccions.php [L,QSA]
 RewriteRule ^podcast\.xml$ podcast.php [L]
 

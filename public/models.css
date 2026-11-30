@@ -1,0 +1,37 @@
+/* ——— Els models (30.11.2026) ———
+   Estils propis de /models i /models/<id> (models.php). Fa servir les variables
+   d'editorial.css i les classes de seccions.css (seccio-hero, fitxa, peces-llista). */
+
+.model-hero h1 { color: var(--ed-ink); }
+.model-hero aside { border-left-color: var(--model-color, var(--ed-accent)); font: 600 18px/1.4 var(--ed-serif); color: var(--ed-ink); }
+.model-hero__data { color: var(--ed-muted); font: 400 13px var(--ed-sans, inherit); }
+
+.model-pot { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 28px; margin: 18px 0 0; padding: 0; list-style: none; }
+.model-pot li { position: relative; padding-left: 22px; font-size: 17px; line-height: 1.55; }
+.model-pot li::before { content: ""; position: absolute; left: 0; top: .55em; width: 9px; height: 9px; border-radius: 50%; background: var(--ed-accent); }
+
+.model-dades { display: grid; gap: 0; margin: 18px 0 0; border-top: 1px solid var(--ed-line); }
+.model-dades > div { display: grid; grid-template-columns: 220px 1fr; gap: 20px; padding: 16px 0; border-bottom: 1px solid var(--ed-line); }
+.model-dades dt { color: var(--ed-muted); font: 600 11px var(--ed-mono); letter-spacing: .08em; text-transform: uppercase; padding-top: 3px; }
+.model-dades dd { margin: 0; font-size: 16px; line-height: 1.6; }
+.model-dades dd a { color: var(--ed-blue); }
+.model-dades__ajut { color: var(--ed-muted); font-size: 14px; }
+.model-fonts { margin: 16px 0 0; color: var(--ed-muted); font-size: 13px; line-height: 1.6; }
+.model-fonts a { color: var(--ed-blue); }
+
+.model-fitxa { border-top: 4px solid var(--model-color, var(--ed-accent)); }
+.fitxa .model-fitxa__ref { margin: -4px 0 8px; color: var(--ed-ink); font: 500 12px/1.4 var(--ed-mono); }
+.fitxa .model-fitxa__nov { padding: 10px 12px; border-radius: 10px; background: var(--ed-blue-soft); font-size: 14px; line-height: 1.45; }
+.model-fitxa__nov span { display: block; margin-bottom: 3px; color: var(--ed-muted); font: 600 10px var(--ed-mono); letter-spacing: .06em; text-transform: uppercase; }
+.model-fitxa__nov a { color: var(--ed-ink); font-weight: 600; }
+
+.models-taula-wrap { overflow-x: auto; }
+.models-taula { width: 100%; min-width: 760px; border-collapse: collapse; font-size: 14px; line-height: 1.45; }
+.models-taula th, .models-taula td { padding: 12px 14px 12px 0; border-bottom: 1px solid var(--ed-line); text-align: left; vertical-align: top; }
+.models-taula thead th { color: var(--ed-muted); font: 600 10px var(--ed-mono); letter-spacing: .08em; text-transform: uppercase; }
+.models-taula tbody th a { color: var(--ed-blue); font-weight: 600; }
+
+@media (max-width: 760px) {
+  .model-pot { grid-template-columns: 1fr; }
+  .model-dades > div { grid-template-columns: 1fr; gap: 6px; }
+}

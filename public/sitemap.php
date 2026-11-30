@@ -124,8 +124,16 @@ foreach (array_keys($topics) as $topicSlug) {
 }
 
 // Seccions noves (24.09.2026): pàgines de servei i de consulta.
-foreach (['escriu.html', 'autors', 'agenda', 'glossari', 'ecosistema', 'formacio', 'centres-de-dades', 'videos', 'radio', 'premsa', 'avui', 'llengua', 'ia-i-educacio', 'correccions', 'podcast.html', 'veus-de-civicai', 'veus-d-empresa', 'veus-de-l-administracio', 'converses', 'seccions'] as $page) {
+foreach (['escriu.html', 'autors', 'agenda', 'glossari', 'ecosistema', 'formacio', 'centres-de-dades', 'videos', 'radio', 'premsa', 'avui', 'llengua', 'ia-i-educacio', 'correccions', 'podcast.html', 'veus-de-civicai', 'veus-d-empresa', 'veus-de-l-administracio', 'converses', 'seccions', 'models'] as $page) {
     $urls[] = ['loc' => $base . '/' . $page, 'lastmod' => $siteIso];
+}
+
+// Els models d'IA (30.11.2026): una fitxa per model (data/models.json).
+$modelsJson = is_file(__DIR__ . '/data/models.json') ? json_decode((string) file_get_contents(__DIR__ . '/data/models.json'), true) : null;
+if (is_array($modelsJson)) {
+    foreach ((array) ($modelsJson['models'] ?? []) as $modelFitxa) {
+        if (!empty($modelFitxa['id'])) { $urls[] = array_filter(['loc' => $base . '/models/' . $modelFitxa['id'], 'lastmod' => (string) ($modelFitxa['comprovat'] ?? '')]); }
+    }
 }
 
 // Club de lectura (08.10.2026): la portada del club i la fitxa de cada llibre.

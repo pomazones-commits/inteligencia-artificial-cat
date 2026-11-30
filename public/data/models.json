@@ -1,0 +1,571 @@
+{
+  "nota": "Fitxes dels models d'IA (30.11.2026, decisió d'en Rafael). Fitxer MANUAL: cap automatització no el toca. Les novetats de la portada i de /models surten soles de l'hemeroteca (data/archive.json) amb els camps «termes» (titular) i «termes_amplis» (titular o entradeta), que s'han de mantenir INCONFUSIBLES: la comparació distingeix majúscules i va per mots sencers. El camp opcional «exclou» llista expressions que s'esborren del text abans de buscar (p. ex. «Llama.cpp», que no és de Meta). Quan canviï una versió, actualitza «referencia», «referencia_data», «comprovat» i «fonts». Mateixa estructura i mateix to per a tots els models: dades verificables, sense rànquings.",
+  "actualitzat": "2026-11-30",
+  "grups": [
+    {
+      "id": "eua-europa",
+      "nom": "Estats Units i Europa"
+    },
+    {
+      "id": "xina",
+      "nom": "Xina"
+    },
+    {
+      "id": "aqui",
+      "nom": "Fets aquí"
+    }
+  ],
+  "models": [
+    {
+      "id": "chatgpt",
+      "nom": "ChatGPT",
+      "empresa": "OpenAI",
+      "pais": "Estats Units",
+      "grup": "eua-europa",
+      "color": "#10a37f",
+      "termes": [
+        "ChatGPT",
+        "GPT-6",
+        "GPT-5",
+        "Codex",
+        "Sora"
+      ],
+      "termes_amplis": [
+        "OpenAI"
+      ],
+      "referencia": "GPT-6.2 Astra i GPT-6.2 Sol",
+      "referencia_data": "2026-11-17",
+      "resum": "L'assistent d'IA més conegut. La família GPT-6 té tres nivells: Astra per als projectes llargs i difícils, Sol per a la feina de cada dia i Luna per al pla gratuït.",
+      "que_pot_fer": [
+        "Conversa, redacció i recerca a la web amb fonts.",
+        "Crea i edita documents, fulls de càlcul i presentacions a ChatGPT Work, seguint una plantilla o fins i tot una captura de pantalla.",
+        "Programa i revisa codi amb Codex.",
+        "Llegeix imatges i fa servir la càmera del mòbil, per exemple per comprar roba."
+      ],
+      "acces": "App i web amb pla gratuït (GPT-6 Luna) i plans de pagament; API per a desenvolupadors.",
+      "pesos_oberts": false,
+      "catala": "La interfície es pot posar en català.",
+      "dades": "Empresa dels Estats Units. Les converses es poden fer servir per entrenar models si no ho desactives a la configuració.",
+      "web": "https://chatgpt.com/",
+      "fonts": [
+        {
+          "nom": "OpenAI: GPT-6.2 Astra i Sol",
+          "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
+        },
+        {
+          "nom": "Android Headlines: GPT-6 per a tothom",
+          "url": "https://www.androidheadlines.com/2026/10/openai-bringing-gpt-6-ai-models-chatgpt-everyone.html"
+        }
+      ],
+      "comprovat": "2026-11-30"
+    },
+    {
+      "id": "claude",
+      "nom": "Claude",
+      "empresa": "Anthropic",
+      "pais": "Estats Units",
+      "grup": "eua-europa",
+      "color": "#d97757",
+      "termes": [
+        "Claude"
+      ],
+      "termes_amplis": [
+        "Anthropic"
+      ],
+      "referencia": "Claude Opus 5.5",
+      "referencia_data": "2026-09-22",
+      "resum": "La família Claude té quatre nivells: Fable (el més potent, amb salvaguardes reforçades), Opus, Sonnet i Haiku (el més ràpid i barat). Opus 5.5 rendeix com Fable 5.1 en la majoria de feines i costa un 40% menys que Opus 5.",
+      "que_pot_fer": [
+        "Conversa, redacció i anàlisi de documents llargs (fins a un milió de tokens de context).",
+        "Llegeix imatges i fitxers.",
+        "Programa de manera autònoma amb Claude Code.",
+        "Fa tasques de diversos passos amb eines connectades: correu, calendari, navegador i fitxers."
+      ],
+      "acces": "App i web amb pla gratuït i plans de pagament; API, i també a Amazon Web Services, Google Cloud i Microsoft Azure.",
+      "pesos_oberts": false,
+      "catala": "Entén i escriu en català, però el català no és entre les llengües de la interfície.",
+      "dades": "Empresa dels Estats Units. Aquest web fa servir Claude per redactar els textos de la Redacció.",
+      "web": "https://claude.ai/",
+      "fonts": [
+        {
+          "nom": "Anthropic: Claude Opus 5.5",
+          "url": "https://anthropic.com/news/claude-opus-5-5"
+        },
+        {
+          "nom": "The Batch: Claude Opus 5.5",
+          "url": "https://www.deeplearning.ai/the-batch/claude-opus-5-5-leaps-forward"
+        }
+      ],
+      "comprovat": "2026-11-30"
+    },
+    {
+      "id": "gemini",
+      "nom": "Gemini",
+      "empresa": "Google",
+      "pais": "Estats Units",
+      "grup": "eua-europa",
+      "color": "#4285f4",
+      "termes": [
+        "Gemini",
+        "Antigravity",
+        "Nano Banana"
+      ],
+      "termes_amplis": [
+        "Google DeepMind",
+        "DeepMind"
+      ],
+      "referencia": "Gemini 4 (Hydrogen, Neon i Carbon)",
+      "referencia_data": "2026-11-18",
+      "resum": "La família Gemini 4 té tres models a l'app: Hydrogen per a la feina de cada dia, Neon per a l'anàlisi més a fons (estrenat el 18 de novembre) i Carbon per a la programació i les feines més complexes.",
+      "que_pot_fer": [
+        "Conversa i recerca integrades al cercador de Google (Mode IA), a Gmail i a Docs.",
+        "Llegeix textos molt llargs: fins a un milió de tokens d'entrada i de sortida.",
+        "Programa i coordina diversos agents alhora a Google Antigravity.",
+        "Genera i edita imatges i vídeo."
+      ],
+      "acces": "App i web amb pla gratuït; els models més potents, amb Google AI Pro i Ultra; API a Google AI Studio.",
+      "pesos_oberts": false,
+      "catala": "Parla en català a l'app d'Android des del febrer del 2026.",
+      "dades": "Empresa dels Estats Units. Aquest web fa servir Gemini per generar les imatges il·lustratives.",
+      "web": "https://gemini.google.com/",
+      "fonts": [
+        {
+          "nom": "Google: Gemini 4 Neon",
+          "url": "https://blog.google/intl/en-in/products/introducing-gemini-4-neon/"
+        },
+        {
+          "nom": "9to5Google: Gemini 4 Neon",
+          "url": "https://9to5google.com/2026/11/18/gemini-4-neon/"
+        }
+      ],
+      "comprovat": "2026-11-30"
+    },
+    {
+      "id": "grok",
+      "nom": "Grok",
+      "empresa": "SpaceXAI (abans xAI)",
+      "pais": "Estats Units",
+      "grup": "eua-europa",
+      "color": "#5b5f6b",
+      "termes": [
+        "Grok"
+      ],
+      "termes_amplis": [
+        "xAI",
+        "SpaceXAI"
+      ],
+      "referencia": "Grok 4.7",
+      "referencia_data": "2026-09-21",
+      "resum": "El model de l'empresa d'IA d'Elon Musk, que des del juliol del 2026 es diu SpaceXAI. Grok 4.7 es va pensar sobretot per programar i per a feines professionals llargues.",
+      "que_pot_fer": [
+        "Conversa i resposta amb informació de la xarxa social X.",
+        "Programa amb Grok Build i des d'editors com Cursor.",
+        "Llegeix textos i imatges, amb mig milió de tokens de context.",
+        "És l'assistent de veu dels cotxes Tesla."
+      ],
+      "acces": "App, web i dins d'X; API per a desenvolupadors.",
+      "pesos_oberts": false,
+      "catala": "Sense dades comprovades.",
+      "dades": "Empresa dels Estats Units, del grup de SpaceX i X.",
+      "web": "https://grok.com/",
+      "fonts": [
+        {
+          "nom": "Decrypt: Grok 4.7",
+          "url": "https://decrypt.co/378824/xai-launches-grok-4-7"
+        },
+        {
+          "nom": "SiliconANGLE: Grok 4.6 i el canvi de nom",
+          "url": "https://siliconangle.com/2026/08/12/spacexai-releases-flagship-grok-4-6-model-advanced-reasoning-capabilities/"
+        }
+      ],
+      "comprovat": "2026-11-30"
+    },
+    {
+      "id": "meta",
+      "nom": "Muse i Llama",
+      "empresa": "Meta",
+      "pais": "Estats Units",
+      "grup": "eua-europa",
+      "color": "#0866ff",
+      "termes": [
+        "Muse",
+        "Llama",
+        "Meta AI"
+      ],
+      "termes_amplis": [
+        "Meta Superintelligence Labs"
+      ],
+      "referencia": "Muse Wonder i Muse Wonder Full",
+      "referencia_data": "2026-10-12",
+      "resum": "Meta ha deixat en segon pla Llama, la seva família de models oberts, per la família Muse, de Meta Superintelligence Labs. Muse és tancat, i Muse Wonder (octubre del 2026) és el primer model de frontera de Meta.",
+      "que_pot_fer": [
+        "Fa d'agent personal dins d'Instagram i de l'app Meta AI.",
+        "Compra per l'usuari a botigues en línia.",
+        "Llegeix imatges i les fa servir en la conversa.",
+        "Coordina diversos agents alhora per a una mateixa tasca."
+      ],
+      "acces": "Gratuït a l'app Meta AI i dins de les apps de Meta; API en proves.",
+      "pesos_oberts": false,
+      "catala": "Sense dades comprovades.",
+      "dades": "Empresa dels Estats Units. Muse fa servir dades dels comptes de Meta de l'usuari.",
+      "web": "https://www.meta.ai/",
+      "fonts": [
+        {
+          "nom": "TechCrunch: Muse Wonder",
+          "url": "https://techcrunch.com/2026/10/12/meta-releases-its-first-frontier-model-muse-wonder"
+        },
+        {
+          "nom": "Meta: Muse Spark",
+          "url": "https://ai.meta.com/blog/introducing-model-meta-superintelligence-labs/"
+        }
+      ],
+      "comprovat": "2026-11-30",
+      "exclou": [
+        "Llama.cpp",
+        "llama.cpp"
+      ]
+    },
+    {
+      "id": "mistral",
+      "nom": "Mistral",
+      "empresa": "Mistral AI",
+      "pais": "França",
+      "grup": "eua-europa",
+      "color": "#fa520f",
+      "termes": [
+        "Mistral",
+        "Le Chat"
+      ],
+      "termes_amplis": [],
+      "referencia": "Mistral Large 4",
+      "referencia_data": "2026-10-06",
+      "resum": "La gran empresa europea d'IA. Mistral Large 4, d'un bilió de paràmetres i amb pesos oberts, és el model més gran fet a Europa i es presenta com una opció d'«IA sobirana».",
+      "que_pot_fer": [
+        "Conversa i recerca a la web amb cites a l'assistent de Mistral (Le Chat).",
+        "Llegeix textos i imatges, amb un milió de tokens de context.",
+        "Programa i ajuda a trobar i corregir vulnerabilitats informàtiques.",
+        "Es pot instal·lar als servidors propis d'una empresa o d'una administració."
+      ],
+      "acces": "Assistent web i app amb pla gratuït; API; pesos descarregables.",
+      "pesos_oberts": true,
+      "catala": "Sense dades comprovades.",
+      "dades": "Empresa europea, entrenada amb infraestructura europea.",
+      "web": "https://mistral.ai/",
+      "fonts": [
+        {
+          "nom": "Mistral AI: pesos de Mistral Large 4",
+          "url": "https://mistral.ai/news/mistral-large-4-oss/"
+        },
+        {
+          "nom": "Mistral AI: registre de canvis",
+          "url": "https://docs.mistral.ai/resources/changelogs"
+        }
+      ],
+      "comprovat": "2026-11-30"
+    },
+    {
+      "id": "deepseek",
+      "nom": "DeepSeek",
+      "empresa": "DeepSeek",
+      "pais": "Xina",
+      "grup": "xina",
+      "color": "#4d6bfe",
+      "termes": [
+        "DeepSeek"
+      ],
+      "termes_amplis": [],
+      "referencia": "DeepSeek V4.1 Flash",
+      "referencia_data": "2026-09-10",
+      "resum": "El laboratori xinès que va sacsejar el sector el 2025 amb models oberts molt barats. V4.1 Flash, actualitzat el 17 d'octubre, supera el seu antic model gran, V4 Pro, en programació i agents i costa menys.",
+      "que_pot_fer": [
+        "Conversa i raonament pas a pas.",
+        "Llegeix textos llargs (un milió de tokens) i imatges.",
+        "Programa i fa tasques d'agent amb eines externes.",
+        "Es pot descarregar i fer funcionar en servidors propis."
+      ],
+      "acces": "App i web gratuïtes; API de les més barates del mercat; pesos descarregables.",
+      "pesos_oberts": true,
+      "catala": "Sense dades comprovades.",
+      "dades": "L'app i l'API oficial tracten les dades a la Xina. Com tots els models xinesos autoritzats, ha de complir la normativa xinesa de continguts i evita o filtra temes polítics sensibles. Si es fa servir amb els pesos oberts en servidors propis, les dades no surten de casa.",
+      "web": "https://www.deepseek.com/",
+      "fonts": [
+        {
+          "nom": "DeepSeek: V4.1 Flash",
+          "url": "https://api-docs.deepseek.com/news/news260910"
+        },
+        {
+          "nom": "The Next Web: V4.1 Flash",
+          "url": "https://thenextweb.com/news/deepseek-v4-1-flash-launch-v4-pro-retired-price-cut"
+        }
+      ],
+      "comprovat": "2026-11-30"
+    },
+    {
+      "id": "qwen",
+      "nom": "Qwen",
+      "empresa": "Alibaba",
+      "pais": "Xina",
+      "grup": "xina",
+      "color": "#615ced",
+      "termes": [
+        "Qwen",
+        "QwenWork"
+      ],
+      "termes_amplis": [],
+      "referencia": "Qwen4-Max",
+      "referencia_data": "2026-11-16",
+      "resum": "La família de models d'Alibaba. Qwen4-Max, el més potent, és tancat; els models petits de Qwen4 seran oberts, com ho són els de Qwen3.8.",
+      "que_pot_fer": [
+        "Conversa, redacció i feina d'oficina amb QwenWork.",
+        "Llegeix textos llargs (un milió de tokens) i imatges.",
+        "Programa i fa tasques llargues de manera autònoma.",
+        "Els models oberts de Qwen3.8 es poden fer servir i modificar lliurement (llicència Apache 2.0)."
+      ],
+      "acces": "Web i app; API a QwenCloud; pesos descarregables dels models oberts.",
+      "pesos_oberts": "en part",
+      "catala": "Sense dades comprovades.",
+      "dades": "L'app i l'API oficial tracten les dades a la Xina. Com tots els models xinesos autoritzats, ha de complir la normativa xinesa de continguts i evita o filtra temes polítics sensibles. Amb els pesos oberts en servidors propis, les dades no surten de casa.",
+      "web": "https://qwen.ai/",
+      "fonts": [
+        {
+          "nom": "Alibaba Cloud: Qwen4-Max",
+          "url": "https://www.alibabacloud.com/press-room/alibaba-unveils-qwen4-max"
+        },
+        {
+          "nom": "The Batch: Qwen3.8-Max",
+          "url": "https://www.deeplearning.ai/the-batch/qwen3-8-max-lands-with-a-bang"
+        }
+      ],
+      "comprovat": "2026-11-30"
+    },
+    {
+      "id": "kimi",
+      "nom": "Kimi",
+      "empresa": "Moonshot AI",
+      "pais": "Xina",
+      "grup": "xina",
+      "color": "#1783ff",
+      "termes": [
+        "Kimi"
+      ],
+      "termes_amplis": [
+        "Moonshot AI"
+      ],
+      "referencia": "Kimi K3.1 Pro",
+      "referencia_data": "2026-10-23",
+      "resum": "Kimi K3, del juliol del 2026, va ser el model obert més gran del món (2,8 bilions de paràmetres). K3.1 Pro n'és la versió millorada, amb pesos oberts publicats al novembre.",
+      "que_pot_fer": [
+        "Programa sessions llargues amb poca supervisió (Kimi Code).",
+        "Fa anàlisi financera i feina amb fulls de càlcul i documents (Kimi Work).",
+        "Llegeix textos llargs: un milió de tokens de context.",
+        "Crea escenes i models en 3D."
+      ],
+      "acces": "Web i app; API; pesos descarregables.",
+      "pesos_oberts": true,
+      "catala": "Sense dades comprovades.",
+      "dades": "L'app i l'API oficial tracten les dades a la Xina. Com tots els models xinesos autoritzats, ha de complir la normativa xinesa de continguts i evita o filtra temes polítics sensibles. Amb els pesos oberts en servidors propis, les dades no surten de casa.",
+      "web": "https://www.kimi.com/",
+      "fonts": [
+        {
+          "nom": "Unite.AI: Kimi K3.1 Pro",
+          "url": "https://unite.ai/moonshot-ai-releases-kimi-k3-1-pro-first-model-in-new-k3-1-series"
+        },
+        {
+          "nom": "Fortune: Kimi K3",
+          "url": "https://fortune.com/2026/07/16/moonshots-kimi-k3-pushes-chinese-ai-into-fable-level-territory/"
+        }
+      ],
+      "comprovat": "2026-11-30"
+    },
+    {
+      "id": "glm",
+      "nom": "GLM",
+      "empresa": "Zhipu AI (Z.ai)",
+      "pais": "Xina",
+      "grup": "xina",
+      "color": "#2d5bff",
+      "termes": [
+        "GLM",
+        "Zhipu"
+      ],
+      "termes_amplis": [
+        "Z.ai",
+        "Z.AI"
+      ],
+      "referencia": "GLM-5.3",
+      "referencia_data": "2026-08-18",
+      "resum": "Una de les famílies obertes xineses més seguides. El següent gran model, GLM-5.5, estava previst per al novembre del 2026, però segons Reuters podria endarrerir-se fins al 2027.",
+      "que_pot_fer": [
+        "Conversa i programació, amb una versió ràpida (GLM-5.3 Flash).",
+        "Llegeix textos llargs: un milió de tokens de context.",
+        "Fa tasques d'agent amb eines externes.",
+        "Es pot descarregar i fer funcionar en servidors propis."
+      ],
+      "acces": "Web de xat; API; pesos descarregables.",
+      "pesos_oberts": true,
+      "catala": "Sense dades comprovades.",
+      "dades": "L'app i l'API oficial tracten les dades a la Xina. Com tots els models xinesos autoritzats, ha de complir la normativa xinesa de continguts i evita o filtra temes polítics sensibles. Amb els pesos oberts en servidors propis, les dades no surten de casa.",
+      "web": "https://z.ai/",
+      "fonts": [
+        {
+          "nom": "Z.ai: notes de les versions",
+          "url": "https://docs.z.ai/release-notes/new-released"
+        }
+      ],
+      "comprovat": "2026-11-30"
+    },
+    {
+      "id": "minimax",
+      "nom": "MiniMax",
+      "empresa": "MiniMax",
+      "pais": "Xina",
+      "grup": "xina",
+      "color": "#e8336d",
+      "termes": [
+        "MiniMax",
+        "Talkie"
+      ],
+      "termes_amplis": [],
+      "referencia": "MiniMax M3",
+      "referencia_data": "2026-06-01",
+      "resum": "Empresa de Xangai que fa models de text, de vídeo i de veu, i l'app de companyia Talkie. M3 va ser el primer model obert que reunia programació de primer nivell, un milió de tokens de context i comprensió nativa d'imatges i vídeo.",
+      "que_pot_fer": [
+        "Programa i fa tasques d'agent de moltes hores.",
+        "Entén text, imatges i vídeo.",
+        "Controla l'ordinador (MiniMax Code).",
+        "Es pot descarregar i fer funcionar en servidors propis."
+      ],
+      "acces": "Web i apps; API; pesos descarregables.",
+      "pesos_oberts": true,
+      "catala": "Sense dades comprovades.",
+      "dades": "L'app i l'API oficial tracten les dades a la Xina. Com tots els models xinesos autoritzats, ha de complir la normativa xinesa de continguts i evita o filtra temes polítics sensibles. Amb els pesos oberts en servidors propis, les dades no surten de casa.",
+      "web": "https://www.minimax.io/",
+      "fonts": [
+        {
+          "nom": "MiniMax: M3",
+          "url": "https://minimax.io/blog/minimax-m3"
+        }
+      ],
+      "comprovat": "2026-11-30"
+    },
+    {
+      "id": "doubao",
+      "nom": "Doubao",
+      "empresa": "ByteDance",
+      "pais": "Xina",
+      "grup": "xina",
+      "color": "#3c8cff",
+      "termes": [
+        "Doubao",
+        "Seed2",
+        "Seed 2"
+      ],
+      "termes_amplis": [
+        "ByteDance"
+      ],
+      "referencia": "Seed 2.1 (Pro i Turbo)",
+      "referencia_data": "2026-06-23",
+      "resum": "L'assistent de l'empresa de TikTok, el xatbot més fet servir a la Xina. Funciona amb els models Seed de ByteDance, pensats per a la feina d'oficina i els agents.",
+      "que_pot_fer": [
+        "Conversa i fa tasques d'oficina de diversos passos.",
+        "Entén documents, gràfics i vídeo.",
+        "Programa (amb l'entorn TRAE).",
+        "Fa servir eines i apps externes per acabar una feina."
+      ],
+      "acces": "App i web, sobretot per al mercat xinès; API a Volcano Engine.",
+      "pesos_oberts": false,
+      "catala": "Sense dades comprovades.",
+      "dades": "L'app i l'API tracten les dades a la Xina. Com tots els models xinesos autoritzats, ha de complir la normativa xinesa de continguts i evita o filtra temes polítics sensibles.",
+      "web": "https://www.doubao.com/",
+      "fonts": [
+        {
+          "nom": "ByteDance Seed: Seed 2.1",
+          "url": "https://seed.bytedance.com/en/blog/seed2-1-officially-released-advancing-ai-productivity"
+        },
+        {
+          "nom": "Reuters (via AOL): Doubao 2.0",
+          "url": "https://www.aol.com/articles/china-bytedance-releases-doubao-2-070756849.html"
+        }
+      ],
+      "comprovat": "2026-11-30"
+    },
+    {
+      "id": "ernie",
+      "nom": "Ernie",
+      "empresa": "Baidu",
+      "pais": "Xina",
+      "grup": "xina",
+      "color": "#2932e1",
+      "termes": [
+        "Ernie",
+        "ERNIE"
+      ],
+      "termes_amplis": [
+        "Baidu"
+      ],
+      "referencia": "ERNIE 5.5 Flash Preview",
+      "referencia_data": "2026-11-11",
+      "resum": "La família de models del cercador xinès Baidu. Al novembre del 2026 n'ha publicat la base oberta, ERNIE 5.5 Flash Base, i una primera versió entrenada per conversar i programar.",
+      "que_pot_fer": [
+        "Programa i fa tasques d'agent.",
+        "Crea models en 3D i prepara escenes de vídeo.",
+        "Llegeix textos llargs: un milió de tokens de context.",
+        "La base oberta permet que altres equips l'entrenin per a usos propis."
+      ],
+      "acces": "API a la plataforma Qianfan; pesos descarregables de la versió base.",
+      "pesos_oberts": "en part",
+      "catala": "Sense dades comprovades.",
+      "dades": "L'API oficial tracta les dades a la Xina. Com tots els models xinesos autoritzats, ha de complir la normativa xinesa de continguts i evita o filtra temes polítics sensibles.",
+      "web": "https://yiyan.baidu.com/",
+      "fonts": [
+        {
+          "nom": "TechNode: ERNIE 5.5 Flash Preview",
+          "url": "https://technode.com/2026/11/12/baidu-opens-api-access-to-ernie-5-5-flash-preview/"
+        }
+      ],
+      "comprovat": "2026-11-30"
+    },
+    {
+      "id": "salamandra",
+      "nom": "Salamandra i ALIA",
+      "empresa": "Barcelona Supercomputing Center",
+      "pais": "Catalunya",
+      "grup": "aqui",
+      "color": "#c8102e",
+      "termes": [
+        "Salamandra",
+        "ALIA",
+        "AINA",
+        "Projecte Aina"
+      ],
+      "termes_amplis": [
+        "Barcelona Supercomputing Center"
+      ],
+      "referencia": "ALIA-40b i Salamandra 2b i 7b",
+      "referencia_data": "",
+      "resum": "Models oberts fets al BSC de Barcelona. Salamandra s'ha entrenat des de zero amb 35 llengües europees i codi; ALIA, coordinada pel BSC, és la infraestructura pública d'IA en castellà, català, gallec i basc.",
+      "que_pot_fer": [
+        "Escriu i entén el català i les altres llengües oficials.",
+        "Serveix de base per a models especialitzats, per exemple en medicina.",
+        "Es poden fer funcionar en ordinadors i servidors propis.",
+        "Llicència Apache 2.0: es poden fer servir i modificar lliurement."
+      ],
+      "acces": "Pesos descarregables a Hugging Face. No hi ha cap assistent al públic com ChatGPT.",
+      "pesos_oberts": true,
+      "catala": "Entrenats pensant en el català i les altres llengües oficials.",
+      "dades": "Infraestructura pública. Els models es fan funcionar on vulgui qui els fa servir.",
+      "web": "https://huggingface.co/BSC-LT",
+      "fonts": [
+        {
+          "nom": "Comissió Europea: cas d'estudi d'ALIA",
+          "url": "https://interoperable-europe.ec.europa.eu/node/734547"
+        },
+        {
+          "nom": "Fitxa de Salamandra 7B",
+          "url": "https://huggingface.co/BSC-LT/salamandra-7b"
+        }
+      ],
+      "comprovat": "2026-11-30"
+    }
+  ]
+}

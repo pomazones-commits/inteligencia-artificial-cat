@@ -35,13 +35,15 @@
   <link rel="stylesheet" href="./premsa.css?v=2026101302">
   <link rel="stylesheet" href="./radio-portada.css?v=2026101101">
   <link rel="stylesheet" href="./agora-portada.css?v=2026101701">
-  <link rel="stylesheet" href="./mobil.css?v=2026101802">
+  <link rel="stylesheet" href="./models-portada.css?v=2026113001">
+  <link rel="stylesheet" href="./mobil.css?v=2026113001">
   <script defer src="./app.js?v=2026112507a"></script>
   <script defer src="./cartell.js?v=2026101703"></script>
   <script defer src="./premsa.js?v=2026101801"></script>
   <script defer src="./radio-portada.js?v=2026101101"></script>
   <script defer src="./agora-portada.js?v=2026101702"></script>
   <script defer src="./seccions-portada.js?v=2026103101"></script>
+  <script defer src="./models-portada.js?v=2026113001"></script>
   <script defer src="/comptador.js?v=2026110501"></script><script defer src="/tipografia.js?v=2026112602"></script>
 </head>
 <body>
@@ -83,6 +85,7 @@
         <a href="./tribuna.html">Tribuna</a>
         <a href="#analisi">Anàlisi</a>
         <a href="./seccions">Seccions</a>
+        <a href="/models">Models</a>
         <a href="./dossiers.html">Dossiers</a>
         <a href="./videos">Vídeos</a>
         <a href="./radio">Ràdio</a>
@@ -177,6 +180,22 @@
           <ul class="reflexio-senyals" id="reflexio-senyals" hidden></ul>
         </article>
       </div>
+    </section>
+
+    <!-- 30.11.2026 (decisió d'en Rafael): «Què hi ha de nou als models». Una targeta per
+         model d'IA (Claude, ChatGPT, Gemini, Grok, DeepSeek, Qwen…) amb la seva novetat més
+         recent de l'hemeroteca (models-portada.js + models-portada.css; dades de
+         /models-portada.php, fitxes a data/models.json). Amagada si hi ha menys de 3 targetes. -->
+    <section class="models-band" id="models" hidden aria-labelledby="models-titol">
+      <header class="models-cap">
+        <div>
+          <p class="eyebrow">Els models</p>
+          <h2 id="models-titol">Què hi ha de nou als models</h2>
+          <p>Claude, ChatGPT, Gemini, Grok, DeepSeek, Qwen… Què fa cadascun i què aprèn a fer a mesura que millora, a partir de les notícies de cada dia.</p>
+        </div>
+        <a href="/models">Tots els models →</a>
+      </header>
+      <div class="models-graella" id="models-graella"></div>
     </section>
 
     <!-- 13.10.2026: l'Àgora (agora-portada.js + agora-portada.css, dades en directe de

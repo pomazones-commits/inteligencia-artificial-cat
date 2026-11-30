@@ -110,4 +110,16 @@
   /* 5. El cartell inactiu no sobresurt pel costat dret */
   .cartell-diapo { transform: scale(.985); }
   .cartell-diapo.is-active { transform: none; }
+
+  /* 6. «Què hi ha de nou als models» (30.11.2026): una sola fila que es desplaça de
+     costat (com els carrussels), perquè la banda no ocupi més d'una pantalla. */
+  .models-band { padding: 28px 0 26px; border-radius: 26px; }
+  .models-cap { padding: 0 20px; margin-bottom: 18px; }
+  .models-cap h2 { font-size: 27px; }
+  .models-cap p:not(.eyebrow) { font-size: 14px; }
+  .models-cap > a { display: inline-flex; align-items: center; min-height: 44px; }
+  .models-graella { display: flex; gap: 12px; overflow-x: auto; padding: 0 20px 6px; scroll-snap-type: x mandatory; scroll-padding-inline: 20px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .models-graella::-webkit-scrollbar { display: none; }
+  .model-targeta { flex: 0 0 78%; scroll-snap-align: start; }
+  .model-targeta__fitxa { display: inline-flex; align-items: center; min-height: 44px; padding-top: 6px; }
 }
