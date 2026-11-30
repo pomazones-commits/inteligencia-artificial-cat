@@ -36,15 +36,16 @@
   <link rel="stylesheet" href="./radio-portada.css?v=2026101101">
   <link rel="stylesheet" href="./agora-portada.css?v=2026101701">
   <link rel="stylesheet" href="./models-portada.css?v=2026113002">
+  <link rel="stylesheet" href="./totes-mes.css?v=2026113001">
   <link rel="stylesheet" href="./mobil.css?v=2026113001">
-  <script defer src="./app.js?v=2026112507a"></script>
+  <script defer src="./app.js?v=2026113001a"></script>
   <script defer src="./cartell.js?v=2026101703"></script>
   <script defer src="./premsa.js?v=2026101801"></script>
   <script defer src="./radio-portada.js?v=2026101101"></script>
   <script defer src="./agora-portada.js?v=2026101702"></script>
   <script defer src="./seccions-portada.js?v=2026103101"></script>
   <script defer src="./models-portada.js?v=2026113002"></script>
-  <script defer src="/comptador.js?v=2026110501"></script><script defer src="/tipografia.js?v=2026112602"></script>
+  <script defer src="/comptador.js?v=2026113001"></script><script defer src="/tipografia.js?v=2026112602"></script>
 </head>
 <body>
   <a class="skip-link" href="#contingut">Ves al contingut</a>
@@ -151,14 +152,69 @@
            l'amplada i la graella de sota és l'edició sencera. -->
     </section>
 
-    <!-- 30.11.2026 (ordre d'en Rafael): ORDRE DE LES BANDES segons l'auditoria de GoatCounter
-         (05-30.11.2026, 2.993 visites). Les peces signades (tribuna i estudis) són el 38% de les
-         visites i les notícies el 17%: per això «La tribuna» i «Converses» pugen just sota el
-         carrusel, el radar català (+22% de visites per peça que les notícies generals) puja sota
-         l'edició sencera, i les bandes amb menys lectures (reflexió, anàlisi, ràdio, premsa, quadern)
-         baixen. Models i Àgora no tenen dades (Models és del 30.11; l'Àgora no porta comptador).
-         Doc del projecte: «Portada — ordre de les bandes segons GoatCounter, PUBLICAT (30.11.2026)».
+    <!-- 30.11.2026 (decisió d'en Rafael, 05.27 h): ORDRE EDITORIAL DE LES BANDES. Primer la informació
+         (carrusel, radar català, edició sencera), després la veu de la casa (anàlisi i reflexió), després
+         l'opinió signada, ben separada (tribuna i Converses), i després les seccions i les Veus (empresa al
+         final). Substitueix l'ordre per visites del mateix matí: GoatCounter compta pàgines vistes, no què es
+         clica a la portada, i les peces signades s'inflaven pels lectors que arriben de LinkedIn.
+         Els clics a cada banda es compten des d'avui (comptador.js, esdeveniments «clic-portada/<id>»):
+         revisar l'ordre amb aquestes dades a finals de desembre.
+         Doc del projecte: «Portada — ordre editorial i recompte de clics, PUBLICAT (30.11.2026)».
          ⚠️ Un test (content-hub.test.mjs) exigeix converses entre tribuna i seccions. -->
+
+    <section class="shell radar-section" id="catalunya" aria-labelledby="radar-title">
+      <header class="section-heading">
+        <p>Radar català</p>
+        <h2 id="radar-title">La IA que passa aquí</h2>
+        <span class="section-note">Territori, recerca, empresa i societat</span>
+        <!-- 15.10.2026 (decisió d'en Rafael): el radar recull els territoris de parla catalana. -->
+        <p class="radar-territoris" style="grid-column:1/-1;margin:-8px 0 0;color:#606a7c;font:600 10px var(--mono);letter-spacing:.06em;text-transform:uppercase">Catalunya, Comunitat Valenciana, Illes Balears i Andorra</p>
+      </header>
+      <div class="radar-grid" id="radar-grid"></div>
+    </section>
+
+    <section class="shell news-section" id="totes" aria-labelledby="news-title">
+      <header class="section-heading">
+        <p id="news-count">L'edició sencera</p>
+        <h2 id="news-title">Totes les notícies d’avui</h2>
+        <a href="/avui">En una sola pàgina <span>→</span></a>
+      </header>
+      <div class="news-grid" id="news-grid"></div>
+      <p class="empty-search" id="empty-search" hidden>No hem trobat cap notícia amb aquests termes.</p>
+    </section>
+
+    <section class="analysis-band" id="analisi">
+      <div class="shell analysis-layout">
+        <div class="analysis-mark" aria-hidden="true">IA</div>
+        <article class="analysis-copy">
+          <p class="eyebrow" id="analysis-eyebrow">Anàlisi de la setmana</p>
+          <h2 id="analysis-title">Quan la màquina no et respon en la teva llengua, deixes de fer-li la pregunta</h2>
+          <p id="analysis-excerpt">Cada vegada que triem quina llengua fer servir amb un xatbot, decidim també quina llengua val la pena seguir parlant.</p>
+          <a href="./analisi.html">Llegir l'anàlisi <span>↗</span></a>
+        </article>
+        <blockquote>
+          <span>“</span>
+          <p id="analysis-quote">Context abans que soroll: expliquem què canvia i per què t’importa.</p>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="reflexio-band" id="reflexio-del-dia" hidden aria-labelledby="reflexio-title">
+      <div class="shell reflexio-layout">
+        <p class="reflexio-mark" id="reflexio-mark" aria-hidden="true"></p>
+        <article class="reflexio-copy">
+          <p class="eyebrow" id="reflexio-diaria-eyebrow">La reflexió del dia</p>
+          <h2 id="reflexio-title"></h2>
+          <p id="reflexio-diaria-dek"></p>
+          <p class="reflexio-byline" id="reflexio-diaria-byline">Per Redacció IA.cat</p>
+          <span class="reflexio-links">
+            <a href="./reflexio.html">Llegir la reflexió <span>↗</span></a>
+            <a class="reflexio-link-secundari" href="./arxiu-reflexions.html">Reflexions anteriors</a>
+          </span>
+          <ul class="reflexio-senyals" id="reflexio-senyals" hidden></ul>
+        </article>
+      </div>
+    </section>
     <!-- 22.10.2026: la banda «Estudi a fons» s'ha tret; l'estudi vigent entra a la rotació de «La tribuna». -->
 
     <!-- 13.10.2026: les peces signades (tribuna, Veus de CIVICAi i estudis) pujades just després de
@@ -204,30 +260,6 @@
       </div>
     </section>
 
-    <section class="shell news-section" id="totes" aria-labelledby="news-title">
-      <header class="section-heading">
-        <p id="news-count">L'edició sencera</p>
-        <h2 id="news-title">Totes les notícies d’avui</h2>
-        <a href="/avui">En una sola pàgina <span>→</span></a>
-      </header>
-      <div class="news-grid" id="news-grid"></div>
-      <p class="empty-search" id="empty-search" hidden>No hem trobat cap notícia amb aquests termes.</p>
-    </section>
-
-    <section class="shell radar-section" id="catalunya" aria-labelledby="radar-title">
-      <header class="section-heading">
-        <p>Radar català</p>
-        <h2 id="radar-title">La IA que passa aquí</h2>
-        <span class="section-note">Territori, recerca, empresa i societat</span>
-        <!-- 15.10.2026 (decisió d'en Rafael): el radar recull els territoris de parla catalana. -->
-        <p class="radar-territoris" style="grid-column:1/-1;margin:-8px 0 0;color:#606a7c;font:600 10px var(--mono);letter-spacing:.06em;text-transform:uppercase">Catalunya, Comunitat Valenciana, Illes Balears i Andorra</p>
-      </header>
-      <div class="radar-grid" id="radar-grid"></div>
-    </section>
-    <!-- 10.10.2026: cartell de l'acte destacat de l'agenda (cartell.js + cartell.css,
-         dades de data/agenda.json). Amagat si no hi ha cap acte proper. -->
-    <section class="cartell-band" id="cartell" hidden aria-label="Destacat de l'agenda"></section>
-
     <!-- 20.10.2026: «Les seccions»: les SIS seccions temàtiques, sempre visibles, cadascuna
          amb la darrera peça signada (la tribuna vigent té preferència a la seva secció)
          (seccions-portada.js + seccions-portada.css). Les targetes d'aquí són el recanvi si
@@ -245,19 +277,6 @@
         <article class="seccio-targeta seccio-targeta--sense-foto"><a class="seccio-targeta__seccio" href="./tema/ment-etica-i-humanisme">Ment, ètica i humanisme</a><div class="seccio-targeta__cos"><div class="seccio-targeta__text"><h3><a href="./tema/ment-etica-i-humanisme">Obre la secció</a></h3></div></div></article>
         <article class="seccio-targeta seccio-targeta--sense-foto"><a class="seccio-targeta__seccio" href="./tema/societat-cultura-i-educacio">Societat, cultura i educació</a><div class="seccio-targeta__cos"><div class="seccio-targeta__text"><h3><a href="./tema/societat-cultura-i-educacio">Obre la secció</a></h3></div></div></article>
       </div>
-    </section>
-
-    <!-- Veus d'empresa (15.10.2026): la peça més recent de la secció (empresa.js), si té
-         menys de 30 dies. Mateix format que la banda de CIVICAi (veus-portada.css). La pinta app.js. -->
-    <section class="veus-band veus-band--empresa" id="veus-empresa" hidden aria-labelledby="empresa-titol">
-      <div class="veus-capcalera">
-        <a class="veus-marca veus-marca--text" href="./veus-d-empresa"><span>Veus d’empresa</span></a>
-        <p>Persones que fan servir o construeixen IA a les empreses expliquen què fan i com. No és contingut patrocinat: ningú no paga per sortir-hi.</p>
-      </div>
-      <div class="veus-peces veus-peces--una" id="empresa-peces"></div>
-      <p class="veus-accions veus-accions--peu">
-        <a class="veus-mes" href="./veus-d-empresa">Totes les veus d’empresa →</a>
-      </p>
     </section>
 
     <!-- Veus de CIVICAi (12.10.2026; dues peces des del 15.10.2026). La pinta app.js. -->
@@ -290,38 +309,21 @@
       </p>
     </section>
 
-    <section class="reflexio-band" id="reflexio-del-dia" hidden aria-labelledby="reflexio-title">
-      <div class="shell reflexio-layout">
-        <p class="reflexio-mark" id="reflexio-mark" aria-hidden="true"></p>
-        <article class="reflexio-copy">
-          <p class="eyebrow" id="reflexio-diaria-eyebrow">La reflexió del dia</p>
-          <h2 id="reflexio-title"></h2>
-          <p id="reflexio-diaria-dek"></p>
-          <p class="reflexio-byline" id="reflexio-diaria-byline">Per Redacció IA.cat</p>
-          <span class="reflexio-links">
-            <a href="./reflexio.html">Llegir la reflexió <span>↗</span></a>
-            <a class="reflexio-link-secundari" href="./arxiu-reflexions.html">Reflexions anteriors</a>
-          </span>
-          <ul class="reflexio-senyals" id="reflexio-senyals" hidden></ul>
-        </article>
+    <!-- Veus d'empresa (15.10.2026): la peça més recent de la secció (empresa.js), si té
+         menys de 30 dies. Mateix format que la banda de CIVICAi (veus-portada.css). La pinta app.js. -->
+    <section class="veus-band veus-band--empresa" id="veus-empresa" hidden aria-labelledby="empresa-titol">
+      <div class="veus-capcalera">
+        <a class="veus-marca veus-marca--text" href="./veus-d-empresa"><span>Veus d’empresa</span></a>
+        <p>Persones que fan servir o construeixen IA a les empreses expliquen què fan i com. No és contingut patrocinat: ningú no paga per sortir-hi.</p>
       </div>
+      <div class="veus-peces veus-peces--una" id="empresa-peces"></div>
+      <p class="veus-accions veus-accions--peu">
+        <a class="veus-mes" href="./veus-d-empresa">Totes les veus d’empresa →</a>
+      </p>
     </section>
-
-    <section class="analysis-band" id="analisi">
-      <div class="shell analysis-layout">
-        <div class="analysis-mark" aria-hidden="true">IA</div>
-        <article class="analysis-copy">
-          <p class="eyebrow" id="analysis-eyebrow">Anàlisi de la setmana</p>
-          <h2 id="analysis-title">Quan la màquina no et respon en la teva llengua, deixes de fer-li la pregunta</h2>
-          <p id="analysis-excerpt">Cada vegada que triem quina llengua fer servir amb un xatbot, decidim també quina llengua val la pena seguir parlant.</p>
-          <a href="./analisi.html">Llegir l'anàlisi <span>↗</span></a>
-        </article>
-        <blockquote>
-          <span>“</span>
-          <p id="analysis-quote">Context abans que soroll: expliquem què canvia i per què t’importa.</p>
-        </blockquote>
-      </div>
-    </section>
+    <!-- 10.10.2026: cartell de l'acte destacat de l'agenda (cartell.js + cartell.css,
+         dades de data/agenda.json). Amagat si no hi ha cap acte proper. -->
+    <section class="cartell-band" id="cartell" hidden aria-label="Destacat de l'agenda"></section>
 
     <!-- 30.11.2026 (decisió d'en Rafael): «Què hi ha de nou als models». Una targeta per
          model d'IA (Claude, ChatGPT, Gemini, Grok, DeepSeek, Qwen…) amb la seva novetat més
@@ -352,7 +354,6 @@
     <!-- 10.10.2026: ressò de premsa (premsa.js + premsa.css, dades de data/premsa.json,
          que omple el workflow premsa.yml). Amagat si no hi ha prou peces. -->
     <section class="premsa-band" id="premsa" hidden aria-labelledby="premsa-titol"></section>
-
     <section class="shell service-grid" id="eines">
       <article class="weekly-card" id="opinions">
         <p class="eyebrow">Quadern IA · Cada divendres</p>

@@ -64,6 +64,46 @@
       img.src = url;
     };
 
+    // 30.11.2026 (decisió d'en Rafael): clics a la PORTADA, per saber quines bandes
+    // es fan servir de debò (les visites de pàgina no ho diuen: moltes vénen de
+    // LinkedIn o de Google directament a la peça). Només a la portada, i només
+    // quina banda o quin enllaç del menú s'ha clicat: un esdeveniment de GoatCounter
+    // amb el camí «clic-portada/<id de la banda>» o «clic-menu/<text de l'enllaç>».
+    // Cap dada nova del lector: les mateixes regles de dalt (sense galetes, sense
+    // DNT/GPC, sense robots). Es miren al tauler de GoatCounter, apartat d'esdeveniments.
+    if (cami === '/' || cami === '/index.html') {
+      var esdeveniment = function (nom, titol) {
+        var url = ENDPOINT
+          + '?p=' + encodeURIComponent(nom)
+          + '&t=' + encodeURIComponent(titol.slice(0, 200))
+          + '&e=true'
+          + '&rnd=' + Math.random().toString(36).slice(2);
+        // sendBeacon arriba encara que el clic obri una altra pàgina; si no hi és,
+        // la imatge de sempre.
+        try { if (nav.sendBeacon && nav.sendBeacon(url)) return; } catch (e) { /* res */ }
+        var img = new Image(1, 1);
+        img.src = url;
+      };
+      document.addEventListener('click', function (ev) {
+        try {
+          var el = ev.target && ev.target.closest ? ev.target.closest('a, button') : null;
+          if (!el) return;
+          var menu = el.closest('#primary-nav');
+          if (menu && el.tagName === 'A') {
+            var text = (el.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 40);
+            esdeveniment('clic-menu/' + text.toLocaleLowerCase('ca'), 'Menú de la portada: ' + text);
+            return;
+          }
+          var banda = el.closest('main > section[id]');
+          if (!banda) return;
+          var id = banda.id;
+          if (el.id === 'totes-mes') id = 'totes-mes';
+          else if (el.tagName === 'BUTTON') return; // fletxes del carrusel, mode focus…
+          esdeveniment('clic-portada/' + id, 'Clic a la portada: ' + id);
+        } catch (e) { /* el comptador no ha de trencar mai la pàgina */ }
+      }, true);
+    }
+
     if (document.visibilityState === 'prerender') {
       document.addEventListener('visibilitychange', function un() {
         if (document.visibilityState !== 'prerender') {

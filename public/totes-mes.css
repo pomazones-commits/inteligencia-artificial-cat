@@ -1,0 +1,29 @@
+/* 30.11.2026 (decisió d'en Rafael): botó «Mostra les N notícies restants» sota la
+   graella de l'edició sencera (#totes). El crea app.js (renderNews) només quan la
+   graella té 15 notícies o més; la cerca les mostra sempre totes. Full autònom: no
+   es toca portada.css. */
+.totes-mes {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 52px;
+  margin-top: 16px;
+  padding: 0 20px;
+  border: 1px solid var(--line, #e1e5ef);
+  border-radius: 18px;
+  background: #fff;
+  color: var(--ink, #111526);
+  font: 600 11px var(--mono, "IBM Plex Mono", monospace);
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background .2s ease, border-color .2s ease;
+}
+.totes-mes:hover,
+.totes-mes:focus-visible {
+  border-color: var(--ink, #111526);
+  background: var(--lime, #d9ff48);
+  outline: none;
+}
+.totes-mes[hidden] { display: none; }

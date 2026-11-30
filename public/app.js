@@ -263,8 +263,39 @@
     // bon matí no es vegi buida.
     const alCarrusel = new Set(carouselNews);
     const marcaCarrusel = gridNews.length - carouselNews.length >= 4;
+    // 30.11.2026 (decisió d'en Rafael): graella compacta. De l'edició sencera se'n
+    // mostren les primeres GRAELLA_VISIBLES (7+5 a escriptori, files de 2 a tauleta) i
+    // un botó obre la resta; la cerca les mostra sempre totes. Si només n'hi ha
+    // GRAELLA_MIN_AMAGADES o menys d'amagades, no es plega (no val la pena un botó per 1 o 2).
+    const GRAELLA_VISIBLES = 12;
+    const GRAELLA_MIN_AMAGADES = 3;
+    let graellaOberta = false;
     function renderNews(items) {
       const marca = marcaCarrusel && items === gridNews;
+      const plega = items === gridNews && !graellaOberta && items.length - GRAELLA_VISIBLES >= GRAELLA_MIN_AMAGADES;
+      const amagades = plega ? items.length - GRAELLA_VISIBLES : 0;
+      if (plega) items = items.slice(0, GRAELLA_VISIBLES);
+      let boto = document.querySelector('#totes-mes');
+      if (amagades) {
+        if (!boto) {
+          boto = document.createElement('button');
+          boto.type = 'button';
+          boto.id = 'totes-mes';
+          boto.className = 'totes-mes';
+          boto.addEventListener('click', () => {
+            graellaOberta = true;
+            renderNews(gridNews);
+            const seguent = newsGrid.children[GRAELLA_VISIBLES];
+            const enllac = seguent && seguent.querySelector('a');
+            if (enllac) enllac.focus({ preventScroll: true });
+          });
+          newsGrid.insertAdjacentElement('afterend', boto);
+        }
+        boto.textContent = `Mostra les ${amagades} notícies restants ↓`;
+        boto.hidden = false;
+      } else if (boto) {
+        boto.hidden = true;
+      }
       newsGrid.innerHTML = items.map((story, i) => `
         <article class="${cardClass(i, items.length)}${marca && alCarrusel.has(story) ? ' news-card--al-carrusel' : ''}">
           <a href="${escapeHTML(storyHref(story))}">
