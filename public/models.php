@@ -16,7 +16,7 @@ $id = (string) ($_GET['model'] ?? '');
 
 if ($id !== '' && !isset($models[$id])) {
     http_response_code(404);
-    iacat_capcalera(['titol' => 'Model no trobat', 'descripcio' => 'Aquest model no és a la llista.', 'cami' => '/models', 'molla' => 'Model no trobat', 'mollaPare' => ['Els models', '/models'], 'robots' => 'noindex', 'css' => ['/models.css?v=2026113001']]);
+    iacat_capcalera(['titol' => 'Model no trobat', 'descripcio' => 'Aquest model no és a la llista.', 'cami' => '/models', 'molla' => 'Model no trobat', 'mollaPare' => ['Els models', '/models'], 'robots' => 'noindex', 'css' => ['/models.css?v=2026113002']]);
     echo '<p class="seccio-nota">No tenim cap fitxa amb aquest nom. <a href="/models">Mira tots els models</a>.</p>';
     iacat_peu();
     exit;
@@ -36,13 +36,13 @@ if ($id !== '') {
         'cami' => '/models/' . $id,
         'molla' => (string) $m['nom'],
         'mollaPare' => ['Els models', '/models'],
-        'css' => ['/models.css?v=2026113001'],
+        'css' => ['/models.css?v=2026113002'],
         'jsonld' => ['@context' => 'https://schema.org', '@type' => 'WebPage', 'name' => $titol, 'url' => IACAT_BASE . '/models/' . $id, 'inLanguage' => 'ca', 'dateModified' => (string) ($m['comprovat'] ?? ''),
             'about' => ['@type' => 'SoftwareApplication', 'name' => (string) $m['nom'], 'applicationCategory' => 'Intel·ligència artificial', 'url' => (string) ($m['web'] ?? ''), 'publisher' => ['@type' => 'Organization', 'name' => (string) ($m['empresa'] ?? '')]]],
     ]);
     ?>
     <header class="seccio-hero model-hero" style="--model-color: <?= iacat_e((string) ($m['color'] ?? '#3d63ff')) ?>">
-      <div><p class="editorial-kicker"><?= iacat_e((string) $m['empresa']) ?> · <?= iacat_e((string) $m['pais']) ?></p><h1 class="editorial-display"><?= iacat_e((string) $m['nom']) ?></h1>
+      <div><p class="editorial-kicker"><?= iacat_e((string) $m['empresa']) ?> · <?= iacat_e((string) $m['pais']) ?></p><h1 class="editorial-display model-hero__nom"><?= iacat_models_logo_html($m, 64) ?><?= iacat_e((string) $m['nom']) ?></h1>
       <p class="editorial-lede"><?= iacat_e($desc) ?></p></div>
       <aside><strong>Model de referència</strong><?= iacat_e((string) $m['referencia']) ?><?php if (!empty($m['referencia_data'])): ?><br><span class="model-hero__data">des del <?= iacat_e($dataCurta((string) $m['referencia_data'])) ?></span><?php endif; ?></aside>
     </header>
@@ -91,7 +91,7 @@ iacat_capcalera([
     'descripcio' => 'Fitxes dels principals models d’intel·ligència artificial dels Estats Units, Europa, la Xina i els fets aquí: què poden fer avui, com s’hi accedeix, si funcionen en català i com tracten les dades.',
     'cami' => '/models',
     'molla' => 'Els models',
-    'css' => ['/models.css?v=2026113001'],
+    'css' => ['/models.css?v=2026113002'],
     'jsonld' => ['@context' => 'https://schema.org', '@type' => 'CollectionPage', 'name' => 'Els models d’IA', 'url' => IACAT_BASE . '/models', 'inLanguage' => 'ca', 'dateModified' => (string) ($dades['actualitzat'] ?? ''),
         'hasPart' => array_values(array_map(static fn(array $m): array => ['@type' => 'WebPage', 'name' => (string) $m['nom'], 'url' => IACAT_BASE . '/models/' . $m['id']], $models))],
 ]);
@@ -111,7 +111,7 @@ foreach (iacat_models_portada() as $t) { $portada[$t['id']] = $t['novetat']; }
       <h2 id="grup-<?= iacat_e((string) $g['id']) ?>"><?= iacat_e((string) $g['nom']) ?></h2>
       <ul class="seccio-grid models-fitxes">
 <?php foreach ($delGrup as $m): $nov = $portada[$m['id']] ?? null; ?>
-        <li class="fitxa model-fitxa" style="--model-color: <?= iacat_e((string) ($m['color'] ?? '#3d63ff')) ?>"><span class="fitxa__meta"><?= iacat_e((string) $m['empresa']) ?> · <?= iacat_e((string) $m['pais']) ?></span><h3><a href="/models/<?= iacat_e((string) $m['id']) ?>"><?= iacat_e((string) $m['nom']) ?></a></h3><p class="model-fitxa__ref"><?= iacat_e((string) $m['referencia']) ?></p><p><?= iacat_e((string) $m['resum']) ?></p><?php if ($nov): ?><p class="model-fitxa__nov"><span>Novetat · <?= iacat_e($nov['fa']) ?></span> <a href="<?= iacat_e($nov['url']) ?>"><?= iacat_e($nov['titol']) ?></a></p><?php endif; ?><p class="fitxa__peu"><a href="/models/<?= iacat_e((string) $m['id']) ?>">Fitxa completa →</a></p></li>
+        <li class="fitxa model-fitxa" style="--model-color: <?= iacat_e((string) ($m['color'] ?? '#3d63ff')) ?>"><span class="fitxa__meta"><?= iacat_e((string) $m['empresa']) ?> · <?= iacat_e((string) $m['pais']) ?></span><h3 class="model-fitxa__nom"><?= iacat_models_logo_html($m, 32) ?><a href="/models/<?= iacat_e((string) $m['id']) ?>"><?= iacat_e((string) $m['nom']) ?></a></h3><p class="model-fitxa__ref"><?= iacat_e((string) $m['referencia']) ?></p><p><?= iacat_e((string) $m['resum']) ?></p><?php if ($nov): ?><p class="model-fitxa__nov"><span>Novetat · <?= iacat_e($nov['fa']) ?></span> <a href="<?= iacat_e($nov['url']) ?>"><?= iacat_e($nov['titol']) ?></a></p><?php endif; ?><p class="fitxa__peu"><a href="/models/<?= iacat_e((string) $m['id']) ?>">Fitxa completa →</a></p></li>
 <?php endforeach; ?>
       </ul>
     </section>
@@ -125,7 +125,7 @@ foreach (iacat_models_portada() as $t) { $portada[$t['id']] = $t['novetat']; }
           <thead><tr><th scope="col">Model</th><th scope="col">Empresa</th><th scope="col">País</th><th scope="col">Model de referència</th><th scope="col">Pesos oberts</th><th scope="col">En català</th></tr></thead>
           <tbody>
 <?php foreach ($models as $m): ?>
-            <tr><th scope="row"><a href="/models/<?= iacat_e((string) $m['id']) ?>"><?= iacat_e((string) $m['nom']) ?></a></th><td><?= iacat_e((string) $m['empresa']) ?></td><td><?= iacat_e((string) $m['pais']) ?></td><td><?= iacat_e((string) $m['referencia']) ?></td><td><?= iacat_e(iacat_models_pesos($m['pesos_oberts'] ?? null)) ?></td><td><?= iacat_e((string) $m['catala']) ?></td></tr>
+            <tr><th scope="row" class="models-taula__nom"><?= iacat_models_logo_html($m, 22) ?><a href="/models/<?= iacat_e((string) $m['id']) ?>"><?= iacat_e((string) $m['nom']) ?></a></th><td><?= iacat_e((string) $m['empresa']) ?></td><td><?= iacat_e((string) $m['pais']) ?></td><td><?= iacat_e((string) $m['referencia']) ?></td><td><?= iacat_e(iacat_models_pesos($m['pesos_oberts'] ?? null)) ?></td><td><?= iacat_e((string) $m['catala']) ?></td></tr>
 <?php endforeach; ?>
           </tbody>
         </table>

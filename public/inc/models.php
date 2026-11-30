@@ -181,6 +181,7 @@ function iacat_models_portada(?array $hemeroteca = null, ?DateTimeImmutable $avu
             'nom' => (string) $m['nom'],
             'empresa' => (string) ($m['empresa'] ?? ''),
             'color' => (string) ($m['color'] ?? ''),
+            'logo' => iacat_models_logo($id),
             'referencia' => (string) ($m['referencia'] ?? ''),
             'url' => '/models/' . $id,
             'novetat' => [
@@ -194,6 +195,29 @@ function iacat_models_portada(?array $hemeroteca = null, ?DateTimeImmutable $avu
     // Es tornen a ordenar per data de la novetat triada (pot haver canviat en desempatar).
     usort($targetes, static fn(array $a, array $b): int => strcmp($b['novetat']['data'], $a['novetat']['data']));
     return array_slice($targetes, 0, IACAT_MODELS_MAX_PORTADA);
+}
+
+/**
+ * Logo d'un model: public/assets/models/<id>.svg, .png o .webp (el primer que hi sigui).
+ * Si no n'hi ha cap, la portada i les fitxes mostren una inicial sobre el color del model.
+ */
+function iacat_models_logo(string $id): string
+{
+    foreach (['svg', 'png', 'webp'] as $ext) {
+        if (is_file(dirname(__DIR__) . "/assets/models/$id.$ext")) { return "/assets/models/$id.$ext"; }
+    }
+    return '';
+}
+
+/** HTML del logo (o de la inicial de recanvi). $mida en píxels. */
+function iacat_models_logo_html(array $m, int $mida): string
+{
+    $logo = iacat_models_logo((string) $m['id']);
+    if ($logo !== '') {
+        return '<img class="model-logo" src="' . iacat_e($logo) . '" alt="" width="' . $mida . '" height="' . $mida . '" loading="lazy">';
+    }
+    $inicial = mb_substr((string) $m['nom'], 0, 1, 'UTF-8');
+    return '<span class="model-logo model-logo--inicial" style="width:' . $mida . 'px;height:' . $mida . 'px;font-size:' . round($mida * .5) . 'px;background:' . iacat_e((string) ($m['color'] ?? '#3d63ff')) . '" aria-hidden="true">' . iacat_e($inicial) . '</span>';
 }
 
 /** Pesos oberts → text per a les fitxes i la taula. */

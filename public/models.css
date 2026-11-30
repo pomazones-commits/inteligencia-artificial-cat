@@ -35,3 +35,11 @@
   .model-pot { grid-template-columns: 1fr; }
   .model-dades > div { grid-template-columns: 1fr; gap: 6px; }
 }
+
+/* Logos (assets/models/<id>.svg|png|webp) o, si no n'hi ha, la inicial sobre el color del model. */
+.model-logo { flex: none; display: inline-block; object-fit: contain; border-radius: 8px; }
+.model-logo--inicial { display: inline-grid; place-items: center; color: #fff; font-family: var(--ed-sans, sans-serif); font-weight: 700; line-height: 1; }
+.model-hero__nom { display: flex; align-items: center; gap: 20px; }
+.model-hero__nom .model-logo { border-radius: 14px; }
+.model-fitxa__nom { display: flex; align-items: center; gap: 10px; }
+.models-taula__nom { display: flex; align-items: center; gap: 8px; }

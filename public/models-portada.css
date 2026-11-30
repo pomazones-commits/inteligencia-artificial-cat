@@ -66,6 +66,21 @@
   align-items: baseline;
   gap: 4px 10px;
 }
+.model-targeta__logo {
+  flex: none;
+  align-self: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+  object-fit: contain;
+}
+.model-targeta__logo--inicial {
+  display: inline-grid;
+  place-items: center;
+  color: #fff;
+  background: var(--model-color);
+  font: 700 14px/1 var(--sans);
+}
 .model-targeta__nom {
   font: 600 21px/1.1 var(--serif);
   letter-spacing: -.02em;

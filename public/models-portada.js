@@ -22,6 +22,15 @@
       var t = el('article', 'model-targeta');
       if (m.color) t.style.setProperty('--model-color', m.color);
       var cap = el('header', 'model-targeta__cap');
+      var logo;
+      if (m.logo) {
+        logo = el('img', 'model-targeta__logo');
+        logo.src = m.logo; logo.alt = ''; logo.width = 28; logo.height = 28; logo.loading = 'lazy';
+      } else {
+        logo = el('span', 'model-targeta__logo model-targeta__logo--inicial', m.nom.charAt(0));
+        logo.setAttribute('aria-hidden', 'true');
+      }
+      cap.appendChild(logo);
       var nom = el('a', 'model-targeta__nom', m.nom);
       nom.href = m.url;
       cap.appendChild(nom);
