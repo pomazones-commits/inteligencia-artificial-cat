@@ -1,8 +1,63 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-11-30T13:14:59.472Z",
+ "actualitzat": "2026-11-30T16:16:05.759Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "3b857fd354af",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Catalunya prepara un plan para formar a los universitarios ante el uso masivo de la IA",
+   "url": "https://www.elperiodico.com/es/sociedad/20261130/cataluna-prepara-plan-formar-ia-estudianes-universidad-137027680",
+   "publicat": "2026-11-30T15:55:22.000Z"
+  },
+  {
+   "id": "2a95e79b2792",
+   "mitja": "Valencia Plaza",
+   "font": "valenciaplaza",
+   "icona": "/assets/premsa/valencia-plaza.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Más cultura | Regular la IA, \"impedir\" la censura y un Ministerio \"independiente\": las peticiones de la cultura al nuevo gobierno",
+   "url": "https://valenciaplaza.com/noticas-cultura-valencia-comunitat-valenciana/regular-la-ia-impedir-la-censura-y-un-ministerio-independiente-las-peticiones-de-la-cultura-al-nuevo-gobierno",
+   "publicat": "2026-11-30T15:46:20.000Z"
+  },
+  {
+   "id": "96278c612911",
+   "mitja": "El País",
+   "font": "elpais-tec",
+   "icona": "/assets/premsa/el-pais.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Los expertos en ciberseguridad se preparan para que la IA rompa el cifrado que sostiene buena parte de internet",
+   "url": "https://elpais.com/tecnologia/2026-11-30/los-expertos-en-ciberseguridad-se-preparan-para-que-la-ia-rompa-el-cifrado-que-sostiene-buena-parte-de-internet.html",
+   "publicat": "2026-11-30T15:38:32.000Z"
+  },
+  {
+   "id": "9cca0a9cc3c3",
+   "mitja": "Segre",
+   "font": "segre",
+   "icona": "/assets/premsa/segre.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Enverinar la IA: entre l’amenaça tècnica i l’autodefensa creativa",
+   "url": "https://www.segre.com/ca/vint-dos/261130/enverinar-ia-l-amenaca-tecnica-i-l-autodefensa-creativa_1416119.html",
+   "publicat": "2026-11-30T14:24:55.000Z"
+  },
+  {
+   "id": "713c42b2e359",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Energéticas e IA serán los sectores del Ibex beneficiados tras las elecciones, según los inversores",
+   "url": "https://www.lavanguardia.com/economia/20261130/11697211/energeticas-ia-seran-sectores-ibex-beneficiados-elecciones-inversores.html",
+   "publicat": "2026-11-30T14:17:33.000Z"
+  },
   {
    "id": "d7c269a0bb2c",
    "mitja": "Levante-EMV",
@@ -2726,72 +2781,6 @@
    "titol": "Qui mana a Nvidia?",
    "url": "https://www.ara.cat/economia/tecnologia/mana-nvidia_129_5920423.html",
    "publicat": "2026-11-23T16:29:09.000Z"
-  },
-  {
-   "id": "fa7c06e014f8",
-   "mitja": "Información",
-   "font": "informacion",
-   "icona": "/assets/premsa/informacion.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "El consejo de Nvidia restituye a Jensen Juang como CEO",
-   "url": "https://www.informacion.es/videos/economia/2026/11/23/consejo-nvidia-restituye-jensen-juang-136762504.html",
-   "publicat": "2026-11-23T16:08:20.000Z"
-  },
-  {
-   "id": "051823bab543",
-   "mitja": "El Nacional",
-   "font": "elnacional-oneconomia",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "El retorn de Huang dispara Nvidia i el Nasdaq",
-   "url": "https://www.elnacional.cat/oneconomia/ca/empreses/retorn-huang-dispara-nvidia-nasdaq_1729961_102.html",
-   "publicat": "2026-11-23T15:25:46.000Z"
-  },
-  {
-   "id": "5ca393485eb2",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "CapitoleLab impulsará la innovación en IA y soluciones digitales para la industria desde DFactory Barcelona",
-   "url": "https://www.elperiodico.com/es/consorci-zona-franca/20261123/capitolelab-impulsara-innovacion-ia-soluciones-digitales-industria-dfactory-barcelona-bc-136759140",
-   "publicat": "2026-11-23T15:23:12.000Z"
-  },
-  {
-   "id": "b69595607510",
-   "mitja": "El Nacional",
-   "font": "elnacional-totes",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Jensen Huang torna a ser el CEO de NVIDIA després de dimitir fa uns dies",
-   "url": "https://www.elnacional.cat/ca/tecnologia/jensen-huang-torna-ser-ceo-nvidia-despres-dimitir-fa-dies_1729949_102.html",
-   "publicat": "2026-11-23T15:20:00.000Z"
-  },
-  {
-   "id": "32420cdf2b8e",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Wall Street rebota con fuerza y Nvidia se dispara un 30 % tras la restitución de Huang",
-   "url": "https://www.ultimahora.es/noticias/internacional/2026/11/23/2755977/wall-street-rebota-fuerza-nvidia-dispara-tras-restitucion-huang.html",
-   "publicat": "2026-11-23T14:40:00.000Z"
-  },
-  {
-   "id": "cfea4ec4deb1",
-   "mitja": "3CatInfo",
-   "font": "3catinfo",
-   "icona": "/assets/premsa/3catinfo.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Nvidia recupera Jensen Huang com a president i CEO amb el vot unànime del consell de l'empresa",
-   "url": "https://www.3cat.cat/3catinfo/nvidia-recupera-jensen-huang-com-a-president-i-ceo-amb-el-vot-unanime-del-consell-de-lempresa/noticia/3441501",
-   "publicat": "2026-11-23T14:39:22.000Z"
   }
  ]
 }
