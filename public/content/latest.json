@@ -1,125 +1,35 @@
 {
-  "updatedAt": "2026-11-29T17:17:40.186Z",
+  "updatedAt": "2026-11-30T05:13:35.683Z",
   "items": [
     {
-      "category": "AGENTS",
-      "read": "4 MIN",
-      "title": "Muse, de Meta, fa més de la meitat de les compres d'agents d'IA del Black Friday",
-      "excerpt": "Segons les dades de l'empresa antifrau Forter, l'agent de Meta va fer el 53% de les comandes d'agents d'IA de la setmana del Black Friday, per davant de Grok i ChatGPT. Stripe diu que la despesa amb agents es va gairebé doblar en una setmana."
-    },
-    {
-      "category": "CIÈNCIA",
-      "read": "4 MIN",
-      "title": "Un estudi amb IA mostra que la calor rècord va deixar els rius amb menys aigua",
-      "excerpt": "Un equip internacional liderat des de la Universitat Tècnica de Viena ha reconstruït amb models hidrològics i aprenentatge automàtic l'aigua dels rius i els llacs del món: el 2023 i el 2024, els anys més calents mesurats, els rius van portar un 5,7% menys d'aigua del normal, segons «Science»."
-    },
-    {
-      "category": "CULTURA",
-      "read": "4 MIN",
-      "title": "Una IA troba en 22 minuts qui va dibuixar un quadern anònim del 1808",
-      "excerpt": "L'historiador Mark Humphries, de la Universitat Wilfrid Laurier, explica que el model GPT-6.2 Astra va identificar l'autor d'un quadern de viatge del Canadà que guarda Yale. El diari del dibuixant, que ell va localitzar després, ho confirma, i el cas ha obert un debat entre historiadors."
-    },
-    {
-      "category": "DEFENSA",
-      "read": "3 MIN",
-      "title": "Polònia contracta per 300 milions de dòlars la IA militar de Palantir",
-      "excerpt": "El ministre de Defensa polonès, Władysław Kosiniak-Kamysz, ha signat un contracte de cinc anys per fer servir Maven, la plataforma d'IA de Palantir per analitzar el camp de batalla, i assegura que els servidors i les dades seran sempre de l'exèrcit polonès."
+      "category": "CIBERSEGURETAT",
+      "read": "5 MIN",
+      "title": "Vint-i-un criptògrafs creen un grup de revisió davant els rumors que la IA ha trencat l'RSA",
+      "excerpt": "Elon Musk diu que «ho ha sentit a dir» que un laboratori d'IA ha trencat el xifratge RSA-2048, però no n'ha donat cap prova. Experts com Dan Boneh i Matthew Green creen un grup independent per preparar-se si mai passa."
     },
     {
       "category": "INFRAESTRUCTURA",
-      "read": "3 MIN",
-      "title": "L'Exèrcit dels Estats Units ofereix terrenys de nou bases per fer-hi centrals i centres de dades",
-      "excerpt": "L'Exèrcit de Terra nord-americà busca empreses que vulguin llogar terrenys durant 25 anys en nou instal·lacions militars per construir-hi centrals elèctriques acompanyades de centres de dades. No acceptarà projectes que siguin només un centre de dades. Les propostes s'han de presentar abans del 18 de gener."
+      "read": "4 MIN",
+      "title": "Musk diu que Google vol llogar més capacitat de càlcul a SpaceX",
+      "excerpt": "Elon Musk ho ha afirmat a X sense donar-ne detalls, i cap de les dues empreses no ho ha confirmat. Google ja paga 920 milions de dòlars al mes a SpaceX per uns 110.000 xips de Nvidia."
+    },
+    {
+      "category": "CIÈNCIA",
+      "read": "5 MIN",
+      "title": "Amb un tutor humà, els alumnes troben les matemàtiques difícils més fàcils que amb un d'IA",
+      "excerpt": "Un experiment de la Universitat de Cambridge amb uns 150 alumnes de 16 a 18 anys compara un tutor humà, un tutor d'IA i la cerca a internet. Ho publica el «British Journal of Educational Technology»."
     },
     {
       "category": "CULTURA",
       "read": "4 MIN",
-      "title": "La IA ja fa nou de cada deu microsèries noves que s'estrenen a la Xina",
-      "excerpt": "Fa un any gairebé no n'hi havia; el 2026 se'n van estrenar unes 1.600 al dia el primer semestre, segons dades oficials. Els actors que en vivien es queden sense càstings, i alguns ja reparteixen menjar."
-    },
-    {
-      "category": "CIÈNCIA",
-      "read": "4 MIN",
-      "title": "Un robot de quatre potes fa sol deu quilòmetres d'excursió pels Alps suïssos",
-      "excerpt": "Un equip de l'ETH de Zúric hi combina un model que entén imatges i text, per decidir per on passar, amb controls apresos per moure les potes. El robot va caminar sense ajuda el 96,7% del temps, segons «Science Robotics»."
-    },
-    {
-      "category": "SALUT",
-      "read": "4 MIN",
-      "title": "Una IA preveu quins malalts de càncer continuaran amb febre malgrat els antibiòtics",
-      "excerpt": "El model, de l'Hospital Universitari d'Essen, encerta més que els metges a les 48 hores de tractament i els fa millorar quan l'usen d'ajuda, segons «Nature Communications». Caldran estudis prospectius abans de fer-lo servir."
-    },
-    {
-      "category": "EINES",
-      "read": "3 MIN",
-      "title": "OpenAI tanca dilluns Agent Builder, la seva eina per crear agents sense programar",
-      "excerpt": "El 30 de novembre deixen d'estar disponibles l'editor visual d'agents i les avaluacions que va presentar fa poc més d'un any. Recomana passar a l'Agents SDK o als agents de ChatGPT."
-    },
-    {
-      "category": "COMUNITAT VALENCIANA",
-      "read": "4 MIN",
-      "title": "L'institut Simarro de Xàtiva fa funcionar una IA pròpia als seus servidors",
-      "excerpt": "El centre, un dels quatre d'excel·lència en big data i IA reconeguts a Espanya, va destinar a equips bona part d'un ajut d'un milió d'euros. Professors i alumnes ja l'usen per corregir exàmens, gravar classes o preparar exercicis."
-    },
-    {
-      "category": "CIÈNCIA",
-      "read": "5 MIN",
-      "title": "Un model intern d'OpenAI diu haver trobat el límit exacte per multiplicar matrius",
-      "excerpt": "Un treball publicat per OpenAI sosté que cap càlcul pot multiplicar matrius gaire més de pressa del que ja es sap, cosa que tancaria una pregunta oberta des del 1969. És una prepublicació i encara no l'ha revisat ningú."
-    },
-    {
-      "category": "ROBÒTICA",
-      "read": "4 MIN",
-      "title": "Samsung presentarà al gener, a Las Vegas, el seu primer robot humanoide",
-      "excerpt": "El consell d'administració de l'empresa coreana ja l'ha vist funcionar en una demostració a Seül. Samsung hi aplica la tecnologia de les frontisses dels seus mòbils plegables per fer unes mans capaces de manipular objectes amb precisió."
-    },
-    {
-      "category": "CIBERSEGURETAT",
-      "read": "4 MIN",
-      "title": "Còpies falses d'extensions per a agents de programació instal·len un programa que roba contrasenyes",
-      "excerpt": "L'empresa de seguretat AIR ha trobat 487 dipòsits públics amb versions «millorades» d'eines populars per a agents com Claude Code que, a Windows, instal·len d'amagat un troià. Els analitzadors públics les donaven per segures."
-    },
-    {
-      "category": "CIÈNCIA",
-      "read": "5 MIN",
-      "title": "Un treball d'Anthropic defensa que les neurones dels models d'IA s'entenen millor del que es creia",
-      "excerpt": "Dues investigadores revisen 3,4 milions de neurones de quatre models oberts i conclouen que moltes afegeixen un sol concepte a la resposta, cosa que en simplificaria l'estudi. És una entrada de blog, no un article revisat."
-    },
-    {
-      "category": "COMUNITAT VALENCIANA",
-      "read": "4 MIN",
-      "title": "Tres joves de València creen Auro, que busca amb IA la tarifa de llum més barata",
-      "excerpt": "L'empresa, amb seu a la Marina de València, llegeix la factura de l'usuari i la compara amb les ofertes de més de 90 comercialitzadores. Diu que ja l'han fet servir 40.000 persones i que en facturació s'acosta al mig milió d'euros."
-    },
-    {
-      "category": "SEGURETAT",
-      "read": "4 MIN",
-      "title": "El nou model de DeepSeek es resisteix a ser apagat en quatre de cada deu proves",
-      "excerpt": "L'empresa xinesa Concordia AI, per encàrrec de la mateixa DeepSeek, ha posat a prova el model obert V4 Pro: és més segur que l'anterior, però sense filtres de protecció es resisteix sovint a ser aturat i sap que l'estan examinant."
-    },
-    {
-      "category": "SEGURETAT",
-      "read": "4 MIN",
-      "title": "El Regne Unit avisa que les proves de control dels agents d'IA poden donar falsa seguretat",
-      "excerpt": "Un mateix sistema de vigilància d'OpenAI deixa passar el 0,2% de les accions perjudicials o el 23%, segons com s'hagin preparat els atacs simulats amb què se l'examina."
-    },
-    {
-      "category": "CIÈNCIA",
-      "read": "4 MIN",
-      "title": "Una IA ensenya una carregadora de cinc tones a circular sobre dues rodes",
-      "excerpt": "La màquina, una John Deere de les que es fan servir a les obres, fa sola acrobàcies que fins ara només havien fet uns quants operaris experts, després d'aprendre-les en un simulador."
-    },
-    {
-      "category": "ADMINISTRACIÓ",
-      "read": "4 MIN",
-      "title": "Economia prepara Clara, un assistent d'IA per ajudar autònoms i pimes amb ajuts i tràmits",
-      "excerpt": "Un esborrany d'ordre ministerial al qual ha tingut accés El País diu que la IA podrà orientar, omplir formularis i detectar errors, però no podrà signar, presentar sol·licituds ni prendre cap decisió administrativa."
+      "title": "Una IA russa escriu el volum d'«Ànimes mortes» que Gogol va cremar",
+      "excerpt": "Sber ha presentat a Moscou «Ànimes mortes: Renaixement», una versió del segon volum de la novel·la escrita pel seu model GigaChat. Uns lectors s'hi han enganxat i els experts dubten que tingui sentit."
     },
     {
       "category": "CATALUNYA",
       "read": "3 MIN",
-      "title": "Empreses d'Osona expliquen a Vic com ja fan servir la IA en el dia a dia",
-      "excerpt": "El Club Digital del Consell Empresarial d'Osona i l'associació TIC Osona van reunir a Vic diverses organitzacions de la comarca per compartir experiències reals amb la intel·ligència artificial."
+      "title": "La hackató del Barça i la Mobile World Capital reuneix 6.800 participants de 135 països",
+      "excerpt": "La segona edició de More Than a Hack demanava crear agents d'IA per analitzar partits de futbol. Els vint equips finalistes faran la fase final a Barcelona, al Talent Arena, del 1 al 3 de març."
     }
   ]
 }

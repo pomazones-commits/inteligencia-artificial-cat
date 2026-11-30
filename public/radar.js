@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Barcelona",
+    "category": "IA I SOCIETAT",
+    "date": "30.11.2026",
+    "title": "La hackató del Barça i la Mobile World Capital reuneix 6.800 participants de 135 països",
+    "summary": "La segona edició de More Than a Hack demanava crear agents d'IA per analitzar partits de futbol. Els vint equips finalistes faran la fase final a Barcelona, al Talent Arena, del 1 al 3 de març.",
+    "detail": "El futbol d'elit fa anys que viu de les dades: posicions, passades, curses i xuts que els clubs fan servir per preparar els partits i fitxar jugadors. Amb aquesta idea, el Barça Innovation Hub, la Mobile World Capital Barcelona i l'empresa Mètric Sport organitzen More Than a Hack, una hackató en línia que aquest any ha arribat a la segona edició.\n\nSegons VIA Empresa, la convocatòria ha reunit 6.800 participants de 135 països, el doble d'inscrits que a la primera edició. Per continents, Àsia n'aporta la part més gran, amb 2.656 (el 39%), seguida d'Europa, amb 1.998 (el 29,3%), Amèrica, amb 1.281 (el 18,8%), l'Àfrica, amb 811 (l'11,9%), i Oceania, amb 70 (l'1%). El repte d'enguany era crear agents virtuals d'IA capaços d'analitzar partits de futbol. Vint equips de dotze nacionalitats han passat a la fase final, que es farà a Barcelona dins del Talent Arena 2027, del 1 al 3 de març, coincidint amb el Mobile World Congress.\n\nLa xifra mostra que la marca del Barça i l'ecosistema del Mobile World Capital poden atreure talent tecnològic de tot el món cap a Barcelona, i que l'anàlisi esportiva s'ha convertit en un camp de proves per als agents d'IA, programes que fan tasques per si mateixos a partir d'unes instruccions. Per als organitzadors, també és una manera de detectar perfils i idees que després poden arribar al club o a les empreses del sector.\n\nLa informació publicada no diu quins són els equips finalistes, quins premis hi ha en joc ni com es valoraran els projectes, i tampoc no explica amb quines dades de partits han treballat els participants. Les xifres d'inscrits les donen els mateixos organitzadors, i inscriure's a una hackató en línia no vol dir necessàriament haver-hi presentat un projecte.",
+    "source": "VIA Empresa",
+    "url": "https://www.viaempresa.cat/empresa/segona-hackato-barca-innovation-hub-mwcapital-6800-participants-135-paisos_2244189_102.html",
+    "image": "./assets/more-than-a-hack-barca-mwcapital-6800-participants-20261130.jpg",
+    "slug": "more-than-a-hack-barca-mwcapital-6800-participants"
+  },
+  {
     "place": "Comunitat Valenciana",
     "category": "IA I SOCIETAT",
     "date": "29.11.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.segre.com/ca/comarques/261126/situen-ia-i-tecnologia-com-aliades-per-supervivencia-l-aranes_1412612.html",
     "image": "./assets/congres-vielha-ia-aranes-llengues-minoritaries-20261127.jpg",
     "slug": "congres-vielha-ia-aranes-llengues-minoritaries"
-  },
-  {
-    "place": "Catalunya",
-    "category": "IA I SOCIETAT",
-    "date": "27.11.2026",
-    "title": "Els Mossos alerten que la IA fa més difícils de detectar les ciberestafes, en ple Black Friday",
-    "summary": "El sergent Albert Parramon explica que els estafadors fan servir la IA per polir els enganys de sempre: correus sense faltes, webs calcades a les originals i, almenys en un cas, la veu d'una altra persona.",
-    "detail": "Avui comença el Black Friday i, amb ell, la temporada de compres per internet fins a Nadal, que és quan més estafes de compres en línia hi ha. A Catalunya es registren cada any unes 80.000 ciberestafes. A l'octubre, el Govern va presentar un pla contra aquests fraus que preveu un assistent d'IA per ajudar la gent a detectar-los, encara en desenvolupament.\n\nEn una entrevista a l'Agència Catalana de Notícies, el sergent Albert Parramon, cap de l'Àrea d'Investigació Virtual dels Mossos d'Esquadra, explica que «la utilització de la IA per part dels estafadors està a l'ordre del dia» i que «aquests fraus cada cop són millors». Fins ara, les faltes d'ortografia, les frases estranyes o les webs mal fetes eren pistes per descobrir un engany, però la IA les corregeix, fa pàgines gairebé idèntiques a les autèntiques i genera vídeos o veus realistes. La policia ja ha detectat almenys un cas de suplantació de veu. Segons Parramon, més que estafes noves, la IA serveix per perfeccionar les de sempre, com les inversions falses o els fraus contra empreses, i no cal saber d'informàtica: «Tu li preguntes qualsevol cosa a la IA, te la respon i l'únic que has de fer és provar fins que et surti».\n\nLa franja d'edat més afectada per les ciberestafes és la de 46 a 64 anys, que Parramon relaciona amb una economia més estable i més estalvis. Els més grans de 65 anys són especialment vulnerables perquè solen tenir menys coneixements informàtics, i els joves pateixen més fraus, però amb pèrdues més petites, sobretot amb el Bizum. Darrere hi ha des de persones que actuen soles des de casa fins a grups i organitzacions criminals. El consell dels Mossos per a aquests dies és desconfiar de les ofertes massa bones i de les formes de pagament que no es coneixen.\n\nÉs el testimoni d'un investigador, no un estudi: els Mossos encara no tenen dades de quina part dels fraus fa servir la IA. El que descriu és que la tecnologia treu les pistes que abans permetien reconèixer un engany, de manera que la prudència de qui compra, i no la vista per detectar errors, passa a ser la defensa principal.",
-    "source": "Nació Digital (ACN)",
-    "url": "https://naciodigital.cat/economia/els-mossos-alerten-que-la-ia-permet-perfeccionar-ciberestafes-en-ple-black-friday.html",
-    "image": "./assets/mossos-ia-perfecciona-ciberestafes-black-friday-20261127.jpg",
-    "slug": "mossos-ia-perfecciona-ciberestafes-black-friday"
   }
 ];
