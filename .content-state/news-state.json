@@ -1,9 +1,72 @@
 {
   "editionDate": "2026-11-30",
-  "updatedAt": "2026-11-30T05:27:57.893Z",
-  "batches": 2,
+  "updatedAt": "2026-11-30T09:15:09.266Z",
+  "batches": 3,
   "target": 20,
   "items": [
+    {
+      "category": "INFRAESTRUCTURA",
+      "read": "4 MIN",
+      "slug": "anthropic-negocia-centre-dades-gs-corea-del-sud",
+      "title": "Anthropic negocia llogar el centre de dades d'IA més gran d'Àsia, a Corea del Sud",
+      "excerpt": "Segons el diari econòmic Hankyung, l'empresa de Claude ha signat una carta d'intencions amb el grup GS per ser el client principal d'un campus de 2,4 gigawatts a Donghae, i fins i tot en podria entrar a l'accionariat.",
+      "sourceName": "KED Global (Korea Economic Daily)",
+      "sourceUrl": "https://www.kedglobal.com/artificial-intelligence/newsView/ked202611300005",
+      "sourceDate": "30 de novembre de 2026",
+      "body": "Anthropic, l'empresa que fa Claude i que va sortir a borsa el 19 de novembre, busca capacitat de càlcul pròpia per dependre menys dels grans proveïdors de núvol. Dissabte, 28 de novembre, el grup sud-coreà GS va començar les obres d'un campus de centres de dades a Donghae, a la província de Gangwon, en un acte amb el president del país, Lee Jae Myung. El projecte preveu 2,4 gigawatts de potència en dues fases d'1,2 gigawatts cadascuna.\n\nAquest dilluns, el diari econòmic Hankyung, citant fonts de la banca d'inversió, ha publicat que Anthropic negocia ser-ne el client principal i que totes dues parts ja han signat una carta d'intencions, un document previ al contracte que els dona un període de negociació en exclusiva. La versió anglesa del diari, KED Global, descriu les converses com a avançades i afegeix que Anthropic també podria entrar al capital del complex. El primer edifici, de 100 megawatts, s'hauria d'acabar el segon trimestre del 2028.\n\nSi l'acord es tanca, seria la primera vegada que una empresa que fa models de llenguatge, i no un proveïdor de núvol, lloga capacitat en una instal·lació que Corea del Sud considera un actiu estratègic nacional, segons Hankyung. Per a GS, tenir un client fix és clau per finançar l'obra: el mateix diari recordava el 9 de novembre que un altre gran projecte sud-coreà es va enfonsar perquè els promotors no van aconseguir fitxar Anthropic i els bancs no hi volien posar diners sense clients compromesos.\n\nNi Anthropic ni GS han fet declaracions, i no s'han fet públics ni la capacitat que es llogaria ni el preu. La notícia arriba el mateix dia que el govern de Queensland ha ordenat aturar durant 60 dies feiners la decisió sobre el Western Downs Digital Park, el campus de 32.000 milions de dòlars australians on Anthropic preveu el seu primer centre de dades a Austràlia, i que ha rebut 625 al·legacions contràries o que demanaven ajornar-lo de les 627 presentades.",
+      "image": "./assets/anthropic-negocia-centre-dades-gs-corea-del-sud-20261130.jpg",
+      "etiquetes": [
+        "centres-de-dades"
+      ]
+    },
+    {
+      "category": "REGULACIÓ",
+      "read": "4 MIN",
+      "slug": "openai-india-drets-autor-entrenament-estranger",
+      "title": "OpenAI demana a l'Índia que els drets d'autor no s'apliquin a l'entrenament fet a l'estranger",
+      "excerpt": "En el plet amb l'agència de notícies ANI, l'empresa ha recorregut davant l'Alt Tribunal de Delhi una decisió de juliol que deia que la llei índia s'hi aplica perquè els continguts es van obtenir des del país.",
+      "sourceName": "Business Standard (Reuters)",
+      "sourceUrl": "https://www.business-standard.com/technology/tech-news/openai-challenges-indian-copyright-law-s-reach-over-ai-training-done-abroad-126113000557_1.html",
+      "sourceDate": "30 de novembre de 2026",
+      "body": "L'agència de notícies índia ANI va portar OpenAI als tribunals per haver fet servir els seus articles per entrenar ChatGPT sense permís. Al juliol, l'Alt Tribunal de Delhi va dictar una resolució provisional amb dues cares: d'una banda, va considerar que aquell ús quedava protegit per l'excepció de la llei de drets d'autor per a la recerca; de l'altra, va dir que la llei índia sí que s'hi aplicava, perquè els continguts s'havien obtingut des de l'Índia.\n\nAra OpenAI vol que es revoqui aquesta segona part. En un escrit presentat el 21 de novembre i del qual ha informat Reuters, l'empresa defensa que el simple accés a un contingut no vulnera els drets d'autor i que la llei índia no arriba a l'entrenament fet als seus servidors de fora del país. «La reclamació sobre l'entrenament es refereix, de manera reconeguda, a actes que tenen lloc completament fora del territori de l'Índia», diu el document. ANI respon que l'entrenament comença quan OpenAI agafa els continguts del seu web, a l'Índia, i que el recurs posarà a prova si una empresa que guanya milers de milions es pot escudar en l'excepció per a l'ús privat i la recerca.\n\nEl cas toca una pregunta que les empreses d'IA disputen arreu del món: si els editors poden demandar-les als països on es fan servir els xats, o només allà on els models es construeixen i s'entrenen. L'Índia és un dels mercats més grans de ChatGPT pel nombre d'usuaris, i una victòria d'OpenAI podria deixar els mitjans del país sense via per discutir als seus tribunals com es fan servir els seus textos per entrenar models a l'estranger.\n\nDe moment, només hi ha una resolució provisional: el fons del plet es decidirà després d'un judici complet, i el recurs s'ha de veure el 5 de desembre. OpenAI no va respondre a Reuters. L'agència britànica, que té un 26% d'ANI, diu que no intervé en la gestió de l'agència índia.",
+      "image": "./assets/openai-india-drets-autor-entrenament-estranger-20261130.jpg"
+    },
+    {
+      "category": "CIBERSEGURETAT",
+      "read": "4 MIN",
+      "slug": "college-board-atac-informatic-eines-ia",
+      "title": "El College Board, que fa l'examen SAT, pateix un atac informàtic que atribueix a eines d'IA",
+      "excerpt": "Els atacants van poder veure dades bàsiques d'una part dels usuaris i van iniciar canvis de contrasenya. El portal d'ajuts a l'estudi continuava tancat diumenge, en plena temporada de sol·licituds universitàries.",
+      "sourceName": "ABC7 / ABC News",
+      "sourceUrl": "https://abc7.com/story/was-college-board-hacked-nonprofit-administers-sat-ap-exams-investigating-possible-ai-cyberattack-exposed-user-data/20101353/",
+      "sourceDate": "30 de novembre de 2026",
+      "body": "El College Board és l'entitat sense ànim de lucre que organitza als Estats Units l'examen d'accés a la universitat SAT i les proves dels cursos avançats (AP). També gestiona el CSS Profile, el formulari amb què milions de famílies demanen ajuts per pagar la universitat. Durant el cap de setmana de l'Acció de Gràcies, l'entitat va informar que havia patit un atac informàtic.\n\nSegons el seu comunicat, els atacants van entrar als sistemes que serveixen per crear comptes nous i per enviar les sol·licituds del CSS Profile. «Aquest accés va permetre als autors veure informació bàsica dels comptes d'una part dels usuaris i iniciar canvis de contrasenya en alguns casos», diu l'entitat, que assegura que no té cap prova que s'hagi accedit a les notes ni al contingut dels exàmens. «La nostra valoració preliminar és que aquesta activitat va fer servir eines d'IA sofisticades que darrerament s'han utilitzat per entrar als sistemes d'altres grans institucions de tot el món», afegeix. Un portaveu va dir a ABC News que l'atac té «les marques» d'ARTEX o d'un altre sistema d'atac amb agents d'IA, i que està en contacte amb l'FBI.\n\nL'FBI ja havia alertat aquest mes que els pirates fan servir ARTEX, una eina d'IA de codi obert, per entrar amb rapidesa a plataformes d'empreses i d'administracions. El College Board ha desactivat temporalment la creació de comptes nous i l'accés al CSS Profile; diumenge a la nit el portal d'ajuts encara no funcionava, en ple període de sol·licituds universitàries.\n\nL'entitat no ha dit quants comptes s'han vist afectats ni quan tornaran a funcionar els serveis aturats. L'atribució a eines d'IA és, de moment, una valoració preliminar de la mateixa organització, i l'FBI no ha fet cap declaració sobre el cas.",
+      "image": "./assets/college-board-atac-informatic-eines-ia-20261130.jpg"
+    },
+    {
+      "category": "SALUT",
+      "read": "5 MIN",
+      "slug": "ia-forma-cos-3d-risc-malalties-rsna",
+      "title": "Una IA estima el risc de malalties només amb la forma del cos en 3D",
+      "excerpt": "Un treball presentat al congrés de radiologia RSNA, provat amb més de 48.000 exploracions, prediu greix, múscul i risc de malalties com l'osteoporosi o la insuficiència cardíaca a partir de la superfície externa del cos.",
+      "sourceName": "RSNA (resum de congrés)",
+      "sourceUrl": "https://www.rsna.org/-/media/files/press/2026/2688/pyrros-abstract.pdf",
+      "sourceDate": "30 de novembre de 2026",
+      "body": "La tomografia computada (TC) de l'abdomen permet mesurar amb precisió el greix visceral, el múscul o la densitat dels ossos, uns indicadors que avisen del risc de moltes malalties. Però demana un aparell car i exposa el pacient a radiació, i per això no es pot fer servir per revisar tota la població. Un treball presentat al congrés anual de la Societat Radiològica d'Amèrica del Nord (RSNA) s'ha preguntat si n'hi ha prou amb la forma externa del cos, la que podria captar un escàner 3D sense radiació.\n\nEls autors van fer servir 23.479 TC de 18.701 pacients. De cada exploració en van extreure la superfície de la pell en tres dimensions, en van calcular 165 mesures geomètriques i van entrenar una xarxa neuronal petita perquè predigués deu indicadors de la TC i el risc de tretze malalties. Només amb la forma del cos, el model va superar el que s'obté amb l'edat, el sexe i altres dades demogràfiques, sobretot en el greix: la correlació amb el greix total va ser de 0,95, davant de 0,26 amb les dades demogràfiques. Per a l'obesitat visceral va obtenir una capacitat de discriminació (AUROC) de 0,95; per a l'osteoporosi, de 0,84; per a la mortalitat, de 0,80, i per a la insuficiència cardíaca, de 0,80.\n\nEl model es va comprovar després amb 24.913 exploracions d'un altre conjunt de dades, de diversos centres, on va mantenir correlacions d'entre 0,62 i 0,72 per al greix i el múscul. Els autors conclouen que la forma del cos és un bon substitut d'aquestes mesures i que podria servir per avaluar el risc de moltes persones sense radiació ni accés a un escàner, per exemple en revisions de població.\n\nCal llegir-lo amb prudència: és un resum de congrés, no un article complet revisat per parells. L'estudi és retrospectiu i la forma del cos no es va captar amb un escàner 3D real, sinó que es va reconstruir a partir de les mateixes TC. Els resultats amb el segon conjunt de dades van ser més baixos, i per als indicadors que depenen de l'edat, com la densitat òssia o la calcificació de les artèries, les dades demogràfiques van funcionar millor que la forma del cos. Falta comprovar si aquestes prediccions serveixen per prendre decisions clíniques.",
+      "image": "./assets/ia-forma-cos-3d-risc-malalties-rsna-20261130.jpg"
+    },
+    {
+      "category": "CATALUNYA",
+      "read": "4 MIN",
+      "slug": "hospital-del-mar-ia-wavemar-mamografies-cribratge",
+      "title": "L'Hospital del Mar ja fa servir una IA pròpia per revisar les mamografies del cribratge",
+      "excerpt": "AI WaveMar, desenvolupada pels metges del centre de Barcelona amb gairebé 50.000 mamografies, fa de segona lectura per als radiòlegs. L'equip diu que detecta alguns càncers més sense augmentar els falsos positius.",
+      "sourceName": "La Vanguardia",
+      "sourceUrl": "https://www.lavanguardia.com/vida/20261130/11696362/ia-hospital-mar-acelera-diagnosticos-mamografias.html",
+      "sourceDate": "30 de novembre de 2026",
+      "body": "Molts models comercials d'IA per llegir mamografies s'han entrenat amb dades d'altres poblacions, i la freqüència de les malalties pot canviar d'un lloc a l'altre. Per això, després de la pandèmia, un equip de l'Hospital del Mar de Barcelona va decidir fer-ne un de propi: AI WaveMar. El van entrenar amb 48.562 mamografies anonimitzades del mateix centre i el van comprovar amb un conjunt extern de 4.902 imatges procedents de la Xina.\n\nAra el model ja funciona dins del programa de cribratge de càncer de mama: les imatges de cada dia van a un servidor intern de l'hospital, la IA les analitza i el resultat queda a l'abast dels radiòlegs, com una segona lectura. La radiòloga Natalia Arenas explica a La Vanguardia el cas d'una pacient amb unes asimetries subtils que no semblaven haver canviat respecte a la mamografia anterior; la IA les va classificar amb una sospita superior al 95%, la van tornar a citar i li van trobar dos carcinomes invasius. Segons Arenas, amb l'ajuda de la IA «estem detectant alguns càncers més sense que sigui a costa de més citacions noves o d'una taxa més alta de falsos positius».\n\nLa clau, diuen els seus responsables, és que l'eina neix d'un problema clínic definit pels mateixos metges i s'ha entrenat amb dades de la població on es fa servir. Menys falsos positius vol dir menys biòpsies innecessàries i menys dones que deixen de tornar a les revisions següents. «La IA és com uns esquís: et fa anar més de pressa, però la trajectòria la decideixes tu», resumeix l'endocrinòloga Marine Renard, coordinadora de la unitat d'intel·ligència artificial de l'hospital.\n\nEls resultats complets encara s'han de publicar en una revista especialitzada, i el diari no en dona les xifres de sensibilitat i especificitat. L'equip insisteix que l'algorisme no veu res que no pugui veure l'ull humà: només ajuda a anar més de pressa, i la decisió continua sent dels radiòlegs. Ara el model està en procés de validació perquè el puguin fer servir altres hospitals públics, amb l'objectiu que arribi a tot el sistema públic de salut.",
+      "image": "./assets/hospital-del-mar-ia-wavemar-mamografies-cribratge-20261130.jpg"
+    },
     {
       "category": "CIBERSEGURETAT",
       "read": "5 MIN",
