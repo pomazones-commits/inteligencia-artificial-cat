@@ -165,6 +165,9 @@ RewriteRule ^industries-culturals/?$ https://inteligencia-artificial.cat/tema/so
 RewriteRule ^fires-i-congressos/?$ https://inteligencia-artificial.cat/agenda [R=301,L]
 # I una altra del web antic que Search Console va trobar el 12.10.2026.
 RewriteRule ^oms/?$ https://inteligencia-artificial.cat/tema/ciencia-salut-i-robotica [R=301,L]
+# Search Console (avís del 30.11.2026, «Error de redirecció»): /noticies-dia/
+# del web antic, rastrejada el 19.07.2026. Ara va a les notícies del dia.
+RewriteRule ^noticies-dia/?$ https://inteligencia-artificial.cat/avui [R=301,L]
 
 # Restes del WordPress antic (wp-login.php, wp-cron.php, wp-admin...):
 # redirigides a la portada perquè deixin de comptar com a 404.
