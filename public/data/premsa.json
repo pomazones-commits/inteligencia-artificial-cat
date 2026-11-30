@@ -1,8 +1,74 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-11-30T09:15:59.218Z",
+ "actualitzat": "2026-11-30T13:14:59.472Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "d7c269a0bb2c",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La 'esclavitud del siglo XXI' se expande con las redes sociales y la IA, alerta la ONU",
+   "url": "https://www.levante-emv.com/internacional/2026/11/30/esclavitud-siglo-xxi-expande-redes-sociales-ia-137022118.html",
+   "publicat": "2026-11-30T13:12:45.000Z"
+  },
+  {
+   "id": "479c0cc2d5bd",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Anthropic defiende a su IA ante las acusaciones de sesgo ideológico: “Claude no ha sido entrenado para sabotear el trabajo”",
+   "url": "https://www.lavanguardia.com/neo/ia/20261130/11697126/anthropic-defiende-ia-acusaciones-sesgo-ideologico-claude-entrenado-sabotear-trabajo.html",
+   "publicat": "2026-11-30T12:45:41.000Z"
+  },
+  {
+   "id": "1923bddc7348",
+   "mitja": "Diari de Girona",
+   "font": "diaridegirona",
+   "icona": "/assets/premsa/diari-de-girona.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "ChatGPT compleix anys sense haver guanyat diners encara",
+   "url": "https://www.diaridegirona.cat/economia/2026/11/30/chatgpt-compleix-anys-sense-haver-137005578.html",
+   "publicat": "2026-11-30T12:10:39.000Z"
+  },
+  {
+   "id": "8496fdec17fa",
+   "mitja": "El Nacional",
+   "font": "elnacional-oneconomia",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Brussel·les presenta el seu pla d'IA per a la indústria",
+   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/brusselles-presenta-seu-pla-ia-industria_1733321_102.html",
+   "publicat": "2026-11-30T11:22:48.000Z"
+  },
+  {
+   "id": "50d208c01f3b",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "ChatGPT quiere desbancar a Gemini: la IA de OpenAI podrá hacer llamadas, enviar mensajes y ver la pantalla de tu móvil",
+   "url": "https://www.lavanguardia.com/neo/ia/20261130/11696821/chatgpt-gemini-ia-openai-hacer-llamadas-enviar-mensajes-pantalla-movil.html",
+   "publicat": "2026-11-30T09:36:09.000Z"
+  },
+  {
+   "id": "e246d8fc63e6",
+   "mitja": "El Nacional",
+   "font": "elnacional-oneconomia",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "El 25% de les ofertes de feina per a joves ja són d'IA",
+   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/25-ofertes-feina-joves-ja-son-ia_1733192_102.html",
+   "publicat": "2026-11-30T09:18:39.000Z"
+  },
   {
    "id": "3a212632110c",
    "mitja": "Última Hora",
@@ -24,6 +90,17 @@
    "titol": "¿Ha roto la IA el cifrado de Internet? El rumor de una “revelación bomba” alarma a los expertos",
    "url": "https://www.levante-emv.com/tendencias21/2026/11/30/roto-ia-cifrado-internet-rumor-137008422.html",
    "publicat": "2026-11-30T08:40:10.000Z"
+  },
+  {
+   "id": "ce224038541f",
+   "mitja": "Las Provincias",
+   "font": "lasprovincias",
+   "icona": "/assets/premsa/las-provincias.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Un banco de pruebas mide la fiabilidad real de los agentes de IA al delegar tareas complejas",
+   "url": "https://www.lasprovincias.es/tecnologia/banco-pruebas-mide-fiabilidad-rlt_arx-20261130071129-nt.html",
+   "publicat": "2026-11-30T07:25:29.000Z"
   },
   {
    "id": "c2aea363fefc",
@@ -56,7 +133,9 @@
    "ambit": "catala",
    "titol": "El matemàtic que fa servir la IA per salvar mares i nadons a l’Àfrica",
    "url": "https://www.ara.cat/ciencia-medi-ambient/matematic-servir-ia-salvar-mares-nadons-l-africa_1_5919815.html",
-   "publicat": "2026-11-30T06:00:53.000Z"
+   "publicat": "2026-11-30T06:00:53.000Z",
+   "noticia": "ub-lekadir-scan-zetu-ecografies-ia-embarassades-kenya",
+   "noticiaTitol": "Una IA de la Universitat de Barcelona ajuda infermeres de Kènia a detectar complicacions de l'embaràs"
   },
   {
    "id": "1f3ce11eb103",
@@ -298,7 +377,7 @@
    "icona": "/assets/premsa/levante-emv.png",
    "llengua": "es",
    "ambit": "catala",
-   "titol": "La revolución de la IA en terreno educativo que se gesta en el IES Simarro de Xàtiva",
+   "titol": "La revolución de la Inteligencia Artificial en terreno educativo que se gesta en el IES Simarro de Xàtiva",
    "url": "https://www.levante-emv.com/costera/2026/11/29/revolucion-ia-terreno-educativo-gesta-136919642.html",
    "publicat": "2026-11-29T05:01:19.000Z",
    "noticia": "ies-simarro-xativa-model-ia-local",
@@ -2713,83 +2792,6 @@
    "titol": "Nvidia recupera Jensen Huang com a president i CEO amb el vot unànime del consell de l'empresa",
    "url": "https://www.3cat.cat/3catinfo/nvidia-recupera-jensen-huang-com-a-president-i-ceo-amb-el-vot-unanime-del-consell-de-lempresa/noticia/3441501",
    "publicat": "2026-11-23T14:39:22.000Z"
-  },
-  {
-   "id": "e8cc02a3682e",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Nvidia vuela un 30% y el Nasdaq se dispara un 7% con el regreso de Jensen Huang como consejero delegado",
-   "url": "https://www.elperiodico.com/es/economia/20261123/nvidia-vuela-30-regreso-jensen-136759041",
-   "publicat": "2026-11-23T14:36:06.000Z"
-  },
-  {
-   "id": "b52c11d8680a",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Nvidia se dispara un 31,4% tras el regreso de Jensen Huang y lleva al Nasdaq a ganar un 6,8%",
-   "url": "https://cincodias.elpais.com/mercados-financieros/2026-11-23/la-bolsa-y-el-ibex-35.html",
-   "publicat": "2026-11-23T14:35:49.000Z"
-  },
-  {
-   "id": "fcbcc2464c40",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Carlos Cuerpo presenta en Olivenza Red Neurona, un proyecto nacional para llevar la inteligencia artificial a las pymes",
-   "url": "https://www.elperiodico.com/es/economia/20261123/carlos-cuerpo-presenta-olivenza-red-136758971",
-   "publicat": "2026-11-23T14:23:22.000Z"
-  },
-  {
-   "id": "635f72f4e365",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Nvidia restituye a Jensen Huang como presidente y director ejecutivo",
-   "url": "https://www.ultimahora.es/noticias/internacional/2026/11/23/2755969/nvidia-restituye-jensen-huang-como-presidente-director-ejecutivo.html",
-   "publicat": "2026-11-23T14:22:00.000Z"
-  },
-  {
-   "id": "1cd3c3640fde",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Nvidia recupera a Jensen Huang como consejero delegado",
-   "url": "https://elpais.com/economia/2026-11-23/nvidia-recupera-a-jensen-huang-como-consejero-delegado.html",
-   "publicat": "2026-11-23T14:16:53.000Z"
-  },
-  {
-   "id": "e7be72e9fa62",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Trump presionó a la junta de Nvidia para el regreso de Jensen Huang: “Yo cerré el trato”",
-   "url": "https://www.lavanguardia.com/economia/20261123/11691332/nvidia-devuelve-jensen-huang-mando-acciones-disparan-mas-25.html",
-   "publicat": "2026-11-23T14:14:53.000Z"
-  },
-  {
-   "id": "1430beaf6d32",
-   "mitja": "Ara",
-   "font": "ara",
-   "icona": "/assets/premsa/ara.svg",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Nvidia restitueix Jensen Huang com a president i director executiu",
-   "url": "https://www.ara.cat/economia/nvidia-restitueix-jensen-huang-president-director-executiu_1_5920382.html",
-   "publicat": "2026-11-23T14:13:04.000Z"
   }
  ]
 }
