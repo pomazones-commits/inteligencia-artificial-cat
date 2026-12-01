@@ -1,8 +1,41 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-01T05:15:06.796Z",
+ "actualitzat": "2026-12-01T07:20:16.872Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "55c52a269460",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Canadá sufre un ciberataque con inteligencia artificial contra sus sistemas gubernamentales",
+   "url": "https://www.lavanguardia.com/vida/20261201/11697752/canada-sufre-ciberataque-inteligencia-artificial-sistemas-gubernamentales.html",
+   "publicat": "2026-12-01T07:05:43.000Z"
+  },
+  {
+   "id": "16b651b3e182",
+   "mitja": "El Mundo",
+   "font": "elmundo-tec",
+   "icona": "/assets/premsa/el-mundo.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "RSA está a salvo pero la IA de Anthropic ha descubierto un punto débil en los sistemas de cifrado postcuántico",
+   "url": "https://www.elmundo.es/tecnologia/creadores/2026/12/01/6b0e6c6fe4d4d85e268b4574.html",
+   "publicat": "2026-12-01T06:43:15.000Z"
+  },
+  {
+   "id": "a73130d69b96",
+   "mitja": "Regió7",
+   "font": "regio7",
+   "icona": "/assets/premsa/regio7.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "«La IA ens permet aprendre més de pressa i tenir més seguretat en l’assessorament»",
+   "url": "https://www.regio7.cat/economia/2026/12/01/robert-gonfaus-director-adbisio-136980851.html",
+   "publicat": "2026-12-01T05:30:00.000Z"
+  },
   {
    "id": "6ea3fa372e5b",
    "mitja": "Diari d'Andorra",
@@ -2757,39 +2790,6 @@
    "titol": "La ingerència de Trump a Nvidia desferma la preocupació al Congrés dels EUA: «És la Casa Blanca més corrupta de la història»",
    "url": "https://www.elperiodico.cat/internacional/20261124/ingerencia-trump-nvidia-desferma-preocupacio-congres-136784466",
    "publicat": "2026-11-24T09:09:37.000Z"
-  },
-  {
-   "id": "33a86e580170",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "EE.UU. mete en su lista negra comercial a Megaspeed, la firma de la espía china de Nvidia",
-   "url": "https://www.lavanguardia.com/economia/20261124/11691885/eeuu-megaspeed-nvidia-lista-negra.html",
-   "publicat": "2026-11-24T08:38:04.000Z"
-  },
-  {
-   "id": "053dc3bff8ba",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Las Bolsas europeas caen pese a la renovada euforia por la IA",
-   "url": "https://cincodias.elpais.com/mercados-financieros/2026-11-24/la-bolsa-y-el-ibex-35.html",
-   "publicat": "2026-11-24T08:32:37.000Z"
-  },
-  {
-   "id": "4ae0a8059953",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Expertos alertan del riesgo de hacer dietas con IA sin contexto clínico ni filtro humano",
-   "url": "https://www.lavanguardia.com/comer/tendencias/20261124/11691848/expertos-alertan-riesgo-dietas-ia-contexto-clinico-filtro-humano.html",
-   "publicat": "2026-11-24T08:01:54.000Z"
   }
  ]
 }
