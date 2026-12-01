@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Catalunya",
+    "category": "IA I SOCIETAT",
+    "date": "01.12.2026",
+    "title": "El Govern farà servir la IA per revisar els papers de les sol·licituds de discapacitat",
+    "summary": "La mesura forma part d'un decret llei per buidar en un any i mig una llista d'espera de més de 170.000 persones, que esperen de mitjana 495 dies el reconeixement.",
+    "detail": "A Catalunya, més de 170.000 persones esperen que la Generalitat en valori i en reconegui la discapacitat, un tràmit que dona accés a ajuts, desgravacions i adaptacions a la feina. L'espera mitjana és de 495 dies, més d'un any i quatre mesos, i és una de les queixes més habituals de les entitats del sector.\n\nSegons l'Agència Catalana de Notícies, el Govern havia d'aprovar aquest dimarts un decret llei del Departament de Drets Socials i Inclusió amb mesures urgents per buidar la llista d'espera en un any i mig. Una de les mesures és fer servir la intel·ligència artificial per fer el primer cribratge de la documentació que presenten els sol·licitants. A més, el departament contractarà 200 treballadors més, ampliarà la xarxa de valoració amb col·legis professionals de diversos àmbits i derivarà els infants de menys de 16 anys als centres de desenvolupament infantil i atenció precoç (CDIAP). A partir del primer trimestre del 2027, una sol·licitud única permetrà demanar alhora el reconeixement de la discapacitat i el de la dependència.\n\nÉs un exemple de l'ús de la IA que l'administració catalana vol estendre a la paperassa: revisar si una sol·licitud porta tots els documents que calen pot ser una de les feines que més alenteix un expedient, i automatitzar-la podria alliberar els equips de valoració perquè es dediquin als casos. La mesura arriba en un moment en què la Generalitat prepara altres assistents d'IA per als tràmits.\n\nDe moment és un anunci. La informació publicada no explica quina eina es farà servir, qui l'ha desenvolupada, què podrà fer exactament ni quina revisió humana hi haurà, i això és important en un tràmit que afecta drets de les persones: el reglament europeu d'IA considera d'alt risc els sistemes que s'utilitzen per avaluar el dret a prestacions públiques. Caldrà veure el text del decret llei quan es publiqui al Diari Oficial de la Generalitat de Catalunya.",
+    "source": "Nació Digital (ACN)",
+    "url": "https://naciodigital.cat/societat/novetats-per-sollicitar-la-discapacitat-tramit-conjunt-amb-la-dependencia-i-incorporacio-de-la-ia.html",
+    "image": "./assets/govern-ia-revisar-documents-sollicituds-discapacitat-20261201.jpg",
+    "slug": "govern-ia-revisar-documents-sollicituds-discapacitat"
+  },
+  {
     "place": "Barcelona",
     "category": "IA I SOCIETAT",
     "date": "01.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://el9nou.cat/osona-ripolles/actualitat/experiencies-amb-la-ia-dempreses-dosona",
     "image": "./assets/empreses-osona-expliquen-com-fan-servir-ia-vic-cedo-20261129.jpg",
     "slug": "empreses-osona-expliquen-com-fan-servir-ia-vic-cedo"
-  },
-  {
-    "place": "Barcelona",
-    "category": "IA I SOCIETAT",
-    "date": "28.11.2026",
-    "title": "La barcelonina Shoptimus AI, que fa funcionar l'aplicació de Bon Preu, diu que els clients que la fan servir compren un 12% més i vol arribar a 15 supermercats l'any vinent",
-    "summary": "La startup, fundada el 2023 per antics consultors de Kernel Analytics, prepara les llistes de la compra a mida de cada client i ara prova un assistent que respon a notes de veu, fotos o text i proposa receptes.",
-    "detail": "A l'octubre es va saber que Bon Preu preparava un assistent d'IA a la seva aplicació per planificar la compra. Ara el diari Ara explica qui hi ha al darrere: Shoptimus AI, una empresa emergent de Barcelona fundada el 2023 per uns socis que venien de Kernel Analytics, la consultora d'anàlisi de dades que va comprar Boston Consulting Group. L'empresa ven la seva tecnologia a les cadenes de supermercats com un servei de programari.\n\nEl sistema fa llistes de la compra adaptades a cada client, a partir de les seves preferències i objectius, i li proposa productes més sans, de proximitat o més barats. Per construir-lo, l'empresa hi ha treballat uns tres anys amb les dades de Bon Preu sobre la freqüència de compra, el pressupost de cada cistella i els hàbits setmanals i mensuals. Va començar a vendre's a principis del 2026 i, a més de Bon Preu, ja el fa servir la cadena AhorraMás. Segons les xifres de l'empresa, almenys un 7% dels usuaris de l'aplicació de Bon Preu fan servir aquestes eines, i els que ho fan compren un 12% més. La plantilla de Bon Preu prova ara un assistent de xat que accepta notes de veu, fotos o text i torna una llista de la compra amb una recepta, amb la possibilitat d'ajustar-la a les necessitats de proteïnes, vitamines o minerals de cadascú. El conseller delegat i cofundador, Pau Agulló, el descriu com una barreja d'«assistent de compra, nutricionista, economista, ecologista i xef».\n\nÉs un exemple d'adopció de la IA en un sector molt tradicional, el de la distribució alimentària, on la competència es fa amb marges petits i on conèixer bé el client és un avantatge. Shoptimus vol tenir 15 clients l'any vinent, sobretot a Europa i alguns a l'Amèrica Llatina, arribar a centenars de milers d'usuaris i facturar 500.000 euros a finals del 2027. A més llarg termini, es planteja entrar en la restauració i la distribució.\n\nTotes les xifres d'ús i de vendes les dona l'empresa, i no s'han pogut contrastar de manera independent: que els usuaris de l'eina comprin un 12% més no vol dir necessàriament que sigui gràcies a ella, perquè pot ser que els clients que ja compren més siguin els que l'activen. L'assistent de xat encara és en proves internes i no té data de llançament per al públic. La mateixa empresa reconeix que nou de cada deu usuaris continuen comprant a les botigues físiques.",
-    "source": "Ara (Empreses)",
-    "url": "https://empreses.ara.cat/empreses/ia-catalana-darrere-l-aplicacio-bon-preu-vol-assistent-nutricionista_1_5924358.html",
-    "image": "./assets/shoptimus-ai-app-bon-preu-assistent-compra-20261128.jpg",
-    "slug": "shoptimus-ai-app-bon-preu-assistent-compra"
   }
 ];
