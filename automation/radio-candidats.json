@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-01T13:12:48.589Z",
+  "generat": "2026-12-01T17:12:45.271Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -72,7 +72,7 @@
       "programa": "La tarda de Ràdio 4",
       "estat": "ok",
       "audios": 60,
-      "sobre_ia": 4
+      "sobre_ia": 3
     },
     {
       "font": "rtve",
@@ -126,10 +126,10 @@
       "font": "apunt",
       "emissora": "À Punt Ràdio",
       "programa": "",
-      "resultats": 4,
+      "resultats": 5,
       "estat": "ok",
-      "audios": 0,
-      "sobre_ia": 0
+      "audios": 1,
+      "sobre_ia": 1
     },
     {
       "font": "wordpress",
@@ -179,23 +179,20 @@
   ],
   "candidats": [
     {
-      "id": "capital-433847",
-      "emissora": "Ràdio Capital de l'Empordà",
-      "programa": "Supermatí",
-      "programa_url": "https://www.radiocapital.cat/",
+      "id": "apunt-1912915",
+      "emissora": "À Punt Ràdio",
+      "programa": "Cadena de valor",
+      "programa_url": "https://www.apuntmedia.es/programes/cadena-de-valor/",
       "data": "2026-12-01",
       "durada": "",
-      "titol_original": "El Govern agilitza el procés de reconeixement de la discapacitat per acabar amb la llista d’espera en un any i mig",
-      "descripcio_original": "S’incorporarà la IA, es contractaran 200 treballadors més i es col·laborarà amb diversos col·legis professionals.",
-      "descripcio_curta": true,
-      "ia_al_titol": false,
-      "url": "https://www.radiocapital.cat/el-govern-agilitza-el-proces-de-reconeixement-de-la-discapacitat-per-acabar-amb-la-llista-despera-en-un-any-i-mig/",
+      "titol_original": "OR Design: construir una marca reconeixible en l’era de la intel·ligència artificial",
+      "descripcio_original": "Conchi Mascarell, directora d’OR Design, explica com la identitat visual i l’experiència de marca generen confiança, per què les empreses han de cuidar permanentment la seua presència i quines possibilitats obri la intel·ligència artificial en la creació de campanyes i solucions a mida.",
+      "descripcio_curta": false,
+      "ia_al_titol": true,
+      "url": "https://www.apuntmedia.es/programes/cadena-de-valor/l-entrevista-del-dia/01-12-2026-or-design-construir-una-marca-reconeixible-l-intel-ligencia-artificial_135_1912915.html",
       "reproductor": {
         "tipus": "enllac"
-      },
-      "etiquetes_web": [
-        "Notícies"
-      ]
+      }
     }
   ]
 }
