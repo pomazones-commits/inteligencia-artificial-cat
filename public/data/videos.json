@@ -1,8 +1,20 @@
 {
  "nota": "GENERAT per automation/scripts/recull-videos.mjs (workflow videos.yml). No l'editis a mà: per treure un vídeo, posa'n l'identificador a \"exclou\" d'automation/video-channels.json.",
- "actualitzat": "2026-12-01T05:15:15.611Z",
+ "actualitzat": "2026-12-01T17:13:48.822Z",
  "canals": 19,
  "videos": [
+  {
+   "id": "R6NGpXDSfIQ",
+   "titol": "What does it take to build a datacenter for 200,000 GPUs? | Microsoft Azure and NVIDIA | Catalyst E6",
+   "canal": "Microsoft",
+   "canalId": "UCFtEEv80fQVKkD4h1PF-Xqw",
+   "grup": "empreses",
+   "categoria": "maquinari",
+   "idioma": "en",
+   "publicat": "2026-12-01T17:00:49.000Z",
+   "descripcio": "What does it take to build the infrastructure behind AI? A bold approach to datacenter design, and two industry leaders pushing the boundaries of what anyone thought possible. Microsoft and NVIDIA are co-designing the next generation of datacenters built for AI from the ground up. That means making ",
+   "miniatura": "/assets/videos/R6NGpXDSfIQ.jpg"
+  },
   {
    "id": "S01Brt-Svdw",
    "titol": "4 years of ChatGPT",
@@ -1087,30 +1099,6 @@
    "noticia": "openai-chatgpt-perfils-empreses-agents-business-hub",
    "noticiaTitol": "OpenAI deixa que les empreses tinguin una fitxa pròpia a ChatGPT i hi posin un agent d'IA que respongui els clients",
    "resum": "Vídeo de presentació d'OpenAI de Businesses in ChatGPT, en proves. Segons la descripció oficial, explica com un negoci pot reclamar la seva fitxa, gestionar-ne la informació i els catàlegs amb el Business Hub i veure com hi interactua la gent."
-  },
-  {
-   "id": "vdEGZYIvFiI",
-   "titol": "Greg Brockman on how OpenAI uses frontier models for cyber defense",
-   "canal": "OpenAI",
-   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
-   "grup": "empreses",
-   "categoria": "societat",
-   "idioma": "en",
-   "publicat": "2026-11-10T16:02:15.000Z",
-   "descripcio": "We’re turning lessons from defending OpenAI into practical tools for our customers. OpenAI President and Co-Founder Greg Brockman shares how we used a frontier model to identify and resolve important vulnerabilities in our own code and infrastructure. That experience is informing the tools and playb",
-   "miniatura": "/assets/videos/vdEGZYIvFiI.jpg"
-  },
-  {
-   "id": "ZTxzWJeGFAA",
-   "titol": "How CodeRabbit uses OpenAI to review AI-generated code",
-   "canal": "OpenAI",
-   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
-   "grup": "empreses",
-   "categoria": "empreses",
-   "idioma": "en",
-   "publicat": "2026-11-10T15:05:40.000Z",
-   "descripcio": "CodeRabbit co-founder and CEO Harjot Gill explains how the team uses OpenAI models to help teams understand, review, and secure code produced by AI agents and decide what’s ready to ship. He also shares how CodeRabbit used Codex to ship 20x more software over 6 months with the same engineering team.",
-   "miniatura": "/assets/videos/ZTxzWJeGFAA.jpg"
   },
   {
    "id": "pXRZyOxbDL4",
