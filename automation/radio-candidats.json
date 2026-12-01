@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-01T09:14:34.675Z",
+  "generat": "2026-12-01T13:12:48.589Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -126,7 +126,7 @@
       "font": "apunt",
       "emissora": "À Punt Ràdio",
       "programa": "",
-      "resultats": 6,
+      "resultats": 4,
       "estat": "ok",
       "audios": 0,
       "sobre_ia": 0
@@ -136,7 +136,7 @@
       "emissora": "RAB Ràdio",
       "programa": "Món Digital",
       "estat": "ok",
-      "audios": 28,
+      "audios": 29,
       "sobre_ia": 1
     },
     {
@@ -155,8 +155,8 @@
       "nom_web": "Ràdio Capital. La ràdio de l'Empordà",
       "icona_web": "https://i0.wp.com/www.radiocapital.cat/wp-content/uploads/2014/09/cropped-logo_tune_in.png?fit=512%2C512&ssl=1",
       "estat": "ok",
-      "audios": 14,
-      "sobre_ia": 1
+      "audios": 15,
+      "sobre_ia": 2
     },
     {
       "font": "wordpress",
@@ -165,7 +165,7 @@
       "nom_web": "Tarragona Ràdio - Notícies, programes i podcasts de Tarragona",
       "icona_web": "https://www.tarragonaradio.cat/wp-content/uploads/2021/02/cropped-cropped-logo-tarragona-radio-1.png",
       "estat": "ok",
-      "audios": 13,
+      "audios": 11,
       "sobre_ia": 0
     },
     {
@@ -179,23 +179,22 @@
   ],
   "candidats": [
     {
-      "id": "capital-433817",
+      "id": "capital-433847",
       "emissora": "Ràdio Capital de l'Empordà",
       "programa": "Supermatí",
       "programa_url": "https://www.radiocapital.cat/",
       "data": "2026-12-01",
       "durada": "",
-      "titol_original": "Nacha Delpiano: “La intel·ligència artificial és una eina, no és un oracle”",
-      "descripcio_original": "BRAVA Arts organitza el pròxim 12 de desembre el Fòrum d’Art i Futur a la Bisbal d’Empordà, una jornada per reflexionar sobre la relació entre la intel·ligència artificial, la creativitat i el territori. La directora del centre, Nacha Delpiano, ha explicat al Supermatí els objectius de la iniciativa, que també acollirà la presentació dels cinc projectes finalistes del BRAVA Lab.",
-      "descripcio_curta": false,
-      "ia_al_titol": true,
-      "url": "https://www.radiocapital.cat/nacha-delpiano-la-intelligencia-artificial-es-una-eina-no-es-un-oracle/",
+      "titol_original": "El Govern agilitza el procés de reconeixement de la discapacitat per acabar amb la llista d’espera en un any i mig",
+      "descripcio_original": "S’incorporarà la IA, es contractaran 200 treballadors més i es col·laborarà amb diversos col·legis professionals.",
+      "descripcio_curta": true,
+      "ia_al_titol": false,
+      "url": "https://www.radiocapital.cat/el-govern-agilitza-el-proces-de-reconeixement-de-la-discapacitat-per-acabar-amb-la-llista-despera-en-un-any-i-mig/",
       "reproductor": {
         "tipus": "enllac"
       },
       "etiquetes_web": [
-        "Entrevistes",
-        "Programes"
+        "Notícies"
       ]
     }
   ]
