@@ -2,6 +2,18 @@ window.IA_RADAR = [
   {
     "place": "Barcelona",
     "category": "IA I SOCIETAT",
+    "date": "01.12.2026",
+    "title": "La barcelonina LLM Pulse ajuda més de 300 empreses a sortir a les respostes de ChatGPT",
+    "summary": "La startup vigila com parlen de cada marca ChatGPT, Gemini, Perplexity, Claude i els resums d'IA de Google. Té els Estats Units com a primer mercat i vol facturar 1,2 milions aquest any.",
+    "detail": "Durant vint anys, les empreses han pagat perquè el seu web sortís a la primera pàgina de Google. Ara que molta gent pregunta directament a un assistent d'IA què ha de comprar o què ha de visitar, ha nascut una disciplina nova, l'optimització per a motors generatius (GEO, per les sigles en anglès): aconseguir que la IA esmenti la teva marca a la resposta. Una de les empreses que s'hi dediquen és LLM Pulse, una startup de Barcelona fundada per Daniel Peris, Esteve Castells i Adrián Rojas.\n\nSegons explica El Nacional, l'eina funciona així: la marca defineix les preguntes que li podrien fer els seus clients potencials, com ara «què visitar a Barcelona», i LLM Pulse les fa a ChatGPT, Gemini, Perplexity, Claude i els resums d'IA del cercador de Google, en diversos països i idiomes. Després informa de si la IA recomana la marca, en quina posició, què en diu, quins competidors hi surten i quins webs fa servir com a font, i assenyala on pot millorar: informació del web que la IA entén malament, continguts que cal reforçar o webs molt citats on la marca no apareix. En un any de funcionament hi han contractat més de 300 empreses i agències, entre elles Metricool, iLovePDF, Coches.net, Softonic i la Casa Batlló, i el primer mercat ja són els Estats Units.\n\nL'empresa diu que és rendible i que vol créixer sense dependre d'inversors. L'objectiu és arribar a 1,2 milions d'euros d'ingressos recurrents a finals del 2026 i entre 2,5 i 3 milions el 2027. El cas il·lustra com l'ús dels assistents d'IA per buscar informació canvia el negoci del màrqueting digital, i que una empresa petita de Barcelona hi pot competir en el mercat nord-americà.\n\nLes xifres d'ingressos són objectius de la mateixa empresa, no resultats auditats, i l'article no diu quanta gent hi treballa. El reportatge, a més, forma part d'una sèrie publicada amb el suport del Departament de la Presidència de la Generalitat. Les recomanacions dels assistents d'IA canvien sovint i depenen de com es formula cada pregunta, de manera que aparèixer-hi avui no garanteix sortir-hi demà.",
+    "source": "El Nacional (ON ECONOMIA)",
+    "url": "https://www.elnacional.cat/oneconomia/ca/empreses/aquest-es-posicionador-cercadors-ia-conquereix-eua-barcelona_1733225_102.html",
+    "image": "./assets/llm-pulse-barcelona-marques-respostes-ia-20261201.jpg",
+    "slug": "llm-pulse-barcelona-marques-respostes-ia"
+  },
+  {
+    "place": "Barcelona",
+    "category": "IA I SOCIETAT",
     "date": "30.11.2026",
     "title": "Una IA de la Universitat de Barcelona ajuda infermeres de Kènia a detectar complicacions de l'embaràs",
     "summary": "El projecte Scan Zetu, de l'investigador ICREA Karim Lekadir, ha revisat més de 1.000 embarassades en tres clíniques rurals i ha detectat complicacions en més de 300, segons explica al diari Ara.",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://empreses.ara.cat/empreses/ia-catalana-darrere-l-aplicacio-bon-preu-vol-assistent-nutricionista_1_5924358.html",
     "image": "./assets/shoptimus-ai-app-bon-preu-assistent-compra-20261128.jpg",
     "slug": "shoptimus-ai-app-bon-preu-assistent-compra"
-  },
-  {
-    "place": "Catalunya",
-    "category": "IA I SOCIETAT",
-    "date": "28.11.2026",
-    "title": "La startup de Vic Wabilon fa servir la IA per revisar projectes d'arquitectura abans de demanar la llicència d'obres, i ja la fan servir alguns ajuntaments",
-    "summary": "Fundada a l'abril per Arnau Sadurní i Roger Bayés, la plataforma comprova si un projecte compleix el Codi Tècnic de l'Edificació i la normativa urbanística, i diu què hi falta perquè l'expedient no torni enrere.",
-    "detail": "Obtenir una llicència d'obres pot trigar mesos, i una part del retard ve dels expedients que l'ajuntament retorna perquè hi falta un document o perquè el projecte no compleix alguna norma. Al juliol, el Govern va anunciar una estratègia tecnològica per accelerar aquests permisos, amb l'ús de models digitals d'edificis (BIM) per a les llicències d'obra i ambientals.\n\nEn aquest context ha nascut a Vic Wabilon, una empresa emergent fundada a l'abril del 2026 per Arnau Sadurní i Roger Bayés després de més d'un any de proves pilot. La seva plataforma fa servir la IA per revisar els projectes d'edificació i urbanisme contra el Codi Tècnic de l'Edificació, els decrets autonòmics, el planejament urbanístic i la normativa sectorial. Detecta què falta a l'expedient i proposa què s'ha de canviar i com, i també redacta informes i documents urbanístics per presentar-los. Segons la informació publicada per ON Economia, sis mesos després d'arrencar ja treballa amb diversos ajuntaments catalans que s'hi han subscrit, tot i que no se n'ha dit el nombre, i té un programa que ofereix dos mesos d'accés gratuït i il·limitat a 50 despatxos d'arquitectura seleccionats.\n\nL'interès és que la IA s'aplica a una feina molt concreta i feixuga, la de creuar un projecte amb desenes de normes, que afecta alhora arquitectes, promotors i administracions. Bayés defensa que l'eina treballa «sense renunciar al criteri humà», és a dir, que proposa però no decideix, i considera que el pla del Govern és complementari amb el que ells ja fan.\n\nL'empresa no ha donat xifres d'ingressos ni de clients, ni dades sobre quant escurça els terminis o quants errors detecta. Té previst tancar el 2026 amb tres contractacions noves i fer una ronda de finançament que concretarà el 2027. Com en qualsevol eina que interpreta normativa, la responsabilitat final del projecte continua sent dels tècnics que el signen i de l'ajuntament que el tramita.",
-    "source": "El Nacional (ON Economia)",
-    "url": "https://www.elnacional.cat/oneconomia/ca/empreses/wabilon-ia-arquitectura-estalvia-costos-cadena-valor_1729760_102.html",
-    "image": "./assets/wabilon-vic-ia-revisa-projectes-arquitectura-llicencies-20261128.jpg",
-    "slug": "wabilon-vic-ia-revisa-projectes-arquitectura-llicencies"
   }
 ];
