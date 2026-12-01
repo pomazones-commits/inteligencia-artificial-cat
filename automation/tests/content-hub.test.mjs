@@ -1994,9 +1994,12 @@ test('club de lectura: el calendari del llibre del mes és vàlid (03.11.2026)',
 
 test('club de lectura: llibre_del_mes es posa sol al dia segons el calendari (03.11.2026)', async () => {
   const { sincronitza, triaDelMes } = await import(resolve(import.meta.dirname, '..', 'scripts', 'club-llibre-del-mes.mjs'));
-  const text = readFileSync(resolve(import.meta.dirname, '..', '..', 'public', 'data', 'club-lectura.json'), 'utf8');
+  const original = readFileSync(resolve(import.meta.dirname, '..', '..', 'public', 'data', 'club-lectura.json'), 'utf8');
+  const primer = JSON.parse(original).calendari_llibre_del_mes[0];
+  // El workflow sincronitza el fitxer al mes en curs abans dels tests (01.12.2026):
+  // partim sempre del primer mes del calendari perquè el test no depengui de la data.
+  const text = sincronitza(original, primer.mes) ?? original;
   const club = JSON.parse(text);
-  const primer = club.calendari_llibre_del_mes[0];
   assert.equal(triaDelMes(club, primer.mes).id, primer.id);
   assert.equal(triaDelMes(club, '2000-01'), null, 'abans del calendari no ha de triar res');
   const segon = club.calendari_llibre_del_mes[1];
