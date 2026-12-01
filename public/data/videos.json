@@ -1,8 +1,20 @@
 {
  "nota": "GENERAT per automation/scripts/recull-videos.mjs (workflow videos.yml). No l'editis a mà: per treure un vídeo, posa'n l'identificador a \"exclou\" d'automation/video-channels.json.",
- "actualitzat": "2026-12-01T17:13:48.822Z",
+ "actualitzat": "2026-12-01T17:28:15.615Z",
  "canals": 19,
  "videos": [
+  {
+   "id": "OMJP67YRNXc",
+   "titol": "CellGemma: Simulating how cells respond to drugs",
+   "canal": "Google DeepMind",
+   "canalId": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+   "grup": "empreses",
+   "categoria": "models",
+   "idioma": "en",
+   "publicat": "2026-12-01T17:05:42.000Z",
+   "descripcio": "Taking a new drug from conception to approval can take 10 to 15 years and cost more than a billion dollars. CellGemma is an open AI model that simulates how cells respond to drugs and other biological perturbations in silico, turning months of physical trial and error into hours on a single GPU. It ",
+   "miniatura": "/assets/videos/OMJP67YRNXc.jpg"
+  },
   {
    "id": "R6NGpXDSfIQ",
    "titol": "What does it take to build a datacenter for 200,000 GPUs? | Microsoft Azure and NVIDIA | Catalyst E6",
