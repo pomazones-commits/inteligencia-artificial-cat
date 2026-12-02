@@ -1,8 +1,30 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-02T06:12:17.005Z",
+ "actualitzat": "2026-12-02T09:13:21.602Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "d653edf07dd4",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Amazon reta a Nvidia con un nuevo chip mientras dispara a 200.000 millones su captación de fondos en 2026",
+   "url": "https://elpais.com/economia/2026-12-02/amazon-reta-a-nvidia-con-un-nuevo-chip-mientras-dispara-a-200000-millones-su-captacion-de-fondos-en-2026.html",
+   "publicat": "2026-12-02T08:32:43.000Z"
+  },
+  {
+   "id": "df67f83d0197",
+   "mitja": "Diario de Mallorca",
+   "font": "diariodemallorca-totes",
+   "icona": "/assets/premsa/diario-de-mallorca.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Europa prohíbe los 'deepfakes' sexuales y la pornografía infantil con IA: estos son los casos de Mallorca",
+   "url": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/02/europa-prohibe-generar-deepfakes-sexuales-casos-mallorca-dvl-137054033.html",
+   "publicat": "2026-12-02T07:25:13.000Z"
+  },
   {
    "id": "465fd8b502e8",
    "mitja": "Cinco Días",
@@ -254,7 +276,7 @@
    "ambit": "catala",
    "titol": "Google anuncia nuevas herramientas para medir el impacto de las búsquedas con IA y mejorar la visibilidad web",
    "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/01/2761785/google-anuncia-nuevas-herramientas-para-medir-impacto-busquedas-mejorar-visibilidad-web.html",
-   "publicat": "2026-12-01T16:36:24.000Z"
+   "publicat": "2026-12-01T16:36:00.000Z"
   },
   {
    "id": "14672dcea7c7",
@@ -2762,28 +2784,6 @@
    "titol": "La inteligencia artificial desata la alarma en las matemáticas: 700 demostraciones en un día dejan a la academia al borde del colapso",
    "url": "https://www.levante-emv.com/tendencias21/2026/11/25/inteligencia-artificial-desata-alarma-matematicas-136828275.html",
    "publicat": "2026-11-25T10:17:43.000Z"
-  },
-  {
-   "id": "856b551cdfde",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La demanda de servidores de IA aúpa a Dell a resultados récord",
-   "url": "https://www.lavanguardia.com/dinero/20261125/11692947/resultados-dell-tercer-trimestre-2026.html",
-   "publicat": "2026-11-25T10:11:40.000Z"
-  },
-  {
-   "id": "c54693e786b0",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La Cámara de Barcelona lanza una herramienta de IA conversacional para el comercio de proximidad",
-   "url": "https://www.ultimahora.es/noticias/comunidades/2026/11/25/2757227/camara-barcelona-lanza-herramienta-conversacional-para-comercio-proximidad.html",
-   "publicat": "2026-11-25T10:05:53.000Z"
   }
  ]
 }
