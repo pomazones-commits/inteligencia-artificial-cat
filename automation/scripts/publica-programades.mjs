@@ -43,6 +43,7 @@
 //
 // Ús: node automation/scripts/publica-programades.mjs [--public public]
 //       [--cua incoming/peces-programades.json] [--avui AAAA-MM-DD] [--revisa]
+//       [--ignora-hora]   (publica les peces del dia encara que siguin abans de les 6.00)
 // Escriu a stdout una línia «PUBLICADA: …» per peça; acaba amb codi 1 si hi ha
 // entrades amb error.
 
@@ -95,6 +96,22 @@ export function avuiMadrid(ara = new Date()) {
 
 export function horaMadrid(ara = new Date()) {
   return new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Madrid', hour: '2-digit', hourCycle: 'h23' }).format(ara);
+}
+
+// 02.12.2026 (decisió d'en Rafael): cap peça del dia surt abans de les 6.00 h de
+// Madrid. La peça de Bernabé Robles va sortir a la 01.17 h perquè una execució
+// fora d'hora (cron de GitHub disparat quan li va venir de gust) va trobar que ja
+// era «avui». Abans de l'HORA_MINIMA, el dia efectiu és ahir: les peces endarrerides
+// d'altres dies surten igualment, i les d'avui s'esperen a la passada de després de
+// les 6. Una execució manual (--ignora-hora, que el workflow posa amb
+// workflow_dispatch) o amb --avui explícit no té aquesta guarda.
+export const HORA_MINIMA = 6;
+
+export function diaEfectiu(avui, hora, ignoraHora = false) {
+  if (ignoraHora || Number(hora) >= HORA_MINIMA) return avui;
+  const d = new Date(`${avui}T12:00:00Z`);
+  d.setUTCDate(d.getUTCDate() - 1);
+  return d.toISOString().slice(0, 10);
 }
 
 export function dataPeca(iso) {
@@ -304,8 +321,14 @@ async function main() {
   const opcio = (nom, defecte) => { const i = args.indexOf(nom); return i !== -1 ? args[i + 1] : defecte; };
   const arrel = opcio('--public', 'public');
   const rutaCua = opcio('--cua', 'incoming/peces-programades.json');
-  const avui = opcio('--avui', avuiMadrid());
   const hora = horaMadrid();
+  const avuiReal = avuiMadrid();
+  const avui = args.includes('--avui')
+    ? opcio('--avui', avuiReal)
+    : diaEfectiu(avuiReal, hora, args.includes('--ignora-hora'));
+  if (avui !== avuiReal && !args.includes('--avui')) {
+    console.log(`Són les ${hora} h a Madrid: abans de les ${HORA_MINIMA}.00 no surt cap peça del dia ${avuiReal} (només les endarrerides).`);
+  }
 
   let cua = [];
   try { cua = JSON.parse(await readFile(rutaCua, 'utf8')); } catch { cua = []; }

@@ -6,7 +6,11 @@ name: Publicació programada de les col·laboracions
 # capçalera d'automation/scripts/publica-programades.mjs.
 #
 # Quan corre:
-#   - cada dia a les 06.07 i les 07.37 (hora d'estiu; una hora abans a l'hivern);
+#   - cada dia a les 07.07 i les 07.37 (hora d'estiu; una hora abans a l'hivern);
+#
+# 02.12.2026: les peces del dia no surten mai abans de les 6.00 h de Madrid
+# (guarda a publica-programades.mjs). Si una execució arrenca abans d'hora, només
+# publica les peces endarrerides. Una execució a mà (workflow_dispatch) no té guarda.
 #   - en acabar cada lot del Content Hub (els crons de GitHub de vegades cauen:
 #     la passada de després de cada lot és la que mana);
 #   - quan una sessió puja la cua (push a incoming/peces-programades.json);
@@ -22,7 +26,7 @@ on:
     paths:
       - 'incoming/peces-programades.json'
   schedule:
-    - cron: '7 4 * * *'
+    - cron: '7 5 * * *'
     - cron: '37 5 * * *'
   workflow_run:
     workflows: ["Content Hub — completar l'edició"]
@@ -56,8 +60,10 @@ jobs:
       - name: Publicar les peces que ja toquen
         id: publica
         run: |
+          extra=""
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then extra="--ignora-hora"; fi
           node automation/scripts/publica-programades.mjs \
-            --public public --cua incoming/peces-programades.json | tee "$RUNNER_TEMP/sortida.txt"
+            --public public --cua incoming/peces-programades.json $extra | tee "$RUNNER_TEMP/sortida.txt"
           if grep -q '^PUBLICADA:' "$RUNNER_TEMP/sortida.txt"; then
             echo "noves=si" >> "$GITHUB_OUTPUT"
           else

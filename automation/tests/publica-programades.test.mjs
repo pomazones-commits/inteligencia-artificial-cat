@@ -2,7 +2,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  SECCIONS, validaEntrada, revisaText, insereixPerData, nouSegellHtml, nouSegellXifres, llegeixDades, escriuDades, processa, dataPeca
+  SECCIONS, validaEntrada, revisaText, insereixPerData, nouSegellHtml, nouSegellXifres, llegeixDades, escriuDades, processa, dataPeca, diaEfectiu, HORA_MINIMA
 } from '../scripts/publica-programades.mjs';
 
 const peca = (extra = {}) => ({
@@ -153,4 +153,25 @@ test('una peça amb el text malmès es queda a la cua amb "revisa" i no atura le
   // un cop arreglada, el camp desapareix
   const r2 = await processa({ arrel: '/x/public', cua: [{ ...r.pendents[1], peca: peca({ title: 'Futura' }) }], avui: '2026-10-20', hora: 7, fs: fsFals(BASE).fs });
   assert.equal(r2.pendents[0].revisa, undefined);
+});
+
+test('abans de les 6 h de Madrid, el dia efectiu és ahir (02.12.2026)', () => {
+  assert.equal(HORA_MINIMA, 6);
+  assert.equal(diaEfectiu('2026-12-02', '01'), '2026-12-01');
+  assert.equal(diaEfectiu('2026-12-02', '05'), '2026-12-01');
+  assert.equal(diaEfectiu('2026-12-02', '06'), '2026-12-02');
+  assert.equal(diaEfectiu('2026-12-02', '23'), '2026-12-02');
+  assert.equal(diaEfectiu('2027-01-01', '00'), '2026-12-31');
+  assert.equal(diaEfectiu('2026-12-02', '01', true), '2026-12-02');
+});
+
+test('a la 01.17 h no publica la peça del dia, però sí una d\'endarrerida', async () => {
+  const { fs } = fsFals(BASE);
+  const cua = [
+    { seccio: 'empresa', publica: '2026-10-20', peca: peca({ title: 'Endarrerida' }) },
+    { seccio: 'empresa', publica: '2026-10-21', peca: peca({ title: "D'avui" }) },
+  ];
+  const r = await processa({ arrel: '/x/public', cua, avui: diaEfectiu('2026-10-21', '01'), hora: '01', fs });
+  assert.deepEqual(r.publicades.map((p) => p.title), ['Endarrerida']);
+  assert.deepEqual(r.pendents.map((p) => p.peca.title), ["D'avui"]);
 });
