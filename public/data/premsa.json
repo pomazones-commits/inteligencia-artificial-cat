@@ -1,8 +1,19 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-02T05:17:35.877Z",
+ "actualitzat": "2026-12-02T06:12:17.005Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "465fd8b502e8",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Las Bolsas pierden impulso con Nvidia bajo la lupa",
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-02/la-bolsa-y-el-ibex-35.html",
+   "publicat": "2026-12-02T05:24:39.000Z"
+  },
   {
    "id": "30273d5195fb",
    "mitja": "La Vanguardia",
@@ -2773,17 +2784,6 @@
    "titol": "La Cámara de Barcelona lanza una herramienta de IA conversacional para el comercio de proximidad",
    "url": "https://www.ultimahora.es/noticias/comunidades/2026/11/25/2757227/camara-barcelona-lanza-herramienta-conversacional-para-comercio-proximidad.html",
    "publicat": "2026-11-25T10:05:53.000Z"
-  },
-  {
-   "id": "6f0c15904fbb",
-   "mitja": "El Nacional",
-   "font": "elnacional-totes",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Els bancs que financen SpaceX per comprar xips de NVIDIA temen que acabin a l'espai",
-   "url": "https://www.elnacional.cat/ca/tecnologia/bancs-financen-spacex-comprar-xips-nvidia-temen-acabin-espai_1730975_102.html",
-   "publicat": "2026-11-25T10:04:21.000Z"
   }
  ]
 }
