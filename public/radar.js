@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Barcelona",
+    "category": "IA I SOCIETAT",
+    "date": "02.12.2026",
+    "title": "Una de cada quatre empreses catalanes ja fa servir la IA, segons la Cambra de Barcelona",
+    "summary": "L'informe anual de la Cambra de Comerç de Barcelona i l'AMB situa l'ús de la IA en el 24% de les empreses catalanes de deu treballadors o més, per sobre de la mitjana espanyola i europea.",
+    "detail": "La Cambra de Comerç de Barcelona i l'Àrea Metropolitana de Barcelona (AMB) han presentat aquest dimecres l'edició del 2026 de l'informe «La metròpoli de Barcelona: invertir, treballar i viure», que cada any fa balanç de l'economia de l'àrea metropolitana. L'han presentat el president de la Cambra, Josep Santacreu; la directora d'Anàlisi Econòmica de la Cambra, Carme Poveda, i el vicepresident de Desenvolupament Social i Econòmic de l'AMB, Jordi Valls.\n\nSegons l'informe, el 24% de les empreses catalanes de deu treballadors o més ja fan servir alguna tecnologia d'intel·ligència artificial, més del doble que fa dos anys, quan eren el 10,7%. La xifra és superior a la del conjunt d'Espanya (20,3%), a la de la Unió Europea (20%) i a la de la zona euro (21,4%). Per sectors, la IA és més present als serveis (27,4%) que a la indústria i la construcció (17,7%). L'informe també compta 402 empreses emergents de tecnologia profunda a Catalunya, 28 més que un any abans, i el 77% són a l'àrea metropolitana.\n\nLes dades indiquen que l'adopció de la IA a les empreses catalanes avança més de pressa que a la resta d'Europa i que ja no és cosa només de les grans companyies. La Cambra, però, alerta d'un fre que no té res a veure amb la tecnologia: la manca de sòl i d'espais per a les empreses, amb les naus industrials i les oficines disponibles al nivell més baix de la sèrie, cosa que encareix els preus.\n\nLa xifra mesura si una empresa fa servir alguna eina d'IA, no quant la fa servir ni amb quins resultats, i no inclou les empreses de menys de deu treballadors, que són la majoria del teixit català. Les dades s'han conegut a través de la premsa i la Cambra no n'ha publicat encara el document complet al seu web.",
+    "source": "Catalunya Press",
+    "url": "https://www.catalunyapress.cat/article/societat/2026-12-02/6118126-lauge-ia-i-rcord-demprenedoria-barcelona-topa-amb-greu-escassetat-sl-empresarial",
+    "image": "./assets/cambra-amb-empreses-catalanes-ia-24-per-cent-20261202.jpg",
+    "slug": "cambra-amb-empreses-catalanes-ia-24-per-cent"
+  },
+  {
     "place": "Comunitat Valenciana",
     "category": "IA I SOCIETAT",
     "date": "02.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.levante-emv.com/costera/2026/11/29/revolucion-ia-terreno-educativo-gesta-136919642.html",
     "image": "./assets/ies-simarro-xativa-model-ia-local-20261129.jpg",
     "slug": "ies-simarro-xativa-model-ia-local"
-  },
-  {
-    "place": "València",
-    "category": "IA I SOCIETAT",
-    "date": "29.11.2026",
-    "title": "Tres joves de València creen Auro, que busca amb IA la tarifa de llum més barata",
-    "summary": "L'empresa, amb seu a la Marina de València, llegeix la factura de l'usuari i la compara amb les ofertes de més de 90 comercialitzadores. Diu que ja l'han fet servir 40.000 persones i que en facturació s'acosta al mig milió d'euros.",
-    "detail": "Triar la tarifa de llum és una de les gestions domèstiques que més costen d'entendre: hi ha desenes de comercialitzadores, preus diferents segons l'hora i ofertes que caduquen al cap d'un any. Moltes llars continuen pagant tarifes cares simplement perquè no tenen temps de comparar-les. Aquesta és l'oportunitat que han vist tres joves de 22 anys, Álvaro Pérez March, Álvaro Medina Gascón i Iván Rejas Cuevas, fundadors d'Auro AI, una empresa emergent instal·lada a la Marina de València.\n\nSegons explica Valencia Plaza, l'usuari puja la factura i un sistema d'IA en llegeix les dades del subministrament, recupera el consum dels últims dotze mesos, també per franges horàries, i calcula quant costaria el mateix consum amb les ofertes de més de 90 comercialitzadores. Si en troba una de més barata i l'usuari hi està d'acord, Auro s'encarrega del canvi. L'anàlisi és gratuïta: l'empresa cobra una comissió de la comercialitzadora quan hi porta un client, i avisa els usuaris quan s'acosta la renovació o quan apareix una oferta millor. Auro diu que ja l'han fet servir més de 40.000 persones, que unes 3.000 han canviat de tarifa o de companyia i que els usuaris s'han estalviat en conjunt més d'un milió d'euros.\n\nÉs un exemple de com la IA arriba a les empreses petites a través de feines concretes i poc vistoses, com llegir documents i comparar preus, més que no pas amb grans projectes. L'empresa, que té dotze treballadors, diu que ha facturat prop de 500.000 euros des que va intensificar l'activitat comercial al maig i que té beneficis d'explotació des del primer mes. Per al 2027 aspira a 1,5 milions d'euros de facturació i a superar els 10 milions d'euros d'estalvi per als usuaris, i ja ha començat a revisar també factures de gas i de telefonia i assegurances.\n\nTotes les xifres són de la mateixa empresa i el diari no les contrasta amb dades externes. Auro estudia una ronda de finançament de 500.000 euros per créixer a la resta de l'Estat. El model de negoci, basat en comissions de les comercialitzadores, és el mateix que fan servir altres comparadors, i l'empresa assegura que amaga les dades sensibles de les factures i que compleix la normativa europea de protecció de dades.",
-    "source": "Valencia Plaza",
-    "url": "https://valenciaplaza.com/valenciaplaza/plaza-innovacion/auro-la-startup-valenciana-que-usa-la-ia-para-abaratar-la-factura-de-la-luz",
-    "image": "./assets/auro-valencia-ia-tarifa-llum-mes-barata-20261129.jpg",
-    "slug": "auro-valencia-ia-tarifa-llum-mes-barata"
   }
 ];
