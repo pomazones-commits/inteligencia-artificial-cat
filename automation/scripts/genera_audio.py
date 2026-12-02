@@ -44,6 +44,11 @@ from pathlib import Path
 # passa sola a la Kore. SENSE_EDGE=1 se la salta a mà.
 EDGE_VEU = os.environ.get("EDGE_TTS_VEU", "ca-ES-JoanaNeural")
 _EDGE_KO = os.environ.get("SENSE_EDGE", "") == "1"
+# Excepcions a mà (02.12.2026, decisió d'en Rafael): MP3 concrets que fa la
+# Kore en lloc de la Joana (p. ex. si la Joana pronuncia malament una peça).
+# Entrada «kore_per» del workflow, noms de MP3 sense .mp3 separats per comes.
+# Combinar-la amb «regenera» perquè el MP3 es refaci encara que ja existeixi.
+KORE_PER = {s.strip() for s in os.environ.get("KORE_PER", "").split(",") if s.strip()}
 # Primer recanvi (des del 23.10.2026; veu principal del 12 al 23.10.2026,
 # triada per Rafael d'oïda): Gemini «Kore» amb el model econòmic, a ritme
 # normal. La clau arriba NOMÉS pel secret GEMINI_API_KEY de GitHub.
@@ -765,7 +770,9 @@ def sintetitza_i_puja(slug: str, text: str, transport):
         fitxer_text.write_text(text, encoding="utf-8")
         correcte = False
         veu = "Joana"
-        if not _EDGE_KO:
+        if slug in KORE_PER:
+            print(f"{slug}: excepció KORE_PER, es fa amb la Kore.")
+        if not _EDGE_KO and slug not in KORE_PER:
             try:
                 correcte = _sintetitza_edge(fitxer_text, mp3, slug)
             except Ajornada as motiu:

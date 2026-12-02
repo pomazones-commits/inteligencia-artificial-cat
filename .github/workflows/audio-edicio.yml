@@ -17,6 +17,10 @@ on:
         description: "Slugs de notícies rectificades a les quals cal refer l'àudio (separats per comes). Buit = passada normal."
         required: false
         default: ""
+      kore_per:
+        description: "MP3 (sense .mp3, separats per comes) que ha de fer la Kore en lloc de la Joana. Posa'ls també a «regenera»."
+        required: false
+        default: ""
       refes_edicio:
         description: "Torna a fer TOTS els MP3 de l'edició actual (p. ex. després de canviar de veu)"
         type: boolean
@@ -114,5 +118,6 @@ jobs:
           SSH_PATH: ${{ secrets.SSH_PATH }}
           REGENERA: ${{ github.event.inputs.regenera || '' }}
           REFES_EDICIO: ${{ github.event.inputs.refes_edicio == 'true' && '1' || '' }}
+          KORE_PER: ${{ github.event.inputs.kore_per || '' }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python automation/scripts/genera_audio.py
