@@ -1,8 +1,151 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-02T09:13:21.602Z",
+ "actualitzat": "2026-12-02T13:13:33.090Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "f08f9554e844",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Auren ficha a Jaime Viñuelas como nuevo director de IA y transformación digital",
+   "url": "https://cincodias.elpais.com/legal/2026-12-02/auren-ficha-a-jaime-vinuelas-como-nuevo-director-de-ia-y-transformacion-digital.html",
+   "publicat": "2026-12-02T12:42:31.000Z"
+  },
+  {
+   "id": "2be7301b94b7",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Amazon presenta Ergo, una IA de pesos abiertos para plantar cara a los modelos más potentes de China",
+   "url": "https://www.lavanguardia.com/neo/ia/20261202/11698980/amazon-ergo-ia-pesos-abiertos-modelos-potentes-china.html",
+   "publicat": "2026-12-02T11:59:13.000Z"
+  },
+  {
+   "id": "5a79997847ce",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "'Zoma', un drama judicial sobre la inteligencia artificial, inaugurará la Berlinale",
+   "url": "https://www.lavanguardia.com/cultura/20261202/11698941/zoma-drama-judicial-sobre-inteligencia-artificial-inaugurara-berlinale.html",
+   "publicat": "2026-12-02T11:50:19.000Z"
+  },
+  {
+   "id": "ca10577b8701",
+   "mitja": "elDiario.es",
+   "font": "eldiario-tec",
+   "icona": "/assets/premsa/eldiario-es.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "La norma europea que prohíbe los desnudos falsos con IA entra en vigor este miércoles",
+   "url": "https://www.eldiario.es/tecnologia/norma-europea-prohibe-desnudos-falsos-ia-entra-vigor-miercoles_1_13710666.html",
+   "publicat": "2026-12-02T11:35:01.000Z"
+  },
+  {
+   "id": "3570fc1658a2",
+   "mitja": "Última Hora",
+   "font": "ultimahora-totes",
+   "icona": "/assets/premsa/ultima-hora.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Google integra la conversación con Gemini en Family Link para gestionar los controles parentales con ayuda de la IA",
+   "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/02/2762217/google-integra-conversacion-gemini-family-link-para-gestionar-controles-parentales-ayuda-ia.html",
+   "publicat": "2026-12-02T11:13:00.000Z"
+  },
+  {
+   "id": "a690b426e1b9",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Cómo combatir tumores resistentes: Google DeepMind crea una IA que predice cómo reaccionan las células a los fármacos para tratamientos de cáncer",
+   "url": "https://www.lavanguardia.com/neo/ciencia-neo/20261202/11698891/tumores-resistentes-google-deepmind-ia-celulas-farmacos-tratamientos-cancer.html",
+   "publicat": "2026-12-02T10:49:03.000Z"
+  },
+  {
+   "id": "764a87bba719",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Corea del Nord té la seva pròpia IA, es diu \"Font de la Saviesa\" però hi ha preguntes prohibides",
+   "url": "https://www.elnacional.cat/ca/tecnologia/corea-nord-te-seva-propia-ia-es-diu-font-saviesa-pero-hi-ha-preguntes-prohibides_1734479_102.html",
+   "publicat": "2026-12-02T10:32:43.000Z"
+  },
+  {
+   "id": "f26e8629bd00",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Los expertos desmienten que la IA haya puesto en peligro el cifrado de Internet",
+   "url": "https://www.levante-emv.com/tendencias21/2026/12/02/expertos-desmienten-ia-haya-puesto-137088328.html",
+   "publicat": "2026-12-02T10:17:22.000Z"
+  },
+  {
+   "id": "fce1e5d59c8e",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "\"Ingenuo\" y \"ciego\" ante el espionaje: la declaración de Huang (Nvidia) indigna a demócratas y republicanos",
+   "url": "https://www.levante-emv.com/internacional/2026/12/02/ingenuo-ciego-espionaje-jensen-huang-nvidia-espia-china-ia-chips-137087916.html",
+   "publicat": "2026-12-02T10:09:29.000Z"
+  },
+  {
+   "id": "10c3f1aa4ceb",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Estos son todos los móviles de seguro recibirán la nueva IA Qira de Motorola",
+   "url": "https://cincodias.elpais.com/smartlife/smartphones/2026-12-02/motorola-lista-moviles-nueva-ia-qira.html",
+   "publicat": "2026-12-02T10:00:00.000Z"
+  },
+  {
+   "id": "5f2c4d937acd",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "El Papa pide a los premios Nobel que ayuden a que la inteligencia artificial sea un instrumento de Paz",
+   "url": "https://www.lavanguardia.com/internacional/20261202/11698786/papa-pide-premios-nobel-ayuden-inteligencia-artificial-sea-instrumento-paz.html",
+   "publicat": "2026-12-02T09:40:57.000Z"
+  },
+  {
+   "id": "0a1cde696012",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Sam Altman, CEO de OpenAI, insiste en poner límites al rápido desarrollo de la IA: “Podría escapar a nuestro control”",
+   "url": "https://www.lavanguardia.com/neo/ia/20261202/11698797/sam-altman-ceo-openai-limites-desarrollo-ia-escapar-control.html",
+   "publicat": "2026-12-02T09:28:57.000Z"
+  },
+  {
+   "id": "5a060ca1755e",
+   "mitja": "El Periódico",
+   "font": "elperiodico",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "«Ingenu» i «cec» davant l’espionatge: la declaració de Huang (Nvidia) indigna demòcrates i republicans",
+   "url": "https://www.elperiodico.cat/internacional/20261202/ingenu-cec-espionatge-jensen-huang-nvidia-espia-xina-ia-xips-137087909",
+   "publicat": "2026-12-02T09:09:29.000Z"
+  },
   {
    "id": "d653edf07dd4",
    "mitja": "Cinco Días",
@@ -2637,153 +2780,6 @@
    "titol": "Nvidia y Anthropic caen un 8% y arrastran al Nasdaq 100, que ya pierde un 20% desde octubre",
    "url": "https://www.elperiodico.com/es/economia/20261125/nvidia-anthropic-vuelven-hundirse-8-136843668",
    "publicat": "2026-11-25T15:01:44.000Z"
-  },
-  {
-   "id": "155ccb2f0fee",
-   "mitja": "El Nacional",
-   "font": "elnacional-totes",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "El New York Times demana als seus fotògrafs que no actualitzin Photoshop i la culpa és de la IA",
-   "url": "https://www.elnacional.cat/ca/tecnologia/new-york-times-demana-seus-fotografs-no-actualitzin-photoshop-culpa-es-ia_1731248_102.html",
-   "publicat": "2026-11-25T15:00:00.000Z"
-  },
-  {
-   "id": "f3740e40deae",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Cisco y OpenAI lanzan una iniciativa de código abierto para blindar infraestructuras ante ciberataques con IA.",
-   "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/11/25/2757543/cisco-openai-lanzan-iniciativa-codigo-abierto-para-blindar-infraestructuras-ante-ciberataques.html",
-   "publicat": "2026-11-25T14:58:10.000Z"
-  },
-  {
-   "id": "c9b84cca0e86",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La directora del CNI advierte del peligro de la IA: “Una herramienta muy poderosa para quienes quieren atacarnos”",
-   "url": "https://www.elperiodico.com/es/politica/20261125/directora-cni-advierte-peligro-ia-inteligencia-artificial-ataques-136841170",
-   "publicat": "2026-11-25T14:11:36.000Z"
-  },
-  {
-   "id": "852f4b632afe",
-   "mitja": "Información",
-   "font": "informacion-totes",
-   "icona": "/assets/premsa/informacion.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La empresa de FP privada con un centro en Alicante que planea un ERE y sustituir a tutores por IA: \"Los alumnos demandan mayor rapidez, disponibilidad y capacidad de respuesta\"",
-   "url": "https://www.informacion.es/comunidad-valenciana/2026/11/25/empresa-fp-privada-centro-alicante-136830133.html",
-   "publicat": "2026-11-25T14:02:20.000Z",
-   "noticia": "masterd-ere-231-treballadors-tutors-substituits-ia",
-   "noticiaTitol": "Una cadena de formació privada amb centres a Alacant i València acomiadarà 231 treballadors i vol que una IA faci part de les tutories"
-  },
-  {
-   "id": "c184c951289f",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "EA SPORTS FC 27 usa IA generativa para recuperar la voz de uno de sus comentaristas estrella",
-   "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/11/25/2757507/sports-usa-generativa-para-recuperar-voz-uno-comentaristas-estrella.html",
-   "publicat": "2026-11-25T13:57:00.000Z"
-  },
-  {
-   "id": "c54c53d817f2",
-   "mitja": "El Nacional",
-   "font": "elnacional-totes",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Ni els millors agents d'IA són fiables per a la vida quotidiana, fallen en més d'un terç de les tasques",
-   "url": "https://www.elnacional.cat/ca/tecnologia/ni-millors-agents-ia-son-fiables-vida-quotidiana-fallen-en-mes-terc-tasques_1731191_102.html",
-   "publicat": "2026-11-25T13:30:00.000Z"
-  },
-  {
-   "id": "a96278d17e02",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "El Nasdaq contiene las caídas y se deja menos del 1% pese a los fuertes descensos de Nvidia",
-   "url": "https://cincodias.elpais.com/mercados-financieros/2026-11-25/la-bolsa-y-el-ibex-35.html",
-   "publicat": "2026-11-25T12:16:30.000Z"
-  },
-  {
-   "id": "81fa07aae7b7",
-   "mitja": "El Nacional",
-   "font": "elnacional-totes",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Confiaries en la IA perquè comprés per tu? La gran majoria d'usuaris no se sent còmode",
-   "url": "https://www.elnacional.cat/ca/tecnologia/confiauries-en-ia-perque-compres-tu-gran-majoria-usuaris-no-se-sent-comode_1731074_102.html",
-   "publicat": "2026-11-25T12:00:00.000Z"
-  },
-  {
-   "id": "3006db91dcc2",
-   "mitja": "El Nacional",
-   "font": "elnacional-oneconomia",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "La Cambra de Barcelona crea una eina d'IA per potenciar el comerç de proximitat",
-   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/cambra-barcelona-crea-eina-ia-potenciar-comerc-proximitat_1731080_102.html",
-   "publicat": "2026-11-25T11:23:16.000Z",
-   "noticia": "cambra-barcelona-laia-c-assistent-whatsapp-comerc-proximitat",
-   "noticiaTitol": "La Cambra de Comerç de Barcelona estrena LaIA C, un assistent d'IA al WhatsApp que recomana botigues i ofertes del comerç de proximitat"
-  },
-  {
-   "id": "62e92d476182",
-   "mitja": "Levante-EMV",
-   "font": "levante-totes",
-   "icona": "/assets/premsa/levante-emv.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La empresa de FP privada que planea un ERE y sustituir a tutores por IA: \"Los alumnos demandan mayor rapidez, disponibilidad y capacidad de respuesta\"",
-   "url": "https://www.levante-emv.com/comunitat-valenciana/2026/11/25/empresa-fp-privada-planea-ere-136830135.html",
-   "publicat": "2026-11-25T10:56:16.000Z"
-  },
-  {
-   "id": "bb280d5f6cc5",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Tidal eliminará \"completamente\" las canciones generadas por IA",
-   "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/11/25/2757261/tidal-eliminara-completamente-canciones-generadas-por-ia.html",
-   "publicat": "2026-11-25T10:31:00.000Z"
-  },
-  {
-   "id": "e50d73281da1",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La plataforma Tidal veta la música hecha con IA ante el 'tsunami' de canciones generadas íntegramente por algoritmos",
-   "url": "https://www.elperiodico.com/es/ocio-y-cultura/20261125/plataforma-tidal-veta-musica-hecha-136826054",
-   "publicat": "2026-11-25T10:21:04.000Z"
-  },
-  {
-   "id": "5cfb0a061de8",
-   "mitja": "Levante-EMV",
-   "font": "levante-totes",
-   "icona": "/assets/premsa/levante-emv.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La inteligencia artificial desata la alarma en las matemáticas: 700 demostraciones en un día dejan a la academia al borde del colapso",
-   "url": "https://www.levante-emv.com/tendencias21/2026/11/25/inteligencia-artificial-desata-alarma-matematicas-136828275.html",
-   "publicat": "2026-11-25T10:17:43.000Z"
   }
  ]
 }
