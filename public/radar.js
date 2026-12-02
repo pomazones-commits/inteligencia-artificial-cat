@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Catalunya",
+    "category": "IA I SOCIETAT",
+    "date": "02.12.2026",
+    "title": "El Govern i les universitats volen formar en IA estudiants i professorat a partir del 2027",
+    "summary": "La consellera Núria Montserrat va presentar al Consell Interuniversitari de Catalunya un programa comú de microcredencials sobre l'ús crític i responsable de la IA. Encara és en estudi.",
+    "detail": "La IA generativa ha entrat a les aules universitàries més de pressa que les normes per fer-la servir. Un estudi britànic que cita el Departament de Recerca i Universitats xifra en un 95% els estudiants de grau que la fan servir, i en un 94% els que l'han feta servir per a treballs avaluats.\n\nEl Govern i les dotze universitats catalanes estudien un programa de formació en IA per a estudiants, professorat i personal d'administració i serveis. La proposta es va presentar dilluns a la Conferència General del Consell Interuniversitari de Catalunya, al Palau de Pedralbes, i es desplegaria a partir del setembre del 2027 amb microcredencials, cursos breus que certifiquen competències concretes. La consellera de Recerca i Universitats, Núria Montserrat, va dir que la IA «ja forma part del dia a dia de les universitats». El Govern també va proposar una formació certificable per al personal tècnic, de gestió i administratiu sobre competències digitals, gestió de dades i IA.\n\nL'objectiu és que tota la comunitat universitària tingui una base comuna per fer un ús responsable i crític de la IA, en lloc que cada universitat o cada professor ho resolgui pel seu compte. La mateixa reunió va tractar la baixada de l'assistència a classe, amb un decàleg de bones pràctiques que proposa revisar com es relacionen les classes amb l'avaluació perquè anar-hi aporti el que no donen els recursos digitals.\n\nEl programa és encara una proposta en estudi: no hi ha pressupost, contingut detallat dels cursos ni calendari més enllà de la data d'inici prevista, i no s'ha dit si la formació serà obligatòria.",
+    "source": "ACN (TOT Cerdanyola)",
+    "url": "https://www.totcerdanyola.cat/actualitat/societat/generalitat-vol-formar-universitaris-en-intelligencia-artificial-partir-2027_2244414102.html",
+    "image": "./assets/govern-universitats-formacio-ia-estudiants-professorat-2027-20261202.jpg",
+    "slug": "govern-universitats-formacio-ia-estudiants-professorat-2027"
+  },
+  {
     "place": "Barcelona",
     "category": "IA I SOCIETAT",
     "date": "02.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.viaempresa.cat/empresa/segona-hackato-barca-innovation-hub-mwcapital-6800-participants-135-paisos_2244189_102.html",
     "image": "./assets/more-than-a-hack-barca-mwcapital-6800-participants-20261130.jpg",
     "slug": "more-than-a-hack-barca-mwcapital-6800-participants"
-  },
-  {
-    "place": "Comunitat Valenciana",
-    "category": "IA I SOCIETAT",
-    "date": "29.11.2026",
-    "title": "L'institut Simarro de Xàtiva fa funcionar una IA pròpia als seus servidors",
-    "summary": "El centre, un dels quatre d'excel·lència en big data i IA reconeguts a Espanya, va destinar a equips bona part d'un ajut d'un milió d'euros. Professors i alumnes ja l'usen per corregir exàmens, gravar classes o preparar exercicis.",
-    "detail": "La majoria de centres educatius que fan servir IA ho fan amb serveis de grans empreses, que processen les dades en servidors de fora. Això obre preguntes sobre la privacitat de professors i alumnes i sobre la dependència de proveïdors dels Estats Units o de la Xina. L'IES Simarro de Xàtiva, a la Costera, ha triat un altre camí: fer funcionar un model d'IA de codi obert als seus propis ordinadors.\n\nSegons explica Levante-EMV, l'institut és un dels quatre centres d'excel·lència en big data i intel·ligència artificial reconeguts a Espanya, al costat del Centre de Formació Somorrostro (País Basc), el CIFP Carlos III de Cartagena i l'IES Ribera del Tajo (Castella-la Manxa). El reconeixement, aconseguit al tercer intent, va venir amb un ajut d'un milió d'euros de fons estatals i europeus, que s'ha destinat sobretot a equipament i formació. En una petita sala hi ha un servidor professional i sis miniordinadors DGX Spark, pensats per fer córrer models d'IA en local. Des de l'octubre, el centre té en marxa un model de codi obert adaptat a les seves necessitats, obert a professors i alumnes amb permisos diferents. També ha posat sensors a gairebé 40 aules, en un projecte anomenat Centinela, i un sistema de ciberseguretat.\n\nEls professors ja l'han provat per corregir exàmens, gravar classes o preparar exercicis, i el volen fer servir per vigilar la calor a les aules, un problema que el centre arrossega, i per alleugerir la paperassa. «Crec que som l'únic que està desenvolupant un model d'IA local», diu Edu Torregrosa, del grup de deu docents que ha coordinat el projecte. És un exemple, poc habitual a la Comunitat Valenciana i a la resta de l'Estat, d'un centre públic que tria la sobirania de les dades en comptes de llogar el servei.\n\nEl projecte té poc més d'un mes de rodatge i no se'n coneixen encara resultats sobre l'aprenentatge. Els mateixos impulsors reconeixen que el sistema es pot saturar quan els alumnes li demanen feines pesades, com generar vídeo o àudio, i que l'equip els costaria ara molt més car per la pujada de preus de la memòria. Admeten també que dins del claustre hi ha docents que no hi estan d'acord, i que la correcció d'exàmens amb IA obre preguntes sobre la supervisió del professor que el reportatge no resol.",
-    "source": "Levante-EMV",
-    "url": "https://www.levante-emv.com/costera/2026/11/29/revolucion-ia-terreno-educativo-gesta-136919642.html",
-    "image": "./assets/ies-simarro-xativa-model-ia-local-20261129.jpg",
-    "slug": "ies-simarro-xativa-model-ia-local"
   }
 ];
