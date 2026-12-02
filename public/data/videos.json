@@ -1,8 +1,68 @@
 {
  "nota": "GENERAT per automation/scripts/recull-videos.mjs (workflow videos.yml). No l'editis a mà: per treure un vídeo, posa'n l'identificador a \"exclou\" d'automation/video-channels.json.",
- "actualitzat": "2026-12-01T17:28:15.615Z",
+ "actualitzat": "2026-12-02T04:59:44.024Z",
  "canals": 19,
  "videos": [
+  {
+   "id": "RqZM1E16sDc",
+   "titol": "NVIDIA GTC Washington, D.C. 2026: Spotlight Sessions | Live",
+   "canal": "NVIDIA",
+   "canalId": "UCHuiy8bXnmK5nisYHUd1J5g",
+   "grup": "empreses",
+   "categoria": "societat",
+   "idioma": "en",
+   "publicat": "2026-12-01T22:30:34.000Z",
+   "descripcio": "Watch NVIDIA leaders live from GTC Washington, D.C. on December 1 for announcements across infrastructure, security, open models, agents, and physical AI. Join us for four Spotlight Sessions exploring the NVIDIA AI platform and ecosystem, building trust in agents, and reindustrializing America with ",
+   "miniatura": "/assets/videos/RqZM1E16sDc.jpg"
+  },
+  {
+   "id": "aW-ehZLLXQY",
+   "titol": "NVIDIA Foundational Technology Montage | GTC Washington, D.C. 2026 Edition",
+   "canal": "NVIDIA",
+   "canalId": "UCHuiy8bXnmK5nisYHUd1J5g",
+   "grup": "empreses",
+   "categoria": "robotica",
+   "idioma": "en",
+   "publicat": "2026-12-01T22:06:26.000Z",
+   "descripcio": "Explore the technologies powering the next wave of industrial and physical AI. NVIDIA accelerated computing and CUDA-X libraries bring together simulation, robotics, and autonomous systems, helping developers turn breakthroughs in science and engineering into real-world applications. Explore CUDA-X ",
+   "miniatura": "/assets/videos/aW-ehZLLXQY.jpg"
+  },
+  {
+   "id": "LmvFi7__9fc",
+   "titol": "Codex Cloud Updates",
+   "canal": "OpenAI",
+   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
+   "grup": "empreses",
+   "categoria": "programacio",
+   "idioma": "en",
+   "publicat": "2026-12-01T21:29:07.000Z",
+   "descripcio": "Codex can now use a browser and desktop in Codex Cloud to build and test features or reproduce bugs. Try the app yourself via a private preview link or connect over SSH. Start in the Default environment without a repo, or create an environment with a GitHub or GitLab repo.",
+   "miniatura": "/assets/videos/LmvFi7__9fc.jpg"
+  },
+  {
+   "id": "rpBDJkxxut8",
+   "titol": "Inside Quadrillion’s “research lab in a box”",
+   "canal": "OpenAI",
+   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
+   "grup": "empreses",
+   "categoria": "ciencia",
+   "idioma": "en",
+   "publicat": "2026-12-01T20:14:44.000Z",
+   "descripcio": "Quadrillion’s research agents have run experiments for over a month and found new insights right up to the last day. CEO E Chi shows how Qualia uses OpenAI models to suggest experiments and how its agents share what they learn to decide what to try next.",
+   "miniatura": "/assets/videos/rpBDJkxxut8.jpg"
+  },
+  {
+   "id": "JlOGuapN_5k",
+   "titol": "Cooking with Codex: Ep. 2",
+   "canal": "OpenAI",
+   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
+   "grup": "empreses",
+   "categoria": "programacio",
+   "idioma": "en",
+   "publicat": "2026-12-01T19:24:18.000Z",
+   "descripcio": "In this episode of Cooking with Codex, Astra helps build a grilled cheese simulator that lets you stretch the melted cheese, while the real sandwich cooks on the stove. Also covered: creating GIFs with ChatGPT Images 2.6, classifying text and images with the Decisions API, and what’s new in GPT-6.2 ",
+   "miniatura": "/assets/videos/JlOGuapN_5k.jpg"
+  },
   {
    "id": "OMJP67YRNXc",
    "titol": "CellGemma: Simulating how cells respond to drugs",
@@ -121,18 +181,6 @@
    "publicat": "2026-11-25T14:00:28.000Z",
    "descripcio": "Finances in ChatGPT can help you get a clearer picture of your spending and find ways to make progress toward your financial goals. In this video, we'll get you up to speed with the basics of Finances in ChatGPT: connect your bank account, review your recurring subscriptions, and build a budget arou",
    "miniatura": "/assets/videos/hwKct_1ilEQ.jpg"
-  },
-  {
-   "id": "RqZM1E16sDc",
-   "titol": "NVIDIA GTC Washington, D.C. 2026: Spotlight Sessions | Live",
-   "canal": "NVIDIA",
-   "canalId": "UCHuiy8bXnmK5nisYHUd1J5g",
-   "grup": "empreses",
-   "categoria": "societat",
-   "idioma": "en",
-   "publicat": "2026-11-25T01:00:39.000Z",
-   "descripcio": "Watch NVIDIA leaders live from GTC Washington, D.C. on December 1 for announcements across infrastructure, security, open models, agents, and physical AI. Join us for four Spotlight Sessions exploring the NVIDIA AI platform and ecosystem, building trust in agents, and reindustrializing America with ",
-   "miniatura": "/assets/videos/RqZM1E16sDc.jpg"
   },
   {
    "id": "1u0hTd86_HU",
@@ -988,114 +1036,6 @@
    "noticia": "deepmind-alphagenome-2-regulacio-genetica-tipus-cellular",
    "noticiaTitol": "Google DeepMind presenta AlphaGenome 2, que prediu com una variant de l'ADN canvia l'activitat dels gens en cada tipus de cèl·lula",
    "resum": "Episodi del canal de Google DeepMind dedicat a AlphaGenome 2. Parteix d'una dada: el 98% de l'ADN humà no fabrica proteïnes, sinó que controla com funcionen les cèl·lules, i entendre aquesta part és clau per saber per què apareixen les malalties i per què fallen tants fàrmacs nous."
-  },
-  {
-   "id": "YsnS2PpTr1w",
-   "titol": "Cyber at the Frontier",
-   "canal": "OpenAI",
-   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
-   "grup": "empreses",
-   "categoria": "societat",
-   "idioma": "en",
-   "publicat": "2026-11-11T04:51:51.000Z",
-   "descripcio": "A live keynote featuring OpenAI's latest cyber announcements.",
-   "miniatura": "/assets/videos/YsnS2PpTr1w.jpg"
-  },
-  {
-   "id": "jDxKzlGLCas",
-   "titol": "Building with GPT-Live and Image Generation | DevDay 2026",
-   "canal": "OpenAI",
-   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
-   "grup": "empreses",
-   "categoria": "programacio",
-   "idioma": "en",
-   "publicat": "2026-11-11T01:24:08.000Z",
-   "descripcio": "See GPT-Live brainstorm, play games, and create images while coordinating work in the background. Learn to add voice to agents and design for delegation, latency, interruptions, and changing requests.",
-   "miniatura": "/assets/videos/jDxKzlGLCas.jpg"
-  },
-  {
-   "id": "pIW_8VyvCuQ",
-   "titol": "Build What’s Next on the ChatGPT Platform with Plugins | DevDay 2026",
-   "canal": "OpenAI",
-   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
-   "grup": "empreses",
-   "categoria": "programacio",
-   "idioma": "en",
-   "publicat": "2026-11-11T01:24:08.000Z",
-   "descripcio": "Bring your tools, knowledge, and interfaces into ChatGPT and Codex with plugin extensions. Through live demos, learn how to turn an idea into a useful experience, share it, and reach new users.",
-   "miniatura": "/assets/videos/pIW_8VyvCuQ.jpg"
-  },
-  {
-   "id": "QRm7VNMnurA",
-   "titol": "Sites and the Next Generation of Web Apps | DevDay 2026",
-   "canal": "OpenAI",
-   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
-   "grup": "empreses",
-   "categoria": "programacio",
-   "idioma": "en",
-   "publicat": "2026-11-11T01:24:07.000Z",
-   "descripcio": "Turn an idea into an interactive web experience with Astra, ChatGPT Sites, and WebMCP. Learn how to build new kinds of interfaces alongside your colleagues and agents.",
-   "miniatura": "/assets/videos/QRm7VNMnurA.jpg"
-  },
-  {
-   "id": "U1IVZy9FhVQ",
-   "titol": "What Will You Build With Coding Agents That Don’t Quit? | DevDay 2026",
-   "canal": "OpenAI",
-   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
-   "grup": "empreses",
-   "categoria": "programacio",
-   "idioma": "en",
-   "publicat": "2026-11-11T01:24:07.000Z",
-   "descripcio": "Learn from a Codex run that spent over 1,000 hours keeping builds and tests passing. Explore how to choose recurring tasks, improve feedback, manage token budgets, and decide when engineers should step in.",
-   "miniatura": "/assets/videos/U1IVZy9FhVQ.jpg"
-  },
-  {
-   "id": "b7l_Dhe1h8M",
-   "titol": "Harness-as-a-Service: Building with the Agents API | DevDay 2026",
-   "canal": "OpenAI",
-   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
-   "grup": "empreses",
-   "categoria": "programacio",
-   "idioma": "en",
-   "publicat": "2026-11-11T01:24:07.000Z",
-   "descripcio": "Build with the Codex harness through the Agents API. Learn how to run agents in your environment, keep long-running tasks going, and understand which infrastructure OpenAI manages.",
-   "miniatura": "/assets/videos/b7l_Dhe1h8M.jpg"
-  },
-  {
-   "id": "gUQN7juxvVI",
-   "titol": "Codex Security: From Vulnerability to Verified Fix | DevDay 2026",
-   "canal": "OpenAI",
-   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
-   "grup": "empreses",
-   "categoria": "programacio",
-   "idioma": "en",
-   "publicat": "2026-11-11T01:24:07.000Z",
-   "descripcio": "Find and fix vulnerabilities with OpenAI’s cyber models and open-source CLI and SDK. Learn to scan large codebases, catch issues in pull requests, and verify fixes, drawing on OpenAI’s own security work.",
-   "miniatura": "/assets/videos/gUQN7juxvVI.jpg"
-  },
-  {
-   "id": "nAubbmlhPfI",
-   "titol": "What Comes After Loops?: Deep Dive Into Agentic Architecture | DevDay 2026",
-   "canal": "OpenAI",
-   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
-   "grup": "empreses",
-   "categoria": "programacio",
-   "idioma": "en",
-   "publicat": "2026-11-11T01:24:07.000Z",
-   "descripcio": "Trace the evolution from simple agent loops to collaborating agents. Explore the design choices and model advances behind that shift, and take a closer look at what comes next.",
-   "miniatura": "/assets/videos/nAubbmlhPfI.jpg"
-  },
-  {
-   "id": "5YXlrzC_RYE",
-   "titol": "Answering your questions about GPT-Live",
-   "canal": "OpenAI",
-   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
-   "grup": "empreses",
-   "categoria": "models",
-   "idioma": "en",
-   "publicat": "2026-11-10T21:10:08.000Z",
-   "descripcio": "We’re answering the internet’s questions about GPT-Live, starting with how it’s different from earlier voice models and what developers are using it for. Already building with GPT-Live? We’ll share practical tips for customizing your agent’s voice and improving delegation. What else would you like t",
-   "miniatura": "/assets/videos/5YXlrzC_RYE.jpg"
   },
   {
    "id": "Z9k5oI3Paoc",
