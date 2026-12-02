@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-02T04:51:47.914Z",
+  "generat": "2026-12-02T09:12:25.621Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -16,7 +16,7 @@
       "programa": "Catalunya nit",
       "estat": "ok",
       "audios": 60,
-      "sobre_ia": 1
+      "sobre_ia": 2
     },
     {
       "font": "3cat",
@@ -128,8 +128,8 @@
       "programa": "",
       "resultats": 5,
       "estat": "ok",
-      "audios": 1,
-      "sobre_ia": 1
+      "audios": 0,
+      "sobre_ia": 0
     },
     {
       "font": "wordpress",
@@ -155,7 +155,7 @@
       "nom_web": "Ràdio Capital. La ràdio de l'Empordà",
       "icona_web": "https://i0.wp.com/www.radiocapital.cat/wp-content/uploads/2014/09/cropped-logo_tune_in.png?fit=512%2C512&ssl=1",
       "estat": "ok",
-      "audios": 15,
+      "audios": 14,
       "sobre_ia": 2
     },
     {
@@ -165,7 +165,7 @@
       "nom_web": "Tarragona Ràdio - Notícies, programes i podcasts de Tarragona",
       "icona_web": "https://www.tarragonaradio.cat/wp-content/uploads/2021/02/cropped-cropped-logo-tarragona-radio-1.png",
       "estat": "ok",
-      "audios": 11,
+      "audios": 12,
       "sobre_ia": 0
     },
     {
@@ -173,58 +173,26 @@
       "emissora": "Ràdio Nacional d'Andorra",
       "programa": "",
       "estat": "ok",
-      "audios": 300,
+      "audios": 400,
       "sobre_ia": 4
     }
   ],
   "candidats": [
     {
-      "id": "3cat-1299538",
+      "id": "3cat-1299541",
       "emissora": "Catalunya Ràdio",
       "programa": "Catalunya nit",
       "programa_url": "https://www.3cat.cat/3cat/catalunya-nit/",
       "data": "2026-12-01",
-      "durada": "8 min",
-      "titol_original": "Román Orús: \"Construïm màquines extremadament intel·ligents tan ràpid que no sabem si són segures\"",
-      "descripcio_original": "La intel·ligència artificial no deixa de sorprendre, però els seus avenços també obren interrogants sobre la seguretat digital, el futur d'internet i fins on pot arribar aquesta tecnologia. Què hi ha de cert en la capacitat de la IA per trencar els sistemes de xifratge? I és viable omplir l'espai de centres de dades? Ho analitzem amb Román Orús, membre del panell internacional de l'ONU per a la intel·ligència artificial.",
+      "durada": "1 h 0 min",
+      "titol_original": "Catalunya nit, de 22 a 23 h - 01/12/2026",
+      "descripcio_original": "L'artista Samantha Hudson denuncia que l'Ajuntament de Palma l'ha vetat en unes jornades LGTBI. I amb Román Orús analitzem les últimes novetats en intel·ligència artificial.",
       "descripcio_curta": false,
       "ia_al_titol": false,
-      "url": "https://www.3cat.cat/3cat/roman-orus-construim-maquines-extremadament-intelligents-tan-rapid-que-no-sabem/audio/1299538/",
+      "url": "https://www.3cat.cat/3cat/catalunya-nit-de-22-a-23-h-01122026/audio/1299541/",
       "reproductor": {
         "tipus": "3cat",
-        "id": "1299538"
-      }
-    },
-    {
-      "id": "apunt-1912915",
-      "emissora": "À Punt Ràdio",
-      "programa": "Cadena de valor",
-      "programa_url": "https://www.apuntmedia.es/programes/cadena-de-valor/",
-      "data": "2026-12-01",
-      "durada": "",
-      "titol_original": "OR Design: construir una marca reconeixible en l’era de la intel·ligència artificial",
-      "descripcio_original": "Conchi Mascarell, directora d’OR Design, explica com la identitat visual i l’experiència de marca generen confiança, per què les empreses han de cuidar permanentment la seua presència i quines possibilitats obri la intel·ligència artificial en la creació de campanyes i solucions a mida.",
-      "descripcio_curta": false,
-      "ia_al_titol": true,
-      "url": "https://www.apuntmedia.es/programes/cadena-de-valor/l-entrevista-del-dia/01-12-2026-or-design-construir-una-marca-reconeixible-l-intel-ligencia-artificial_135_1912915.html",
-      "reproductor": {
-        "tipus": "enllac"
-      }
-    },
-    {
-      "id": "rna-1947524",
-      "emissora": "Ràdio Nacional d'Andorra",
-      "programa": "Les coses grans",
-      "programa_url": "https://www.rtva.ad/programes/les-coses-grans",
-      "data": "2026-12-01",
-      "durada": "",
-      "titol_original": "Es poden prohibir els cartells fets amb IA? Dues dissenyadores ho debaten - Les coses grans - 01/12/2026",
-      "descripcio_original": "Fer servir tant la IA acaba uniformitzant una mica el cartellisme? Conversem amb Jeniffer Ferrer, dissenyadora gràfica i cofundadora d'Ergo Concepte, i Coia Torres, dissenyadora gràfica i cofundadora de La Magenta Studio.",
-      "descripcio_curta": false,
-      "ia_al_titol": true,
-      "url": "https://www.rtva.ad/programes/es-poden-prohibir-els-cartells-fets-amb-ia-dues-dissenyadores-ho-debaten-les-coses-grans-01-12-2026",
-      "reproductor": {
-        "tipus": "enllac"
+        "id": "1299541"
       }
     }
   ]
