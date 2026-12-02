@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-01T17:13:59.952Z",
+  "generat": "2026-12-02T04:51:47.914Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -16,7 +16,7 @@
       "programa": "Catalunya nit",
       "estat": "ok",
       "audios": 60,
-      "sobre_ia": 0
+      "sobre_ia": 1
     },
     {
       "font": "3cat",
@@ -136,7 +136,7 @@
       "emissora": "RAB Ràdio",
       "programa": "Món Digital",
       "estat": "ok",
-      "audios": 29,
+      "audios": 26,
       "sobre_ia": 1
     },
     {
@@ -173,11 +173,28 @@
       "emissora": "Ràdio Nacional d'Andorra",
       "programa": "",
       "estat": "ok",
-      "audios": 400,
+      "audios": 300,
       "sobre_ia": 4
     }
   ],
   "candidats": [
+    {
+      "id": "3cat-1299538",
+      "emissora": "Catalunya Ràdio",
+      "programa": "Catalunya nit",
+      "programa_url": "https://www.3cat.cat/3cat/catalunya-nit/",
+      "data": "2026-12-01",
+      "durada": "8 min",
+      "titol_original": "Román Orús: \"Construïm màquines extremadament intel·ligents tan ràpid que no sabem si són segures\"",
+      "descripcio_original": "La intel·ligència artificial no deixa de sorprendre, però els seus avenços també obren interrogants sobre la seguretat digital, el futur d'internet i fins on pot arribar aquesta tecnologia. Què hi ha de cert en la capacitat de la IA per trencar els sistemes de xifratge? I és viable omplir l'espai de centres de dades? Ho analitzem amb Román Orús, membre del panell internacional de l'ONU per a la intel·ligència artificial.",
+      "descripcio_curta": false,
+      "ia_al_titol": false,
+      "url": "https://www.3cat.cat/3cat/roman-orus-construim-maquines-extremadament-intelligents-tan-rapid-que-no-sabem/audio/1299538/",
+      "reproductor": {
+        "tipus": "3cat",
+        "id": "1299538"
+      }
+    },
     {
       "id": "apunt-1912915",
       "emissora": "À Punt Ràdio",
