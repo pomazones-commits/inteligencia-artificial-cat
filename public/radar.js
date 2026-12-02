@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Comunitat Valenciana",
+    "category": "IA I SOCIETAT",
+    "date": "02.12.2026",
+    "title": "À Punt Ràdio estrena «Codi Valencià», un pòdcast setmanal sobre la intel·ligència artificial",
+    "summary": "La ràdio pública valenciana llança dijous 3 de desembre un pòdcast dirigit per Rafa Lupión, amb la periodista Montserrat Rigall, sobre com la IA canvia la feina, l'estudi, la informació i l'emprenedoria, i sobre els projectes d'IA de la Comunitat Valenciana.",
+    "detail": "Els mitjans públics dels territoris de parla catalana busquen formats nous per explicar la intel·ligència artificial a un públic que ja la fa servir cada dia. À Punt Ràdio, l'emissora pública de la Comunitat Valenciana, ha anunciat que amplia el seu catàleg de pòdcasts amb un programa dedicat del tot a la IA.\n\nEl pòdcast es diu «Codi Valencià», el dirigeix Rafa Lupión i hi col·labora Montserrat Rigall, periodista i divulgadora científica especialitzada en IA, que hi aportarà context i anàlisi. Cada episodi combinarà entrevistes, actualitat i anàlisi, amb experts, investigadors, emprenedors, empresaris, docents i responsables d'iniciatives innovadores del territori. L'estrena és el dijous 3 de desembre de 2026, i n'hi haurà un episodi nou cada dijous durant tota la temporada, a À Punt Pòdcast i a les principals plataformes d'àudio a la carta.\n\nSegons À Punt, el programa tractarà com la IA canvia la societat, l'economia i la vida quotidiana —la feina, la manera d'informar-se, d'estudiar i d'emprendre— i donarà espai als projectes i testimonis vinculats al desenvolupament de la IA a la Comunitat Valenciana. El director d'À Punt Ràdio, Nacho Cotino, ha dit que, com a mitjà públic, volen ser més atractius per als oients que busquen formats digitals concrets.\n\nDe moment només se n'ha anunciat el format i la data d'estrena: no se'n coneixen els primers convidats ni els temes dels primers episodis. És la primera de diverses propostes d'àudio que l'emissora diu que presentarà en les pròximes setmanes.",
+    "source": "À Punt",
+    "url": "https://www.apuntmedia.es/sala-de-premsa/a-punt-radio-amplia-l-aposta-pel-podcast-l-estrena-codi-valencia-dedicat-ia_1_1912822.html",
+    "image": "./assets/a-punt-radio-podcast-codi-valencia-ia-20261202.jpg",
+    "slug": "a-punt-radio-podcast-codi-valencia-ia"
+  },
+  {
     "place": "Catalunya",
     "category": "IA I SOCIETAT",
     "date": "01.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://valenciaplaza.com/valenciaplaza/plaza-innovacion/auro-la-startup-valenciana-que-usa-la-ia-para-abaratar-la-factura-de-la-luz",
     "image": "./assets/auro-valencia-ia-tarifa-llum-mes-barata-20261129.jpg",
     "slug": "auro-valencia-ia-tarifa-llum-mes-barata"
-  },
-  {
-    "place": "Catalunya",
-    "category": "IA I SOCIETAT",
-    "date": "29.11.2026",
-    "title": "Empreses d'Osona expliquen a Vic com ja fan servir la IA en el dia a dia",
-    "summary": "El Club Digital del Consell Empresarial d'Osona i l'associació TIC Osona van reunir a Vic diverses organitzacions de la comarca per compartir experiències reals amb la intel·ligència artificial.",
-    "detail": "Moltes empreses petites i mitjanes saben que haurien de fer alguna cosa amb la intel·ligència artificial, però no saben per on començar. Per això, a Osona, el Club Digital del Consell Empresarial d'Osona (CEDO) i l'associació TIC Osona van organitzar dimarts a Vic una sessió en què diverses organitzacions de la comarca van explicar què n'estan fent, segons informa El 9 Nou.\n\nEl Consorci Hospitalari de Vic va presentar un sistema que fa servir per seguir l'estat inicial i l'evolució de les ferides complexes, amb un «seguiment precís» de cada cas. Girbau, el fabricant de maquinària de bugaderia industrial, va explicar que va començar adoptant de mica en mica les eines de Copilot i que després ha desenvolupat eines pròpies. I Datya, la divisió digital de Vilar Riba, va mostrar una eina que ha creat per gestionar els horaris del personal d'un grup de fleques. A la sessió també hi van participar les empreses Lasevaweb, representada per Gerard Hernández, i Gilsys.\n\nLa trobada il·lustra com entra la IA a les empreses del territori: no amb grans projectes, sinó amb aplicacions concretes, que van des de la salut fins a la planificació de torns en un comerç de proximitat. El cas de Girbau, que passa d'eines comprades a eines fetes a casa, és un camí que segueixen cada vegada més empreses industrials. Les experiències arriben l'endemà que una altra empresa de Vic, Wabilon, expliqués com fa servir la IA per revisar projectes d'arquitectura.\n\nLa crònica no dona xifres sobre els resultats d'aquestes eines, ni sobre quant de temps o diners estalvien, ni explica què fan amb la IA Lasevaweb i Gilsys. Tampoc no detalla com es valida clínicament el sistema de seguiment de ferides del Consorci Hospitalari de Vic. Són, de moment, experiències explicades per les mateixes organitzacions, no avaluacions independents.",
-    "source": "El 9 Nou",
-    "url": "https://el9nou.cat/osona-ripolles/actualitat/experiencies-amb-la-ia-dempreses-dosona",
-    "image": "./assets/empreses-osona-expliquen-com-fan-servir-ia-vic-cedo-20261129.jpg",
-    "slug": "empreses-osona-expliquen-com-fan-servir-ia-vic-cedo"
   }
 ];
