@@ -1,5 +1,37 @@
 window.IA_REFLEXIONS_ARXIU = [
   {
+    "date": "2026-12-02",
+    "title": "Les dades volen quedar-se a casa",
+    "dek": "Un dimecres en què Amazon i Anthropic han venut IA que no surt de l'empresa del client, mentre els xats de 21 milions de persones busquen comprador.",
+    "body": [
+      "Si aquest dimecres s'hagués de resumir en una pregunta, seria aquesta: on van a parar les dades que donem a la intel·ligència artificial, i qui en decideix l'ús. Amazon ha publicat Ergo, el seu primer model que les empreses poden descarregar i fer funcionar pel seu compte, amb l'argument explícit que la informació no surti de casa. Hores després, AWS ha anunciat que Claude, el model d'Anthropic, es podrà instal·lar per primera vegada dins dels centres de dades dels clients, amb un maquinari que, segons Amazon, impedeix que ni ella ni Anthropic llegeixin què s'hi pregunta. Dos anuncis del mateix dia apunten cap al mateix lloc.",
+      "La novetat de debò no és tècnica sinó comercial. Fins ara, els grans models tancats es feien servir al núvol de qui els venia, i els bancs, els hospitals i les administracions que no podien enviar-hi dades miraven cap als models oberts. Que Anthropic accepti sortir del núvol diu que aquesta reticència ja pesa prou per canviar el negoci. Convé, però, llegir-ho amb prudència: de moment, la garantia que les dades no es veuen és la paraula d'Amazon, sense cap avaluació independent publicada, i l'anunci no porta ni preus ni clients.",
+      "El contrapunt del dia és Character.AI. L'empresa, en fallida, té a punt de vendre per 10 milions de dòlars els xats, les adreces IP i la ubicació de 21 milions de comptes, i l'únic comprador és una societat registrada a Delaware el dia abans que se n'escollís l'oferta. Els fiscals de 42 estats volen aturar-ho. És la cara fosca de la mateixa pregunta: quan les dades no són a casa, poden acabar en mans de qualsevol que les compri, i les converses íntimes d'una aplicació de companyia poden valer més que l'empresa que les recollia.",
+      "Al costat d'això, avui també han parlat les normes. Des d'aquest dimecres és il·legal a la Unió Europea oferir aplicacions que fabriquin imatges íntimes d'una persona sense el seu permís, amb multes que poden arribar al 7% de la facturació mundial. Instagram deixarà de recomanar les imatges realistes fetes amb IA que no ho avisin. Unes famílies de vuit estats demanden Google per haver posat Gemini a les escoles, i una jutgessa d'Illinois prohibeix la IA als seus judicis orals després de veure un advocat que hi contestava llegint el mòbil. Són fronts diferents, però tots fixen límits a on pot entrar la IA.",
+      "La tendència que s'hi veu, i que cal llegir com una hipòtesi, és que el valor de la IA es desplaça de qui té el millor model a qui ofereix més control sobre les dades i sobre l'ús. Les grans infraestructures segueixen creixent, ara fins i tot cap a l'òrbita amb el servidor que Nvidia i SpaceX volen posar en satèl·lits, però els clients grans demanen cada vegada més que la intel·ligència vingui a ells i no a l'inrevés. Demà caldrà mirar si altres empreses de models tancats segueixen el camí d'Anthropic, què decideix el jutge sobre la venda de Character.AI i com s'aplica a la pràctica la prohibició europea."
+    ],
+    "signals": [
+      {
+        "title": "Amazon publica Ergo, el seu primer model d'IA que les empreses poden descarregar",
+        "slug": "amazon-ergo-primer-model-obert-empreses"
+      },
+      {
+        "title": "ACTUALITZACIÓ: L'únic comprador de les dades de Character.AI és una societat creada el dia abans",
+        "slug": "actualitzacio-character-ai-comprador-dades-10-milions"
+      },
+      {
+        "title": "La UE prohibeix des d'avui les aplicacions d'IA que despullen persones sense consentiment",
+        "slug": "ue-prohibeix-apps-ia-despullar-persones"
+      },
+      {
+        "title": "Amazon deixa que les empreses facin funcionar Claude als seus propis centres de dades",
+        "slug": "aws-claude-centres-de-dades-propis-empreses"
+      }
+    ],
+    "read": "3 MIN",
+    "words": 506
+  },
+  {
     "date": "2026-12-01",
     "title": "Qui comprova el que diu la IA",
     "dek": "Un dimarts en què governs, empreses i científics han coincidit en la mateixa pregunta: qui vigila la intel·ligència artificial i qui en valida els resultats.",
@@ -2904,38 +2936,5 @@ window.IA_REFLEXIONS_ARXIU = [
     ],
     "read": "3 MIN",
     "words": 652
-  },
-  {
-    "date": "2026-08-29",
-    "title": "El dia en què cada empresa d'IA va decidir tota sola on obrir la porta i on tancar-la",
-    "dek": "Entre els llibres sencers que Google deixa llegir a la seva IA, el robot pato de codi obert de Hugging Face, el programa de finançament que Nvidia atura per por a un escrutini antitrust i les ulleres de Meta que ara es tanquen soles si algú intenta enganyar-les, avui l'accés a la intel·ligència artificial s'ha mogut en dues direccions oposades alhora, i cada empresa ha triat la seva pel seu compte.",
-    "body": [
-      "Avui varies empreses han obert la mà: Google deixa carregar llibres sencers de més de 100.000 títols al seu Gemini Notebook perquè qualsevol lector els citi i en generi resums, i Hugging Face ha tret Microduck, un robot amb forma de pato de 399 dòlars amb tota la seva pila de programari publicada en obert a GitHub. Són gestos de mida molt diferent, però responen a la mateixa lògica: regalar o abaratir l'accés a l'eina és la manera més ràpida de guanyar-se una comunitat fidel abans que ho faci un rival, en un moment en què la competència ja no es juga només en quin model és millor.",
-      "En sentit contrari, dues altres empreses han fet el moviment invers i han tancat una porta que elles mateixes havien obert fa poc. Nvidia ha aturat el seu programa de finançament amb repartiment d'ingressos per a núvols d'IA petits després que empleats interns alertessin del risc d'un escrutini per competència deslleial, i un portaveu ha deixat la porta oberta a una versió revisada. Cap de les dues és una imposició externa: són retirades preventives, decidides pel mateix qui les havia llançat, com si l'aprenentatge del dia fos que és més barat frenar-se sol que esperar que ho faci un regulador o un jutge.",
-      "Un tercer grup de notícies d'avui no obre ni tanca cap accés, sinó que intenta arreglar per enginyeria la distància entre el que un sistema promet i el que realment fa. Meta ha actualitzat les seves ulleres perquè la càmera s'aturi sola si algú tapa el llum que avisa que està gravant, després que es popularitzessin tutorials per esquivar-lo. Waymo ha publicat «deu lliçons» on argumenta, sense citar Tesla, que la seguretat de la conducció autònoma no es pot afegir a última hora a un sistema pensat per a una altra cosa. Dues respostes tècniques diferents a la mateixa inquietud: que el comportament real d'un sistema no coincideixi amb el que ensenya per fora.",
-      "Aquest impuls de posar a prova el que la IA diu de si mateixa també ha arribat avui a la ciència que l'estudia. Un nou banc de proves, BixBench3, ha posat tretze models capdavanters a replicar de cap a cap un estudi real de biologia computacional, i cap ha superat el 48% d'encert; el rendiment cau encara més com més gran és el conjunt de dades o més passos requereix l'anàlisi. És un contrapès útil a l'entusiasme d'altres notícies del dia, com la que assegura que els enviaments de robots humanoides gairebé s'han triplicat aquest semestre: la distància entre l'anunci i la capacitat real continua sent, avui per avui, l'excepció que cal comprovar, no la norma que es pot donar per fet.",
-      "El fil que uneix totes aquestes peces és que, avui, ningú ha esperat una norma comuna per decidir com es comporta amb la seva pròpia tecnologia: cada empresa ha triat pel seu compte on regala accés, on el retira i on inverteix a demostrar que es pot confiar en el que fa. Fins i tot la reclamació d'una vuitantena d'actors britànics perquè una llei protegeixi la seva veu de la clonació amb IA parteix del mateix buit: mentre no hi hagi una regla externa clara, la protecció —o la seva absència— depèn de què decideixi cada actor del sector, sigui una gran tecnològica o un intèrpret que hi surt perdent.",
-      "Demà caldrà mirar si Nvidia recupera el seu programa de finançament amb condicions revisades o si el deixa aparcat més temps, i si l'anunci de Meta sobre les ulleres frena de debò els tutorials que ensenyaven a esquivar el llum d'enregistrament, o només en desplaça el mètode. Caldrà veure també si la campanya dels actors britànics arriba a traduir-se en cap proposta de llei concreta al Regne Unit, i si algun altre laboratori respon al resultat sobri de BixBench3 amb dades pròpies sobre la fiabilitat real dels seus agents en tasques científiques completes, més enllà dels bancs de proves que ells mateixos trien per anunciar avenços."
-    ],
-    "signals": [
-      {
-        "title": "Google deixa carregar llibres sencers de Google Play Books al Gemini Notebook amb «Expert Intelligence»",
-        "slug": "google-notebook-expert-intelligence-llibres"
-      },
-      {
-        "title": "Nvidia atura el seu programa de finançament amb repartiment d'ingressos per als núvols d'IA, per por a un escrutini antitrust",
-        "slug": "nvidia-pausa-programa-financament-cloud-antitrust"
-      },
-      {
-        "title": "Meta tanca el forat de privadesa que permetia gravar amb les seves ulleres intel·ligents tapant el llum indicador",
-        "slug": "meta-ulleres-tanca-forat-privadesa-gravar"
-      },
-      {
-        "title": "Waymo publica «deu lliçons» d'intel·ligència artificial i qüestiona obertament l'aposta de Tesla només amb càmeres",
-        "slug": "waymo-deu-llicons-ia-tesla-conduccio-autonoma"
-      }
-    ],
-    "read": "3 MIN",
-    "words": 663
   }
 ];
