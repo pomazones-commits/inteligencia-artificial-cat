@@ -1,8 +1,20 @@
 {
  "nota": "GENERAT per automation/scripts/recull-videos.mjs (workflow videos.yml). No l'editis a mà: per treure un vídeo, posa'n l'identificador a \"exclou\" d'automation/video-channels.json.",
- "actualitzat": "2026-12-03T13:14:29.044Z",
+ "actualitzat": "2026-12-03T17:14:26.110Z",
  "canals": 19,
  "videos": [
+  {
+   "id": "hAIsY_z8Z28",
+   "titol": "How Intuit uses OpenAI to investigate security gaps with NightFalcon",
+   "canal": "OpenAI",
+   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
+   "grup": "empreses",
+   "categoria": "empreses",
+   "idioma": "en",
+   "publicat": "2026-12-03T14:01:35.000Z",
+   "descripcio": "87% of NightFalcon’s findings were confirmed vulnerabilities that Intuit fixed. NightFalcon is an AI-powered security-review system built by Intuit and OpenAI. It combines Intuit’s business context with OpenAI models available through Daybreak Blue and Daybreak Red to automate investigations and gui",
+   "miniatura": "/assets/videos/hAIsY_z8Z28.jpg"
+  },
   {
    "id": "RF7Tv4AF4tU",
    "titol": "Building Pico Cam with Codex",
@@ -1075,18 +1087,6 @@
    "noticia": "openai-daybreak-red-team-defense-factory-agents",
    "noticiaTitol": "OpenAI comença a vendre agents d'IA que ataquen les aplicacions de les empreses per trobar-hi forats i en preparen els pegats",
    "resum": "Gravació de la presentació «Cyber at the Frontier», en què Greg Brockman i altres responsables d'OpenAI van presentar Daybreak Red Team i Daybreak Defense Factory, els dos productes de ciberseguretat per a empreses que recull aquesta notícia. És en anglès."
-  },
-  {
-   "id": "vLAegkGGWrM",
-   "titol": "Building with Gemini in Google Antigravity",
-   "canal": "Google for Developers",
-   "canalId": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
-   "grup": "empreses",
-   "categoria": "programacio",
-   "idioma": "en",
-   "publicat": "2026-11-12T17:00:11.000Z",
-   "descripcio": "See what you can build using our latest Gemini models in Google Antigravity. From in-browser animation and multimodal prototyping to autonomous codebase modernization, explore how you can ship complex architectures straight from a prompt. What are you building with Gemini in Google Antigravity? Shar",
-   "miniatura": "/assets/videos/vLAegkGGWrM.jpg"
   },
   {
    "id": "uND6iY2qp_c",
