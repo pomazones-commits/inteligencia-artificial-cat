@@ -1,8 +1,30 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-03T09:12:29.130Z",
+ "actualitzat": "2026-12-03T09:27:02.289Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "ab08eaca1f1c",
+   "mitja": "Ara",
+   "font": "ara",
+   "icona": "/assets/premsa/ara.svg",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "El preu ambiental de la cursa per la IA: els centres de dades previstos a Europa contaminaran més que Bèlgica",
+   "url": "https://www.ara.cat/internacional/europa/preu-ambiental-cursa-ia-centres-dades-previstos-europa-contaminaran-mes-belgica_1_5931846.html",
+   "publicat": "2026-12-03T09:18:45.000Z"
+  },
+  {
+   "id": "4d92b349a4d0",
+   "mitja": "El País",
+   "font": "elpais-tec",
+   "icona": "/assets/premsa/el-pais.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "La NSA y ocho grandes compañías de Silicon Valley urgen pasar a la criptografía postcuántica tras avances misteriosos de la IA",
+   "url": "https://elpais.com/tecnologia/2026-12-03/la-nsa-y-ocho-grandes-companias-de-silicon-valley-urgen-pasar-a-la-criptografia-postcuantica-tras-avances-misteriosos-de-la-ia.html",
+   "publicat": "2026-12-03T09:11:16.000Z"
+  },
   {
    "id": "61cfc301b4bc",
    "mitja": "Cinco Días",
@@ -2756,30 +2778,6 @@
    "titol": "Europa torna a allargar els terminis de les gigafactories d’IA",
    "url": "https://www.ara.cat/economia/tecnologia/brussel-torna-allargar-terminis-gigafactories-d-ia_1_5923786.html",
    "publicat": "2026-11-26T17:59:02.000Z"
-  },
-  {
-   "id": "d84d1a0d348a",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Mataró incorpora un asistente de inteligencia artificial para impulsar el comercio de proximidad",
-   "url": "https://www.lavanguardia.com/local/maresme/20261126/11694342/mataro-incorpora-asistente-inteligencia-artificial-impulsar-comercio-proximidad.html",
-   "publicat": "2026-11-26T17:40:02.000Z"
-  },
-  {
-   "id": "9a4c248f11aa",
-   "mitja": "Segre",
-   "font": "segre",
-   "icona": "/assets/premsa/segre.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Situen la IA i la tecnologia com a \"aliades\" per a la supervivència de l'aranès",
-   "url": "https://www.segre.com/ca/comarques/261126/situen-ia-i-tecnologia-com-aliades-per-supervivencia-l-aranes_1412612.html",
-   "publicat": "2026-11-26T16:47:57.000Z",
-   "noticia": "congres-vielha-ia-aranes-llengues-minoritaries",
-   "noticiaTitol": "El congrés de Vielha estrena un sistema de traducció i subtítols automàtics en aranès, i la síndica d'Aran vol una factoria audiovisual en aquesta llengua"
   }
  ]
 }
