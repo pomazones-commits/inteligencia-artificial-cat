@@ -2,6 +2,30 @@ window.IA_RADAR = [
   {
     "place": "Catalunya",
     "category": "IA I SOCIETAT",
+    "date": "03.12.2026",
+    "title": "L'empresa de Jeff Dean i el català Oriol Vinyals capta 1.200 milions de dòlars",
+    "summary": "Discovery Loop, nascuda a l'agost i encara sense cap producte públic, vol fer servir agents d'IA que facin i aprenguin d'experiments per accelerar la recerca.",
+    "detail": "Jeff Dean, un dels enginyers més influents de la història de Google i durant anys cap científic de la companyia, va deixar l'empresa a l'agost per fundar Discovery Loop. Hi té com a socis tres veterans de la casa: Sanjay Ghemawat, el seu company de feina de fa dècades; Quoc Le, un dels membres fundadors de Google Brain, i el català Oriol Vinyals, fins ara investigador sènior de Google DeepMind i una de les cares del desenvolupament de Gemini.\n\nDean va anunciar dimecres a la xarxa X que l'empresa ha tancat una primera ronda de finançament de 1.200 milions de dòlars, una xifra molt poc habitual per a una empresa de quatre mesos. L'encapçalen els fons Radical Ventures i Khosla Ventures, i hi participen Lightspeed, Kleiner Perkins, Doerr Capital i Alphabet, la matriu de Google. També hi han posat diners més de 200 inversors particulars, entre els quals Geoffrey Hinton, Yann LeCun, Fei-Fei Li, Jennifer Doudna i Vint Cerf. No se n'ha fet pública la valoració.\n\nLa companyia, constituïda com a societat de benefici públic, té 43 treballadors i vol fer servir agents d'IA que dissenyin experiments, els executin i n'aprenguin, començant per la recerca en aprenentatge automàtic per passar després a la ciència i l'enginyeria. Segons Dean, l'objectiu és «portar els beneficis de la ciència i la tecnologia al món molt més de pressa». La ronda confirma l'apetit dels inversors per les empreses fundades per noms grans de la recerca, encara que no tinguin res a vendre.\n\nDiscovery Loop no ha explicat quin producte comercialitzarà ni quan. Dean assegura que l'equip és com a mínim deu vegades més productiu per persona del que ha vist en altres llocs i que ja comparteix resultats preliminars amb un grup reduït d'empreses, però són afirmacions de l'empresa que de moment ningú no ha pogut comprovar de manera independent.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+    "image": "./assets/discovery-loop-jeff-dean-vinyals-1200-milions-20261203.jpg",
+    "slug": "discovery-loop-jeff-dean-vinyals-1200-milions"
+  },
+  {
+    "place": "Catalunya",
+    "category": "IA I SOCIETAT",
+    "date": "03.12.2026",
+    "title": "La gestoria catalana Melso, que porta la comptabilitat amb agents d'IA, entra a Y Combinator",
+    "summary": "L'empresa d'Albert Salgueda, natural de Ripoll, és l'única de l'Estat a la tanda d'hivern de l'acceleradora de Silicon Valley i es traslladarà al gener a San Francisco.",
+    "detail": "Portar la comptabilitat, fer les nòmines i presentar els impostos són feines repetitives que moltes petites empreses deleguen a una gestoria. Melso, una empresa emergent catalana fundada per Albert Salgueda, neurocientífic natural de Ripoll que abans va cofundar Altan i va crear agents d'IA a Krea, vol que aquesta feina la facin agents d'intel·ligència artificial.\n\nSegons explica l'Ara, Melso ha estat seleccionada per a la tanda d'hivern del 2027 de Y Combinator, l'acceleradora de Silicon Valley per on han passat Airbnb, Stripe i Dropbox. És l'única empresa de l'Estat espanyol en aquesta tanda. Com fa amb totes les seleccionades, Y Combinator hi invertirà 500.000 dòlars, i l'equip, de quatre persones, es traslladarà al gener a San Francisco.\n\nA diferència d'altres empreses que posen agents a sobre dels programes de comptabilitat de sempre, Melso ha construït el seu propi llibre comptable, el motor d'impostos i el de nòmines, connectats directament amb l'Agència Tributària i pensats perquè els facin servir agents d'IA. Les empreses la poden contractar a través d'un assistent com Claude, i les gestories tradicionals en poden integrar les funcions. Salgueda defensa que així les persones passen a fer de revisors i a tenir un paper més estratègic.\n\nL'empresa no ha fet públic quants clients té ni quant factura. Delegar els impostos i les nòmines a un sistema automàtic obliga a tenir molt clar qui respon d'un error davant d'Hisenda, i el model encara s'ha de demostrar a gran escala. L'entrada a Y Combinator és, de moment, sobretot un aval i una porta als inversors.",
+    "source": "Ara",
+    "url": "https://www.ara.cat/economia/tecnologia/gestoria-catalana-ia-melso-viatjara-silicon-valley_1_5931189.html",
+    "image": "./assets/melso-gestoria-ia-y-combinator-20261203.jpg",
+    "slug": "melso-gestoria-ia-y-combinator"
+  },
+  {
+    "place": "Catalunya",
+    "category": "IA I SOCIETAT",
     "date": "02.12.2026",
     "title": "El Govern i les universitats volen formar en IA estudiants i professorat a partir del 2027",
     "summary": "La consellera Núria Montserrat va presentar al Consell Interuniversitari de Catalunya un programa comú de microcredencials sobre l'ús crític i responsable de la IA. Encara és en estudi.",
@@ -70,29 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.ara.cat/ciencia-medi-ambient/matematic-servir-ia-salvar-mares-nadons-l-africa_1_5919815.html",
     "image": "./assets/ub-lekadir-scan-zetu-ecografies-ia-embarassades-kenya-20261130.jpg",
     "slug": "ub-lekadir-scan-zetu-ecografies-ia-embarassades-kenya"
-  },
-  {
-    "place": "Barcelona",
-    "category": "IA I SOCIETAT",
-    "date": "30.11.2026",
-    "title": "L'Hospital del Mar ja fa servir una IA pròpia per revisar les mamografies del cribratge",
-    "summary": "AI WaveMar, desenvolupada pels metges del centre de Barcelona amb gairebé 50.000 mamografies, fa de segona lectura per als radiòlegs. L'equip diu que detecta alguns càncers més sense augmentar els falsos positius.",
-    "detail": "Molts models comercials d'IA per llegir mamografies s'han entrenat amb dades d'altres poblacions, i la freqüència de les malalties pot canviar d'un lloc a l'altre. Per això, després de la pandèmia, un equip de l'Hospital del Mar de Barcelona va decidir fer-ne un de propi: AI WaveMar. El van entrenar amb 48.562 mamografies anonimitzades del mateix centre i el van comprovar amb un conjunt extern de 4.902 imatges procedents de la Xina.\n\nAra el model ja funciona dins del programa de cribratge de càncer de mama: les imatges de cada dia van a un servidor intern de l'hospital, la IA les analitza i el resultat queda a l'abast dels radiòlegs, com una segona lectura. La radiòloga Natalia Arenas explica a La Vanguardia el cas d'una pacient amb unes asimetries subtils que no semblaven haver canviat respecte a la mamografia anterior; la IA les va classificar amb una sospita superior al 95%, la van tornar a citar i li van trobar dos carcinomes invasius. Segons Arenas, amb l'ajuda de la IA «estem detectant alguns càncers més sense que sigui a costa de més citacions noves o d'una taxa més alta de falsos positius».\n\nLa clau, diuen els seus responsables, és que l'eina neix d'un problema clínic definit pels mateixos metges i s'ha entrenat amb dades de la població on es fa servir. Menys falsos positius vol dir menys biòpsies innecessàries i menys dones que deixen de tornar a les revisions següents. «La IA és com uns esquís: et fa anar més de pressa, però la trajectòria la decideixes tu», resumeix l'endocrinòloga Marine Renard, coordinadora de la unitat d'intel·ligència artificial de l'hospital.\n\nEls resultats complets encara s'han de publicar en una revista especialitzada, i el diari no en dona les xifres de sensibilitat i especificitat. L'equip insisteix que l'algorisme no veu res que no pugui veure l'ull humà: només ajuda a anar més de pressa, i la decisió continua sent dels radiòlegs. Ara el model està en procés de validació perquè el puguin fer servir altres hospitals públics, amb l'objectiu que arribi a tot el sistema públic de salut.",
-    "source": "La Vanguardia",
-    "url": "https://www.lavanguardia.com/vida/20261130/11696362/ia-hospital-mar-acelera-diagnosticos-mamografias.html",
-    "image": "./assets/hospital-del-mar-ia-wavemar-mamografies-cribratge-20261130.jpg",
-    "slug": "hospital-del-mar-ia-wavemar-mamografies-cribratge"
-  },
-  {
-    "place": "Barcelona",
-    "category": "IA I SOCIETAT",
-    "date": "30.11.2026",
-    "title": "La hackató del Barça i la Mobile World Capital reuneix 6.800 participants de 135 països",
-    "summary": "La segona edició de More Than a Hack demanava crear agents d'IA per analitzar partits de futbol. Els vint equips finalistes faran la fase final a Barcelona, al Talent Arena, del 1 al 3 de març.",
-    "detail": "El futbol d'elit fa anys que viu de les dades: posicions, passades, curses i xuts que els clubs fan servir per preparar els partits i fitxar jugadors. Amb aquesta idea, el Barça Innovation Hub, la Mobile World Capital Barcelona i l'empresa Mètric Sport organitzen More Than a Hack, una hackató en línia que aquest any ha arribat a la segona edició.\n\nSegons VIA Empresa, la convocatòria ha reunit 6.800 participants de 135 països, el doble d'inscrits que a la primera edició. Per continents, Àsia n'aporta la part més gran, amb 2.656 (el 39%), seguida d'Europa, amb 1.998 (el 29,3%), Amèrica, amb 1.281 (el 18,8%), l'Àfrica, amb 811 (l'11,9%), i Oceania, amb 70 (l'1%). El repte d'enguany era crear agents virtuals d'IA capaços d'analitzar partits de futbol. Vint equips de dotze nacionalitats han passat a la fase final, que es farà a Barcelona dins del Talent Arena 2027, del 1 al 3 de març, coincidint amb el Mobile World Congress.\n\nLa xifra mostra que la marca del Barça i l'ecosistema del Mobile World Capital poden atreure talent tecnològic de tot el món cap a Barcelona, i que l'anàlisi esportiva s'ha convertit en un camp de proves per als agents d'IA, programes que fan tasques per si mateixos a partir d'unes instruccions. Per als organitzadors, també és una manera de detectar perfils i idees que després poden arribar al club o a les empreses del sector.\n\nLa informació publicada no diu quins són els equips finalistes, quins premis hi ha en joc ni com es valoraran els projectes, i tampoc no explica amb quines dades de partits han treballat els participants. Les xifres d'inscrits les donen els mateixos organitzadors, i inscriure's a una hackató en línia no vol dir necessàriament haver-hi presentat un projecte.",
-    "source": "VIA Empresa",
-    "url": "https://www.viaempresa.cat/empresa/segona-hackato-barca-innovation-hub-mwcapital-6800-participants-135-paisos_2244189_102.html",
-    "image": "./assets/more-than-a-hack-barca-mwcapital-6800-participants-20261130.jpg",
-    "slug": "more-than-a-hack-barca-mwcapital-6800-participants"
   }
 ];
