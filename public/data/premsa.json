@@ -1,8 +1,151 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-03T13:14:27.064Z",
+ "actualitzat": "2026-12-03T17:14:26.847Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "51234f0b556c",
+   "mitja": "El Nacional",
+   "font": "elnacional-oneconomia",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Huang reconeix que s'han introduït xips de Nvidia de contraban a la Xina",
+   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/huang-reconeix-introduit-xips-nvidia-contraban-xina_1735503_102.html",
+   "publicat": "2026-12-03T16:48:00.000Z"
+  },
+  {
+   "id": "1ddb273929c5",
+   "mitja": "3CatInfo",
+   "font": "3catinfo",
+   "icona": "/assets/premsa/3catinfo.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Jensen Huang reconeix que s'han introduït xips de Nvidia de contraban a la Xina",
+   "url": "https://www.3cat.cat/3catinfo/jensen-huang-reconeix-que-shan-introduit-xips-de-nvidia-de-contraban-a-la-xina/noticia/3443626",
+   "publicat": "2026-12-03T16:45:35.000Z"
+  },
+  {
+   "id": "a276ed449b96",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "El abogado de Nvidia contradijo al CEO Jensen Huang ante el Congreso",
+   "url": "https://www.levante-emv.com/internacional/2026/12/03/abogado-nvidia-contradijo-ceo-jensen-137155118.html",
+   "publicat": "2026-12-03T16:27:59.000Z"
+  },
+  {
+   "id": "43d6753750d2",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Jensen Huang asegura en el Senado que Trump nunca le dijo que era accionista de Nvidia",
+   "url": "https://www.lavanguardia.com/economia/20261203/11700154/jensen-huang-asegura-trump-nunca-le-dijo-accionista-nvidia.html",
+   "publicat": "2026-12-03T16:10:14.000Z"
+  },
+  {
+   "id": "b58e18c74cf8",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Els Dots de ChatGPT arriben a Europa i això és el que poden fer per tu",
+   "url": "https://www.elnacional.cat/ca/tecnologia/dots-chatgpt-arriben-europa-aixo-es-poden-fer-tu_1735428_102.html",
+   "publicat": "2026-12-03T16:00:00.000Z"
+  },
+  {
+   "id": "64a9096ded93",
+   "mitja": "Última Hora",
+   "font": "ultimahora-totes",
+   "icona": "/assets/premsa/ultima-hora.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Huang reconoce que se han introducido chips de Nvidia de contrabando en China",
+   "url": "https://www.ultimahora.es/noticias/internacional/2026/12/03/2763249/huang-reconoce-han-introducido-chips-nvidia-contrabando-china.html",
+   "publicat": "2026-12-03T15:55:00.000Z"
+  },
+  {
+   "id": "fc31489a864f",
+   "mitja": "Información",
+   "font": "informacion-totes",
+   "icona": "/assets/premsa/informacion.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Jensen Huang, CEO de Nvidia, admite ante el Senado que sus chips llegan a China de contrabando",
+   "url": "https://www.informacion.es/internacional/2026/12/03/huang-nvidia-congreso-eeuu-espia-contrabando-chips-china-137152258.html",
+   "publicat": "2026-12-03T15:40:32.000Z"
+  },
+  {
+   "id": "b2579f7d4360",
+   "mitja": "Ara",
+   "font": "ara",
+   "icona": "/assets/premsa/ara.svg",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Huang nega que Nvidia vengués xips a empreses que els desviessin a la Xina",
+   "url": "https://www.ara.cat/economia/tecnologia/huang-nega-nvidia-vengues-xips-empreses-desviessin-xina_1_5932318.html",
+   "publicat": "2026-12-03T15:27:32.000Z"
+  },
+  {
+   "id": "f76a6204b823",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Estados Unidos y los gigantes tecnológicos urgen a reforzar \"de inmediato\" la seguridad de Internet ante los avances de la IA",
+   "url": "https://www.levante-emv.com/internacional/2026/12/03/estados-unidos-gigantes-tecnologicos-urgen-ciberseguridad-internet-cifrado-ia-peligro-google-amazon-137151069.html",
+   "publicat": "2026-12-03T15:17:50.000Z"
+  },
+  {
+   "id": "ad1cc8cac31d",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Crítica de 'Cupertino' (Movistar Plus): la venganza de las series contra los excesos de la IA y sus desarrolladores",
+   "url": "https://www.elperiodico.com/es/ocio-y-cultura/20261203/critica-cupertino-movistar-plus-michelle-y-robert-king-137134780",
+   "publicat": "2026-12-03T15:00:57.000Z"
+  },
+  {
+   "id": "e48510a62129",
+   "mitja": "Información",
+   "font": "informacion-totes",
+   "icona": "/assets/premsa/informacion.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Administraciones y empresas cierran filas ante la IA: transformar la educación para generar nuevas oportunidades",
+   "url": "https://www.informacion.es/economia/2026/12/03/administraciones-empresas-cierran-filas-revolucion-137146036.html",
+   "publicat": "2026-12-03T13:28:17.000Z"
+  },
+  {
+   "id": "37ca9050a490",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Sin talento, la IA se queda en nada: los empresarios catalanes buscan cómo retener a sus jóvenes",
+   "url": "https://www.elperiodico.com/es/economia/20261203/talento-ia-queda-empresarios-catalanes-137130135",
+   "publicat": "2026-12-03T13:21:15.000Z"
+  },
+  {
+   "id": "28337ee656eb",
+   "mitja": "Última Hora",
+   "font": "ultimahora-totes",
+   "icona": "/assets/premsa/ultima-hora.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Un agente de vigilancia de Perplexity bloquea el ataque de una IA autónoma contra sus sistema",
+   "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/03/2763159/agente-vigilancia-perplexity-bloquea-ataque-autonoma-contra-sistema.html",
+   "publicat": "2026-12-03T13:03:00.000Z"
+  },
   {
    "id": "209121d1b033",
    "mitja": "La Vanguardia",
@@ -59,6 +202,17 @@
    "publicat": "2026-12-03T12:33:22.000Z"
   },
   {
+   "id": "257a4556c084",
+   "mitja": "El Periódico",
+   "font": "elperiodico",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Administracions i empreses tanquen files davant la IA: transformar l’educació per generar noves oportunitats",
+   "url": "https://www.elperiodico.cat/economia/20261203/administracions-empreses-tanquen-files-revolucio-137146045",
+   "publicat": "2026-12-03T12:28:17.000Z"
+  },
+  {
    "id": "2c88fb36db02",
    "mitja": "El Nacional",
    "font": "elnacional-totes",
@@ -67,7 +221,7 @@
    "ambit": "catala",
    "titol": "Apple, Anthropic, Google, Microsoft i OpenAI s'uneixen per protegir internet de l'amenaça quàntica",
    "url": "https://www.elnacional.cat/ca/tecnologia/apple-anthropic-google-microsoft-openai-uneixen-protegir-internet-amenaca-quantica_1735248_102.html",
-   "publicat": "2026-12-03T12:02:59.000Z"
+   "publicat": "2026-12-03T12:02:00.000Z"
   },
   {
    "id": "901bc6e2d95a",
@@ -164,7 +318,7 @@
    "icona": "/assets/premsa/cinco-dias.png",
    "llengua": "es",
    "ambit": "estatal",
-   "titol": "Anthropic se dispara un 58% en Bolsa en una semana desde su mínimo histórico y supera los 1,5 billones de capitalización",
+   "titol": "Anthropic se dispara un 66% en Bolsa en una semana desde su mínimo histórico y supera los 1,6 billones de capitalización",
    "url": "https://elpais.com/economia/2026-12-03/anthropic-se-dispara-un-58-en-bolsa-en-una-semana-desde-su-minimo-historico-y-supera-los-15-billones-de-capitalizacion.html",
    "publicat": "2026-12-03T10:48:59.000Z"
   },
@@ -214,14 +368,16 @@
   },
   {
    "id": "ab08eaca1f1c",
-   "mitja": "Ara",
-   "font": "ara",
-   "icona": "/assets/premsa/ara.svg",
+   "mitja": "Ara Balears",
+   "font": "arabalears",
+   "icona": "/assets/premsa/ara-balears.svg",
    "llengua": "ca",
    "ambit": "catala",
    "titol": "El preu ambiental de la cursa per la IA: els centres de dades previstos a Europa contaminaran més que Bèlgica",
    "url": "https://www.ara.cat/internacional/europa/preu-ambiental-cursa-ia-centres-dades-previstos-europa-contaminaran-mes-belgica_1_5931846.html",
-   "publicat": "2026-12-03T09:18:45.000Z"
+   "publicat": "2026-12-03T09:18:45.000Z",
+   "noticia": "centres-dades-europa-emissions-belgica",
+   "noticiaTitol": "Els centres de dades previstos a Europa emetrien més gasos que tota Bèlgica"
   },
   {
    "id": "4d92b349a4d0",
@@ -241,7 +397,7 @@
    "icona": "/assets/premsa/diario-de-mallorca.png",
    "llengua": "es",
    "ambit": "catala",
-   "titol": "La banca y el Bitcoin caen en los mercados por el temor a que la IA rompa los sistemas de cifrado en Internet",
+   "titol": "La banca y el Bitcoin se desploman en los mercados por el temor a que la IA rompa los sistemas de cifrado en Internet",
    "url": "https://www.diariodemallorca.es/economia/2026/12/03/ibex-35-abre-plano-19-137128053.html",
    "publicat": "2026-12-03T08:26:31.000Z"
   },
@@ -258,9 +414,9 @@
   },
   {
    "id": "5f6015794631",
-   "mitja": "Ara",
-   "font": "ara",
-   "icona": "/assets/premsa/ara.svg",
+   "mitja": "Ara Balears",
+   "font": "arabalears",
+   "icona": "/assets/premsa/ara-balears.svg",
    "llengua": "ca",
    "ambit": "catala",
    "titol": "L’advocat de Nvidia contradiu Jensen Huang davant del Congrés dels EUA",
@@ -279,14 +435,14 @@
    "publicat": "2026-12-03T07:51:57.000Z"
   },
   {
-   "id": "0e43fbcddb5b",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
+   "id": "c339e336c77f",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
    "llengua": "es",
    "ambit": "catala",
-   "titol": "DIRECTO Foro España 360 | Juan Delgado Díaz-Pache: \"Hay que fomentar la inclusión tecnológica, porque existe el riesgo de crear una brecha muy grande en las personas y las empresas que no se adapten a la IA\"",
-   "url": "https://www.elperiodico.com/es/economia/20261203/directo-foro-espana-360-madrid-137126599",
+   "titol": "Foro España 360: financiación, cambio climático, inmigración e IA centran el debate en clave territorial de la primera jornada",
+   "url": "https://www.levante-emv.com/economia/2026/12/03/directo-foro-espana-360-madrid-137126581.html",
    "publicat": "2026-12-03T07:30:59.000Z"
   },
   {
@@ -2620,162 +2776,6 @@
    "titol": "27.11.2026 | Black Friday: entre els descomptes, la desconfiança i la intel·ligència artificial",
    "url": "https://www.apuntmedia.es/programes/cadena-de-valor/l-entrevista-del-dia/27-11-2026-black-friday-descomptes-desconfianca-intel-ligencia-artificial_135_1912073.html",
    "publicat": "2026-11-27T15:55:00.000Z"
-  },
-  {
-   "id": "b369a77d151b",
-   "mitja": "Diari de Girona",
-   "font": "diaridegirona",
-   "icona": "/assets/premsa/diari-de-girona.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Vídeo: Els Mossos alerten que la IA permet \"perfeccionar\" les ciberestafes i les fa més difícils de detectar",
-   "url": "https://www.diaridegirona.cat/videos/societat-i-oci/2026/11/27/video-els-mossos-alerten-ia-136933873.html",
-   "publicat": "2026-11-27T15:52:46.000Z"
-  },
-  {
-   "id": "486a0d80b24c",
-   "mitja": "Levante-EMV",
-   "font": "levante-totes",
-   "icona": "/assets/premsa/levante-emv.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Adela Cortina llevará a Ontinyent el debate sobre los desafíos de la inteligencia artificial",
-   "url": "https://www.levante-emv.com/costera/2026/11/27/adela-cortina-llevara-ontinyent-debate-136930811.html",
-   "publicat": "2026-11-27T14:29:58.000Z"
-  },
-  {
-   "id": "2e4e96791741",
-   "mitja": "El Nacional",
-   "font": "elnacional-totes",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Aquesta gravadora de veu amb IA, transcripció i traducció en temps real està d'oferta a Amazon",
-   "url": "https://www.elnacional.cat/ca/tecnologia/aquesta-gravadora-veu-ia-transcripcio-traduccio-en-temps-real-esta-oferta-amazon_1732388_102.html",
-   "publicat": "2026-11-27T14:00:00.000Z"
-  },
-  {
-   "id": "d6c049330b77",
-   "mitja": "El País",
-   "font": "elpais-tec",
-   "icona": "/assets/premsa/el-pais.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Rebelión científica tras el anuncio de un colaborador de OpenAI que asegura haber resuelto el gran problema de la física",
-   "url": "https://elpais.com/ciencia/2026-11-27/rebelion-cientifica-tras-el-anuncio-de-un-colaborador-de-openai-que-asegura-haber-resuelto-el-gran-problema-de-la-fisica.html",
-   "publicat": "2026-11-27T13:26:32.000Z"
-  },
-  {
-   "id": "563fbf1a337c",
-   "mitja": "El Nacional",
-   "font": "elnacional-totes",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Microsoft declara el codi vermell després de la pitjor apagada i aposta per la IA per evitar-ne una altra",
-   "url": "https://www.elnacional.cat/ca/tecnologia/microsoft-declara-codi-vermell-despres-seva-pitjor-apagada-ara-vol-ia-eviti-altre-desastre_1732415_102.html",
-   "publicat": "2026-11-27T13:03:00.000Z"
-  },
-  {
-   "id": "77d35ce6f92f",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La IA no olvida: Anthropic descubre que 14 de 23 modelos conservan conocimientos para lanzar ciberataques aunque los borren",
-   "url": "https://www.lavanguardia.com/neo/ia/20261127/11695030/ia-olvida-anthropic-descubre-14-23-modelos-conservan-conocimientos-lanzar-ciberataques-borren.html",
-   "publicat": "2026-11-27T12:50:06.000Z"
-  },
-  {
-   "id": "54cda603271c",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Cómo la IA retrasa el papeleo judicial: al menos 25 procesos se han visto afectados por un uso incorrecto",
-   "url": "https://www.lavanguardia.com/neo/ia/20261127/11694918/como-ia-retrasa-papeleo-judicial-procesos-afectados-uso-incorrecto.html",
-   "publicat": "2026-11-27T12:23:54.000Z"
-  },
-  {
-   "id": "dc58e4132b79",
-   "mitja": "Ara",
-   "font": "ara",
-   "icona": "/assets/premsa/ara.svg",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Per què Nvidia depèn tant de Jensen Huang",
-   "url": "https://www.ara.cat/media/nvidia-depen-tant-jensen-huang_1_5924833.html",
-   "publicat": "2026-11-27T11:25:54.000Z"
-  },
-  {
-   "id": "dfc491febe75",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Juguetes con inteligencia artificial: ¿son seguros?",
-   "url": "https://www.elperiodico.com/es/sociedad/20261127/juguetes-inteligencia-artificial-son-seguros-136917418",
-   "publicat": "2026-11-27T10:30:31.000Z"
-  },
-  {
-   "id": "189d54dcffc5",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "El presidente de Microsoft alerta sobre las caídas de sistemas ante el rápido desarrollo de la IA: “Tenemos que estar preparados para los próximos meses”",
-   "url": "https://www.lavanguardia.com/neo/sociedad-neo/20261127/11694804/presidente-microsoft-alerta-caidas-sistemas-rapido-desarrollo-ia-preparados.html",
-   "publicat": "2026-11-27T10:21:49.000Z"
-  },
-  {
-   "id": "d9e3eafeb9ab",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Feijóo y Colau empatan en el debate a cuatro, según el análisis con IA de RepIndex",
-   "url": "https://www.ultimahora.es/noticias/comunicados-empresariales/2026/11/27/2759069/feijoo-colau-empatan-debate-cuatro-segun-analisis-repindex.html",
-   "publicat": "2026-11-27T09:48:00.000Z"
-  },
-  {
-   "id": "05d8253dacbc",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Nvidia y la tentación de moralizar el compliance",
-   "url": "https://cincodias.elpais.com/legal/2026-11-27/nvidia-y-la-tentacion-de-moralizar-el-compliance.html",
-   "publicat": "2026-11-27T09:16:54.000Z"
-  },
-  {
-   "id": "24856cc24037",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "La alemana SAP planea 10.000 despidos, el 9% de su plantilla, para adaptar sus operaciones a la IA",
-   "url": "https://cincodias.elpais.com/companias/2026-11-27/la-alemana-sap-planea-10000-despidos-el-9-de-su-plantilla-para-adaptar-sus-operaciones-a-la-ia.html",
-   "publicat": "2026-11-27T08:54:04.000Z"
-  },
-  {
-   "id": "23e36b67af33",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "SAP baraja la supresión de 10.000 puestos de trabajo ante la incidencia de la IA",
-   "url": "https://www.lavanguardia.com/economia/20261127/11694732/reduccion-plantilla-sap.html",
-   "publicat": "2026-11-27T08:21:31.000Z",
-   "noticia": "sap-suprimira-10000-llocs-de-treball-ia",
-   "noticiaTitol": "SAP es prepara per suprimir uns 10.000 llocs de treball, el 9% de la plantilla, per reorganitzar-se al voltant de la IA"
   }
  ]
 }
