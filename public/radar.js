@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Elx",
+    "category": "IA I SOCIETAT",
+    "date": "03.12.2026",
+    "title": "Els premis ValgrAI reconeixen a Elx els millors estudiants de màsters d'IA valencians",
+    "summary": "La fundació, que agrupa la Generalitat Valenciana, les cinc universitats públiques valencianes i empreses, ha premiat vuit expedients de màster, un treball de fi de màster i una tesi doctoral.",
+    "detail": "ValgrAI és una fundació sense ànim de lucre formada per la Generalitat Valenciana, les cinc universitats públiques valencianes (Universitat de València, Politècnica de València, Universitat d'Alacant, Jaume I i Miguel Hernández) i empreses del sector, amb l'objectiu de formar i retenir talent en intel·ligència artificial. Cada any reconeix els millors estudiants i investigadors d'aquestes universitats.\n\nLa quarta edició dels premis es va lliurar dimecres a la Cinemateca de la Universitat Miguel Hernández d'Elx. Es van premiar els vuit millors expedients de màsters relacionats amb la IA i la ciència de dades: tres de la Politècnica de València, dos de la Universitat d'Alacant i un de la Universitat de València, la Miguel Hernández i la Jaume I.\n\nEl premi al millor treball de fi de màster va ser per a Jordi Cantavella Ferrero, per un sistema de diversos agents d'IA que permet consultar informació sobre una ciutat, amb València com a exemple. El de la millor tesi doctoral va ser per a Juan José Cabrera Mora, per un treball sobre com fer que els robots mòbils reconeguin llocs, tant a dins com a fora, i s'hi orientin i s'hi moguin sols.\n\nLa crònica no detalla si els premis tenen dotació econòmica ni a quines universitats pertanyen els autors del treball de fi de màster i de la tesi premiats.",
+    "source": "Alicante Plaza",
+    "url": "https://alicanteplaza.es/alicanteplaza/educacion1/los-premios-valgrai-reconcen-a-los-ocho-mejores-expedientes-academicos-de-masteres-relacionados-con-la-ia",
+    "image": "./assets/premis-valgrai-masters-ia-elx-20261203.jpg",
+    "slug": "premis-valgrai-masters-ia-elx"
+  },
+  {
     "place": "Catalunya",
     "category": "IA I SOCIETAT",
     "date": "03.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.elnacional.cat/oneconomia/ca/empreses/aquest-es-posicionador-cercadors-ia-conquereix-eua-barcelona_1733225_102.html",
     "image": "./assets/llm-pulse-barcelona-marques-respostes-ia-20261201.jpg",
     "slug": "llm-pulse-barcelona-marques-respostes-ia"
-  },
-  {
-    "place": "Barcelona",
-    "category": "IA I SOCIETAT",
-    "date": "30.11.2026",
-    "title": "Una IA de la Universitat de Barcelona ajuda infermeres de Kènia a detectar complicacions de l'embaràs",
-    "summary": "El projecte Scan Zetu, de l'investigador ICREA Karim Lekadir, ha revisat més de 1.000 embarassades en tres clíniques rurals i ha detectat complicacions en més de 300, segons explica al diari Ara.",
-    "detail": "En molts països amb pocs recursos, l'ecografia de l'embaràs, que aquí és rutinària, no arriba a les zones rurals perquè hi falten especialistes que la sàpiguen fer i interpretar. És una de les causes que moltes complicacions de l'embaràs i el part es detectin tard o no es detectin. Karim Lekadir, matemàtic, professor d'investigació ICREA i director del Laboratori d'Intel·ligència Artificial en Medicina de la Facultat de Matemàtiques i Informàtica de la Universitat de Barcelona, ho va viure de prop: la seva mare, berber d'Algèria, li explicava com morien dones joves a les muntanyes per no tenir atenció mèdica.\n\nD'aquí neix Scan Zetu, una eina de cribratge prenatal que el seu equip ha desplegat a tres clíniques de Kènia. Infermeres i llevadores amb poca formació en ecografia fan exploracions simplificades amb aparells portàtils de baix cost, i la IA les ajuda a interpretar les imatges i a assenyalar possibles complicacions. Segons explica Lekadir en un reportatge de Cristina Sáez al diari Ara, s'hi han examinat més de 1.000 dones i s'han detectat complicacions en més de 300 casos, que es van poder tractar. El nom l'hi van posar les mateixes dones kenyanes: vol dir «la nostra ecografia». El projecte ha rebut fa poc un reconeixement del Consell Europeu de Recerca a les iniciatives que fan participar la ciutadania en la recerca.\n\nLa clau, segons l'investigador, és haver dissenyat l'eina amb les comunitats, sobretot amb les embarassades i els líders religiosos, i entrenar els algorismes amb dades que no deixin fora ningú. És el mateix criteri que aplica en altres projectes: eines de cribratge de la tuberculosi en una desena de països africans i, a Europa, models per a l'atenció a la insuficiència cardíaca i per al diagnòstic del càncer de mama que funcionin igual de bé sigui quin sigui el sexe, l'edat o l'origen del pacient. Lekadir, que el 2024 va presidir MICCAI, el gran congrés internacional d'imatge mèdica i IA, celebrat aquell any per primera vegada a l'Àfrica, a Marràqueix, ho defineix com una IA feta a Catalunya «amb propòsit i ètica».\n\nLes xifres, però, són les que dona el mateix investigador en una entrevista, i el reportatge no remet a cap estudi publicat que n'avaluï els resultats, per exemple quantes complicacions s'haurien detectat igualment sense l'eina o quants falsos positius dona. Tampoc no s'hi detalla com es finança el projecte ni si està previst ampliar-lo a més clíniques. Tres clíniques són encara una escala petita per mesurar-ne l'impacte en la salut de mares i nadons.",
-    "source": "Ara",
-    "url": "https://www.ara.cat/ciencia-medi-ambient/matematic-servir-ia-salvar-mares-nadons-l-africa_1_5919815.html",
-    "image": "./assets/ub-lekadir-scan-zetu-ecografies-ia-embarassades-kenya-20261130.jpg",
-    "slug": "ub-lekadir-scan-zetu-ecografies-ia-embarassades-kenya"
   }
 ];

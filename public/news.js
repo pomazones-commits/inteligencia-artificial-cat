@@ -1,5 +1,68 @@
 window.IA_NEWS = [
   {
+    "category": "MODELS",
+    "read": "4 MIN",
+    "slug": "google-gemini-4-live-veu-traduccio",
+    "title": "Google estrena Gemini 4 Live, una IA de veu que respon tres vegades més de pressa",
+    "excerpt": "El nou model de conversa per veu comença a parlar en 0,39 segons i té una versió que tradueix converses en més de 70 llengües. Ja és a l'aplicació Gemini i arribarà a les ulleres de Google el 10 de desembre.",
+    "sourceName": "Google",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "sourceDate": "2 de desembre de 2026",
+    "body": "Parlar amb una IA en veu alta encara té un punt incòmode: el silenci d'un segon o més abans que respongui trenca el ritme de qualsevol conversa. Google fa mesos que intenta escurçar aquesta espera, i a l'octubre i al novembre ja havia renovat els seus models de text, Gemini 4 Carbon i Gemini 4 Neon. Ara li ha tocat la veu.\n\nL'empresa va presentar dimecres Gemini 4 Live, el model que fa servir l'assistent quan se li parla, i Gemini 4 Live Translate, una versió per traduir converses de viva veu. Segons Google, el primer comença a respondre en 0,39 segons, més de tres vegades més de pressa que la versió anterior, i en una prova d'agents de veu (Tau Voice v2) passa del 65,1% al 79,6% d'encerts quan se li deixa pensar més. El traductor cobreix més de 70 llengües i redueix l'espera abans de començar a traduir de més de tres segons a menys de dos. Ja funciona a l'aplicació Gemini, arriba a l'aplicació del traductor de Google amb qualsevol auricular i als programadors per mitjà de Google AI Studio.\n\nLa novetat té recorregut més enllà del mòbil. Les ulleres intel·ligents de Google amb Gemini, que es poden reservar i arriben a les botigues el 10 de desembre, faran servir tots dos models, i el model pot intervenir sol quan detecta un canvi en el que veu la càmera. Per als desenvolupadors hi ha més de 2.000 veus, i Google diu que totes les respostes porten una marca d'aigua inaudible, SynthID, que permet identificar l'àudio com a generat amb IA.\n\nLes xifres de velocitat i de precisió són de Google i encara no s'han comprovat de manera independent. La traducció a les ulleres començarà només als Estats Units i a Corea del Sud, i l'empresa no diu quan arribarà a Europa ni detalla quines són les més de 70 llengües: l'anunci no esmenta el català. La possibilitat de copiar la veu d'una marca queda limitada a clients de pagament i, segons Google, només després de verificar el consentiment de la persona que hi posa la veu.",
+    "image": "./assets/google-gemini-4-live-veu-traduccio-20261203.jpg"
+  },
+  {
+    "category": "MEDI AMBIENT",
+    "read": "4 MIN",
+    "slug": "centres-dades-europa-emissions-belgica",
+    "title": "Els centres de dades previstos a Europa emetrien més gasos que tota Bèlgica",
+    "excerpt": "Una investigació periodística d'Investigate Europe calcula que, si es construeixen els 800 centres nous anunciats, les emissions del sector es multiplicarien per set i el consum elèctric superaria el de tota Alemanya.",
+    "sourceName": "Ara (Investigate Europe)",
+    "sourceUrl": "https://www.ara.cat/internacional/europa/preu-ambiental-cursa-ia-centres-dades-previstos-europa-contaminaran-mes-belgica_1_5931846.html",
+    "sourceDate": "3 de desembre de 2026",
+    "body": "La Comissió Europea vol triplicar en cinc o set anys la capacitat de càlcul de la Unió per no quedar enrere en la cursa de la IA. Però aquesta ambició topa amb un altre objectiu europeu, el de reduir les emissions, i el novembre hi va haver protestes coordinades contra els centres de dades en quinze països europeus.\n\nL'equip de periodistes d'Investigate Europe, que treballa amb diversos mitjans del continent, ha revisat uns 2.900 centres de dades, en funcionament o en projecte, de 32 països. Segons els seus càlculs, els actuals emeten uns 17 milions de tones de gasos d'efecte hivernacle l'any i consumeixen uns 77 TWh. Si es fessin els uns 800 centres anunciats i treballessin a ple rendiment, les emissions podrien arribar a uns 130 milions de tones, és a dir, uns 116 milions més: més del que emet tota Bèlgica. El consum podria pujar fins a 733 TWh, més que tota l'electricitat que va gastar Alemanya l'any passat.\n\nL'estudi assenyala que un terç de les emissions actuals surt de 76 grans centres, la meitat dels quals treballen per a Amazon, Google, Microsoft o Meta, i que els que més emeten són tres de Google, als Països Baixos i a Bèlgica, amb un consum de més d'1 TWh l'any cadascun. En nou països europeus, els centres previstos podrien necessitar més d'un terç de tota l'electricitat que produeixen les renovables del país. Bèlgica ja ha ordenat a Google que aturi les obres d'un gran centre, i Finlàndia investiga l'empresa per haver talat un bosc per fer-ne un altre.\n\nEls mateixos autors admeten que és poc probable que es construeixin tots els projectes anunciats, de manera que les xifres són un sostre i no una previsió. A més, els càlculs inclouen l'electricitat de la xarxa però no tenen en compte els contractes d'energia renovable ni els certificats que compren les empreses, que és justament l'argument que fan servir per dir que contaminen menys. L'estudi no detalla la situació dels centres previstos a l'Estat espanyol ni a Catalunya.",
+    "image": "./assets/centres-dades-europa-emissions-belgica-20261203.jpg",
+    "etiquetes": [
+      "centres-de-dades"
+    ]
+  },
+  {
+    "category": "SALUT",
+    "read": "4 MIN",
+    "slug": "stanford-ia-greix-tac-malalties-cor-ronyo",
+    "title": "La IA llegeix en el greix dels TAC com avancen les malalties del cor",
+    "excerpt": "Un equip de la Universitat de Stanford ha analitzat amb IA els escàners abdominals de 23.020 adults i ha vist que la qualitat del greix empitjora a mesura que avança la síndrome cardiorenal i metabòlica.",
+    "sourceName": "RSNA 2026 (Universitat de Stanford)",
+    "sourceUrl": "https://www.rsna.org/media/press/2026/2692",
+    "sourceDate": "2 de desembre de 2026",
+    "body": "Els metges coneixen com a síndrome cardiorenal i metabòlica la suma de problemes que sovint van junts: obesitat, diabetis, malaltia renal i malalties del cor. Segons un estudi publicat el 2024 a la revista JAMA, gairebé nou de cada deu adults dels Estats Units en tenen algun grau. Cada any es fan milions de tomografies (TAC) de l'abdomen per altres motius, i aquestes imatges contenen molta informació sobre el greix del cos que normalment no es mira.\n\nUn equip del departament de radiologia de la Universitat de Stanford, encapçalat pel doctorand Ates Fettahoglu, ha fet servir un model d'aprenentatge profund ja validat, l'eina de codi obert Comp2Comp, per mesurar el greix de sota la pell i el greix que envolta els òrgans, i també la densitat de cadascun, en els TAC amb contrast de 23.020 adults amb una edat mitjana de 55 anys. Després ho van relacionar amb els diagnòstics de cada pacient, tenint en compte l'edat i el sexe. Ho van presentar aquesta setmana al congrés anual de la Societat Radiològica d'Amèrica del Nord (RSNA).\n\nEl resultat és que el greix explica en quin punt de la malaltia és cada pacient. En les fases inicials, com l'obesitat o la prediabetis, n'hi ha massa; en les avançades, com la insuficiència renal o cardíaca, n'hi ha clarament menys. I, en gairebé totes les malalties, el greix que queda s'assembla més a un teixit inflamat i amb aigua que a un greix sa. «La qualitat del greix empitjora a mesura que avança la malaltia», resumeixen els autors. L'avantatge és que no cal fer cap prova nova: les mesures surten d'escàners que ja s'han fet.\n\nÉs un estudi d'associació, no de predicció: mostra que el greix canvia amb la malaltia, però no demostra que aquestes mesures avisin abans que es produeixi un infart o una insuficiència renal. És un treball presentat en un congrés, amb un resum revisat, i la mateixa RSNA avisa que les dades poden canviar respecte del text publicat. Tampoc no s'explica si els pacients provenen d'un sol hospital. L'ús en la consulta diària encara s'ha de provar.",
+    "image": "./assets/stanford-ia-greix-tac-malalties-cor-ronyo-20261203.jpg"
+  },
+  {
+    "category": "CIÈNCIA",
+    "read": "4 MIN",
+    "slug": "robot-ia-dona-eines-obrers-manec",
+    "title": "Un robot guiat per IA aprèn a donar les eines als obrers pel mànec",
+    "excerpt": "Un equip de la Universitat Nacional de Taiwan combina un model de llenguatge i un de visió perquè un braç robòtic triï l'eina que li demanen i l'ofereixi amb la punta girada cap a fora.",
+    "sourceName": "Automation in Construction (Universitat Nacional de Taiwan, via Tech Xplore)",
+    "sourceUrl": "https://techxplore.com/news/2026-12-ai-robots-tools-safe.html",
+    "sourceDate": "3 de desembre de 2026",
+    "body": "A les obres, passar-se una eina és un gest de cada dia i també una font d'accidents: una serra o un cúter que arriben per la fulla poden fer mal. Si els robots han de treballar al costat dels obrers, no n'hi ha prou que agafin bé un objecte; l'han de lliurar de manera que la persona el pugui agafar sense perill.\n\nUn equip del departament d'enginyeria civil de la Universitat Nacional de Taiwan, dirigit per Jacob J. Lin i amb la Universitat Stony Brook dels Estats Units, ho ha publicat a la revista Automation in Construction (DOI 10.1016/j.autcon.2026.107334). El sistema funciona en tres passos: un model de llenguatge entén què demana l'obrer, decideix quina eina és i quina part ha de quedar lliure per a la mà; un model de visió localitza aquella part en la imatge d'una càmera situada al damunt, i el robot prova moltes maneres d'agafar l'eina fins que en tria una d'estable que deixi el mànec lliure i la punta lluny del treballador. Cada decisió li costa uns sis segons.\n\nEls autors ho han provat amb deu eines manuals i elèctriques, triades a partir de la llista d'eines perilloses de l'agència de seguretat laboral dels Estats Units, l'OSHA. Amb una sola eina sobre la taula, el robot va fer bé el lliurament el 76% de les vegades, davant del 60% d'un mètode d'agafada convencional; amb cinc eines barrejades, el 69% davant del 51%. En tots els lliuraments correctes amb el mètode nou el mànec quedava lliure, mentre que amb el convencional només passava en un 40%. També ho van provar amb un braç robòtic real.\n\nEncara queda lluny d'una obra de veritat. Gairebé una de cada tres vegades el lliurament no surt bé, les eines primes o transparents, com unes ulleres de protecció, i les pesades, com un trepant, continuen sent difícils, i el sistema depèn d'una sola càmera que mira des de dalt. Els investigadors volen afegir-hi sensors de tacte, fer-lo funcionar en robots mòbils i provar-lo en condicions reals d'obra.",
+    "image": "./assets/robot-ia-dona-eines-obrers-manec-20261203.jpg"
+  },
+  {
+    "category": "EMPRESES",
+    "read": "3 MIN",
+    "slug": "aikido-ciberseguretat-ia-4000-milions",
+    "title": "La belga Aikido, que busca forats de seguretat amb IA, ja val 4.000 milions",
+    "excerpt": "L'empresa ha captat 370 milions de dòlars i quadruplica el seu valor en onze mesos. Es converteix en l'empresa emergent de ciberseguretat més valorada d'Europa.",
+    "sourceName": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+    "sourceDate": "3 de desembre de 2026",
+    "body": "Les últimes setmanes han estat plenes d'avisos sobre atacs informàtics fets amb agents d'IA, i les empreses que fan programari busquen eines per trobar i tapar els forats abans que algú els aprofiti. En aquest mercat, on competeixen empreses nord-americanes com Snyk o Semgrep, ha crescut una empresa europea fundada el 2022 a Bèlgica: Aikido Security.\n\nAikido ha tancat una ronda de 370 milions de dòlars que la valora en 4.000 milions, quatre vegades més que el gener, quan va arribar als 1.000 milions. L'encapçala el fons nord-americà PSG Equity, que ja n'era inversor, i hi entren una filial de l'Autoritat d'Inversions d'Abu Dhabi, Teachers' Venture Growth, Headline i Macquarie. En total, l'empresa ha captat 455 milions de dòlars.\n\nLa seva plataforma fa servir la IA per trobar i corregir vulnerabilitats en el codi, en la infraestructura al núvol i en les aplicacions, i vol substituir diverses eines de seguretat separades. Segons l'empresa, la fan servir més de 200.000 equips, el doble que el gener, entre ells els de Toyota, Revolut i Lovable, i segons el Financial Times els ingressos han crescut un 400% fins a prop de 100 milions de dòlars. Té més de 400 treballadors i en vol superar els 700 l'any vinent. «Com que detectar els problemes ja és a l'abast de tothom, l'únic que compta és la velocitat per arreglar-los», ha escrit la cofundadora Madeline Lawrence.\n\nLes xifres de clients i d'ingressos les dona l'empresa o surten de la premsa, sense comptes auditats publicats. Una valoració de 4.000 milions amb uns ingressos d'uns 100 milions suposa que els inversors confien en un creixement molt ràpid i sostingut, en un sector on els grans laboratoris d'IA també comencen a oferir eines pròpies per trobar vulnerabilitats.",
+    "image": "./assets/aikido-ciberseguretat-ia-4000-milions-20261203.jpg"
+  },
+  {
     "category": "CIBERSEGURETAT",
     "read": "5 MIN",
     "slug": "nsa-vuit-tecnologiques-xifratge-postquantic",
