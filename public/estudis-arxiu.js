@@ -29,7 +29,7 @@ window.IA_ESTUDIS_ARXIU = [
       "Governança de la IA"
     ],
     "quote": "Garantir la presència de la cultura catalana en aquests entorns equival, en bona mesura, a assegurar-ne la visibilitat i la capacitat d’influència en el futur.",
-    "photo": "./assets/estudi-ramon-castells-20261214.jpg",
+    "photo": "./assets/estudi-ramon-castells-20261203.jpg",
     "photoAlt": "Retrat de Ramon Castells Ros, cap de l’Àrea de Coneixement del CoNCA",
     "references": [
       "Consell Nacional de la Cultura i de les Arts. *Informe anual sobre l’estat de la cultura i de les arts 2025*, pàgines 197-226: https://drac.cultura.gencat.cat/handle/20.500.12368/38142"
