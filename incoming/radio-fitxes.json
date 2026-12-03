@@ -1,1 +1,49 @@
-{"fitxes": [], "descartats": []}
+{
+  "fitxes": [
+    {
+      "id": "3cat-1299665",
+      "emissora": "Catalunya Ràdio",
+      "programa": "Catalunya nit",
+      "programa_url": "https://www.3cat.cat/3cat/catalunya-nit/",
+      "data": "2026-12-02",
+      "durada": "21 min",
+      "url": "https://www.3cat.cat/3cat/joan-fontcuberta-la-fotografia-representa-la-realitat-pero-nes-nomes-una-interpr/audio/1299665/",
+      "reproductor": {
+        "tipus": "3cat",
+        "id": "1299665"
+      },
+      "titol": "Joan Fontcuberta: en temps d'IA, cada vegada costa més distingir la realitat de la ficció",
+      "convidats": [
+        {
+          "nom": "Joan Fontcuberta",
+          "rol": "fotògraf i artista"
+        }
+      ],
+      "resum": "Catalunya nit conversa amb el fotògraf i artista Joan Fontcuberta sobre fins a quin punt podem confiar en les imatges en una època d'intel·ligència artificial i de notícies falses. Fontcuberta parla de l'exposició «Confabulacions», en què explora el poder de les imatges, les mentides i els límits de la veritat.",
+      "tema": "cultura"
+    },
+    {
+      "id": "rtve-17341852",
+      "emissora": "Ràdio 4",
+      "programa": "El pla B",
+      "programa_url": "https://www.rtve.es/play/audios/el-pla-b/",
+      "data": "2026-12-01",
+      "durada": "29 min",
+      "url": "https://www.rtve.es/play/audios/el-pla-b/pla-presencia-del-catala-internet-amb-joan-abella/17341852/",
+      "reproductor": {
+        "tipus": "rtve",
+        "id": "17341852"
+      },
+      "titol": "Joan Abellà, de la Fundació Accent Obert, sobre els reptes de la IA per al català a internet",
+      "convidats": [
+        {
+          "nom": "Joan Abellà",
+          "rol": "director general de la Fundació Accent Obert"
+        }
+      ],
+      "resum": "Coincidint amb els vint anys del domini .cat, El pla B entrevista Joan Abellà, director general de la Fundació Accent Obert, l'entitat que treballa perquè el català sigui present a internet i a l'entorn digital. Hi parlen dels reptes que la intel·ligència artificial, les xarxes socials i les grans plataformes tecnològiques plantegen a la llengua.",
+      "tema": "cultura"
+    }
+  ],
+  "descartats": []
+}
