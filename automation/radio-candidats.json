@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-03T05:13:01.762Z",
+  "generat": "2026-12-03T09:11:29.486Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -72,7 +72,7 @@
       "programa": "La tarda de Ràdio 4",
       "estat": "ok",
       "audios": 60,
-      "sobre_ia": 3
+      "sobre_ia": 2
     },
     {
       "font": "rtve",
@@ -126,7 +126,7 @@
       "font": "apunt",
       "emissora": "À Punt Ràdio",
       "programa": "",
-      "resultats": 4,
+      "resultats": 5,
       "estat": "ok",
       "audios": 0,
       "sobre_ia": 0
@@ -155,7 +155,7 @@
       "nom_web": "Ràdio Capital. La ràdio de l'Empordà",
       "icona_web": "https://i0.wp.com/www.radiocapital.cat/wp-content/uploads/2014/09/cropped-logo_tune_in.png?fit=512%2C512&ssl=1",
       "estat": "ok",
-      "audios": 14,
+      "audios": 15,
       "sobre_ia": 2
     },
     {
@@ -173,44 +173,9 @@
       "emissora": "Ràdio Nacional d'Andorra",
       "programa": "",
       "estat": "ok",
-      "audios": 300,
+      "audios": 400,
       "sobre_ia": 3
     }
   ],
-  "candidats": [
-    {
-      "id": "3cat-1299665",
-      "emissora": "Catalunya Ràdio",
-      "programa": "Catalunya nit",
-      "programa_url": "https://www.3cat.cat/3cat/catalunya-nit/",
-      "data": "2026-12-02",
-      "durada": "21 min",
-      "titol_original": "Joan Fontcuberta: \"La fotografia representa la realitat, però n'és només una interpretació\"",
-      "descripcio_original": "En l'era de la intel·ligència artificial i les fake news, cada cop és més difícil distingir la realitat de la ficció. Fins a quin punt podem confiar en allò que veiem? En parlem amb el fotògraf i artista Joan Fontcuberta, que a l'exposició \"Confabulacions\" explora el poder de les imatges i les mentides i els límits de la veritat.",
-      "descripcio_curta": false,
-      "ia_al_titol": false,
-      "url": "https://www.3cat.cat/3cat/joan-fontcuberta-la-fotografia-representa-la-realitat-pero-nes-nomes-una-interpr/audio/1299665/",
-      "reproductor": {
-        "tipus": "3cat",
-        "id": "1299665"
-      }
-    },
-    {
-      "id": "rtve-17341852",
-      "emissora": "Ràdio 4",
-      "programa": "El pla B",
-      "programa_url": "https://www.rtve.es/play/audios/el-pla-b/",
-      "data": "2026-12-01",
-      "durada": "29 min",
-      "titol_original": "La presència del català a internet, amb Joan Abellà",
-      "descripcio_original": "Joan Abellà és el director general de la Fundació Accent Obert, l’entitat que treballa per garantir la presència del català a Internet i en l’entorn digital. Coincidint amb els 20 anys del domini.cat, parlem dels reptes que plantegen la intel·ligència artificial, les xarxes socials i les grans plataformes tecnològiques per a la llengua catalana.",
-      "descripcio_curta": false,
-      "ia_al_titol": false,
-      "url": "https://www.rtve.es/play/audios/el-pla-b/pla-presencia-del-catala-internet-amb-joan-abella/17341852/",
-      "reproductor": {
-        "tipus": "rtve",
-        "id": "17341852"
-      }
-    }
-  ]
+  "candidats": []
 }
