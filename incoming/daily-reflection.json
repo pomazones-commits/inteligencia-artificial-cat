@@ -1,30 +1,31 @@
 {
-  "date": "2026-12-02",
-  "title": "Les dades volen quedar-se a casa",
-  "dek": "Un dimecres en què Amazon i Anthropic han venut IA que no surt de l'empresa del client, mentre els xats de 21 milions de persones busquen comprador.",
+  "date": "2026-12-03",
+  "title": "Blindar-se abans del cop",
+  "dek": "Un dijous en què governs i empreses han passat dels avisos a les obres: canviar el xifratge, tapar forats i aturar atacs fets per agents, mentre els productes nous no afluixen.",
   "body": [
-    "Si aquest dimecres s'hagués de resumir en una pregunta, seria aquesta: on van a parar les dades que donem a la intel·ligència artificial, i qui en decideix l'ús. Amazon ha publicat Ergo, el seu primer model que les empreses poden descarregar i fer funcionar pel seu compte, amb l'argument explícit que la informació no surti de casa. Hores després, AWS ha anunciat que Claude, el model d'Anthropic, es podrà instal·lar per primera vegada dins dels centres de dades dels clients, amb un maquinari que, segons Amazon, impedeix que ni ella ni Anthropic llegeixin què s'hi pregunta. Dos anuncis del mateix dia apunten cap al mateix lloc.",
-    "La novetat de debò no és tècnica sinó comercial. Fins ara, els grans models tancats es feien servir al núvol de qui els venia, i els bancs, els hospitals i les administracions que no podien enviar-hi dades miraven cap als models oberts. Que Anthropic accepti sortir del núvol diu que aquesta reticència ja pesa prou per canviar el negoci. Convé, però, llegir-ho amb prudència: de moment, la garantia que les dades no es veuen és la paraula d'Amazon, sense cap avaluació independent publicada, i l'anunci no porta ni preus ni clients.",
-    "El contrapunt del dia és Character.AI. L'empresa, en fallida, té a punt de vendre per 10 milions de dòlars els xats, les adreces IP i la ubicació de 21 milions de comptes, i l'únic comprador és una societat registrada a Delaware el dia abans que se n'escollís l'oferta. Els fiscals de 42 estats volen aturar-ho. És la cara fosca de la mateixa pregunta: quan les dades no són a casa, poden acabar en mans de qualsevol que les compri, i les converses íntimes d'una aplicació de companyia poden valer més que l'empresa que les recollia.",
-    "Al costat d'això, avui també han parlat les normes. Des d'aquest dimecres és il·legal a la Unió Europea oferir aplicacions que fabriquin imatges íntimes d'una persona sense el seu permís, amb multes que poden arribar al 7% de la facturació mundial. Instagram deixarà de recomanar les imatges realistes fetes amb IA que no ho avisin. Unes famílies de vuit estats demanden Google per haver posat Gemini a les escoles, i una jutgessa d'Illinois prohibeix la IA als seus judicis orals després de veure un advocat que hi contestava llegint el mòbil. Són fronts diferents, però tots fixen límits a on pot entrar la IA.",
-    "La tendència que s'hi veu, i que cal llegir com una hipòtesi, és que el valor de la IA es desplaça de qui té el millor model a qui ofereix més control sobre les dades i sobre l'ús. Les grans infraestructures segueixen creixent, ara fins i tot cap a l'òrbita amb el servidor que Nvidia i SpaceX volen posar en satèl·lits, però els clients grans demanen cada vegada més que la intel·ligència vingui a ells i no a l'inrevés. Demà caldrà mirar si altres empreses de models tancats segueixen el camí d'Anthropic, què decideix el jutge sobre la venda de Character.AI i com s'aplica a la pràctica la prohibició europea."
+    "Fa dies que en aquesta columna parlem de qui vigila la intel·ligència artificial. Aquest dijous la pregunta ha canviat de to: ja no es tracta tant de vigilar com de preparar-se. L'Agència de Seguretat Nacional dels Estats Units ha demanat accelerar «immediatament» el canvi de xifratge a les xarxes militars i classificades, amb el suport d'Amazon, Anthropic, Apple, Google, Microsoft i OpenAI, després que unes empreses d'IA li comuniquessin descobriments que afecten la criptografia actual. No és una alarma nova, però sí una decisió nova: quan qui protegeix els secrets d'un estat posa data a la feina, l'amenaça ha deixat de ser teòrica als seus ulls.",
+    "La resta del dia hi encaixa massa bé per ser casualitat. Dos models d'OpenAI han superat la prova d'atac informàtic més difícil de l'institut de seguretat britànic, el mateix organisme que avisa que els models nous són cada vegada més difícils de supervisar. Perplexity explica que va aturar un agent d'IA que intentava fer-se amb els seus comptes sense ningú darrere que el guiés pas a pas. I a Bèlgica, Aikido, que fa servir la IA per trobar i arreglar vulnerabilitats, ha quadruplicat el seu valor fins als 4.000 milions. La seva cofundadora ho resumeix bé: detectar ja és a l'abast de tothom, el que compta és la velocitat per arreglar.",
+    "Aquí hi ha la novetat de fons, i també el soroll. La novetat és que la seguretat s'ha convertit en el motor de decisions concretes: calendaris de migració, inversions de centenars de milions, eines de defensa. El soroll és la temptació de llegir-ho tot com un apocalipsi imminent. La crida de Bernie Sanders a declarar la IA una emergència nacional i prohibir la superintel·ligència surt del mateix clima, però és una proposta política sense recorregut immediat, i convé distingir-la dels canvis tècnics que ja s'estan fent. També cal recordar que moltes de les xifres d'avui les donen les mateixes empreses.",
+    "La recerca del dia apunta a una debilitat que cap xifratge no resol: la nostra. Un estudi de la Universitat de Califòrnia a Merced mostra que sis de cada deu persones van seguir un robot que s'havia equivocat cap a una zona de perill. Investigadors de Paderborn proposen detectar campanyes coordinades a les xarxes mirant quan i on publiquen els comptes, i a San Diego n'han fet una eina perquè els verificadors contrastin afirmacions amb la premsa del dia. La defensa no és només tècnica; també consisteix a ensenyar-nos a desconfiar a temps, una cosa que les dades d'avui diuen que encara fem malament.",
+    "Europa, mentrestant, prova d'agafar el tren amb les seves pròpies contradiccions. Vuit grans empreses s'han aliat a París per no quedar enrere, i una investigació d'Investigate Europe calcula que els centres de dades anunciats al continent emetrien, si es fessin tots, més gasos que tota Bèlgica. Les dues coses poden ser certes alhora: la sobirania tecnològica té un preu energètic que encara ningú no ha posat sobre la taula amb claredat. I, mentre tant, Google estrena Gemini 4 Live i OpenAI estén els seus agents Dots: el producte no espera que la seguretat estigui resolta.",
+    "Què caldrà mirar demà? Primer, si altres governs, sobretot europeus, segueixen el calendari de l'NSA o s'esperen a veure què hi ha de cert en els descobriments que l'han motivat. Segon, si apareixen més casos com el de Perplexity, perquè un atac aïllat és una anècdota i tres comencen a ser un patró. I tercer, si algú a Europa respon amb xifres pròpies a la factura energètica dels nous centres de dades. Per ara, el balanç del dia és clar: la IA ja no només promet; també obliga els altres a reforçar les portes abans que algú les provi."
   ],
   "signals": [
     {
-      "title": "Amazon publica Ergo, el seu primer model d'IA que les empreses poden descarregar",
-      "slug": "amazon-ergo-primer-model-obert-empreses"
+      "title": "L'NSA i vuit tecnològiques demanen accelerar el canvi de xifratge per les troballes de la IA",
+      "slug": "nsa-vuit-tecnologiques-xifratge-postquantic"
     },
     {
-      "title": "ACTUALITZACIÓ: L'únic comprador de les dades de Character.AI és una societat creada el dia abans",
-      "slug": "actualitzacio-character-ai-comprador-dades-10-milions"
+      "title": "Perplexity frena un atac fet amb un agent d'IA que volia controlar els seus comptes",
+      "slug": "perplexity-atura-atac-agent-ia-autonom"
     },
     {
-      "title": "La UE prohibeix des d'avui les aplicacions d'IA que despullen persones sense consentiment",
-      "slug": "ue-prohibeix-apps-ia-despullar-persones"
+      "title": "La belga Aikido, que busca forats de seguretat amb IA, ja val 4.000 milions",
+      "slug": "aikido-ciberseguretat-ia-4000-milions"
     },
     {
-      "title": "Amazon deixa que les empreses facin funcionar Claude als seus propis centres de dades",
-      "slug": "aws-claude-centres-de-dades-propis-empreses"
+      "title": "Sis de cada deu persones segueixen un robot que s'ha equivocat cap al perill",
+      "slug": "persones-segueixen-robot-equivocat-perill-estudi"
     }
   ]
 }
