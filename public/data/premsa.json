@@ -1,8 +1,96 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-03T05:13:03.360Z",
+ "actualitzat": "2026-12-03T08:21:47.730Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "61cfc301b4bc",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Las Bolsas europeas avanzan con los inversores pendientes de Nvidia",
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-03/la-bolsa-y-el-ibex-35.html",
+   "publicat": "2026-12-03T08:02:18.000Z"
+  },
+  {
+   "id": "5f6015794631",
+   "mitja": "Ara",
+   "font": "ara",
+   "icona": "/assets/premsa/ara.svg",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "L’advocat de Nvidia contradiu Jensen Huang davant del Congrés dels EUA",
+   "url": "https://www.ara.cat/economia/tecnologia/l-advocat-nvidia-contradiu-jensen-huang-davant-congres-dels-eua_1_5931710.html",
+   "publicat": "2026-12-03T07:59:38.000Z"
+  },
+  {
+   "id": "3fca81255935",
+   "mitja": "À Punt",
+   "font": "apunt",
+   "icona": "/assets/premsa/a-punt.ico",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Bojos per la IA, però amb trellat",
+   "url": "https://www.apuntmedia.es/programes/codi-valencia/bojos-ia-trellat_135_1912830.html",
+   "publicat": "2026-12-03T07:51:57.000Z"
+  },
+  {
+   "id": "cf38c427ecf7",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "El gran riesgo del futuro es que no se genere suficiente IA para todos y deba racionarse",
+   "url": "https://www.lavanguardia.com/vida/20261203/11698885/smr.html",
+   "publicat": "2026-12-03T07:00:00.000Z"
+  },
+  {
+   "id": "10da0ce73be5",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "El 36% de las grandes empresas europeas ya ha superado su presupuesto anual para utilizar la inteligencia artificial",
+   "url": "https://www.elperiodico.com/es/economia/20261203/grandes-empresas-europeas-superan-presupuesto-anual-para-utilizar-inteligencia-artificial-137105732",
+   "publicat": "2026-12-03T06:01:04.000Z"
+  },
+  {
+   "id": "de5713d75553",
+   "mitja": "Ara",
+   "font": "ara",
+   "icona": "/assets/premsa/ara.svg",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "La gestoria catalana amb IA Melso viatjarà a Silicon Valley",
+   "url": "https://www.ara.cat/economia/tecnologia/gestoria-catalana-ia-melso-viatjara-silicon-valley_1_5931189.html",
+   "publicat": "2026-12-03T06:00:53.000Z"
+  },
+  {
+   "id": "0704f958acb6",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Huang reconoce que se desviaron a China chips de IA de Nvidia",
+   "url": "https://www.lavanguardia.com/economia/20261203/11699609/huang-reconoce-desviaron-china-chips-ia-nvidia.html",
+   "publicat": "2026-12-03T06:00:00.000Z"
+  },
+  {
+   "id": "f7a8fad41be0",
+   "mitja": "Diari de Girona",
+   "font": "diaridegirona",
+   "icona": "/assets/premsa/diari-de-girona.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Sergio Álvarez Leiva: \"Podrà haver-hi intel·ligència artificial, però algú ha de posar el seny, algú ha de saber si una cosa està bé o no\"",
+   "url": "https://www.diaridegirona.cat/societat/2026/12/03/sergio-alvarez-leiva-podra-haver-137113208.html",
+   "publicat": "2026-12-03T05:30:12.000Z"
+  },
   {
    "id": "d4d0fb214ada",
    "mitja": "El Periódico",
@@ -24,6 +112,28 @@
    "titol": "Los clientes VIP de Bankinter multiplican por cuatro su inversión en Anthropic de la mano del 'rey' español de las startups",
    "url": "https://www.elperiodico.com/es/economia/20261203/programado-clientes-vip-bankinter-multiplican-137097246",
    "publicat": "2026-12-03T05:00:48.000Z"
+  },
+  {
+   "id": "3f7b4c8355a7",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Huang se compromete ante el Senado a reforzar el control interno en Nvidia para evitar el contrabando de chips a China",
+   "url": "https://elpais.com/us/2026-12-03/huang-se-compromete-ante-el-senado-a-reforzar-el-control-interno-en-nvidia-para-evitar-el-contrabando-de-chips-a-china.html",
+   "publicat": "2026-12-03T04:43:49.000Z"
+  },
+  {
+   "id": "fbef07b9b972",
+   "mitja": "Diari d'Andorra",
+   "font": "diariandorra",
+   "icona": "/assets/premsa/diari-d-andorra.ico",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Mare IA",
+   "url": "https://www.diariandorra.ad/opinio/foc-i-lloc/261203/mare-ia_210208.html",
+   "publicat": "2026-12-03T04:42:42.000Z"
   },
   {
    "id": "6138b8c7b8a2",
@@ -2668,116 +2778,6 @@
    "publicat": "2026-11-26T16:47:57.000Z",
    "noticia": "congres-vielha-ia-aranes-llengues-minoritaries",
    "noticiaTitol": "El congrés de Vielha estrena un sistema de traducció i subtítols automàtics en aranès, i la síndica d'Aran vol una factoria audiovisual en aquesta llengua"
-  },
-  {
-   "id": "0f44e850b6a1",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "IA en las plataformas de 'streaming' musical: desde el veto en Tidal a la apuesta por las etiquetas en Spotify y YouTube",
-   "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/11/26/2758373/plataformas-streaming-musical-desde-veto-tidal-apuesta-por-etiquetas-spotify-youtube.html",
-   "publicat": "2026-11-26T15:44:00.000Z"
-  },
-  {
-   "id": "103d07812ade",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La inteligencia artificial obliga a universidades y empresas audiovisuales a replantear la formación de los futuros profesionales",
-   "url": "https://www.lavanguardia.com/television/20261126/11694221/inteligencia-artificial-obliga-universidades-empresas-audiovisuales-replantear-formacion-futuros-profesionales.html",
-   "publicat": "2026-11-26T15:29:58.000Z"
-  },
-  {
-   "id": "ecc53bce9bb3",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Nvidia paraliza la exportación de chips al sureste asiático",
-   "url": "https://www.ultimahora.es/noticias/internacional/2026/11/26/2758271/nvidia-paraliza-exportacion-chips-sureste-asiatico.html",
-   "publicat": "2026-11-26T14:09:00.000Z"
-  },
-  {
-   "id": "90aaa04af062",
-   "mitja": "El Nacional",
-   "font": "elnacional-oneconomia",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Deloitte situa l'adopció de la IA i la gestió del talent com a grans reptes",
-   "url": "https://www.elnacional.cat/oneconomia/ca/empreses/deloitte-situa-adopcio-ia-gestio-talent-com-grans-reptes_1731872_102.html",
-   "publicat": "2026-11-26T13:13:10.000Z"
-  },
-  {
-   "id": "96bb0108f5ce",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "De prohibir las redes sociales a menores a la IA: las propuestas digitales de los partidos para las elecciones del 29N",
-   "url": "https://www.elperiodico.com/es/politica/20261126/prohibir-redes-sociales-menores-centros-datos-ia-elecciones-29n-programa-psoe-pp-vox-frente-amplio-136748259",
-   "publicat": "2026-11-26T13:01:01.000Z"
-  },
-  {
-   "id": "c3bd1d045cc4",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Sacrificios automatizados o robots humanoides en la cadena de producción: la industria cárnica se prepara ante los desafíos de la IA",
-   "url": "https://www.lavanguardia.com/local/girona/20261126/11693989/sacrificios-automatizados-robots-humanoides-cadena-produccion-industria-carnica-prepara-desafios-ia.html",
-   "publicat": "2026-11-26T12:52:21.000Z"
-  },
-  {
-   "id": "806f8146c552",
-   "mitja": "Ara",
-   "font": "ara",
-   "icona": "/assets/premsa/ara.svg",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "El vídeo de Marc Giró a l’ARA: una conversa delirant amb la IA",
-   "url": "https://www.ara.cat/media/video-marc-giro-l-ara-conversa-delirant-ia_1_5923644.html",
-   "publicat": "2026-11-26T11:50:37.000Z"
-  },
-  {
-   "id": "cfa9a0449941",
-   "mitja": "Diari de Girona",
-   "font": "diaridegirona",
-   "icona": "/assets/premsa/diari-de-girona.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "La indústria càrnia catalana debat a Girona les potencialitats de la IA per ser més competitiva i guanyar eficiència",
-   "url": "https://www.diaridegirona.cat/economia/2026/11/26/industria-carnia-catalana-debat-girona-136875997.html",
-   "publicat": "2026-11-26T11:44:41.000Z"
-  },
-  {
-   "id": "31fac3fe00c9",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Cómo verificar los datos del debate a cuatro: esta herramienta de IA permite comprobar las mentiras e inexactitudes de los candidatos a las elecciones del 29N",
-   "url": "https://www.lavanguardia.com/neo/ia/20261126/11693970/verificar-datos-debate-cuatro-herramienta-ia-comprobar-mentiras-inexactitudes-candidatos-elecciones-29n.html",
-   "publicat": "2026-11-26T11:41:52.000Z"
-  },
-  {
-   "id": "3325d27f9cd4",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "LALIGA impulsa su transformación con Copilot Cowork y se sitúa entre los líderes en su adopción en España",
-   "url": "https://www.ultimahora.es/noticias/comunicados-empresariales/2026/11/26/2758343/laliga-impulsa-transformacion-copilot-cowork-situa-entre-lideres-adopcion-espana.html",
-   "publicat": "2026-11-26T11:03:00.000Z"
   }
  ]
 }
