@@ -101,6 +101,18 @@ window.IA_SERIES = {
       "href": "https://civicai.cat/participa/"
     }
   },
+  "veus-de-l-acia": {
+    "nom": "Veus de l’ACIA",
+    "cami": "/veus-de-l-acia",
+    "entitat": "ACIA",
+    "web": "https://acia.cat/",
+    "logo": "/assets/entitats/acia.png",
+    "descripcio": "La sèrie on escriuen sòcies i socis de l’ACIA, l’Associació Catalana d’Intel·ligència Artificial, que des del 1994 aplega la recerca en intel·ligència artificial dels territoris de parla catalana: la ciència que hi ha darrere dels sistemes intel·ligents.",
+    "crida": {
+      "text": "Coneix l’ACIA",
+      "href": "https://acia.cat/"
+    }
+  },
   "veus-de-l-administracio": {
     "nom": "Veus de l’administració",
     "cami": "/veus-de-l-administracio",

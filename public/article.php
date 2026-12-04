@@ -256,7 +256,7 @@ $shareText = rawurlencode((string) $article['title']);
   <?php else: ?><meta name="robots" content="noindex"><?php endif; ?>
   <link rel="preload" href="/assets/fonts/onest-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/fonts.css?v=2026112601">
-  <link rel="stylesheet" href="./editorial.css?v=2026112602"><link rel="stylesheet" href="./eixos.css?v=2026110301"><script defer src="./shared.js?v=2026110401"></script>
+  <link rel="stylesheet" href="./editorial.css?v=2026112602"><link rel="stylesheet" href="./eixos.css?v=2026110301"><script defer src="./shared.js?v=2026120401"></script>
   <?php if ($videoId !== ''): ?><link rel="stylesheet" href="./video.css?v=2026100601a"><script defer src="./video.js?v=2026100601a"></script><?php endif; ?>
   <style>.tts-player{display:flex;flex-wrap:wrap;align-items:center;gap:10px}.tts-player button,.tts-speed select{font-family:inherit}.tts-player button{padding:9px 13px;border:1px solid #dfe3eb;background:#fff;color:#233a82;cursor:pointer}.tts-player [hidden]{display:none}.tts-player audio{width:100%;max-width:430px}.tts-note,.tts-speed{font-size:11px;color:#5d6472}.article-hero-figure{margin:0}.article-hero-caption{margin:8px 0 0;font-size:12px;line-height:1.4;color:#5d6472;text-align:right}.article-hero-caption a{color:inherit;text-decoration:underline;text-underline-offset:2px}</style>
   <script defer src="/comptador.js?v=2026110501"></script><script defer src="/tipografia.js?v=2026112602"></script>

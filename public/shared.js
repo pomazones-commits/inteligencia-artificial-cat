@@ -79,6 +79,12 @@
       logo: '/assets/entitats/civicai.png',
       crida: { text: 'Associa’t a CIVICAi', href: 'https://civicai.cat/participa/' },
       serie: { text: 'Veus de CIVICAi', href: '/veus-de-civicai' }
+    },
+    {
+      nom: 'ACIA',
+      web: 'https://acia.cat/',
+      logo: '/assets/entitats/acia.png',
+      serie: { text: 'Veus de l’ACIA', href: '/veus-de-l-acia' }
     }
   ];
 

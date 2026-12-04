@@ -68,7 +68,7 @@ $paragraphs = array_values(array_filter(array_map('trim', preg_split('/\n\n+/', 
 <?php endif; ?>
 <link rel="stylesheet" href="/fonts.css?v=2026112601">
 <link rel="stylesheet" href="./editorial.css?v=2026112602">
-<script defer src="./shared.js?v=2026110401"></script>
+<script defer src="./shared.js?v=2026120401"></script>
   <script defer src="/comptador.js?v=2026110501"></script>
 </head>
 <body class="editorial-body">
