@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Barcelona",
+    "category": "IA I SOCIETAT",
+    "date": "04.12.2026",
+    "title": "Fabrex, que gestiona fàbriques amb agents d'IA, guanya el premi a la startup catalana de l'any",
+    "summary": "La plataforma automatitza els pressupostos, la planificació i el seguiment de les fàbriques que fan sèries curtes. Va guanyar la Catalan Pitch Competition d'ACCIÓ al Tech Spirit Barcelona.",
+    "detail": "Cada any, ACCIÓ, l'agència per a la competitivitat de l'empresa del Departament d'Empresa i Treball, tria la startup catalana de l'any a la Catalan Pitch Competition, que forma part del Tech Spirit Barcelona, la trobada de l'ecosistema tecnològic que impulsa Tech Barcelona. L'edició d'enguany s'ha fet dimecres i dijous a la Llotja de Mar de Barcelona. Els guanyadors dels dos anys anteriors van ser YPlasma i Shinephi.\n\nEl premi del 2026 ha estat per a Fabrex, una empresa que ha creat una plataforma d'agents d'intel·ligència artificial per gestionar fàbriques que treballen amb sèries de producció curtes i molt variables. Segons ACCIÓ, la plataforma rep cada encàrrec que arriba a la fàbrica, en calcula el preu segons les circumstàncies de cada cas, en planifica la producció i en fa el seguiment, i així digitalitza tràmits administratius que encara es fan a mà. Al concurs s'hi van presentar 140 empreses emergents, de les quals 24 van arribar a la final: el públic en va triar 15 dimecres i un jurat d'onze inversors de capital de risc va decidir el guanyador dijous. El premi el va lliurar el director executiu d'ACCIÓ, Joan Romero.\n\nEl guardó és un aparador per a una empresa d'IA aplicada a la indústria, un àmbit menys vistós que els assistents de consum però on l'automatització pot tenir efectes directes en la productivitat de les pimes. Entre els finalistes hi havia moltes altres empreses que fan servir la IA en salut, tecnologies de la informació i indústria, com Meadow AI, Timbal Tech o Apeiron Agents. Durant la trobada, ACCIÓ va organitzar més de 600 reunions entre empreses emergents i una setantena d'inversors.\n\nLa nota d'ACCIÓ no dona xifres de clients, de facturació ni de finançament de Fabrex, ni explica quins resultats ha obtingut la plataforma a les fàbriques que ja la fan servir. Segons el directori d'empreses emergents de Catalunya, Fabrex té la seu a Lleida i es va fundar el 2023. El premi reconeix la proposta i el model de negoci davant d'un jurat d'inversors, no és una avaluació independent de l'eficàcia de l'eina.",
+    "source": "ACCIÓ (Generalitat de Catalunya)",
+    "url": "https://www.accio.gencat.cat/ca/accio/premsa-comunicacio/cercador-premsa-actualitat/article/20261203-startup-catalana-any-tech-spirit",
+    "image": "./assets/fabrex-startup-catalana-any-2026-agents-ia-fabriques-20261204.jpg",
+    "slug": "fabrex-startup-catalana-any-2026-agents-ia-fabriques"
+  },
+  {
     "place": "Elx",
     "category": "IA I SOCIETAT",
     "date": "03.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://naciodigital.cat/societat/novetats-per-sollicitar-la-discapacitat-tramit-conjunt-amb-la-dependencia-i-incorporacio-de-la-ia.html",
     "image": "./assets/govern-ia-revisar-documents-sollicituds-discapacitat-20261201.jpg",
     "slug": "govern-ia-revisar-documents-sollicituds-discapacitat"
-  },
-  {
-    "place": "Barcelona",
-    "category": "IA I SOCIETAT",
-    "date": "01.12.2026",
-    "title": "La barcelonina LLM Pulse ajuda més de 300 empreses a sortir a les respostes de ChatGPT",
-    "summary": "La startup vigila com parlen de cada marca ChatGPT, Gemini, Perplexity, Claude i els resums d'IA de Google. Té els Estats Units com a primer mercat i vol facturar 1,2 milions aquest any.",
-    "detail": "Durant vint anys, les empreses han pagat perquè el seu web sortís a la primera pàgina de Google. Ara que molta gent pregunta directament a un assistent d'IA què ha de comprar o què ha de visitar, ha nascut una disciplina nova, l'optimització per a motors generatius (GEO, per les sigles en anglès): aconseguir que la IA esmenti la teva marca a la resposta. Una de les empreses que s'hi dediquen és LLM Pulse, una startup de Barcelona fundada per Daniel Peris, Esteve Castells i Adrián Rojas.\n\nSegons explica El Nacional, l'eina funciona així: la marca defineix les preguntes que li podrien fer els seus clients potencials, com ara «què visitar a Barcelona», i LLM Pulse les fa a ChatGPT, Gemini, Perplexity, Claude i els resums d'IA del cercador de Google, en diversos països i idiomes. Després informa de si la IA recomana la marca, en quina posició, què en diu, quins competidors hi surten i quins webs fa servir com a font, i assenyala on pot millorar: informació del web que la IA entén malament, continguts que cal reforçar o webs molt citats on la marca no apareix. En un any de funcionament hi han contractat més de 300 empreses i agències, entre elles Metricool, iLovePDF, Coches.net, Softonic i la Casa Batlló, i el primer mercat ja són els Estats Units.\n\nL'empresa diu que és rendible i que vol créixer sense dependre d'inversors. L'objectiu és arribar a 1,2 milions d'euros d'ingressos recurrents a finals del 2026 i entre 2,5 i 3 milions el 2027. El cas il·lustra com l'ús dels assistents d'IA per buscar informació canvia el negoci del màrqueting digital, i que una empresa petita de Barcelona hi pot competir en el mercat nord-americà.\n\nLes xifres d'ingressos són objectius de la mateixa empresa, no resultats auditats, i l'article no diu quanta gent hi treballa. El reportatge, a més, forma part d'una sèrie publicada amb el suport del Departament de la Presidència de la Generalitat. Les recomanacions dels assistents d'IA canvien sovint i depenen de com es formula cada pregunta, de manera que aparèixer-hi avui no garanteix sortir-hi demà.",
-    "source": "El Nacional (ON ECONOMIA)",
-    "url": "https://www.elnacional.cat/oneconomia/ca/empreses/aquest-es-posicionador-cercadors-ia-conquereix-eua-barcelona_1733225_102.html",
-    "image": "./assets/llm-pulse-barcelona-marques-respostes-ia-20261201.jpg",
-    "slug": "llm-pulse-barcelona-marques-respostes-ia"
   }
 ];
