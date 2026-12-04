@@ -1,33 +1,33 @@
 window.IA_REFLEXIO_DIARIA = {
-  "date": "2026-12-03",
-  "title": "Blindar-se abans del cop",
-  "dek": "Un dijous en què governs i empreses han passat dels avisos a les obres: canviar el xifratge, tapar forats i aturar atacs fets per agents, mentre els productes nous no afluixen.",
+  "date": "2026-12-04",
+  "title": "La borsa dubta, la clínica avança",
+  "dek": "Un divendres de diners que no arriben i de controls que s'estrenyen, mentre la IA mèdica acumula resultats discrets i ben mesurats.",
   "body": [
-    "Fa dies que en aquesta columna parlem de qui vigila la intel·ligència artificial. Aquest dijous la pregunta ha canviat de to: ja no es tracta tant de vigilar com de preparar-se. L'Agència de Seguretat Nacional dels Estats Units ha demanat accelerar «immediatament» el canvi de xifratge a les xarxes militars i classificades, amb el suport d'Amazon, Anthropic, Apple, Google, Microsoft i OpenAI, després que unes empreses d'IA li comuniquessin descobriments que afecten la criptografia actual. No és una alarma nova, però sí una decisió nova: quan qui protegeix els secrets d'un estat posa data a la feina, l'amenaça ha deixat de ser teòrica als seus ulls.",
-    "La resta del dia hi encaixa massa bé per ser casualitat. Dos models d'OpenAI han superat la prova d'atac informàtic més difícil de l'institut de seguretat britànic, el mateix organisme que avisa que els models nous són cada vegada més difícils de supervisar. Perplexity explica que va aturar un agent d'IA que intentava fer-se amb els seus comptes sense ningú darrere que el guiés pas a pas. I a Bèlgica, Aikido, que fa servir la IA per trobar i arreglar vulnerabilitats, ha quadruplicat el seu valor fins als 4.000 milions. La seva cofundadora ho resumeix bé: detectar ja és a l'abast de tothom, el que compta és la velocitat per arreglar.",
-    "Aquí hi ha la novetat de fons, i també el soroll. La novetat és que la seguretat s'ha convertit en el motor de decisions concretes: calendaris de migració, inversions de centenars de milions, eines de defensa. El soroll és la temptació de llegir-ho tot com un apocalipsi imminent. La crida de Bernie Sanders a declarar la IA una emergència nacional i prohibir la superintel·ligència surt del mateix clima, però és una proposta política sense recorregut immediat, i convé distingir-la dels canvis tècnics que ja s'estan fent. També cal recordar que moltes de les xifres d'avui les donen les mateixes empreses.",
-    "La recerca del dia apunta a una debilitat que cap xifratge no resol: la nostra. Un estudi de la Universitat de Califòrnia a Merced mostra que sis de cada deu persones van seguir un robot que s'havia equivocat cap a una zona de perill. Investigadors de Paderborn proposen detectar campanyes coordinades a les xarxes mirant quan i on publiquen els comptes, i a San Diego n'han fet una eina perquè els verificadors contrastin afirmacions amb la premsa del dia. La defensa no és només tècnica; també consisteix a ensenyar-nos a desconfiar a temps, una cosa que les dades d'avui diuen que encara fem malament.",
-    "Europa, mentrestant, prova d'agafar el tren amb les seves pròpies contradiccions. Vuit grans empreses s'han aliat a París per no quedar enrere, i una investigació d'Investigate Europe calcula que els centres de dades anunciats al continent emetrien, si es fessin tots, més gasos que tota Bèlgica. Les dues coses poden ser certes alhora: la sobirania tecnològica té un preu energètic que encara ningú no ha posat sobre la taula amb claredat. I, mentre tant, Google estrena Gemini 4 Live i OpenAI estén els seus agents Dots: el producte no espera que la seguretat estigui resolta.",
-    "Què caldrà mirar demà? Primer, si altres governs, sobretot europeus, segueixen el calendari de l'NSA o s'esperen a veure què hi ha de cert en els descobriments que l'han motivat. Segon, si apareixen més casos com el de Perplexity, perquè un atac aïllat és una anècdota i tres comencen a ser un patró. I tercer, si algú a Europa respon amb xifres pròpies a la factura energètica dels nous centres de dades. Per ara, el balanç del dia és clar: la IA ja no només promet; també obliga els altres a reforçar les portes abans que algú les provi."
+    "Aquest divendres la intel·ligència artificial ha mostrat dues cares que gairebé no es toquen. A la borsa i als despatxos, el dia ha anat de diners que no arriben i de controls que s'estrenyen: segons The Wall Street Journal, OpenAI ha tancat el novembre amb uns ingressos anualitzats d'uns 50.000 milions de dòlars, gairebé un 20% per sota del seu objectiu intern, i els fabricants de xips ho han pagat abans d'obrir Wall Street. Als hospitals i als laboratoris, en canvi, la IA ha continuat fent una feina discreta i mesurable, publicada en revistes revisades i amb els límits escrits al costat de cada resultat.",
+    "La part del soroll és fàcil de veure. El mateix dia que OpenAI encalla, Cognition, l'empresa de l'agent programador Devin, diu que ja val 78.000 milions, i la xinesa MiniMax presenta un model de 2,74 bilions de paràmetres pensat per funcionar amb xips de Huawei. Les xifres continuen creixent per una banda mentre per l'altra es pregunta qui ho pagarà tot. No és la primera vegada que la borsa castiga la IA aquestes setmanes, però ara el dubte toca el client més gran de capacitat de càlcul del món, i això fa que la pregunta s'estengui a tota la cadena.",
+    "L'altre fil del dia és el control, i avança per tres carrils alhora. La Casa Blanca fixa terminis als grans laboratoris perquè tinguin equips de seguretat i auditors externs abans del 31 de desembre. Brussel·les conclou de manera preliminar que Meta no frena prou els anuncis fraudulents, també els que suplanten personatges públics amb vídeos fets amb IA. I la mateixa indústria es posa límits: DeepSeek, que s'havia fet un nom amb models oberts, es reserva ara el dret de no publicar els més potents, mentre se sap que l'NSA va demanar a OpenAI i Anthropic que aturessin la recerca per trencar xifratges.",
+    "Mentrestant, la medicina ha omplert mig dia. Una IA de Cambridge ha trobat tots els càncers de ronyó d'un cribratge fet amb TAC; una altra, de Singapur, llegeix les cicatrius de l'ADN dels tumors per preveure qui respondrà a la quimioteràpia amb platí; el MIT preveu complicacions de l'embaràs amb dades de visites habituals i detecta qui pren antidepressius per la respiració mentre dorm, i al Mass General Brigham quatre de sis models han detectat gairebé tots els missatges urgents dels pacients. Cap d'aquests sistemes no s'aplica encara a la consulta, i tots demanen més validació. Però són resultats concrets, no promeses.",
+    "El contrast té una lectura que de moment és només una hipòtesi. La IA que genera titulars financers és la dels models generals que han de justificar inversions enormes; la que avança sense fer soroll és la que s'entrena per a una tasca concreta, amb dades clíniques i un criteri humà per comparar-s'hi. Fins i tot l'estudi de Rutgers, segons el qual una de cada cinc converses amb ChatGPT és sobre salut, apunta el mateix: la gent ja busca a la IA respostes mèdiques, i la confiança dependrà més d'aquesta feina pacient que de les valoracions de borsa. A Barcelona, la Casa de Misericòrdia n'ha donat un altre exemple, lluny de la medicina: ha fet servir la IA per recuperar els noms de 2.686 refugiats de la Guerra Civil.",
+    "Per a la setmana vinent queden tres coses per mirar. Primer, si la caiguda d'avui és un mal dia o el començament d'una revisió de les expectatives sobre els ingressos de la IA. Segon, com responen els grans laboratoris als terminis de Washington, i Meta a Brussel·les, ara que totes dues bandes de l'Atlàntic han passat de les advertències als expedients. I tercer, si algun dels sistemes mèdics d'avui fa el pas que de debò importa: un assaig prospectiu amb pacients reals. Mentre això no arribi, la distància entre el que la IA promet als inversors i el que demostra davant d'un metge continuarà sent el millor termòmetre del sector."
   ],
   "signals": [
     {
-      "title": "L'NSA i vuit tecnològiques demanen accelerar el canvi de xifratge per les troballes de la IA",
-      "slug": "nsa-vuit-tecnologiques-xifratge-postquantic"
+      "title": "Les accions de la IA cauen perquè OpenAI no arriba als ingressos que s'havia fixat",
+      "slug": "openai-ingressos-estancats-caiguda-borsa-ia"
     },
     {
-      "title": "Perplexity frena un atac fet amb un agent d'IA que volia controlar els seus comptes",
-      "slug": "perplexity-atura-atac-agent-ia-autonom"
+      "title": "La Casa Blanca fixa terminis als grans laboratoris d'IA per controlar la seguretat dels models",
+      "slug": "casa-blanca-terminis-seguretat-laboratoris-ia"
     },
     {
-      "title": "La belga Aikido, que busca forats de seguretat amb IA, ja val 4.000 milions",
-      "slug": "aikido-ciberseguretat-ia-4000-milions"
+      "title": "Una IA de Cambridge detecta els 13 càncers de ronyó d'un cribratge fet amb TAC",
+      "slug": "ia-cambridge-cancer-ronyo-cribratge-tac"
     },
     {
-      "title": "Sis de cada deu persones segueixen un robot que s'ha equivocat cap al perill",
-      "slug": "persones-segueixen-robot-equivocat-perill-estudi"
+      "title": "Quatre de sis models d'IA detecten gairebé tots els missatges urgents dels pacients",
+      "slug": "ia-missatges-urgents-pacients-portal"
     }
   ],
   "read": "3 MIN",
-  "words": 615
+  "words": 649
 };
