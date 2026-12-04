@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Illes Balears",
+    "category": "IA I SOCIETAT",
+    "date": "04.12.2026",
+    "title": "La UIB aposta per proves orals davant l'ús de la IA entre els alumnes",
+    "summary": "La Universitat de les Illes Balears preveu un comitè d'ètica de la IA, infraestructures pròpies i formació per a tota la comunitat. Les valoracions orals serien una opció per a cada assignatura, no una norma general.",
+    "detail": "Les universitats busquen com adaptar-se a uns estudiants que ja fan servir la intel·ligència artificial per prendre apunts, buscar pistes o corregir els treballs. La Universitat de les Illes Balears (UIB) ja tenia des d'aquest any un reglament sobre l'ús de la IA generativa a la docència dels graus i màsters oficials, i ara hi ha sumat un pla més ampli.\n\nAquest divendres, la vicerectora d'Innovació i Transformació Digital, Loren Carrasco, i el seu adjunt, Pere Bibiloni, han presentat l'Estratègia d'Intel·ligència Artificial de la UIB per al període 2026-2030. El document, elaborat durant quatre mesos per quatre grups de treball amb més de 40 persones i sotmès després a exposició pública, abasta la docència, la recerca, el govern de la institució i la gestió. Preveu crear un Comitè d'Ètica i Supervisió de la IA, desenvolupar infraestructures i serveis propis, formar tota la comunitat universitària i reduir la càrrega burocràtica dels investigadors.\n\nA la docència, el canvi més visible és el de l'avaluació. La UIB proposa redissenyar-la, fer un seguiment més continu dels treballs i fer servir valoracions orals, per exemple preguntes a l'alumne, per comprovar que ha fet la feina. Carrasco ha precisat que això no vol dir generalitzar els exàmens orals i que dependrà de cada assignatura i del criteri del professorat. Segons la vicerectora, la IA ha de reforçar les capacitats de l'estudiant i no substituir-les.\n\nDe moment és un full de ruta: la notícia no detalla calendari ni pressupost per a les mesures, i l'efecte de les valoracions orals dependrà de com les apliqui cada professor. La vicerectora assegura que la UIB és una de les primeres universitats de l'Estat a aprovar una estratègia d'aquest tipus.",
+    "source": "Última Hora",
+    "url": "https://www.ultimahora.es/noticias/local/2026/12/04/2763863/valoraciones-orales-aparecen-uib-como-formula-docente-ante-uso-por-alumnos.html",
+    "image": "./assets/uib-estrategia-intelligencia-artificial-2026-2030-20261204.jpg",
+    "slug": "uib-estrategia-intelligencia-artificial-2026-2030"
+  },
+  {
     "place": "Barcelona",
     "category": "IA I SOCIETAT",
     "date": "04.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.totcerdanyola.cat/actualitat/societat/generalitat-vol-formar-universitaris-en-intelligencia-artificial-partir-2027_2244414102.html",
     "image": "./assets/govern-universitats-formacio-ia-estudiants-professorat-2027-20261202.jpg",
     "slug": "govern-universitats-formacio-ia-estudiants-professorat-2027"
-  },
-  {
-    "place": "Barcelona",
-    "category": "IA I SOCIETAT",
-    "date": "02.12.2026",
-    "title": "Una de cada quatre empreses catalanes ja fa servir la IA, segons la Cambra de Barcelona",
-    "summary": "L'informe anual de la Cambra de Comerç de Barcelona i l'AMB situa l'ús de la IA en el 24% de les empreses catalanes de deu treballadors o més, per sobre de la mitjana espanyola i europea.",
-    "detail": "La Cambra de Comerç de Barcelona i l'Àrea Metropolitana de Barcelona (AMB) han presentat aquest dimecres l'edició del 2026 de l'informe «La metròpoli de Barcelona: invertir, treballar i viure», que cada any fa balanç de l'economia de l'àrea metropolitana. L'han presentat el president de la Cambra, Josep Santacreu; la directora d'Anàlisi Econòmica de la Cambra, Carme Poveda, i el vicepresident de Desenvolupament Social i Econòmic de l'AMB, Jordi Valls.\n\nSegons l'informe, el 24% de les empreses catalanes de deu treballadors o més ja fan servir alguna tecnologia d'intel·ligència artificial, més del doble que fa dos anys, quan eren el 10,7%. La xifra és superior a la del conjunt d'Espanya (20,3%), a la de la Unió Europea (20%) i a la de la zona euro (21,4%). Per sectors, la IA és més present als serveis (27,4%) que a la indústria i la construcció (17,7%). L'informe també compta 402 empreses emergents de tecnologia profunda a Catalunya, 28 més que un any abans, i el 77% són a l'àrea metropolitana.\n\nLes dades indiquen que l'adopció de la IA a les empreses catalanes avança més de pressa que a la resta d'Europa i que ja no és cosa només de les grans companyies. La Cambra, però, alerta d'un fre que no té res a veure amb la tecnologia: la manca de sòl i d'espais per a les empreses, amb les naus industrials i les oficines disponibles al nivell més baix de la sèrie, cosa que encareix els preus.\n\nLa xifra mesura si una empresa fa servir alguna eina d'IA, no quant la fa servir ni amb quins resultats, i no inclou les empreses de menys de deu treballadors, que són la majoria del teixit català. Les dades s'han conegut a través de la premsa i la Cambra no n'ha publicat encara el document complet al seu web.",
-    "source": "Catalunya Press",
-    "url": "https://www.catalunyapress.cat/article/societat/2026-12-02/6118126-lauge-ia-i-rcord-demprenedoria-barcelona-topa-amb-greu-escassetat-sl-empresarial",
-    "image": "./assets/cambra-amb-empreses-catalanes-ia-24-per-cent-20261202.jpg",
-    "slug": "cambra-amb-empreses-catalanes-ia-24-per-cent"
   }
 ];
