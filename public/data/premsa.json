@@ -1,8 +1,19 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-04T17:14:44.203Z",
+ "actualitzat": "2026-12-04T17:28:26.122Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "e8aee65db1df",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La IA obliga a las empresas a reinventar la gestión del talento",
+   "url": "https://www.levante-emv.com/economia/2026/12/04/la-ia-obliga-a-las-empresas-a-reiventar-la-gestion-de-talento-137153784.html",
+   "publicat": "2026-12-04T17:26:04.000Z"
+  },
   {
    "id": "ba1659bbfd5c",
    "mitja": "Cinco Días",
@@ -2751,17 +2762,6 @@
    "titol": "Un banco de pruebas mide la fiabilidad real de los agentes de IA al delegar tareas complejas",
    "url": "https://www.lasprovincias.es/tecnologia/banco-pruebas-mide-fiabilidad-rlt_arx-20261130071129-nt.html",
    "publicat": "2026-11-30T07:25:29.000Z"
-  },
-  {
-   "id": "c2aea363fefc",
-   "mitja": "Ara",
-   "font": "ara",
-   "icona": "/assets/premsa/ara.svg",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Nvidia trontolla, però la borsa continua",
-   "url": "https://empreses.ara.cat/opinio/nvidia-trontolla-borsa-continua_129_5926844.html",
-   "publicat": "2026-11-30T06:00:57.000Z"
   }
  ]
 }
