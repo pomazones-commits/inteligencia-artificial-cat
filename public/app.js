@@ -15,7 +15,7 @@
   // fitxer vell amb el segell de l'hora en curs (12.10.2026: la tribuna nova no
   // sortia a la portada fins a l'hora següent). Puja aquesta versió (i el ?v=
   // d'app.js a index.html) cada vegada que publiquis una tribuna o un estudi.
-  const VERSIO_MANUAL = '2026120407b';
+  const VERSIO_MANUAL = '2026120408';
   const MANUALS = ['./tribuna.js', './tribuna-arxiu.js', './estudis.js', './estudis-arxiu.js', './series.js', './empresa.js'];
   const loadScript = src => new Promise(resolve => {
     const script = document.createElement('script');
@@ -333,11 +333,13 @@
       if (story.sourceUrl) aLaGraella.add(`u:${story.sourceUrl}`);
       if (story.title) aLaGraella.add(`t:${story.title}`);
     });
+    // 04.12.2026 (en Rafael): la targeta del radar obre l'article propi (article.php?slug=…),
+    // no la notícia de la premsa; l'enllaç a la font ja surt dins de l'article.
     const radarItems = radar.slice(0, 8);
     const esRepetida = item => aLaGraella.has(`u:${item.url}`) || aLaGraella.has(`t:${item.title}`);
     const marcaRepetides = radarItems.filter(item => !esRepetida(item)).length >= 3;
     document.querySelector('#radar-grid').innerHTML = radarItems.map(item => `
-      <a class="radar-card${marcaRepetides && esRepetida(item) ? ' radar-card--repetida' : ''}" href="${escapeHTML(item.url || '#')}" ${item.url ? 'target="_blank" rel="noreferrer"' : ''}>
+      <a class="radar-card${marcaRepetides && esRepetida(item) ? ' radar-card--repetida' : ''}" href="${escapeHTML(storyHref(item))}" ${!item.slug && item.url ? 'target="_blank" rel="noreferrer"' : ''}>
         ${radarThumb(item)}
         <p class="radar-card__place"><span>${escapeHTML(item.place)} · ${escapeHTML(item.category)}</span><span>${escapeHTML(item.date)}</span></p>
         <h3>${escapeHTML(item.title)}</h3>
