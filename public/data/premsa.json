@@ -1,6 +1,6 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-04T13:13:12.470Z",
+ "actualitzat": "2026-12-04T16:05:06.201Z",
  "fonts": 44,
  "articles": [
   {
@@ -45,7 +45,7 @@
    "ambit": "catala",
    "titol": "Amazon endurece el control sobre los juguetes con IA tras detectarse que reproducen contenidos sexuales y violentos",
    "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/04/2763827/amazon-endurece-control-sobre-juguetes-tras-detectarse-reproducen-contenidos-sexuales-violentos.html",
-   "publicat": "2026-12-04T11:45:27.000Z"
+   "publicat": "2026-12-04T11:45:00.000Z"
   },
   {
    "id": "4eaa3596cc28",
@@ -612,9 +612,9 @@
   },
   {
    "id": "b2579f7d4360",
-   "mitja": "Ara Balears",
-   "font": "arabalears",
-   "icona": "/assets/premsa/ara-balears.svg",
+   "mitja": "Ara",
+   "font": "ara",
+   "icona": "/assets/premsa/ara.svg",
    "llengua": "ca",
    "ambit": "catala",
    "titol": "Huang admet que hi va haver desviament de xips de Nvidia a la Xina",
@@ -898,9 +898,9 @@
   },
   {
    "id": "ab08eaca1f1c",
-   "mitja": "Ara Balears",
-   "font": "arabalears",
-   "icona": "/assets/premsa/ara-balears.svg",
+   "mitja": "Ara",
+   "font": "ara",
+   "icona": "/assets/premsa/ara.svg",
    "llengua": "ca",
    "ambit": "catala",
    "titol": "El preu ambiental de la cursa per la IA: els centres de dades previstos a Europa contaminaran més que Bèlgica",
