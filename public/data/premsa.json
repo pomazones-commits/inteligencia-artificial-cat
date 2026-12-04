@@ -1,8 +1,85 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-04T06:54:06.428Z",
+ "actualitzat": "2026-12-04T09:12:58.223Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "356a4368ad67",
+   "mitja": "Información",
+   "font": "informacion-totes",
+   "icona": "/assets/premsa/informacion.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "L’eMove Internacional Festival premia un curtmetratge de ficció amb IA realitzat per alumnat de l’IES Bahía de Babel",
+   "url": "https://www.informacion.es/sociedad/2026/12/04/l-emove-internacional-festival-premia-137172633.html",
+   "publicat": "2026-12-04T09:07:16.000Z"
+  },
+  {
+   "id": "2a820e1a4478",
+   "mitja": "El Nacional",
+   "font": "elnacional-oneconomia",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "L'Ibex-35 obre a remolc de Wall Street i les amenaces de seguretat en el desenvolupament de la IA",
+   "url": "https://www.elnacional.cat/oneconomia/ca/mercats/ibex-35-obre-remolc-wall-street-amenaces-seguretat-en-desenvolupament-ia_1735746_102.html",
+   "publicat": "2026-12-04T08:45:13.000Z"
+  },
+  {
+   "id": "bb94a3a18e65",
+   "mitja": "Información",
+   "font": "informacion",
+   "icona": "/assets/premsa/informacion.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Bioordenadores con 200.000 neuronas humanas: ya se alquilan y entrenan como alternativa a la IA",
+   "url": "https://www.informacion.es/tendencias21/2026/12/04/bioordenadores-200-000-neuronas-humanas-137171674.html",
+   "publicat": "2026-12-04T08:40:42.000Z"
+  },
+  {
+   "id": "e300ddb2aaa5",
+   "mitja": "Diario de Mallorca",
+   "font": "diariodemallorca-totes",
+   "icona": "/assets/premsa/diario-de-mallorca.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "El CEO de Nvidia, Jensen Huang, pudo acceder a secretos nucleares de Estados Unidos",
+   "url": "https://www.diariodemallorca.es/internacional/2026/12/04/jensen-huang-pudo-acceder-secretos-nucleares-estados-unidos-137171411.html",
+   "publicat": "2026-12-04T08:34:11.000Z"
+  },
+  {
+   "id": "94003ee267d5",
+   "mitja": "Última Hora",
+   "font": "ultimahora-totes",
+   "icona": "/assets/premsa/ultima-hora.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La Bolsa española abre con una caída del 0,48 % afectada por las nuevas dudas sobre la IA",
+   "url": "https://www.ultimahora.es/noticias/nacional/2026/12/04/2763577/bolsa-espanola-abre-una-caida-del-afectada-por-nuevas-dudas-sobre-ia.html",
+   "publicat": "2026-12-04T08:19:00.000Z"
+  },
+  {
+   "id": "ea548ef6e547",
+   "mitja": "Las Provincias",
+   "font": "lasprovincias",
+   "icona": "/assets/premsa/las-provincias.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Investigadores desarrollan una IA capaz de programar sobre la marcha y multiplicar por seis la precisión en visión tridimensional",
+   "url": "https://www.lasprovincias.es/tecnologia/investigadores-desarrollan-capaz-programar-rlt_arx-20261204071234-nt.html",
+   "publicat": "2026-12-04T07:25:34.000Z"
+  },
+  {
+   "id": "ce4557382924",
+   "mitja": "Última Hora",
+   "font": "ultimahora-totes",
+   "icona": "/assets/premsa/ultima-hora.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La IA entra en clase con nuevas reglas",
+   "url": "https://www.ultimahora.es/noticias/economico/2026/12/04/2762549/entra-clase-nuevas-reglas.html",
+   "publicat": "2026-12-04T06:53:16.000Z"
+  },
   {
    "id": "f041e1a3c48a",
    "mitja": "Ara",
@@ -32,7 +109,7 @@
    "icona": "/assets/premsa/cinco-dias.png",
    "llengua": "es",
    "ambit": "estatal",
-   "titol": "La corrección se agrava en las Bolsas por la decepción sobre la IA",
+   "titol": "La corrección se agrava en las Bolsas por la presión sobre la IA",
    "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-04/la-correccion-se-agrava-en-las-bolsas-por-las-dudas-sobre-la-ia.html",
    "publicat": "2026-12-04T05:48:32.000Z"
   },
@@ -122,7 +199,9 @@
    "ambit": "catala",
    "titol": "Mecalux obre un centre tecnològic d'IA i programari per a magatzems",
    "url": "https://www.elnacional.cat/oneconomia/ca/empreses/mecalux-abre-centro-tecnologico-ia-software-almacenes_1735587_102.html",
-   "publicat": "2026-12-04T04:30:00.000Z"
+   "publicat": "2026-12-04T04:30:00.000Z",
+   "noticia": "mecalux-centre-ia-magatzems",
+   "noticiaTitol": "La catalana Mecalux obre un centre d'IA i programari per gestionar magatzems"
   },
   {
    "id": "904a4937ce98",
@@ -2687,87 +2766,6 @@
    "titol": "La Crónica explora cómo la inteligencia artificial está transformando el cine, la televisión y las redes sociales",
    "url": "https://www.levante-emv.com/videos/levante-tv/2026/11/29/cronica-explora-inteligencia-artificial-transformando-136919403.html",
    "publicat": "2026-11-29T07:01:09.000Z"
-  },
-  {
-   "id": "efcff0fe5349",
-   "mitja": "3CatInfo",
-   "font": "3catinfo",
-   "icona": "/assets/premsa/3catinfo.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Els exàmens recuperen pes amb la IA: com gestionar l'estrès i aprendre fent-los?",
-   "url": "https://www.3cat.cat/3catinfo/els-examens-recuperen-pes-amb-la-ia-com-gestionar-lestres-i-aprendre-fent-los/noticia/3441983",
-   "publicat": "2026-11-29T06:18:57.000Z"
-  },
-  {
-   "id": "076253a1d015",
-   "mitja": "Diario de Mallorca",
-   "font": "diariodemallorca-totes",
-   "icona": "/assets/premsa/diario-de-mallorca.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Javier Echeverría, experto en IA: “Las inteligencias artificiales pueden generar una pandemia mental”",
-   "url": "https://www.diariodemallorca.es/mallorca/2026/11/29/javier-echeverria-experto-ia-inteligencias-136845937.html",
-   "publicat": "2026-11-29T05:01:33.000Z"
-  },
-  {
-   "id": "e6af1a5cae44",
-   "mitja": "Levante-EMV",
-   "font": "levante-totes",
-   "icona": "/assets/premsa/levante-emv.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La revolución de la Inteligencia Artificial en el terreno educativo que se gesta en el IES Simarro de Xàtiva",
-   "url": "https://www.levante-emv.com/costera/2026/11/29/revolucion-ia-terreno-educativo-gesta-136919642.html",
-   "publicat": "2026-11-29T05:01:19.000Z",
-   "noticia": "ies-simarro-xativa-model-ia-local",
-   "noticiaTitol": "L'institut Simarro de Xàtiva fa funcionar una IA pròpia als seus servidors"
-  },
-  {
-   "id": "72bc167d6db2",
-   "mitja": "Valencia Plaza",
-   "font": "valenciaplaza",
-   "icona": "/assets/premsa/valencia-plaza.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Plaza Innovación | Auro, la 'startup' valenciana que usa la IA para abaratar la factura de la luz",
-   "url": "https://valenciaplaza.com/valenciaplaza/plaza-innovacion/auro-la-startup-valenciana-que-usa-la-ia-para-abaratar-la-factura-de-la-luz",
-   "publicat": "2026-11-29T05:00:04.000Z",
-   "noticia": "auro-valencia-ia-tarifa-llum-mes-barata",
-   "noticiaTitol": "Tres joves de València creen Auro, que busca amb IA la tarifa de llum més barata"
-  },
-  {
-   "id": "091a94fe6ea5",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Sobre el desarme de la IA",
-   "url": "https://www.lavanguardia.com/vida/20261129/11694916/sobre-desarme-ia.html",
-   "publicat": "2026-11-29T05:00:00.000Z"
-  },
-  {
-   "id": "dd267d9e2636",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Conversar con el ADN: así es Carbon-X, la inteligencia artificial abierta que intenta traducir el código genético",
-   "url": "https://www.lavanguardia.com/neo/ia/20261129/11690945/conversar-adn-asi-carbon-x-inteligencia-artificial-abierta-intenta-traducir-codigo-genetico.html",
-   "publicat": "2026-11-29T05:00:00.000Z"
-  },
-  {
-   "id": "31d4e56123a3",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Prosus: las inversiones y la IA dan soporte a la recuperación desde mínimos en Bolsa",
-   "url": "https://cincodias.elpais.com/mercados-financieros/2026-11-29/prosus-las-inversiones-y-la-ia-dan-soporte-a-la-recuperacion-desde-minimos-en-bolsa.html",
-   "publicat": "2026-11-29T04:30:00.000Z"
   }
  ]
 }
