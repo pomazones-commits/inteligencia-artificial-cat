@@ -1,8 +1,74 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-04T16:05:06.201Z",
+ "actualitzat": "2026-12-04T17:14:44.203Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "ba1659bbfd5c",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "OpenAI incumple sus objetivos de ingresos y reabre las dudas sobre su financiación y salida a Bolsa",
+   "url": "https://elpais.com/economia/2026-12-04/openai-incumple-sus-objetivos-de-ingresos-y-reabre-las-dudas-sobre-su-financiacion-y-salida-a-bolsa.html",
+   "publicat": "2026-12-04T17:13:54.000Z"
+  },
+  {
+   "id": "7d5def5534c9",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Adela Cortina: \"Todo el mundo habla de la IA, pero no hay inteligencia que no sea humana\"",
+   "url": "https://www.levante-emv.com/costera/2026/12/04/adela-cortina-mundo-habla-ia-137194376.html",
+   "publicat": "2026-12-04T17:13:26.000Z"
+  },
+  {
+   "id": "3d135bd1d059",
+   "mitja": "Alicante Plaza",
+   "font": "alicanteplaza",
+   "icona": "/assets/premsa/alicante-plaza.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Alcoy - El Comtat | El Campus UPV Alcoy distingue a los mejores TFG y TFM del pasado curso: de la IA a la economía circular y la robótica",
+   "url": "https://alicanteplaza.es/alicanteplaza/alcoy-el-comtat/el-campus-upv-alcoy-distingue-a-los-mejores-tfg-y-tfm-del-pasado-curso-de-la-ia-a-la-economia-circular-y-la-robotica",
+   "publicat": "2026-12-04T16:48:00.000Z"
+  },
+  {
+   "id": "18eac88920fa",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Nvidia se desploma en Bolsa ante el posible retraso de su informe trimestral a la SEC",
+   "url": "https://elpais.com/economia/2026-12-04/nvidia-se-desploma-en-bolsa-ante-el-posible-retraso-de-su-informe-trimestral-a-la-sec.html",
+   "publicat": "2026-12-04T16:31:53.000Z"
+  },
+  {
+   "id": "d49fb6762b1f",
+   "mitja": "Diario de Mallorca",
+   "font": "diariodemallorca-totes",
+   "icona": "/assets/premsa/diario-de-mallorca.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La UIB aprova una estratègia institucional per afrontar els reptes de la intel·ligència artificial en la docència, la recerca i la gestió universitària",
+   "url": "https://www.diariodemallorca.es/cronica-uib/2026/12/04/uib-aprova-estrategia-institucional-per-137195250.html",
+   "publicat": "2026-12-04T16:19:07.000Z"
+  },
+  {
+   "id": "c731225b5bff",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La AVL pide ampliar la presencia del valenciano en videojuegos, redes sociales y la IA",
+   "url": "https://www.levante-emv.com/cultura/2026/12/04/avl-pide-ampliar-presencia-valenciano-137194475.html",
+   "publicat": "2026-12-04T16:12:07.000Z"
+  },
   {
    "id": "11d8c9efde20",
    "mitja": "Ara",
@@ -2696,74 +2762,6 @@
    "titol": "Nvidia trontolla, però la borsa continua",
    "url": "https://empreses.ara.cat/opinio/nvidia-trontolla-borsa-continua_129_5926844.html",
    "publicat": "2026-11-30T06:00:57.000Z"
-  },
-  {
-   "id": "e88bcacdc82a",
-   "mitja": "Ara",
-   "font": "ara",
-   "icona": "/assets/premsa/ara.svg",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "La “cursa per quedar segon” de la Xina amb la intel·ligència artificial",
-   "url": "https://www.ara.cat/economia/tecnologia/cursa-quedar-segon-xina-intel-ligencia-artificial_1_5921707.html",
-   "publicat": "2026-11-30T06:00:54.000Z"
-  },
-  {
-   "id": "b7aa13209cb9",
-   "mitja": "Ara",
-   "font": "ara",
-   "icona": "/assets/premsa/ara.svg",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "El matemàtic que fa servir la IA per salvar mares i nadons a l’Àfrica",
-   "url": "https://www.ara.cat/ciencia-medi-ambient/matematic-servir-ia-salvar-mares-nadons-l-africa_1_5919815.html",
-   "publicat": "2026-11-30T06:00:53.000Z",
-   "noticia": "ub-lekadir-scan-zetu-ecografies-ia-embarassades-kenya",
-   "noticiaTitol": "Una IA de la Universitat de Barcelona ajuda infermeres de Kènia a detectar complicacions de l'embaràs"
-  },
-  {
-   "id": "1f3ce11eb103",
-   "mitja": "Diari d'Andorra",
-   "font": "diariandorra",
-   "icona": "/assets/premsa/diari-d-andorra.ico",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Smoke Test: la trobada mensual per entendre què és real en IA",
-   "url": "https://www.diariandorra.ad/entreteniment/261130/smoke-test-trobada-mensual-per-entendre-real-ia_209982.html",
-   "publicat": "2026-11-30T05:46:12.000Z"
-  },
-  {
-   "id": "b81d1ba74fa9",
-   "mitja": "Valencia Plaza",
-   "font": "valenciaplaza",
-   "icona": "/assets/premsa/valencia-plaza.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Tierra de empresas | Solo 3 de cada 10 empresas que la IA menciona aparecen de forma consistente",
-   "url": "https://valenciaplaza.com/valenciaplaza/tierra-de-empresas/solo-3-de-cada-10-empresas-que-la-ia-menciona-aparecen-de-forma-consistente",
-   "publicat": "2026-11-30T05:00:04.000Z"
-  },
-  {
-   "id": "2aa4adb531fe",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La IA puede reparar tu vieja tecnología, pero también devorar tu tiempo",
-   "url": "https://www.lavanguardia.com/vida/20261130/11692512/ia-reparar-vieja-tecnologia-devorar.html",
-   "publicat": "2026-11-30T05:00:00.000Z"
-  },
-  {
-   "id": "48df4f163407",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "¿Y si una cámara pudiera hacer mucho más que grabar? La inteligencia artificial está transformando la supervisión de empresas e instalaciones",
-   "url": "https://www.lavanguardia.com/empresas-de-vanguardia/historias-de-exito/20261130/11677764/camara-pudiera-mas-grabar-inteligencia-artificial-esta-transformando-supervision-empresas-e-instalaciones.html",
-   "publicat": "2026-11-30T05:00:00.000Z"
   }
  ]
 }
