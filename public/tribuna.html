@@ -126,7 +126,7 @@
       // (vegeu CLAUDE.md, «Text malmès»); es pinten com a <em>, també amb el DOM.
       // L'asterisc d'obertura no pot anar seguit d'espai ni el de tancament precedit d'espai.
       function ambCursiva(el, text) {
-        String(text).split(/\*(?=\S)([^*\n]*?\S)\*/).forEach(function (part, i) {
+        String(text).split(/\*{1,2}(?=\S)([^*\n]*?\S)\*{1,2}/).forEach(function (part, i) {
           if (!part) return;
           if (i % 2 === 1) {
             var em = document.createElement('em');
@@ -138,7 +138,7 @@
         });
       }
       function senseAsteriscs(text) {
-        return String(text).replace(/\*(?=\S)([^*\n]*?\S)\*/g, '$1');
+        return String(text).replace(/\*{1,2}(?=\S)([^*\n]*?\S)\*{1,2}/g, '$1');
       }
       // Mateixes marques que «Estudis» (12.10.2026): «## » = subtítol, «• » = llista
       // de pics; la resta, paràgrafs. genera_audio.py ja les treu de l'àudio.

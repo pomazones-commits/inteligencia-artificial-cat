@@ -45,7 +45,7 @@
   // *cursiva* (12.11.2026): les entradetes de les notícies poden portar termes en cursiva
   // amb asteriscs (convenció de CLAUDE.md, «Text malmès»); es pinten com a <em> sobre el
   // text ja escapat, amb la mateixa regla que peca.php i tribuna.html.
-  const ambCursiva = (value = '') => escapeHTML(value).replace(/\*(?=\S)([^*\n]*?\S)\*/g, '<em>$1</em>');
+  const ambCursiva = (value = '') => escapeHTML(value).replace(/\*{1,2}(?=\S)([^*\n]*?\S)\*{1,2}/g, '<em>$1</em>');
   const storyHref = story => story.slug ? `./article.php?slug=${encodeURIComponent(story.slug)}` : (story.url || '#');
   // Crèdit d'una fotografia real amb llicència (27.09.2026): les llicències
   // demanen citar l'autor allà on es mostra la foto. Estils en línia per no

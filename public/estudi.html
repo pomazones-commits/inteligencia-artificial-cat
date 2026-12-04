@@ -148,7 +148,7 @@
       // *cursiva* amb asteriscs, també amb el DOM: a la bibliografia i, des del
       // 05.11.2026, també al cos (paràgrafs i pics).
       function afegeixAmbCursiva(node, text) {
-        var parts = String(text).split(/\*(?=\S)([^*\n]*?\S)\*/);
+        var parts = String(text).split(/\*{1,2}(?=\S)([^*\n]*?\S)\*{1,2}/);
         parts.forEach(function (part, i) {
           if (!part) return;
           if (i % 2 === 1) {
@@ -161,7 +161,7 @@
         });
       }
       function senseAsteriscs(text) {
-        return String(text).replace(/\*(?=\S)([^*\n]*?\S)\*/g, '$1');
+        return String(text).replace(/\*{1,2}(?=\S)([^*\n]*?\S)\*{1,2}/g, '$1');
       }
 
       // Resum
