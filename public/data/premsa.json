@@ -1,8 +1,41 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-04T05:14:28.589Z",
+ "actualitzat": "2026-12-04T06:54:06.428Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "f041e1a3c48a",
+   "mitja": "Ara",
+   "font": "ara",
+   "icona": "/assets/premsa/ara.svg",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Els nous controls de xips dels EUA afectaran durament la indústria de la IA xinesa",
+   "url": "https://empreses.ara.cat/empreses/nous-controls-xips-dels-eua-afectaran-durament-industria-ia-xinesa_1_5931996.html",
+   "publicat": "2026-12-04T06:00:27.000Z"
+  },
+  {
+   "id": "c34fd5763525",
+   "mitja": "Ara",
+   "font": "ara",
+   "icona": "/assets/premsa/ara.svg",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Quan la IA ets tu",
+   "url": "https://www.ara.cat/ciencia-medi-ambient/ia_129_5904728.html",
+   "publicat": "2026-12-04T06:00:22.000Z"
+  },
+  {
+   "id": "a88d8fc0b71d",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "La corrección se agrava en las Bolsas por la decepción sobre la IA",
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-04/la-correccion-se-agrava-en-las-bolsas-por-las-dudas-sobre-la-ia.html",
+   "publicat": "2026-12-04T05:48:32.000Z"
+  },
   {
    "id": "ed1ea45ff7ab",
    "mitja": "Regió7",
@@ -87,9 +120,20 @@
    "icona": "/assets/premsa/el-nacional.webp",
    "llengua": "ca",
    "ambit": "catala",
-   "titol": "Mecalux abre un centro tecnológico de IA y software para almacenes",
+   "titol": "Mecalux obre un centre tecnològic d'IA i programari per a magatzems",
    "url": "https://www.elnacional.cat/oneconomia/ca/empreses/mecalux-abre-centro-tecnologico-ia-software-almacenes_1735587_102.html",
    "publicat": "2026-12-04T04:30:00.000Z"
+  },
+  {
+   "id": "904a4937ce98",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La IA en la educación superior, innovación tecnológica y desafío",
+   "url": "https://www.lavanguardia.com/participacion/lectores-corresponsales/20261204/11699682/ia-educacion-superior-innovacion-tecnologica-desafio-nuestra-esencia-humana.html",
+   "publicat": "2026-12-04T03:45:00.000Z"
   },
   {
    "id": "867626b5cd91",
@@ -230,7 +274,7 @@
    "icona": "/assets/premsa/cinco-dias.png",
    "llengua": "es",
    "ambit": "estatal",
-   "titol": "SpaceX y OpenAI bajan la tensión con un inesperado acuerdo que una a Musk y Altman",
+   "titol": "SpaceX y OpenAI bajan la tensión con un inesperado acuerdo que une a Musk y Altman",
    "url": "https://cincodias.elpais.com/smartlife/lifestyle/2026-12-03/spacex-openai-acuerdo.html",
    "publicat": "2026-12-03T18:00:00.000Z"
   },
@@ -2724,50 +2768,6 @@
    "titol": "Prosus: las inversiones y la IA dan soporte a la recuperación desde mínimos en Bolsa",
    "url": "https://cincodias.elpais.com/mercados-financieros/2026-11-29/prosus-las-inversiones-y-la-ia-dan-soporte-a-la-recuperacion-desde-minimos-en-bolsa.html",
    "publicat": "2026-11-29T04:30:00.000Z"
-  },
-  {
-   "id": "a9b29f34d1b5",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "David Polak (Capital Group): “El gran riesgo para los mercados no es la IA sino una subida de impuestos”",
-   "url": "https://cincodias.elpais.com/fondos-y-planes/2026-11-29/david-polok-capital-group-el-gran-riesgo-para-los-mercados-no-es-la-ia-sino-una-subida-de-impuestos.html",
-   "publicat": "2026-11-29T04:30:00.000Z"
-  },
-  {
-   "id": "ee615b61bec0",
-   "mitja": "Segre",
-   "font": "segre",
-   "icona": "/assets/premsa/segre.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Integritat acadèmica amb IA",
-   "url": "https://www.segre.com/ca/opinio/lideratge/261129/integritat-acadmica-amb-ia_1414575.html",
-   "publicat": "2026-11-29T04:22:11.000Z"
-  },
-  {
-   "id": "7bd19eee16ea",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Trece pronósticos sobre cómo la IA cambiará el mundo en 2027",
-   "url": "https://www.ultimahora.es/noticias/local/2026/11/29/2759315/trece-pronosticos-sobre-como-cambiara-mundo-2027.html",
-   "publicat": "2026-11-29T02:59:00.000Z"
-  },
-  {
-   "id": "217022d08ff2",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Nvidia: el banco central de la IA",
-   "url": "https://www.lavanguardia.com/economia/20261129/11695855/nvidia-banco-central-ia.html",
-   "publicat": "2026-11-28T23:27:40.000Z"
   }
  ]
 }
