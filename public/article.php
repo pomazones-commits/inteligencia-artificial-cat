@@ -7,8 +7,8 @@ function e(string $value): string { return htmlspecialchars($value, ENT_QUOTES, 
 // asteriscs («unitats de text (*tokens*)», «*Nature*»), igual que a les peces de peca.php.
 // Fins avui la pàgina de notícia els mostrava tal qual. Sobre HTML ja escapat → <em>;
 // on no hi pot haver HTML (meta, JSON-LD) es treuen. Mateixa regla que peca.php.
-function art_cursiva(string $html): string { return (string) preg_replace('/\*(?=\S)([^*\n]*?\S)\*/u', '<em>$1</em>', $html); }
-function art_sense_asteriscs(string $text): string { return (string) preg_replace('/\*(?=\S)([^*\n]*?\S)\*/u', '$1', $text); }
+function art_cursiva(string $html): string { return (string) preg_replace('/\*{1,2}(?=\S)([^*\n]*?\S)\*{1,2}/u', '<em>$1</em>', $html); }
+function art_sense_asteriscs(string $text): string { return (string) preg_replace('/\*{1,2}(?=\S)([^*\n]*?\S)\*{1,2}/u', '$1', $text); }
 function absolute_asset(string $path, string $base): string {
     if ($path === '') { return ''; }
     if (preg_match('#^https?://#i', $path)) { return $path; }

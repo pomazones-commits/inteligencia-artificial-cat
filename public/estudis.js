@@ -11,8 +11,8 @@ window.IA_ESTUDI = {
   "date": "04.12.2026",
   "category": "ESTUDI · SALUT",
   "read": "14 MIN",
-  "author": "Miguel A. Teruel i Ángel Pérez Sempere",
-  "role": "Professor titular del Departament de Llenguatges i Sistemes Informàtics de la Universitat d'Alacant; i neuròleg i investigador de l'Institut d'Investigació Sanitària i Biomèdica d'Alacant (ISABIAL)",
+  "author": "Miguel A. Teruel, Àngel Pérez i Sempere i l’equip d’investigació d’IAEAV",
+  "role": "Miguel A. Teruel: professor titular del Departament de Llenguatges i Sistemes Informàtics de la Universitat d'Alacant. Àngel Pérez i Sempere: neuròleg, professor titular de la Universitat Miguel Hernández i investigador de l'Institut d'Investigació Sanitària i Biomèdica d'Alacant (ISABIAL)",
   "org": "Universitat d'Alacant",
   "orgUrl": "https://www.ua.es/",
   "eix": "ciencia-salut-i-robotica",
@@ -31,8 +31,8 @@ window.IA_ESTUDI = {
     "Validació clínica"
   ],
   "quote": "L’objectiu no és substituir el neuròleg, sinó explorar una ferramenta senzilla que, en el futur, puga ajudar a identificar persones que necessiten una valoració més completa.",
-  "photo": "./assets/tribuna-iaeav-teruel-20261215-grup.jpg",
-  "photoAlt": "L’equip d’investigació del projecte IAEAV de la Universitat d’Alacant, amb Miguel A. Teruel a l’esquerra",
+  "photo": "./assets/estudi-iaeav-teruel-perez-sempere-20261204-grup.jpg",
+  "photoAlt": "A l’esquerra, l’equip d’investigació del projecte IAEAV de la Universitat d’Alacant, amb Miguel A. Teruel en primer terme a l’esquerra; a la dreta, el neuròleg Àngel Pérez i Sempere",
   "notes": [
     "Text original en valencià, signat també en nom de l’equip d’investigació d’IAEAV. El resum i les paraules clau són de la redacció; el cos és dels autors, amb correccions menors d’estil."
   ],

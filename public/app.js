@@ -15,7 +15,7 @@
   // fitxer vell amb el segell de l'hora en curs (12.10.2026: la tribuna nova no
   // sortia a la portada fins a l'hora següent). Puja aquesta versió (i el ?v=
   // d'app.js a index.html) cada vegada que publiquis una tribuna o un estudi.
-  const VERSIO_MANUAL = '2026120401';
+  const VERSIO_MANUAL = '2026120407b';
   const MANUALS = ['./tribuna.js', './tribuna-arxiu.js', './estudis.js', './estudis-arxiu.js', './series.js', './empresa.js'];
   const loadScript = src => new Promise(resolve => {
     const script = document.createElement('script');
@@ -45,7 +45,7 @@
   // *cursiva* (12.11.2026): les entradetes de les notícies poden portar termes en cursiva
   // amb asteriscs (convenció de CLAUDE.md, «Text malmès»); es pinten com a <em> sobre el
   // text ja escapat, amb la mateixa regla que peca.php i tribuna.html.
-  const ambCursiva = (value = '') => escapeHTML(value).replace(/\*(?=\S)([^*\n]*?\S)\*/g, '<em>$1</em>');
+  const ambCursiva = (value = '') => escapeHTML(value).replace(/\*{1,2}(?=\S)([^*\n]*?\S)\*{1,2}/g, '<em>$1</em>');
   const storyHref = story => story.slug ? `./article.php?slug=${encodeURIComponent(story.slug)}` : (story.url || '#');
   // Crèdit d'una fotografia real amb llicència (27.09.2026): les llicències
   // demanen citar l'autor allà on es mostra la foto. Estils en línia per no

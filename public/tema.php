@@ -34,7 +34,7 @@ $pecesEmpresa = ($found && !$esTerritori) ? iacat_peces_eix($slug, 6, true) : []
 
 function topic_e(string $value): string { return htmlspecialchars($value, ENT_QUOTES, 'UTF-8'); }
 // *cursiva* → <em> a les entradetes (12.11.2026), mateixa regla que peca.php.
-function topic_cursiva(string $value): string { return (string) preg_replace('/\*(?=\S)([^*\n]*?\S)\*/u', '<em>$1</em>', topic_e($value)); }
+function topic_cursiva(string $value): string { return (string) preg_replace('/\*{1,2}(?=\S)([^*\n]*?\S)\*{1,2}/u', '<em>$1</em>', topic_e($value)); }
 function topic_upper(string $value): string { return function_exists('mb_strtoupper') ? mb_strtoupper($value, 'UTF-8') : strtoupper($value); }
 function topic_image(string $path): string { return '/' . ltrim((string) preg_replace('#^\./#', '', $path), '/'); }
 

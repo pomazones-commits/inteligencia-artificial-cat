@@ -128,7 +128,7 @@
         var p = document.createElement('p');
         // *cursiva* → <em> (12.11.2026): peca.php ja la pintava al servidor, però aquest
         // repintat amb textContent hi tornava a deixar els asteriscs. Amb el DOM.
-        String(text).split(/\*(?=\S)([^*\n]*?\S)\*/).forEach(function (part, i) {
+        String(text).split(/\*{1,2}(?=\S)([^*\n]*?\S)\*{1,2}/).forEach(function (part, i) {
           if (!part) return;
           if (i % 2 === 1) {
             var em = document.createElement('em');
