@@ -1,9 +1,69 @@
 {
   "editionDate": "2026-12-04",
-  "updatedAt": "2026-12-04T09:12:04.513Z",
-  "batches": 3,
+  "updatedAt": "2026-12-04T13:12:05.016Z",
+  "batches": 4,
   "target": 20,
   "items": [
+    {
+      "category": "POLÍTICA",
+      "read": "4 MIN",
+      "slug": "casa-blanca-terminis-seguretat-laboratoris-ia",
+      "title": "La Casa Blanca fixa terminis als grans laboratoris d'IA per controlar la seguretat dels models",
+      "excerpt": "El grup de treball sobre IA del govern Trump demana a OpenAI, Anthropic, Google, Meta, Nvidia i SpaceX equips de seguretat i auditors externs abans del 31 de desembre.",
+      "sourceName": "Semafor",
+      "sourceUrl": "https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs",
+      "sourceDate": "3 de desembre de 2026",
+      "body": "Fins ara, el compromís de seguretat que els grans laboratoris d'IA van signar amb la Casa Blanca era voluntari, no tenia dates ni preveia cap conseqüència si no es complia. El grup de treball sobre IA del govern de Donald Trump, presidit pel director nacional d'Intel·ligència, Jay Clayton, es va reunir per primera vegada a mitjan octubre per concretar-lo.\n\nDijous, en una reunió amb representants de les sis empreses signants (SpaceX, Google, Meta, Nvidia, OpenAI i Anthropic), el grup va fixar els primers terminis, segons un alt càrrec de l'administració citat per Semafor. Abans del 31 de desembre, els laboratoris hauran de tenir equips interns de seguretat i haver contractat auditors externs. Abans del 31 de gener hauran de crear comitès independents que revisin si compleixen els compromisos, i a finals de gener hauran de tenir definides les normes dels seus controls interns.\n\nÉs el primer pas per convertir una declaració d'intencions en un calendari que es pot comprovar, en una setmana marcada pels avisos sobre la capacitat dels models més nous en ciberseguretat i criptografia. La reunió també va tractar la declaració de les agències de seguretat nacional sobre xifratge, que diu que els descobriments fets públics per les empreses d'IA nord-americanes no són una amenaça immediata. A partir d'ara, el grup de treball canalitzarà la relació amb les empreses a través del Frontier Model Forum, l'associació que ja comparteixen.\n\nL'acord continua sense ser vinculant i no està clar què passarà si una empresa no arriba a temps. Tampoc no s'ha definit del tot quines són les «àrees crítiques» que han de vigilar els controls interns, i la informació prové d'una sola font de l'administració, sense que cap de les empreses l'hagi confirmat públicament.",
+      "image": "./assets/casa-blanca-terminis-seguretat-laboratoris-ia-20261204.jpg"
+    },
+    {
+      "category": "SALUT",
+      "read": "4 MIN",
+      "slug": "ia-cambridge-cancer-ronyo-cribratge-tac",
+      "title": "Una IA de Cambridge detecta els 13 càncers de ronyó d'un cribratge fet amb TAC",
+      "excerpt": "El sistema, provat amb les exploracions de gairebé 4.000 persones d'un assaig a Yorkshire, va trobar tots els tumors confirmats i un que se li havia escapat a l'estudi original, segons «Nature Health».",
+      "sourceName": "Universitat de Cambridge / Nature Health (via Medical Xpress)",
+      "sourceUrl": "https://medicalxpress.com/news/2026-12-ai-tool-kidney-cancers-real.html",
+      "sourceDate": "4 de desembre de 2026",
+      "body": "La majoria de càncers de ronyó en fase inicial no fan símptomes, i quan es detecten sovint ja són avançats. Com que moltes persones amb un risc alt de càncer de pulmó també tenen més risc de patir-ne un de ronyó, l'assaig de cribratge de Yorkshire va estudiar si les mateixes tomografies (TAC) de baixa dosi que es fan per buscar tumors de pulmó podien servir per trobar-ne també al ronyó. El problema és que aquestes exploracions es fan sense contrast i els tumors renals s'hi veuen malament.\n\nUn equip de l'Institut del Càncer Precoç de la Universitat de Cambridge ha entrenat un sistema d'IA, anomenat RADAR, amb 1.300 parelles d'exploracions fetes amb contrast i sense, perquè aprengués a reconèixer els tumors on costa més veure'ls. Aplicat a posteriori a les exploracions de gairebé 4.000 participants de l'assaig, el sistema va detectar els 13 càncers confirmats i els 5 tumors benignes, i també una massa de 2,3 centímetres que l'estudi original no havia vist i que després es va confirmar. En canvi, només va trobar 4 de les 8 lesions que calia seguir, totes les que se li van escapar de 18 mil·límetres o menys. El treball s'ha publicat a «Nature Health».\n\nEls investigadors també han simulat què passaria si els radiòlegs només revisessin les exploracions que l'IA marca com a sospitoses: el cost del cribratge baixaria un 44% i la radiació de les proves de seguiment, un 29%. Per a la investigadora Mireia Crispin-Ortuzar, és una de les demostracions més sòlides fins ara que la IA pot fer possible un cribratge de població, i l'uròleg Grant Stewart recorda que un cribratge només és viable si, a més d'encertar, surt a compte.\n\nLes xifres s'han de llegir amb prudència: 13 càncers són pocs per mesurar amb precisió com funciona el sistema, l'anàlisi es va fer sobre exploracions antigues i no en un cribratge real, i els estalvis són fruit d'una simulació. Els autors admeten que cal validar-lo més abans de fer-lo servir de manera rutinària, sobretot per a les lesions petites.",
+      "image": "./assets/ia-cambridge-cancer-ronyo-cribratge-tac-20261204.jpg"
+    },
+    {
+      "category": "MODELS",
+      "read": "4 MIN",
+      "slug": "minimax-m4-model-xips-huawei",
+      "title": "La xinesa MiniMax presenta M4, un model gegant pensat per funcionar amb xips de Huawei",
+      "excerpt": "El nou model té 2,74 bilions de paràmetres i guarda bona part de la memòria de treball en discos, per dependre menys de la memòria ràpida que els Estats Units no deixen vendre a la Xina.",
+      "sourceName": "MLQ.ai",
+      "sourceUrl": "https://mlq.ai/news/minimax-releases-m4-a-274-trillion-parameter-model-built-to-lean-less-on-hbm/",
+      "sourceDate": "4 de desembre de 2026",
+      "body": "Els laboratoris d'IA xinesos treballen amb una limitació que els seus rivals nord-americans no tenen: les restriccions d'exportació dels Estats Units fan difícil aconseguir xips avançats i, sobretot, la memòria d'alta velocitat (HBM) que necessiten els models grans. En les darreres setmanes, diverses informacions han apuntat que aquestes restriccions endarrereixen els grans models xinesos.\n\nMiniMax, una de les empreses d'IA xineses que cotitzen a Hong Kong, va presentar dijous M4, un model que entén text, imatges i altres formats, amb 2,74 bilions de paràmetres en total, dels quals en fa servir uns 66.000 milions per a cada paraula, i que pot treballar amb textos d'un milió d'unitats (tokens). Segons l'empresa, la memòria de treball que gasta per paraula és quatre vegades més petita que la del seu model anterior, i un sistema propi guarda la major part d'aquesta memòria en discos SSD i només deixa a l'HBM els blocs que fa servir més. MiniMax diu que, amb un xip Ascend 950DT de Huawei, M4 serveix tres vegades més text que el model Kimi K3.1 de Moonshot AI amb un GB300 de Nvidia, un xip amb el doble d'HBM.\n\nEl llançament mostra com les empreses xineses busquen fer models de primer nivell amb maquinari del país. L'API costa 0,80 dòlars per milió de tokens d'entrada i 3,10 per milió de sortida, i l'empresa preveu publicar els paràmetres del model perquè qualsevol el pugui descarregar quan acabin les proves de seguretat, que espera tancar en poques setmanes. També diu que ha rebaixat algunes capacitats de ciberseguretat de la versió pública i que n'oferirà una edició específica a centres de recerca en seguretat autoritzats. Les accions de MiniMax van pujar un 19% dijous i un 17,2% divendres.\n\nTotes les comparacions de rendiment i de velocitat són de la mateixa empresa i encara no les ha comprovat ningú de manera independent. Mentre no es publiquin els paràmetres, el model només es pot fer servir pagant, i no hi ha data fixada per a l'obertura.",
+      "image": "./assets/minimax-m4-model-xips-huawei-20261204.jpg"
+    },
+    {
+      "category": "CIÈNCIA",
+      "read": "4 MIN",
+      "slug": "ia-cicatrius-adn-tumors-quimioterapia-plati",
+      "title": "Una IA llegeix les cicatrius de l'ADN dels tumors per preveure qui respondrà a la quimioteràpia",
+      "excerpt": "Un model de la Universitat Nacional de Singapur combina quatre tipus de mutacions per detectar un defecte de reparació de l'ADN que fa els tumors sensibles als fàrmacs de platí, segons «Nature Genetics».",
+      "sourceName": "Universitat Nacional de Singapur / Nature Genetics (via Medical Xpress)",
+      "sourceUrl": "https://medicalxpress.com/news/2026-12-harnessing-ai-decode-tumor-dna.html",
+      "sourceDate": "1 de desembre de 2026",
+      "body": "Algunes cèl·lules tumorals tenen avariat un dels mecanismes que reparen l'ADN quan es trenca, l'anomenada recombinació homòloga. Aquest defecte, conegut per les sigles angleses HRD, fa que el tumor sigui més vulnerable a la quimioteràpia amb platí i a uns altres fàrmacs, i per això saber si un pacient el té ajuda a triar el tractament. Fins ara es buscava sobretot a partir de mutacions concretes, com les dels gens BRCA1 i BRCA2, i se'n perdien molts casos.\n\nUn equip de l'Institut de Ciència del Càncer de Singapur, de la Universitat Nacional de Singapur, ha creat HRD-Fuse, un model d'IA que analitza la seqüència completa del genoma del tumor i hi combina quatre grans tipus de canvis de l'ADN, en lloc de fixar-se només en uns quants marcadors triats a mà. El model troba el defecte en diversos tipus de càncer, també en casos que les eines actuals no detecten, sobretot en tumors sense mutacions als gens BRCA. Ajustat per preveure la resposta al platí, és més del doble de precís que les eines amb què s'ha comparat, segons la universitat. El treball s'ha publicat a «Nature Genetics».\n\n«Fa anys que sabem que aquest defecte deixa cicatrius característiques en gairebé tots els tipus de mutacions de l'ADN», explica Jason Pitt, que ha dirigit la recerca. Una de les virtuts del model és que mostra quines d'aquestes capes de danys pesen més en cada predicció, de manera que els metges poden entendre per què el sistema arriba a una conclusió i no a una altra.\n\nEl model encara no s'ha provat en pacients que rebin tractament seguint les seves indicacions: l'equip prepara aquesta validació amb metges d'hospitals de Singapur. A més, depèn de la seqüenciació completa del genoma del tumor, una prova que encara no es fa de manera habitual a la majoria d'hospitals.",
+      "image": "./assets/ia-cicatrius-adn-tumors-quimioterapia-plati-20261204.jpg"
+    },
+    {
+      "category": "CATALUNYA",
+      "read": "4 MIN",
+      "slug": "ia-refugiats-guerra-civil-casa-misericordia-barcelona",
+      "title": "Una IA recupera els noms de 2.686 refugiats de la Guerra Civil a Barcelona",
+      "excerpt": "L'arxiu històric de la Fundació Casa de Misericòrdia ha fet servir una eina d'IA pròpia per llegir sis volums de registres manuscrits del 1936 i el 1937. Tres de cada quatre refugiats eren infants.",
+      "sourceName": "RAB Ràdio",
+      "sourceUrl": "https://rab.cat/2026/12/03/refugiats-guerra-civil-barcelona-ia/",
+      "sourceDate": "3 de desembre de 2026",
+      "body": "Durant la Guerra Civil, Catalunya va acollir prop d'un milió de refugiats. A Barcelona, la Generalitat va prendre el control de l'edifici de la Casa de Misericòrdia el 1936, i el centre va arribar a acollir fins a 13.000 persones. Les dades de qui hi va passar, però, eren repartides en sis volums de documentació, amb moltes pàgines escrites a mà i difícils de llegir.\n\nL'arxiu històric de la Fundació Casa de Misericòrdia de Barcelona ha fet servir una eina d'intel·ligència artificial desenvolupada per la mateixa institució per identificar 2.686 refugiats que hi van passar entre l'octubre del 1936 i el maig del 1937. L'eina relaciona la informació de fons documentals diferents (registres d'entrada, permisos de sortida, llistes d'evacuats, expedients i comunicacions de l'hospital), reconeix les diverses grafies d'un mateix cognom i dona la referència exacta del document de cada persona. 990 dels noms, un 37%, surten de pàgines que mai no s'havien estudiat a fons.\n\nLes dades dibuixen qui eren: el 76% eren infants, molts d'entre 10 i 14 anys, i hi van arribar 215 mares amb els fills; la persona més gran tenia 86 anys. El 71% venien de Madrid i s'hi estaven una mitjana de cinc dies. Després, el 45% anaven a Barcelona, el 32% a altres poblacions catalanes i el 17% a França. El març del 1937 va ser el mes amb més sortides documentades, més de 400.\n\nLa IA no té l'última paraula: els resultats es comparen amb els documents originals, els noms que no es poden llegir amb prou seguretat es marquen com a lectures dubtoses i el criteri dels arxivers és imprescindible. L'eina, de moment, és d'ús intern, i no consta que la llista de noms es pugui consultar en línia.",
+      "image": "./assets/ia-refugiats-guerra-civil-casa-misericordia-barcelona-20261204.jpg"
+    },
     {
       "category": "SEGURETAT",
       "read": "4 MIN",
