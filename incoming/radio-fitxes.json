@@ -1,1 +1,80 @@
-{"fitxes": [], "descartats": []}
+{
+  "fitxes": [
+    {
+      "id": "3cat-1299498",
+      "emissora": "Catalunya Ràdio",
+      "programa": "Revolució 4.0",
+      "programa_url": "https://www.3cat.cat/3cat/revolucio/",
+      "data": "2026-12-05",
+      "durada": "10 min",
+      "titol": "Crear aplicacions amb IA sense saber programar, i amb quins riscos",
+      "convidats": [
+        {
+          "nom": "Gerard Pinar",
+          "rol": "desenvolupador d'aplicacions amb IA"
+        }
+      ],
+      "resum": "A Revolució 4.0, Xantal Llavina parla amb Gerard Pinar de com la intel·ligència artificial permet que gent sense coneixements de programació creï les seves pròpies aplicacions. Pinar explica la seva experiència fent-ne amb IA i com passar d'usuari a creador, i la conversa repassa també els riscos: la privacitat, la seguretat, els errors que poden cometre aquestes eines i la necessitat que una persona en supervisi el resultat.",
+      "tema": "eines",
+      "url": "https://www.3cat.cat/3cat/la-revolucio-de-la-salut-digital-tots-els-nostres-historials-medics-en-un-sol-ll/audio/1299498/",
+      "reproductor": {
+        "tipus": "3cat",
+        "id": "1299498"
+      }
+    },
+    {
+      "id": "3cat-1299499",
+      "emissora": "Catalunya Ràdio",
+      "programa": "Revolució 4.0",
+      "programa_url": "https://www.3cat.cat/3cat/revolucio/",
+      "data": "2026-12-05",
+      "durada": "12 min",
+      "titol": "Dues emprenedores apliquen la tecnologia a la fecundació in vitro i a l'Alzheimer",
+      "convidats": [
+        {
+          "nom": "Mónica Rodríguez de la Vega",
+          "rol": "CEO i cofundadora de Manina Medtech"
+        },
+        {
+          "nom": "Ariadna Boloix",
+          "rol": "CEO i cofundadora de Flavii Therapeutics"
+        }
+      ],
+      "resum": "Revolució 4.0 dedica l'espai a dues emprenedores del sector de la salut. Mónica Rodríguez de la Vega, de Manina Medtech, explica com el seu projecte Seedchrony combina intel·ligència artificial i biotecnologia per millorar els tractaments de fecundació in vitro. Ariadna Boloix, de Flavii Therapeutics, presenta la recerca de la seva empresa per trobar noves vies contra l'Alzheimer a partir de l'epigenètica.",
+      "tema": "ciencia",
+      "url": "https://www.3cat.cat/3cat/de-la-reproduccio-assistida-a-lalzheimer-dues-grans-emprenedores-tic/audio/1299499/",
+      "reproductor": {
+        "tipus": "3cat",
+        "id": "1299499"
+      }
+    },
+    {
+      "id": "rtve-17345636",
+      "emissora": "Ràdio 4",
+      "programa": "La tarda de Ràdio 4",
+      "programa_url": "https://www.rtve.es/play/audios/la-tarda-de-radio-4/",
+      "data": "2026-12-04",
+      "durada": "24 min",
+      "titol": "Repàs de l'actualitat tecnològica: ciberseguretat, traducció en directe i agents",
+      "convidats": [
+        {
+          "nom": "Arnau Font",
+          "rol": "explica les últimes notícies de tecnologia"
+        }
+      ],
+      "resum": "A La tarda de Ràdio 4, Arnau Font fa un repàs de l'actualitat tecnològica de la setmana: el suport de França al sistema de conducció assistida de Tesla, l'avís de vuit grans empreses sobre la necessitat de reforçar la ciberseguretat davant els avenços de la IA, les novetats de Google per traduir converses en directe, el nou personatge amb IA de Meta i l'arribada a Europa dels agents Dots de ChatGPT.",
+      "tema": "eines",
+      "url": "https://www.rtve.es/play/audios/la-tarda-de-radio-4/tarda-radio-4-conduccio-autonoma-ia-amb-arnau-font/17345636/",
+      "reproductor": {
+        "tipus": "rtve",
+        "id": "17345636"
+      }
+    }
+  ],
+  "descartats": [
+    {
+      "id": "rtve-17345629",
+      "motiu": "És l'hora sencera del programa: la part d'IA és la mateixa secció d'Arnau Font que ja té fitxa pròpia (rtve-17345636) i la resta tracta de màgia negra."
+    }
+  ]
+}
