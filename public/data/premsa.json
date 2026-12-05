@@ -1,8 +1,118 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-05T01:25:28.342Z",
+ "actualitzat": "2026-12-05T05:13:41.755Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "315b64df3839",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Los creadores de contenido se duplican con IA para que sus gemelos digitales trabajen: “Puedes hacer mil cosas diferentes con la misma persona clonada”",
+   "url": "https://www.lavanguardia.com/neo/ia/20261205/11701067/creadores-contenido-duplican-ia-gemelos-digitales-trabajen-cosas-diferentes-persona-clonada.html",
+   "publicat": "2026-12-05T05:00:00.000Z"
+  },
+  {
+   "id": "ff6918e8a56e",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Blanca Sorigué: “La gran ventaja de la IA es que tienes más tiempo para innovar”",
+   "url": "https://cincodias.elpais.com/fortunas/2026-12-05/blanca-sorigue-la-gran-ventaja-de-la-ia-es-que-tienes-mas-tiempo-para-innovar.html",
+   "publicat": "2026-12-05T04:45:01.000Z"
+  },
+  {
+   "id": "a8a1595352bd",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Vicente Luis Mora, escritor: “Con la IA me he convertido en un lector paranoico”",
+   "url": "https://elpais.com/cultura/2026-12-05/vicente-luis-mora-escritor-con-la-ia-me-he-convertido-en-un-lector-paranoico.html",
+   "publicat": "2026-12-05T04:30:01.000Z"
+  },
+  {
+   "id": "d6e9d63160fd",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "La IA amenaza los cimientos de bitcoin y plantea un riesgo existencial para la criptomoneda",
+   "url": "https://cincodias.elpais.com/criptoactivos/2026-12-05/la-ia-amenaza-los-cimientos-de-bitcoin-y-plantea-un-riesgo-existencial-para-la-criptomoneda.html",
+   "publicat": "2026-12-05T04:30:01.000Z"
+  },
+  {
+   "id": "23f66ab69de4",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Cómo evitar que la inteligencia artificial piense por nuestros hijos",
+   "url": "https://elpais.com/mamas-papas/expertos/2026-12-05/como-evitar-que-la-inteligencia-artificial-piense-por-nuestros-hijos.html",
+   "publicat": "2026-12-05T04:30:00.000Z"
+  },
+  {
+   "id": "f8792152c8e8",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Alucinaciones de inteligencia artificial",
+   "url": "https://www.elperiodico.com/es/ocio-y-cultura/libros/20261205/alucinaciones-inteligencia-artificial-137132150",
+   "publicat": "2026-12-05T03:50:05.000Z"
+  },
+  {
+   "id": "d3781fd6be99",
+   "mitja": "Última Hora",
+   "font": "ultimahora-totes",
+   "icona": "/assets/premsa/ultima-hora.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "David Bueno: «La inteligencia artificial no hace arte porque carece de propósito; el artista sigue siendo el humano»",
+   "url": "https://www.ultimahora.es/noticias/cultura/2026/12/05/2763355/david-bueno-inteligencia-artificial-hace-arte-porque-carece-proposito-artista-sigue-siendo-humano.html",
+   "publicat": "2026-12-05T03:48:01.000Z"
+  },
+  {
+   "id": "e723f4baaf5a",
+   "mitja": "Última Hora",
+   "font": "ultimahora-totes",
+   "icona": "/assets/premsa/ultima-hora.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "¿Y si la IA pudiera elegir el Gordo? Estos son los tres números que señala para la Lotería de Navidad 2026",
+   "url": "https://www.ultimahora.es/xaloc/dudas-respuestas/2026/12/05/2752765/pudiera-elegir-gordo-estos-son-tres-numeros-senala-para-loteria-navidad-2026.html",
+   "publicat": "2026-12-05T02:59:01.000Z"
+  },
+  {
+   "id": "8f5de62cf516",
+   "mitja": "Regió7",
+   "font": "regio7",
+   "icona": "/assets/premsa/regio7.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Dels interessos ciutadans a la IA",
+   "url": "https://www.regio7.cat/arreu-catalunya-espanya-mon/2026/12/05/dels-interessos-ciutadans-ia-137206749.html",
+   "publicat": "2026-12-05T01:39:01.000Z"
+  },
+  {
+   "id": "820247ce6320",
+   "mitja": "El Periódico",
+   "font": "elperiodico",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Dels interessos ciutadans a la IA",
+   "url": "https://www.elperiodico.cat/politica/20261205/dels-interessos-ciutadans-ia-137206266",
+   "publicat": "2026-12-05T00:39:01.000Z"
+  },
   {
    "id": "56baba4d69b1",
    "mitja": "La Vanguardia",
@@ -2652,116 +2762,6 @@
    "titol": "Anthropic retrasa su próximo modelo de IA y reclama reglas para un desarrollo lento",
    "url": "https://elpais.com/economia/2026-11-30/anthropic-retrasa-su-proximo-modelo-de-ia-y-reclama-reglas-para-un-desarrollo-lento.html",
    "publicat": "2026-11-30T16:54:16.000Z"
-  },
-  {
-   "id": "3247f3ee0e67",
-   "mitja": "El Nacional",
-   "font": "elnacional-oneconomia",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Nvidia es blinda per evitar futurs escàndols",
-   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/nvidia-es-blinda-evitar-futurs-escandols_1733564_102.html",
-   "publicat": "2026-11-30T16:48:37.000Z"
-  },
-  {
-   "id": "9b474a7193bc",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Amazon lanza sus propias aplicaciones de productividad con IA nativa para competir con Microsoft y Google",
-   "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/11/30/2761057/amazon-lanza-propias-aplicaciones-productividad-nativa-para-competir-microsoft-google.html",
-   "publicat": "2026-11-30T16:35:00.000Z"
-  },
-  {
-   "id": "efbc3c53bc03",
-   "mitja": "Nació Digital",
-   "font": "naciodigital-totes",
-   "icona": "/assets/premsa/nacio-digital.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "La intel·ligència artificial i la cirurgia endoscòpica centren una jornada mèdica a Sant Benet de Bages",
-   "url": "https://naciodigital.cat/manresa/societat/la-intelligencia-artificial-i-la-cirurgia-endoscopica-centren-una-jornada-medica-a-sant-benet-de-bages.html",
-   "publicat": "2026-11-30T16:21:58.000Z"
-  },
-  {
-   "id": "3b857fd354af",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Catalunya prepara un plan para formar a los universitarios ante el uso masivo de la IA",
-   "url": "https://www.elperiodico.com/es/sociedad/20261130/cataluna-prepara-plan-formar-ia-estudianes-universidad-137027680",
-   "publicat": "2026-11-30T15:55:22.000Z"
-  },
-  {
-   "id": "2a95e79b2792",
-   "mitja": "Valencia Plaza",
-   "font": "valenciaplaza",
-   "icona": "/assets/premsa/valencia-plaza.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Más cultura | Regular la IA, \"impedir\" la censura y un Ministerio \"independiente\": las peticiones de la cultura al nuevo gobierno",
-   "url": "https://valenciaplaza.com/noticas-cultura-valencia-comunitat-valenciana/regular-la-ia-impedir-la-censura-y-un-ministerio-independiente-las-peticiones-de-la-cultura-al-nuevo-gobierno",
-   "publicat": "2026-11-30T15:46:20.000Z"
-  },
-  {
-   "id": "96278c612911",
-   "mitja": "El País",
-   "font": "elpais-tec",
-   "icona": "/assets/premsa/el-pais.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Los expertos en ciberseguridad se preparan para que la IA rompa el cifrado que sostiene buena parte de internet",
-   "url": "https://elpais.com/tecnologia/2026-11-30/los-expertos-en-ciberseguridad-se-preparan-para-que-la-ia-rompa-el-cifrado-que-sostiene-buena-parte-de-internet.html",
-   "publicat": "2026-11-30T15:38:32.000Z"
-  },
-  {
-   "id": "9cca0a9cc3c3",
-   "mitja": "Segre",
-   "font": "segre",
-   "icona": "/assets/premsa/segre.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Enverinar la IA: entre l’amenaça tècnica i l’autodefensa creativa",
-   "url": "https://www.segre.com/ca/vint-dos/261130/enverinar-ia-l-amenaca-tecnica-i-l-autodefensa-creativa_1416119.html",
-   "publicat": "2026-11-30T14:24:55.000Z"
-  },
-  {
-   "id": "713c42b2e359",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Energéticas e IA serán los sectores del Ibex beneficiados tras las elecciones, según los inversores",
-   "url": "https://www.lavanguardia.com/economia/20261130/11697211/energeticas-ia-seran-sectores-ibex-beneficiados-elecciones-inversores.html",
-   "publicat": "2026-11-30T14:17:33.000Z"
-  },
-  {
-   "id": "d7c269a0bb2c",
-   "mitja": "Levante-EMV",
-   "font": "levante-totes",
-   "icona": "/assets/premsa/levante-emv.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La 'esclavitud del siglo XXI' se expande con las redes sociales y la IA, alerta la ONU",
-   "url": "https://www.levante-emv.com/internacional/2026/11/30/esclavitud-siglo-xxi-expande-redes-sociales-ia-137022118.html",
-   "publicat": "2026-11-30T13:12:45.000Z"
-  },
-  {
-   "id": "479c0cc2d5bd",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Anthropic defiende a su IA ante las acusaciones de sesgo ideológico: “Claude no ha sido entrenado para sabotear el trabajo”",
-   "url": "https://www.lavanguardia.com/neo/ia/20261130/11697126/anthropic-defiende-ia-acusaciones-sesgo-ideologico-claude-entrenado-sabotear-trabajo.html",
-   "publicat": "2026-11-30T12:45:41.000Z"
   }
  ]
 }
