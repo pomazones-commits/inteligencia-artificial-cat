@@ -1,5 +1,5 @@
 {
-  "actualitzat": "2026-12-04",
+  "actualitzat": "2026-12-05",
   "nota": "La IA a la ràdio (11.10.2026). Des del 17.10.2026 les fitxes noves les escriu la sessió editorial a incoming/radio-fitxes.json a partir dels candidats d'automation/radio-candidats.json, i el workflow radio.yml (automation/scripts/recull-radio.mjs) les valida i les afegeix aquí; també s'hi poden afegir a mà. Quines emissores i programes entren a la recollida (APIs de 3Cat, RTVE i Omny, el cercador d'À Punt i les webs WordPress de RAB i de les ràdios locals) ho diu automation/radio-sources.json. Cap automatització no canvia ni esborra les fitxes que ja hi són. Cada intervenció és una fitxa amb: id (únic, minúscules i guions; per a 3Cat, «3cat-<id de l'àudio>»), emissora (el nom ha de ser una clau d'«emissores»), programa, programa_url (web oficial del programa), data (AAAA-MM-DD, la de l'àudio a la web de l'emissora), durada («53 min», «1 h 2 min»; buida si l'emissora no la diu), titol (TÍTOL PROPI, no el de l'emissora), convidats (llista de {nom, rol}; el rol tal com el presenta el programa, en català), resum (RESUM PROPI de 30-80 paraules a partir de la descripció oficial: no copiïs la de l'emissora i no t'inventis què s'hi diu), tema (un dels de «temes»), url (la pàgina oficial de l'àudio) i reproductor ({tipus, id}). Tipus de reproductor (els mateixos a radio.php, radio.js i scripts/valida-radio.mjs): «3cat» (id numèric; https://www.3cat.cat/3cat/audio/<id>/embed/), «rtve» (id numèric; https://www.rtve.es/drmn/embed/audio/<id>), «omny» (RAC1 i altres que publiquen a Omny; id «<programa>/<clip>», el que dona l'EmbedUrl de l'API d'Omny), «soundcloud» (id numèric de la pista), «youtube» (id de 11 caràcters; es carrega des de youtube-nocookie.com) i «enllac» (l'emissora no ofereix reproductor incrustable: la fitxa només enllaça la seva web). Per afegir-ne un, comprova abans que l'emissora el dona com a codi d'inserció oficial. «emissores»: nom → {web, icona}. «icona» és l'adreça de la icona oficial; el workflow radio-icones.yml (automation/scripts/icones-radio.mjs) la baixa UNA vegada a public/assets/radio/ i actualitza public/data/radio-icones.json: el lector mai no fa cap petició a l'emissora. Per renovar-la, esborra el fitxer. 🛑 Mai no es baixa ni s'allotja l'àudio ni la foto de l'emissora: només el seu reproductor, i només quan el lector hi fa clic. Valida amb: node scripts/valida-radio.mjs",
   "temes": {
     "societat": "Societat, ètica i desinformació",
@@ -51,6 +51,76 @@
     }
   },
   "intervencions": [
+    {
+      "id": "3cat-1299499",
+      "emissora": "Catalunya Ràdio",
+      "programa": "Revolució 4.0",
+      "programa_url": "https://www.3cat.cat/3cat/revolucio/",
+      "data": "2026-12-05",
+      "durada": "12 min",
+      "titol": "Dues emprenedores apliquen la tecnologia a la fecundació in vitro i a l'Alzheimer",
+      "convidats": [
+        {
+          "nom": "Mónica Rodríguez de la Vega",
+          "rol": "CEO i cofundadora de Manina Medtech"
+        },
+        {
+          "nom": "Ariadna Boloix",
+          "rol": "CEO i cofundadora de Flavii Therapeutics"
+        }
+      ],
+      "resum": "Revolució 4.0 dedica l'espai a dues emprenedores del sector de la salut. Mónica Rodríguez de la Vega, de Manina Medtech, explica com el seu projecte Seedchrony combina intel·ligència artificial i biotecnologia per millorar els tractaments de fecundació in vitro. Ariadna Boloix, de Flavii Therapeutics, presenta la recerca de la seva empresa per trobar noves vies contra l'Alzheimer a partir de l'epigenètica.",
+      "tema": "ciencia",
+      "url": "https://www.3cat.cat/3cat/de-la-reproduccio-assistida-a-lalzheimer-dues-grans-emprenedores-tic/audio/1299499/",
+      "reproductor": {
+        "tipus": "3cat",
+        "id": "1299499"
+      }
+    },
+    {
+      "id": "3cat-1299498",
+      "emissora": "Catalunya Ràdio",
+      "programa": "Revolució 4.0",
+      "programa_url": "https://www.3cat.cat/3cat/revolucio/",
+      "data": "2026-12-05",
+      "durada": "10 min",
+      "titol": "Crear aplicacions amb IA sense saber programar, i amb quins riscos",
+      "convidats": [
+        {
+          "nom": "Gerard Pinar",
+          "rol": "desenvolupador d'aplicacions amb IA"
+        }
+      ],
+      "resum": "A Revolució 4.0, Xantal Llavina parla amb Gerard Pinar de com la intel·ligència artificial permet que gent sense coneixements de programació creï les seves pròpies aplicacions. Pinar explica la seva experiència fent-ne amb IA i com passar d'usuari a creador, i la conversa repassa també els riscos: la privacitat, la seguretat, els errors que poden cometre aquestes eines i la necessitat que una persona en supervisi el resultat.",
+      "tema": "eines",
+      "url": "https://www.3cat.cat/3cat/la-revolucio-de-la-salut-digital-tots-els-nostres-historials-medics-en-un-sol-ll/audio/1299498/",
+      "reproductor": {
+        "tipus": "3cat",
+        "id": "1299498"
+      }
+    },
+    {
+      "id": "rtve-17345636",
+      "emissora": "Ràdio 4",
+      "programa": "La tarda de Ràdio 4",
+      "programa_url": "https://www.rtve.es/play/audios/la-tarda-de-radio-4/",
+      "data": "2026-12-04",
+      "durada": "24 min",
+      "titol": "Repàs de l'actualitat tecnològica: ciberseguretat, traducció en directe i agents",
+      "convidats": [
+        {
+          "nom": "Arnau Font",
+          "rol": "explica les últimes notícies de tecnologia"
+        }
+      ],
+      "resum": "A La tarda de Ràdio 4, Arnau Font fa un repàs de l'actualitat tecnològica de la setmana: el suport de França al sistema de conducció assistida de Tesla, l'avís de vuit grans empreses sobre la necessitat de reforçar la ciberseguretat davant els avenços de la IA, les novetats de Google per traduir converses en directe, el nou personatge amb IA de Meta i l'arribada a Europa dels agents Dots de ChatGPT.",
+      "tema": "eines",
+      "url": "https://www.rtve.es/play/audios/la-tarda-de-radio-4/tarda-radio-4-conduccio-autonoma-ia-amb-arnau-font/17345636/",
+      "reproductor": {
+        "tipus": "rtve",
+        "id": "17345636"
+      }
+    },
     {
       "id": "rac1-20261204-jose-luis-mu-oz-tapia-director-del-m",
       "emissora": "RAC1",
