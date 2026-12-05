@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Catalunya",
+    "category": "IA I SOCIETAT",
+    "date": "05.12.2026",
+    "title": "Els hospitals del Maresme i la Selva proven una IA que troba colesterol hereditari sense diagnosticar",
+    "summary": "La plataforma PAI-HF, de la Corporació de Salut del Maresme i la Selva, va identificar 930 pacients d'alt risc cardiovascular en una població de 200.000 persones. Ara en preparen l'ús clínic.",
+    "detail": "La hipercolesterolèmia familiar és una alteració hereditària que dispara el colesterol des de la infància i multiplica el risc d'infart. Afecta aproximadament una de cada 250 persones, però menys del 15% dels afectats ho saben. La Corporació de Salut del Maresme i la Selva, l'entitat sanitària pública que dona servei a totes dues comarques, ha desenvolupat una plataforma d'IA per trobar aquests pacients que el sistema no veu.\n\nLa plataforma, anomenada PAI-HF, revisa de manera automàtica els historials clínics i les analítiques de tota la població atesa: busca senyals d'alerta, calcula el risc cardiovascular amb models diferents per a homes i dones, té en compte com evoluciona el colesterol amb els anys i passa els resultats als metges perquè decideixin. L'algorisme de pronòstic es va desenvolupar i validar amb el registre espanyol RIHAD i es va publicar el 2025 a la revista European Heart Journal – Digital Health. En la prova pilot, amb una base de 200.000 persones, el sistema va identificar 930 pacients d'alt risc, molts sense diagnòstic. «Volíem una eina que trobés els pacients que el sistema no veu», explica Alberto Zamora, coordinador de recerca i innovació de la Corporació.\n\nL'equip calcula que el sistema pot multiplicar per quatre els casos ocults que es detecten amb el mètode tradicional, que consisteix a estudiar els familiars d'un pacient ja diagnosticat. Per cada 200.000 habitants, preveu evitar unes 60 complicacions cardiovasculars greus en cinc anys i estalviar al voltant d'un milió d'euros en despesa sanitària. El projecte, fet amb l'IDIBGI i diverses empreses tecnològiques, ha guanyat un dels premis Catalunya Impacta 2026 del Cercle Tecnològic.\n\nAquestes xifres d'impacte, però, són estimacions d'un model, no resultats d'un ús real a gran escala, i la plataforma encara no s'ha validat fora del seu entorn. Ara s'ha de fer un estudi pilot d'implantació clínica, supervisat al mateix territori, i només s'estendrà a altres centres si en demostra l'eficàcia, la seguretat i el cost. La plataforma es classifica com a producte sanitari i l'equip treballa per obtenir-ne el marcatge CE. La decisió final, insisteix Zamora, «és sempre del metge».",
+    "source": "MetaData",
+    "url": "https://www.metadata.cat/reportatge/6668/corporacio-salut-maresme-selva-desenvolupa-pai-hf-plataforma-ia-anticipar-risc-cardiovascular",
+    "image": "./assets/maresme-selva-ia-colesterol-hereditari-20261205.jpg",
+    "slug": "maresme-selva-ia-colesterol-hereditari"
+  },
+  {
     "place": "Illes Balears",
     "category": "IA I SOCIETAT",
     "date": "04.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.ara.cat/economia/tecnologia/gestoria-catalana-ia-melso-viatjara-silicon-valley_1_5931189.html",
     "image": "./assets/melso-gestoria-ia-y-combinator-20261203.jpg",
     "slug": "melso-gestoria-ia-y-combinator"
-  },
-  {
-    "place": "Catalunya",
-    "category": "IA I SOCIETAT",
-    "date": "02.12.2026",
-    "title": "El Govern i les universitats volen formar en IA estudiants i professorat a partir del 2027",
-    "summary": "La consellera Núria Montserrat va presentar al Consell Interuniversitari de Catalunya un programa comú de microcredencials sobre l'ús crític i responsable de la IA. Encara és en estudi.",
-    "detail": "La IA generativa ha entrat a les aules universitàries més de pressa que les normes per fer-la servir. Un estudi britànic que cita el Departament de Recerca i Universitats xifra en un 95% els estudiants de grau que la fan servir, i en un 94% els que l'han feta servir per a treballs avaluats.\n\nEl Govern i les dotze universitats catalanes estudien un programa de formació en IA per a estudiants, professorat i personal d'administració i serveis. La proposta es va presentar dilluns a la Conferència General del Consell Interuniversitari de Catalunya, al Palau de Pedralbes, i es desplegaria a partir del setembre del 2027 amb microcredencials, cursos breus que certifiquen competències concretes. La consellera de Recerca i Universitats, Núria Montserrat, va dir que la IA «ja forma part del dia a dia de les universitats». El Govern també va proposar una formació certificable per al personal tècnic, de gestió i administratiu sobre competències digitals, gestió de dades i IA.\n\nL'objectiu és que tota la comunitat universitària tingui una base comuna per fer un ús responsable i crític de la IA, en lloc que cada universitat o cada professor ho resolgui pel seu compte. La mateixa reunió va tractar la baixada de l'assistència a classe, amb un decàleg de bones pràctiques que proposa revisar com es relacionen les classes amb l'avaluació perquè anar-hi aporti el que no donen els recursos digitals.\n\nEl programa és encara una proposta en estudi: no hi ha pressupost, contingut detallat dels cursos ni calendari més enllà de la data d'inici prevista, i no s'ha dit si la formació serà obligatòria.",
-    "source": "ACN (TOT Cerdanyola)",
-    "url": "https://www.totcerdanyola.cat/actualitat/societat/generalitat-vol-formar-universitaris-en-intelligencia-artificial-partir-2027_2244414102.html",
-    "image": "./assets/govern-universitats-formacio-ia-estudiants-professorat-2027-20261202.jpg",
-    "slug": "govern-universitats-formacio-ia-estudiants-professorat-2027"
   }
 ];
