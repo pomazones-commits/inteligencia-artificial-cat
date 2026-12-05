@@ -1,8 +1,19 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-05T05:13:41.755Z",
+ "actualitzat": "2026-12-05T05:28:20.414Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "12b412df42e6",
+   "mitja": "Regió7",
+   "font": "regio7",
+   "icona": "/assets/premsa/regio7.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "La IA resol un dels principals enigmes matemàtics: científics alerten dels riscos d'una superintel·ligència que superi amb escreix la capacitat cognitiva humana",
+   "url": "https://www.regio7.cat/ciencia-i-tecnologia/2026/12/05/ia-resol-dels-principals-enigmes-137033733.html",
+   "publicat": "2026-12-05T05:25:01.000Z"
+  },
   {
    "id": "315b64df3839",
    "mitja": "La Vanguardia",
@@ -2751,17 +2762,6 @@
    "titol": "Anthropic retrasa otro modelo de IA por su peligro y pide normas para ralentizar su desarrollo",
    "url": "https://www.lavanguardia.com/vida/20261130/11697351/anthropic-retrasa-modelo-ia-peligro-pide-normas-ralentizar-desarrollo.html",
    "publicat": "2026-11-30T16:57:40.000Z"
-  },
-  {
-   "id": "dc22d46cb59c",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Anthropic retrasa su próximo modelo de IA y reclama reglas para un desarrollo lento",
-   "url": "https://elpais.com/economia/2026-11-30/anthropic-retrasa-su-proximo-modelo-de-ia-y-reclama-reglas-para-un-desarrollo-lento.html",
-   "publicat": "2026-11-30T16:54:16.000Z"
   }
  ]
 }
