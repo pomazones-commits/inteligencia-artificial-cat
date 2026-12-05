@@ -1,6 +1,6 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-05T17:14:39.316Z",
+ "actualitzat": "2026-12-05T22:02:13.829Z",
  "fonts": 44,
  "articles": [
   {
@@ -37,17 +37,6 @@
    "publicat": "2026-12-05T13:00:58.000Z"
   },
   {
-   "id": "6dd0251fb214",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "\"Eres mía y vas a hacer lo que yo te diga\": el fenómeno de los 'novios' \"celosos y dominantes\" creados con IA",
-   "url": "https://www.elperiodico.com/es/sociedad/20261205/novios-ia-virtuales-fenomeno-apps-celoso-dominante-adolescentes-peligros-137195320",
-   "publicat": "2026-12-05T11:00:33.000Z"
-  },
-  {
    "id": "3bacf6741f72",
    "mitja": "El Periódico",
    "font": "elperiodico-totes",
@@ -68,6 +57,17 @@
    "titol": "L'alerta d'un expert sobre les estafes amb intel·ligència artificial: «Accedeixen al teu compte sense robar-te la contrasenya»",
    "url": "https://naciodigital.cat/viure-be/vida-digital/el-consell-dun-expert-estafes-amb-intelligencia-artificial-i-com-protegir-els-teus-diners.html",
    "publicat": "2026-12-05T10:01:07.000Z"
+  },
+  {
+   "id": "32ed60037d78",
+   "mitja": "El Periódico",
+   "font": "elperiodico",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "«Ets meva i faràs el que jo et digui»: el fenomen dels nòvios’ «gelosos i dominants» creats amb IA",
+   "url": "https://www.elperiodico.cat/societat/20261205/novios-ia-virtuals-fenomen-apps-gelos-dominant-adolescents-perills-137195320",
+   "publicat": "2026-12-05T10:00:33.000Z"
   },
   {
    "id": "5202b6d6f3eb",
