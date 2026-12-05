@@ -1,8 +1,85 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-04T17:28:26.122Z",
+ "actualitzat": "2026-12-05T01:25:28.342Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "56baba4d69b1",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Trump presiona para evitar que Huang pierda el mando en Nvidia",
+   "url": "https://www.lavanguardia.com/economia/20261204/11701397/trump-presiona-evitar-huang-pierda-mando-nvidia.html",
+   "publicat": "2026-12-04T21:44:53.000Z"
+  },
+  {
+   "id": "baa5605dd3f4",
+   "mitja": "elDiario.es",
+   "font": "eldiario-tec",
+   "icona": "/assets/premsa/eldiario-es.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "El descalabro del jefe de Nvidia desnuda a la tecnoligarquía de EEUU: “Has vendido a tu país”",
+   "url": "https://www.eldiario.es/tecnologia/descalabro-jefe-nvidia-desnuda-tecnoligarquia-eeuu-has-vendido-pais_1_13716369.html",
+   "publicat": "2026-12-04T21:14:53.000Z"
+  },
+  {
+   "id": "fc56159e0722",
+   "mitja": "Información",
+   "font": "informacion-totes",
+   "icona": "/assets/premsa/informacion.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Sobre la burbuja de la IA",
+   "url": "https://www.informacion.es/opinion/2026/12/04/burbuja-ia-137193044.html",
+   "publicat": "2026-12-04T21:00:29.000Z"
+  },
+  {
+   "id": "0d5257d8470e",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "El rei Carles III i les grans de la IA signen uns principis per al desenvolupament d'aquesta tecnologia",
+   "url": "https://www.elnacional.cat/ca/tecnologia/rei-carles-iii-grans-ia-signen-principis-desenvolupament-aquesta-tecnologia_1736175_102.html",
+   "publicat": "2026-12-04T21:00:00.000Z"
+  },
+  {
+   "id": "55dc491d7a04",
+   "mitja": "VilaWeb",
+   "font": "vilaweb",
+   "icona": "/assets/premsa/vilaweb.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Alerta per la vulnerabilitat d’OpenAI i Anthropic amb el ciberespionatge de la Xina",
+   "url": "https://www.vilaweb.cat/noticies/alerta-vulnerabilitat-openai-anthropic-ciberespionatge-xina",
+   "publicat": "2026-12-04T20:15:39.000Z"
+  },
+  {
+   "id": "4b8fd6687aa3",
+   "mitja": "El Nacional",
+   "font": "elnacional-oneconomia",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "L'Ibex-35 perd el 0,63% pels dubtes sobre la IA i la caiguda a Wall Street",
+   "url": "https://www.elnacional.cat/oneconomia/ca/mercats/ibex-35-perd-dubtes-ia-caiguda-wall-street_1736136_102.html",
+   "publicat": "2026-12-04T18:15:15.000Z"
+  },
+  {
+   "id": "f20f5e9fa0d5",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Les ulleres amb Gemini de Google i Samsung es posen a la venda el 10 de desembre, i de moment no a Europa",
+   "url": "https://www.elnacional.cat/ca/tecnologia/ulleres-gemini-google-samsung-es-posen-venda-10-desembre-moment-no-europa_1736115_102.html",
+   "publicat": "2026-12-04T18:00:00.000Z"
+  },
   {
    "id": "e8aee65db1df",
    "mitja": "Levante-EMV",
@@ -109,7 +186,7 @@
    "icona": "/assets/premsa/ultima-hora.png",
    "llengua": "es",
    "ambit": "catala",
-   "titol": "Las valoraciones orales aparecen en la UIB como recurso docente ante el uso de la IA por los alumnos",
+   "titol": "Las valoraciones orales a los alumnos aparecen en la UIB como recurso docente ante el uso de la IA",
    "url": "https://www.ultimahora.es/noticias/local/2026/12/04/2763863/valoraciones-orales-aparecen-uib-como-formula-docente-ante-uso-por-alumnos.html",
    "publicat": "2026-12-04T12:40:00.000Z"
   },
@@ -2685,83 +2762,6 @@
    "titol": "Anthropic defiende a su IA ante las acusaciones de sesgo ideológico: “Claude no ha sido entrenado para sabotear el trabajo”",
    "url": "https://www.lavanguardia.com/neo/ia/20261130/11697126/anthropic-defiende-ia-acusaciones-sesgo-ideologico-claude-entrenado-sabotear-trabajo.html",
    "publicat": "2026-11-30T12:45:41.000Z"
-  },
-  {
-   "id": "1923bddc7348",
-   "mitja": "Diari de Girona",
-   "font": "diaridegirona",
-   "icona": "/assets/premsa/diari-de-girona.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "ChatGPT compleix anys sense haver guanyat diners encara",
-   "url": "https://www.diaridegirona.cat/economia/2026/11/30/chatgpt-compleix-anys-sense-haver-137005578.html",
-   "publicat": "2026-11-30T12:10:39.000Z"
-  },
-  {
-   "id": "8496fdec17fa",
-   "mitja": "El Nacional",
-   "font": "elnacional-oneconomia",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Brussel·les presenta el seu pla d'IA per a la indústria",
-   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/brusselles-presenta-seu-pla-ia-industria_1733321_102.html",
-   "publicat": "2026-11-30T11:22:48.000Z"
-  },
-  {
-   "id": "50d208c01f3b",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "ChatGPT quiere desbancar a Gemini: la IA de OpenAI podrá hacer llamadas, enviar mensajes y ver la pantalla de tu móvil",
-   "url": "https://www.lavanguardia.com/neo/ia/20261130/11696821/chatgpt-gemini-ia-openai-hacer-llamadas-enviar-mensajes-pantalla-movil.html",
-   "publicat": "2026-11-30T09:36:09.000Z"
-  },
-  {
-   "id": "e246d8fc63e6",
-   "mitja": "El Nacional",
-   "font": "elnacional-oneconomia",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "El 25% de les ofertes de feina per a joves ja són d'IA",
-   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/25-ofertes-feina-joves-ja-son-ia_1733192_102.html",
-   "publicat": "2026-11-30T09:18:39.000Z"
-  },
-  {
-   "id": "3a212632110c",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "¿Cuándo debe un chatbot ceder el paso a una persona?",
-   "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/11/30/2760629/cuando-debe-chatbot-ceder-paso-persona.html",
-   "publicat": "2026-11-30T08:51:02.000Z"
-  },
-  {
-   "id": "8aaf2d91cf91",
-   "mitja": "Levante-EMV",
-   "font": "levante-totes",
-   "icona": "/assets/premsa/levante-emv.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "¿Ha roto la IA el cifrado de Internet? El rumor de una “revelación bomba” alarma a los expertos",
-   "url": "https://www.levante-emv.com/tendencias21/2026/11/30/roto-ia-cifrado-internet-rumor-137008422.html",
-   "publicat": "2026-11-30T08:40:10.000Z"
-  },
-  {
-   "id": "ce224038541f",
-   "mitja": "Las Provincias",
-   "font": "lasprovincias",
-   "icona": "/assets/premsa/las-provincias.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Un banco de pruebas mide la fiabilidad real de los agentes de IA al delegar tareas complejas",
-   "url": "https://www.lasprovincias.es/tecnologia/banco-pruebas-mide-fiabilidad-rlt_arx-20261130071129-nt.html",
-   "publicat": "2026-11-30T07:25:29.000Z"
   }
  ]
 }
