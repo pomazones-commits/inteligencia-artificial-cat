@@ -1,8 +1,63 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-06T05:14:01.936Z",
+ "actualitzat": "2026-12-06T09:16:09.304Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "06512036a5ae",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Idoia Salazar, experta en uso ético de la inteligencia artificial: \"Vamos a necesitar un carnet por puntos para manejar la IA\"",
+   "url": "https://www.elperiodico.com/es/sociedad/20261206/idoia-salazar-experta-etica-inteligencia-artificial-137157168",
+   "publicat": "2026-12-06T09:00:14.000Z"
+  },
+  {
+   "id": "e5c385be43ec",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La IA ya pasa factura a la música: canciones sintéticas que triunfan, menos encargos y radios en alerta",
+   "url": "https://www.elperiodico.com/es/ocio-y-cultura/20261206/ia-pasa-factura-musica-canciones-137190589",
+   "publicat": "2026-12-06T07:00:46.000Z"
+  },
+  {
+   "id": "24c1ee3b0a1e",
+   "mitja": "3CatInfo",
+   "font": "3catinfo",
+   "icona": "/assets/premsa/3catinfo.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "La intel·ligència artificial és intel·ligent de debò? 70 anys d'investigació no ho han aclarit",
+   "url": "https://www.3cat.cat/3catinfo/la-intelligencia-artificial-es-intelligent-de-debo-70-anys-dinvestigacio-no-ho-han-aclarit/noticia/3438282",
+   "publicat": "2026-12-06T06:01:33.000Z"
+  },
+  {
+   "id": "3ca5e3af5067",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "“Hemos usado la IA para que un software que cuesta miles de euros esté disponible por menos de 250”",
+   "url": "https://www.lavanguardia.com/empresas-de-vanguardia/historias-de-exito/20261206/11701789/hemos-usado-ia-software-cuesta-miles-euros-este-disponible-250.html",
+   "publicat": "2026-12-06T06:00:00.000Z"
+  },
+  {
+   "id": "39ba3644b2ef",
+   "mitja": "3CatInfo",
+   "font": "3catinfo",
+   "icona": "/assets/premsa/3catinfo.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Crear un agent d'IA per tractar amb el banc i gestionar les finances, un futur que planteja dubtes",
+   "url": "https://www.3cat.cat/3catinfo/crear-un-agent-dia-per-tractar-amb-el-banc-i-gestionar-les-finances-un-futur-que-planteja-dubtes/noticia/3443884",
+   "publicat": "2026-12-06T05:57:47.000Z"
+  },
   {
    "id": "646319ab234e",
    "mitja": "Diario de Mallorca",
@@ -46,6 +101,17 @@
    "titol": "Ariane Gorin, la CEO de Expedia que quiere salvar las agencias de viaje de la IA",
    "url": "https://cincodias.elpais.com/opinion/2026-12-06/ariane-gorin-la-ceo-de-expedia-que-quiere-salvar-las-agencias-de-viaje-de-la-ia.html",
    "publicat": "2026-12-06T04:40:00.000Z"
+  },
+  {
+   "id": "ecc40179e4c9",
+   "mitja": "El País",
+   "font": "elpais-tec",
+   "icona": "/assets/premsa/el-pais.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "El precio oculto de delegar en la máquina: ¿está la IA arruinando lo que sabemos hacer?",
+   "url": "https://elpais.com/ciencia/2026-12-06/el-precio-oculto-de-delegar-en-la-maquina-esta-la-ia-arruinando-lo-que-sabemos-hacer.html",
+   "publicat": "2026-12-06T04:30:01.000Z"
   },
   {
    "id": "4563319eb4a7",
@@ -2696,72 +2762,6 @@
    "titol": "El Govern utilitzarà la IA per agilitzar el procés de reconeixement de la discapacitat",
    "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/govern-utilitzara-ia-agilitzar-proces-reconeixement-discapacitat_1733783_102.html",
    "publicat": "2026-12-01T09:51:01.000Z"
-  },
-  {
-   "id": "8d72961e2571",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "JEDEC ofrece un anticipo de DRAM DDR6, un estándar para centros de datos e IA con mayor rendimiento y eficiencia",
-   "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/01/2761375/jedec-ofrece-anticipo-dram-ddr6-estandar-para-centros-datos-mayor-rendimiento-eficiencia.html",
-   "publicat": "2026-12-01T09:37:00.000Z"
-  },
-  {
-   "id": "1ad823598577",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Detenido un hombre por intentar envenenar a su padre siguiendo los consejos de una IA",
-   "url": "https://www.lavanguardia.com/sucesos/20261201/11697817/detenido-hombre-intentar-matar-padre-envenenandole-aconsejado-ia.html",
-   "publicat": "2026-12-01T09:06:13.000Z"
-  },
-  {
-   "id": "bdcebdec3efc",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Veolia crece en Asia con la compra de un fabricante de membranas para tratar agua y la entrada en el sector de la IA",
-   "url": "https://www.elperiodico.com/es/economia/20261201/veolia-mercado-asia-compra-fabricante-china-membranas-agua-137042535",
-   "publicat": "2026-12-01T09:00:27.000Z"
-  },
-  {
-   "id": "6c83e5ed4adb",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Detenido en Madrid un hombre por intentar matar a su padre con veneno en la comida aconsejado por una IA",
-   "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/01/2761351/detenido-madrid-hombre-por-intentar-matar-padre-veneno-comida-aconsejado-por-ia.html",
-   "publicat": "2026-12-01T08:47:10.000Z"
-  },
-  {
-   "id": "c4b303a5c1c1",
-   "mitja": "Diario de Mallorca",
-   "font": "diariodemallorca",
-   "icona": "/assets/premsa/diario-de-mallorca.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Un perro robot guiado por IA logra atravesar en solitario los Alpes suizos",
-   "url": "https://www.diariodemallorca.es/tendencias21/2026/12/01/perro-robot-guiado-ia-logra-137044007.html",
-   "publicat": "2026-12-01T08:40:45.000Z"
-  },
-  {
-   "id": "5cb67549cf7c",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Nvidia amplía sus controles de seguridad y exportaciones tras la polémica de su CEO por el supuesto espionaje",
-   "url": "https://elpais.com/economia/2026-12-01/nvidia-amplia-sus-controles-de-seguridad-y-exportaciones-tras-la-polemica-de-su-ceo-por-el-supuesto-espionaje.html",
-   "publicat": "2026-12-01T08:40:27.000Z"
   }
  ]
 }
