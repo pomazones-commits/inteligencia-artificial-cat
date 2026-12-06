@@ -43,7 +43,7 @@ function iacat_capcalera(array $meta): void
   <link rel="stylesheet" href="/fonts.css?v=2026112601">
   <link rel="stylesheet" href="/editorial.css?v=2026112602">
   <link rel="stylesheet" href="/seccions.css?v=2026112501">
-  <script defer src="/shared.js?v=2026120401"></script>
+  <script defer src="/shared.js?v=2026120601"></script>
   <script defer src="/comptador.js?v=2026110501"></script><script defer src="/tipografia.js?v=2026112602"></script>
   <?php foreach ((array) ($meta['css'] ?? []) as $full): ?><link rel="stylesheet" href="<?= iacat_e((string) $full) ?>">
   <?php endforeach; ?>

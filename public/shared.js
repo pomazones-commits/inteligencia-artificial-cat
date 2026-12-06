@@ -94,7 +94,7 @@
 
     const css = document.createElement('link');
     css.rel = 'stylesheet';
-    css.href = '/entitats-peu.css?v=2026101201';
+    css.href = '/entitats-peu.css?v=2026120601';
     document.head.appendChild(css);
 
     const bloc = document.createElement('div');
@@ -108,7 +108,12 @@
         (e.crida ? '<a class="entitat-peu__crida" href="' + e.crida.href + '" rel="noopener" target="_blank">' +
           e.crida.text + ' →</a>' : '') +
         '</div>'
-      ).join('') + '</div>';
+      ).join('') + '</div>' +
+      // Entitat promotora (06.12.2026): sota les col·laboradores. Estàtic també a index.html.
+      '<div class="promotora-peu"><span class="entitats-peu__etiqueta">Un projecte de</span>' +
+      '<a class="promotora-peu__enllac" href="/redaccio.html" title="Associació Amics de la Ciència">' +
+      '<img src="/assets/entitats/amics-de-la-ciencia.png" alt="" width="52" height="52" loading="lazy" decoding="async">' +
+      '<span class="promotora-peu__nom">Associació Amics de la Ciència</span></a></div>';
 
     const caixa = peu.querySelector('.editorial-footer__inner > div') || peu.firstElementChild || peu;
     caixa.appendChild(bloc);

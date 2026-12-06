@@ -70,3 +70,43 @@
   opacity: 1;
   text-decoration: underline;
 }
+
+/* Entitat promotora (06.12.2026): l'Associació Amics de la Ciència, sota les
+   entitats col·laboradores. Logo rodó sobre fons blanc + nom al costat. */
+.promotora-peu {
+  margin-top: 16px;
+}
+
+.promotora-peu__enllac {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.promotora-peu__enllac img {
+  display: block;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, .08);
+  transition: transform .18s ease;
+}
+
+.promotora-peu__nom {
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1.3;
+}
+
+.promotora-peu__enllac:hover img,
+.promotora-peu__enllac:focus-visible img {
+  transform: translateY(-1px);
+}
+
+.promotora-peu__enllac:hover .promotora-peu__nom,
+.promotora-peu__enllac:focus-visible .promotora-peu__nom {
+  text-decoration: underline;
+}
