@@ -1,8 +1,19 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-06T13:17:24.532Z",
+ "actualitzat": "2026-12-06T13:59:56.061Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "dff252be48a6",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Canciones hechas con IA: ¿a quién aplaudimos si ya no hay nadie al otro lado?",
+   "url": "https://www.elperiodico.com/es/ocio-y-cultura/20261206/canciones-hechas-ia-aplaudimos-hay-137236911",
+   "publicat": "2026-12-06T13:52:24.000Z"
+  },
   {
    "id": "930da2c9aaa4",
    "mitja": "El Periódico",
@@ -2751,17 +2762,6 @@
    "titol": "Crisis en la mayor revista científica del mundo por “chapuzas” con la IA",
    "url": "https://www.levante-emv.com/tendencias21/2026/12/01/crisis-mayor-revista-cientifica-mundo-137048545.html",
    "publicat": "2026-12-01T10:17:51.000Z"
-  },
-  {
-   "id": "64adeee53f32",
-   "mitja": "Levante-EMV",
-   "font": "levante-totes",
-   "icona": "/assets/premsa/levante-emv.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Crean un sistema de IA para reducir el tiempo de respuesta de una ambulancia",
-   "url": "https://www.levante-emv.com/comunitat-valenciana/2026/12/01/crean-sistema-ia-reducir-tiempo-137047873.html",
-   "publicat": "2026-12-01T10:14:15.000Z"
   }
  ]
 }
