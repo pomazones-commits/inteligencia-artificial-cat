@@ -1,8 +1,19 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-06T09:16:09.304Z",
+ "actualitzat": "2026-12-06T13:17:24.532Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "930da2c9aaa4",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Un modelo de IA predice el riesgo de enfermedad usando únicamente la forma del cuerpo",
+   "url": "https://www.elperiodico.com/es/sociedad/20261206/modelo-ia-predice-riesgo-enfermedad-137233420",
+   "publicat": "2026-12-06T10:29:34.000Z"
+  },
   {
    "id": "06512036a5ae",
    "mitja": "El Periódico",
@@ -21,7 +32,7 @@
    "icona": "/assets/premsa/el-periodico.png",
    "llengua": "es",
    "ambit": "catala",
-   "titol": "La IA ya pasa factura a la música: canciones sintéticas que triunfan, menos encargos y radios en alerta",
+   "titol": "Comercios y gimnasios cancelan licencias de la SGAE y sustituyen la música humana por la sintética: la factura de la IA",
    "url": "https://www.elperiodico.com/es/ocio-y-cultura/20261206/ia-pasa-factura-musica-canciones-137190589",
    "publicat": "2026-12-06T07:00:46.000Z"
   },
@@ -2751,17 +2762,6 @@
    "titol": "Crean un sistema de IA para reducir el tiempo de respuesta de una ambulancia",
    "url": "https://www.levante-emv.com/comunitat-valenciana/2026/12/01/crean-sistema-ia-reducir-tiempo-137047873.html",
    "publicat": "2026-12-01T10:14:15.000Z"
-  },
-  {
-   "id": "d57f6080d1c2",
-   "mitja": "El Nacional",
-   "font": "elnacional-oneconomia",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "El Govern utilitzarà la IA per agilitzar el procés de reconeixement de la discapacitat",
-   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/govern-utilitzara-ia-agilitzar-proces-reconeixement-discapacitat_1733783_102.html",
-   "publicat": "2026-12-01T09:51:01.000Z"
   }
  ]
 }
