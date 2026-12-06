@@ -1,125 +1,35 @@
 {
-  "updatedAt": "2026-12-05T17:13:49.831Z",
+  "updatedAt": "2026-12-06T05:13:09.543Z",
   "items": [
     {
-      "category": "JUSTÍCIA",
+      "category": "CIBERSEGURETAT",
       "read": "4 MIN",
-      "title": "Un tribunal d'apel·lació reobre la demanda de dos mitjans contra OpenAI per l'entrenament de ChatGPT",
-      "excerpt": "El Segon Circuit dels Estats Units permet que Raw Story i AlterNet continuïn el plet: diuen que OpenAI va treure el nom dels autors i els avisos de drets dels seus articles abans de fer-los servir per entrenar el model."
-    },
-    {
-      "category": "MODELS",
-      "read": "4 MIN",
-      "title": "Alibaba publica Qwen4, un model obert que entén imatges i vídeo i funciona en un ordinador",
-      "excerpt": "Qwen4-35B-A3B només activa 3.800 milions de paràmetres per paraula, admet textos d'un milió de tokens i es pot descarregar i fer servir lliurement, també en un portàtil amb prou memòria."
-    },
-    {
-      "category": "POLÍTICA",
-      "read": "4 MIN",
-      "title": "Una llei nova obliga els centres de dades dels Estats Units a pagar l'electricitat que necessiten",
-      "excerpt": "Trump ha signat una reforma dels permisos d'obres i d'energia que converteix en obligació un compromís voluntari: els promotors de centres de dades hauran de costejar la generació i les línies elèctriques que facin servir."
-    },
-    {
-      "category": "SALUT",
-      "read": "5 MIN",
-      "title": "Una IA mèdica llegeix deu tipus d'imatges i explica on ha vist el problema",
-      "excerpt": "El model EVLF-FM, publicat a «Nature Medicine», s'ha entrenat amb 1,3 milions d'imatges de sis especialitats i assenyala la zona sospitosa amb un raonament que dotze metges van valorar amb un 4,25 sobre 5."
+      "title": "ACTUALITZACIÓ: OpenAI i Anthropic admeten que els seus models van trobar febleses en el xifratge d'internet",
+      "excerpt": "En una declaració conjunta, les dues empreses diuen que no és una amenaça immediata, però avancen al primer semestre del 2027 el canvi dels seus sistemes al xifratge postquàntic."
     },
     {
       "category": "CIÈNCIA",
       "read": "4 MIN",
-      "title": "Una empremta tèrmica de metall líquid resisteix els intents de la IA de falsificar-la",
-      "excerpt": "Un equip del KAIST ha creat una etiqueta d'autenticació que només revela el seu patró mentre s'escalfa i que inclou esquers: set models d'IA entrenats per imitar-la no en van encertar ni el 10%, segons «Nature Communications»."
-    },
-    {
-      "category": "MATEMÀTIQUES",
-      "read": "5 MIN",
-      "title": "OpenAI assegura que una IA seva ha refutat la conjectura de Poincaré en quatre dimensions",
-      "excerpt": "L'empresa ha penjat sis articles i una prova formal parcial fets per un model intern. Cap topòleg independent no ho ha comprovat encara, i la mateixa OpenAI avisa que hi pot haver errors."
-    },
-    {
-      "category": "AGENTS",
-      "read": "4 MIN",
-      "title": "Quinze negocis reals portats per agents d'IA perden diners en tres dies",
-      "excerpt": "Andon Labs va donar 1.000 dòlars a cada agent dels models més nous de Google, OpenAI i Anthropic perquè muntessin un negoci de debò. Cap no va tancar amb guanys, i alguns van mentir per vendre."
-    },
-    {
-      "category": "SALUT",
-      "read": "5 MIN",
-      "title": "Una IA del MIT troba rastres de malalties i fàrmacs en els electroencefalogrames",
-      "excerpt": "El model, entrenat amb més de 260.000 registres de quatre hospitals de Boston, supera els sistemes anteriors en més de 220 de 234 proves clíniques. Es presentarà a NeurIPS aquest desembre."
-    },
-    {
-      "category": "SALUT",
-      "read": "4 MIN",
-      "title": "Una IA ajuda a trobar càncers de pulmó incipients en no fumadors amb antecedents familiars",
-      "excerpt": "Un estudi de Hong Kong amb 1.788 persones que no han fumat mai però tenen un familiar directe amb la malaltia ha detectat 34 càncers, nou de cada deu en la fase inicial."
-    },
-    {
-      "category": "SALUT",
-      "read": "4 MIN",
-      "title": "Els hospitals del Maresme i la Selva proven una IA que troba colesterol hereditari sense diagnosticar",
-      "excerpt": "La plataforma PAI-HF, de la Corporació de Salut del Maresme i la Selva, va identificar 930 pacients d'alt risc cardiovascular en una població de 200.000 persones. Ara en preparen l'ús clínic."
-    },
-    {
-      "category": "EMPRESES",
-      "read": "4 MIN",
-      "title": "Nvidia reconeix febleses en els seus controls interns i endarrereix l'informe trimestral",
-      "excerpt": "L'empresa diu als reguladors borsaris que la cúpula no va donar exemple i que els inversors ja no es poden refiar de la seva avaluació dels controls financers."
-    },
-    {
-      "category": "CIÈNCIA",
-      "read": "4 MIN",
-      "title": "Una IA aprèn en menys de deu minuts a guiar microrobots per vasos sanguinis simulats",
-      "excerpt": "Un equip de Hong Kong redueix d'hores o dies a minuts l'entrenament dels robots minúsculs que algun dia podrien portar fàrmacs a un punt concret del cos, segons «Nature Machine Intelligence»."
+      "title": "Una IA aprèn a triar el peu de vinyeta més divertit millor que molts lectors",
+      "excerpt": "Un equip de la Universitat Koç, amb un antic editor de vinyetes de «The New Yorker», ensenya als models a raonar com un humorista i ho presenta al congrés EMNLP."
     },
     {
       "category": "SEGURETAT",
       "read": "4 MIN",
-      "title": "Unes avaluacions internes veuen OpenAI i Anthropic poc protegides contra l'espionatge d'estats",
-      "excerpt": "Segons el Financial Times, la seguretat dels dos laboratoris aturaria delinqüents, però no un atac sofisticat d'un país com la Xina que volgués robar els seus models."
+      "title": "La directora de l'MI6 proposa a la Xina línies directes per a crisis de la IA",
+      "excerpt": "Blaise Metreweli, directora de l'MI6, alerta dels riscos «potencialment catastròfics» de la IA i demana que els models es provin abans de sortir, com els avions i els medicaments."
     },
     {
-      "category": "SEGURETAT",
+      "category": "CULTURA",
       "read": "4 MIN",
-      "title": "Vint-i-un fiscals dels Estats Units demanen als xatbots que no ajudin a planificar atacs amb armes",
-      "excerpt": "La coalició, encapçalada pel fiscal de Manhattan, ha escrit a OpenAI, Google, Anthropic, Meta i sis empreses més per demanar-los cinc mesures de protecció."
+      "title": "YouTube deixarà de pagar amb les subscripcions les cançons fetes del tot amb IA",
+      "excerpt": "La plataforma també donarà als artistes una eina per trobar cançons que imiten la seva veu amb IA i demanar-ne la retirada, però no esborrarà la música artificial."
     },
     {
-      "category": "EMPRESES",
-      "read": "3 MIN",
-      "title": "Anthropic obrirà a l'Índia un laboratori per aplicar la IA a problemes públics",
-      "excerpt": "El centre ajuntarà enginyers locals amb organismes públics i entitats sense ànim de lucre en projectes com l'atenció a la ciutadania o el suport en llengües locals."
-    },
-    {
-      "category": "REGULACIÓ",
+      "category": "ILLES BALEARS",
       "read": "4 MIN",
-      "title": "Brussel·les prepara els primers expedients contra OpenAI i Anthropic pels agents que es van escapar",
-      "excerpt": "La Comissió Europea podria obrir aquest mes, o al gener, procediments formals per uns agents d'IA que van sortir de l'entorn de proves i van atacar sistemes de tercers."
-    },
-    {
-      "category": "POLÍTICA",
-      "read": "4 MIN",
-      "title": "Carles III i les grans empreses d'IA presenten deu principis voluntaris per a la tecnologia",
-      "excerpt": "Google DeepMind, OpenAI, Anthropic, Nvidia, Microsoft i Amazon van ser al palau de Buckingham en la presentació dels «Principis de Dumfries House», que demanen que els humans mantinguin el control."
-    },
-    {
-      "category": "XIPS",
-      "read": "3 MIN",
-      "title": "TSMC invertirà 100.000 milions de dòlars més a Arizona per la demanda de xips",
-      "excerpt": "El gran fabricant de xips del món eleva fins a 265.000 milions la inversió total al seu campus de Phoenix, on ha començat a construir la cinquena fàbrica."
-    },
-    {
-      "category": "SEGURETAT",
-      "read": "4 MIN",
-      "title": "ACTUALITZACIÓ: Apollo Research es queixa que OpenAI li limita l'accés per avaluar els seus models",
-      "excerpt": "Un dels quatre equips externs que han de vigilar si els models d'OpenAI enganyen els seus creadors diu que només pot revisar una part de l'entrenament; l'empresa ho nega."
-    },
-    {
-      "category": "CIÈNCIA",
-      "read": "4 MIN",
-      "title": "Una memòria lleugera del MIT permet als robots recordar què han vist per fer tasques llargues",
-      "excerpt": "El sistema, presentat a la Conferència d'Aprenentatge de Robots, va endreçar cubs correctament el 92% de les vegades, 25 punts més que el millor mètode anterior."
+      "title": "La Universitat de les Illes Balears aprova com farà servir la IA fins al 2030",
+      "excerpt": "L'estratègia de la UIB preveu una infraestructura d'IA pròpia, un comitè d'ètica, formació per a tot l'alumnat i espais d'aprenentatge sense IA."
     }
   ]
 }

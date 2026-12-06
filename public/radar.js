@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Illes Balears",
+    "category": "IA I SOCIETAT",
+    "date": "06.12.2026",
+    "title": "La Universitat de les Illes Balears aprova com farà servir la IA fins al 2030",
+    "summary": "L'estratègia de la UIB preveu una infraestructura d'IA pròpia, un comitè d'ètica, formació per a tot l'alumnat i espais d'aprenentatge sense IA.",
+    "detail": "Les universitats fa tres anys que intenten respondre a una mateixa pregunta: què fer amb la IA generativa a les aules, als laboratoris i a les oficines. Entre prohibir-la i deixar-la fer, moltes han optat per guies i normatives parcials. La Universitat de les Illes Balears (UIB) ha volgut fer-ho amb un pla global.\n\nAquesta setmana la UIB ha presentat la seva Estratègia d'intel·ligència artificial 2026-2030, segons informa dBalears. El document defensa una «habilitació responsable», que no prohibeix les eines però tampoc no les adopta sense criteri, i diu que la IA ha de servir les persones, no substituir el coneixement, el criteri professional ni els llocs de treball. Entre les mesures hi ha crear una infraestructura d'IA institucional, gestionada com un servei, que garanteixi la seguretat, la privacitat i la traçabilitat; un Comitè d'Ètica i Supervisió d'IA que analitzarà cada sistema abans d'implantar-lo, i un Observatori de la IA que farà el seguiment del pla i mantindrà una guia d'ús responsable.\n\nA la docència, l'estratègia preveu un mòdul de formació en IA que es pugui integrar als graus, als màsters i als doctorats, amb continguts com la verificació de la informació, els biaixos dels models, la protecció de dades i la sostenibilitat ambiental, i un programa de formació per al professorat en diversos nivells. També revisarà a poc a poc els sistemes d'avaluació, farà protocols per als treballs de fi de grau, de màster i les tesis, i crearà espais d'aprenentatge sense IA per reforçar competències com el raonament o l'argumentació. Segons la universitat, el pla l'han fet més de 40 persones de la comunitat universitària i ha passat per un període d'exposició pública.\n\nL'estratègia fixa objectius i estructures, però la informació publicada no diu quin pressupost hi haurà, quan entrarà en funcionament la infraestructura pròpia ni amb quina tecnologia es farà. Tampoc no concreta quantes hores tindrà el mòdul per a l'alumnat ni si serà obligatori. Totes les actuacions s'hauran d'ajustar al Reglament europeu d'IA i a la normativa de protecció de dades.",
+    "source": "dBalears",
+    "url": "https://www.dbalears.cat/balears/balears/2026/12/05/424661/uib-aprova-estrategia-institucional-per-afrontar-els-reptes-intel-ligencia-artificial-ambit-universitari.html",
+    "image": "./assets/uib-estrategia-intelligencia-artificial-2026-2030-20261206.jpg",
+    "slug": "uib-estrategia-intelligencia-artificial-2026-2030"
+  },
+  {
     "place": "Catalunya",
     "category": "IA I SOCIETAT",
     "date": "05.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
     "image": "./assets/discovery-loop-jeff-dean-vinyals-1200-milions-20261203.jpg",
     "slug": "discovery-loop-jeff-dean-vinyals-1200-milions"
-  },
-  {
-    "place": "Catalunya",
-    "category": "IA I SOCIETAT",
-    "date": "03.12.2026",
-    "title": "La gestoria catalana Melso, que porta la comptabilitat amb agents d'IA, entra a Y Combinator",
-    "summary": "L'empresa d'Albert Salgueda, natural de Ripoll, és l'única de l'Estat a la tanda d'hivern de l'acceleradora de Silicon Valley i es traslladarà al gener a San Francisco.",
-    "detail": "Portar la comptabilitat, fer les nòmines i presentar els impostos són feines repetitives que moltes petites empreses deleguen a una gestoria. Melso, una empresa emergent catalana fundada per Albert Salgueda, neurocientífic natural de Ripoll que abans va cofundar Altan i va crear agents d'IA a Krea, vol que aquesta feina la facin agents d'intel·ligència artificial.\n\nSegons explica l'Ara, Melso ha estat seleccionada per a la tanda d'hivern del 2027 de Y Combinator, l'acceleradora de Silicon Valley per on han passat Airbnb, Stripe i Dropbox. És l'única empresa de l'Estat espanyol en aquesta tanda. Com fa amb totes les seleccionades, Y Combinator hi invertirà 500.000 dòlars, i l'equip, de quatre persones, es traslladarà al gener a San Francisco.\n\nA diferència d'altres empreses que posen agents a sobre dels programes de comptabilitat de sempre, Melso ha construït el seu propi llibre comptable, el motor d'impostos i el de nòmines, connectats directament amb l'Agència Tributària i pensats perquè els facin servir agents d'IA. Les empreses la poden contractar a través d'un assistent com Claude, i les gestories tradicionals en poden integrar les funcions. Salgueda defensa que així les persones passen a fer de revisors i a tenir un paper més estratègic.\n\nL'empresa no ha fet públic quants clients té ni quant factura. Delegar els impostos i les nòmines a un sistema automàtic obliga a tenir molt clar qui respon d'un error davant d'Hisenda, i el model encara s'ha de demostrar a gran escala. L'entrada a Y Combinator és, de moment, sobretot un aval i una porta als inversors.",
-    "source": "Ara",
-    "url": "https://www.ara.cat/economia/tecnologia/gestoria-catalana-ia-melso-viatjara-silicon-valley_1_5931189.html",
-    "image": "./assets/melso-gestoria-ia-y-combinator-20261203.jpg",
-    "slug": "melso-gestoria-ia-y-combinator"
   }
 ];
