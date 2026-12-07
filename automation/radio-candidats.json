@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-06T09:15:14.121Z",
+  "generat": "2026-12-07T09:11:48.963Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -136,7 +136,7 @@
       "emissora": "RAB Ràdio",
       "programa": "Món Digital",
       "estat": "ok",
-      "audios": 23,
+      "audios": 22,
       "sobre_ia": 1
     },
     {
@@ -165,7 +165,7 @@
       "nom_web": "Tarragona Ràdio - Notícies, programes i podcasts de Tarragona",
       "icona_web": "https://www.tarragonaradio.cat/wp-content/uploads/2021/02/cropped-cropped-logo-tarragona-radio-1.png",
       "estat": "ok",
-      "audios": 9,
+      "audios": 10,
       "sobre_ia": 0
     },
     {
@@ -174,8 +174,25 @@
       "programa": "",
       "estat": "ok",
       "audios": 300,
-      "sobre_ia": 2
+      "sobre_ia": 3
     }
   ],
-  "candidats": []
+  "candidats": [
+    {
+      "id": "rna-1948127",
+      "emissora": "Ràdio Nacional d'Andorra",
+      "programa": "Fora de context",
+      "programa_url": "https://www.rtva.ad/programes/fora-de-context",
+      "data": "2026-12-04",
+      "durada": "",
+      "titol_original": "L'evolució de la IA i els ciberatacs - Fora de context - 04/12/2026",
+      "descripcio_original": "Kim Capel, CEO de Visualtec, ens visita per comentar l'evolució de la intel·ligència artificial. Aprofitem per conèixer el seu parer sobre els últims ciberatacs que han afectat diferents entitats del país.",
+      "descripcio_curta": false,
+      "ia_al_titol": true,
+      "url": "https://www.rtva.ad/programes/l-evolucio-de-la-ia-i-els-ciberatacs-fora-de-context-04-12-2026",
+      "reproductor": {
+        "tipus": "enllac"
+      }
+    }
+  ]
 }
