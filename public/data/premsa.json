@@ -1,8 +1,74 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-07T13:15:51.516Z",
+ "actualitzat": "2026-12-07T16:25:34.068Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "060ac6d7cd28",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "El matemático que plantó cara a OpenAI por un problema de un millón de dólares, entre las diez figuras científicas del año",
+   "url": "https://www.elperiodico.com/es/sociedad/20261207/personalidades-ciencia-2026-nature-matematico-tristan-buckmaster-desafio-openai-problema-millon-euros-ecuacion-navier-stokes-137264176",
+   "publicat": "2026-12-07T16:00:10.000Z"
+  },
+  {
+   "id": "5beb65c5e396",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "El BIS ve saludable un pinchazo de la IA en Bolsa, pero alerta de una escalada de la deuda tecnológica",
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-07/el-bis-ve-saludable-un-pinchazo-de-la-ia-en-bolsa-pero-alerta-de-una-escalada-de-la-deuda-tecnologica.html",
+   "publicat": "2026-12-07T15:17:25.000Z"
+  },
+  {
+   "id": "968890e1e4a1",
+   "mitja": "Regió7",
+   "font": "regio7",
+   "icona": "/assets/premsa/regio7.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Cançons fetes amb IA: a qui aplaudim?",
+   "url": "https://www.regio7.cat/cultures/2026/12/07/cancons-fetes-amb-ia-qui-137252232.html",
+   "publicat": "2026-12-07T15:05:18.000Z"
+  },
+  {
+   "id": "6cd7f72f4084",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Jensen Huang, CEO de NVIDIA, dispone de tal fortuna que podría recomprar su patrimonio inmobiliario 2.300 veces",
+   "url": "https://www.lavanguardia.com/gente/20261207/11702797/jensen-huang-nvidia-fortuna-millones-patrimonio-inmobiliario-2-300.html",
+   "publicat": "2026-12-07T15:02:09.000Z"
+  },
+  {
+   "id": "872d64c94663",
+   "mitja": "El Periódico",
+   "font": "elperiodico-tec",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Tesla i SpaceX cancel·len les negociacions per fusionar-se",
+   "url": "https://www.elperiodico.cat/tecnologia/20261207/tesla-spacex-cancellen-negociacions-fusio-elon-musk-empresa-tecnologia-137266690",
+   "publicat": "2026-12-07T14:20:23.000Z"
+  },
+  {
+   "id": "94979ef14a07",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "L'home que va predir que la IA s'enduria el 40% de les feines ara diu que es va quedar curt",
+   "url": "https://www.elnacional.cat/ca/tecnologia/home-va-predir-ia-enduria-40-feines-ara-diu-es-va-quedar-curt_1736931_102.html",
+   "publicat": "2026-12-07T14:00:00.000Z"
+  },
   {
    "id": "33b0a0191608",
    "mitja": "La Vanguardia",
@@ -2696,72 +2762,6 @@
    "titol": "De los derechos al rearme: el PP sitúa la inteligencia artificial como \"prioritaria\" en la industria militar",
    "url": "https://www.eldiario.es/tecnologia/derechos-rearme-pp-situa-inteligencia-artificial-prioritaria-industria-militar_1_13707438.html",
    "publicat": "2026-12-01T21:24:00.000Z"
-  },
-  {
-   "id": "12f4c398f1c4",
-   "mitja": "Las Provincias",
-   "font": "lasprovincias",
-   "icona": "/assets/premsa/las-provincias.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La NASA lanza un modelo de inteligencia artificial para proteger la salud de los astronautas",
-   "url": "https://www.lasprovincias.es/ciencia/nasa-lanza-modelo-inteligencia-rlt_esp-20261201091216-nt.html",
-   "publicat": "2026-12-01T21:00:16.000Z"
-  },
-  {
-   "id": "3a403ac17b00",
-   "mitja": "Información",
-   "font": "informacion-totes",
-   "icona": "/assets/premsa/informacion.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "El espejo del corporativismo: cuando la inteligencia artificial reproduce la ignorancia",
-   "url": "https://www.informacion.es/opinion/2026/12/01/espejo-corporativismo-inteligencia-artificial-reproduce-137065388.html",
-   "publicat": "2026-12-01T21:00:07.000Z"
-  },
-  {
-   "id": "f26b565a1bf5",
-   "mitja": "3CatInfo",
-   "font": "3catinfo",
-   "icona": "/assets/premsa/3catinfo.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "El futur de l'encriptació a internet, en entredit: Anthropic ens fa veure les orelles al llop",
-   "url": "https://www.3cat.cat/3catinfo/el-futur-de-lencriptacio-a-internet-en-entredit-anthropic-ens-fa-veure-les-orelles-al-llop/noticia/3443044",
-   "publicat": "2026-12-01T18:38:58.000Z"
-  },
-  {
-   "id": "4a6bf966d21f",
-   "mitja": "Levante-EMV",
-   "font": "levante-totes",
-   "icona": "/assets/premsa/levante-emv.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Un diminuto sensor escondido en un diente permite hablar con la IA sin pronunciar una palabra",
-   "url": "https://www.levante-emv.com/tendencias21/2026/12/01/diminuto-sensor-escondido-diente-permite-137071832.html",
-   "publicat": "2026-12-01T18:08:37.000Z"
-  },
-  {
-   "id": "44452a6d89b9",
-   "mitja": "Información",
-   "font": "informacion-totes",
-   "icona": "/assets/premsa/informacion.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La UA propone limitar el uso de la IA y retomar los exámenes orales como estrategia de innovación docente",
-   "url": "https://www.informacion.es/alicante/2026/12/01/ua-propone-limitar-ia-retomar-137070120.html",
-   "publicat": "2026-12-01T18:02:32.000Z"
-  },
-  {
-   "id": "654d760cb880",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Todo empezó en Almendralejo: el caso que llevó a España a liderar la batalla contra los desnudos hechos con IA",
-   "url": "https://www.elperiodico.com/es/sociedad/20261201/almendralejo-fotos-desnudos-falsos-badajoz-espana-ue-parlamento-europeo-136686615",
-   "publicat": "2026-12-01T18:01:04.000Z"
   }
  ]
 }
