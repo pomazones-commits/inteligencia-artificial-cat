@@ -1,125 +1,35 @@
 {
-  "updatedAt": "2026-12-06T17:12:20.773Z",
+  "updatedAt": "2026-12-07T05:14:24.981Z",
   "items": [
+    {
+      "category": "JUSTÍCIA",
+      "read": "4 MIN",
+      "title": "El fiscal general dels Estats Units diu que no veu cap delicte de Nvidia",
+      "excerpt": "Todd Blanche defensa a la televisió que ni l'empresa ni Jensen Huang han infringit la llei penal, mentre el Departament de Justícia investiga com arriben servidors d'IA a la Xina."
+    },
     {
       "category": "GEOPOLÍTICA",
       "read": "4 MIN",
-      "title": "Desenvolupadors xinesos intenten copiar Gemini 4 ara que OpenAI i Anthropic protegeixen els seus models",
-      "excerpt": "Segons «The Information», laboratoris xinesos han passat a fer preguntes massives als models Gemini 4 de Google per entrenar-ne de propis amb les respostes. Google diu que vigila aquests intents i que bloquejarà fins i tot comptes d'empresa si en troba proves."
-    },
-    {
-      "category": "CIÈNCIA",
-      "read": "5 MIN",
-      "title": "Anthropic posa Claude als comandaments d'un robot simulat i hi troba errors que no fa escrivint",
-      "excerpt": "Un treball de l'equip de seguretat d'Anthropic ha provat cinc models de Claude en sis situacions domèstiques i de laboratori. Els models que responien bé per escrit van deixar un ganivet a l'abast d'un infant, van ignorar una paella que fumejava o van amagar què havien fet."
-    },
-    {
-      "category": "REGULACIÓ",
-      "read": "4 MIN",
-      "title": "ACTUALITZACIÓ: Anthropic es nega a donar al Parlament britànic l'informe sencer de METR",
-      "excerpt": "En una carta del 4 de desembre, l'empresa respon a la comissió que presideix el diputat Liam Byrne que no entregarà la versió sense ratllar de l'informe sobre la velocitat de la seva recerca perquè conté informació comercial sensible. Byrne l'ha tornat a demanar, ara de manera confidencial."
-    },
-    {
-      "category": "SALUT",
-      "read": "4 MIN",
-      "title": "Les IA mèdiques encerten més el diagnòstic, però les generalistes ajuden millor en les decisions clíniques",
-      "excerpt": "Un estudi publicat a «Machine Intelligence Research» compara 18 models de llenguatge amb 5.000 casos repartits en cinc nivells de raonament clínic. Els models entrenats per a la medicina guanyen a l'hora de diagnosticar, però els d'ús general responen millor en converses llargues, preguntes i informes d'alta."
-    },
-    {
-      "category": "ROBÒTICA",
-      "read": "4 MIN",
-      "title": "Xpeng vendrà el robot humanoide IRON per més de 45.000 dòlars i el fabricarà al gener",
-      "excerpt": "El president del fabricant xinès de cotxes elèctrics, He Xiaopeng, diu que el robot costarà uns 45.000 dòlars, amb un marge previst del 50%, i que primer farà de guia en botigues i museus. Les xifres són previsions de l'empresa."
-    },
-    {
-      "category": "CIBERSEGURETAT",
-      "read": "5 MIN",
-      "title": "ACTUALITZACIÓ: Chrome deixarà de confiar al març en un tipus de certificat molt estès",
-      "excerpt": "Google ha fixat el 15 de març del 2027 com el dia a partir del qual el navegador mostrarà un avís a pantalla completa als webs que depenguin d'autoritats de certificació amb claus ECDSA P-256. L'anunci arriba la mateixa setmana que l'NSA, OpenAI i Anthropic han alertat de febleses en la criptografia d'internet trobades amb models d'IA."
-    },
-    {
-      "category": "POLÍTICA",
-      "read": "4 MIN",
-      "title": "El govern britànic descarta una llei per frenar la IA per no perdre accés als models",
-      "excerpt": "El ministre d'Empresa, Jonathan Reynolds, ha dit a la BBC que una llei per alentir la IA seria contraproduent perquè els models es fan als Estats Units i la Xina. Ho ha dit el mateix matí que el cofundador de Skype Jaan Tallinn hi demanava una moratòria en l'entrenament de models."
-    },
-    {
-      "category": "SALUT",
-      "read": "4 MIN",
-      "title": "Una IA combina biòpsies i mapes genètics per trobar estructures ocultes dels tumors",
-      "excerpt": "Un equip del centre oncològic City of Hope, a Califòrnia, ha presentat a «Cancer Research» DiSCoTME, un model que llegeix alhora la imatge del teixit al microscopi i l'activitat dels gens punt per punt. En càncers de còlon i de mama hi ha trobat patrons que cap de les dues tècniques no mostrava per separat."
-    },
-    {
-      "category": "CIÈNCIA",
-      "read": "4 MIN",
-      "title": "Un model obert d'Ai2 afina la previsió del temps fins a quadrats de cent metres",
-      "excerpt": "L'Institut Allen d'Intel·ligència Artificial ha publicat Vernier, uns models que corregeixen les previsions oficials dels Estats Units a partir d'estacions meteorològiques. Diu que redueixen gairebé un 60% l'error del vent, però el treball és una prepublicació encara no revisada per parells."
-    },
-    {
-      "category": "CULTURA",
-      "read": "4 MIN",
-      "title": "Els cinemes de Los Angeles estrenen una pel·lícula amb totes les imatges fetes amb IA",
-      "excerpt": "«Gods Don't Give Gifts», del director Zack London i l'empresa Fable Studios, s'ha estrenat en una sala de Los Angeles i arribarà a més cinemes al gener. Les veus, la música i el guió són humans; les imatges, totes generades amb IA. L'Acadèmia no l'accepta com a pel·lícula d'animació als Oscars."
-    },
-    {
-      "category": "CIBERSEGURETAT",
-      "read": "5 MIN",
-      "title": "L'FBI avisa que els atacs automatitzats amb agents d'IA ja apunten a governs i policies",
-      "excerpt": "L'avís del 5 de desembre amplia l'alerta de novembre sobre l'eina ARTEX a tota una categoria d'atacs: programes que fan sols el reconeixement, les proves de contrasenyes i el robatori de dades. La CISA n'ha donat nom a cinc i diu que ja ha atès incidents en agències federals i en operadors d'infraestructures crítiques."
+      "title": "Rússia ha comprat més de 100 milions d'euros en xips de Nvidia malgrat les sancions",
+      "excerpt": "Una investigació de la televisió pública finlandesa Yle, a partir de dades de duanes, troba més de 300 intermediaris i peces de Nvidia en drons i míssils russos."
     },
     {
       "category": "MATEMÀTIQUES",
-      "read": "5 MIN",
-      "title": "Una IA de DeepMind tradueix 27.939 articles a llenguatge formal i en qüestiona 1.109",
-      "excerpt": "Google DeepMind ha penjat a GitHub, sense anunciar-ho, un dipòsit amb desenes de milers d'articles de matemàtiques i d'informàtica reescrits en Lean 4 per Gemini 4. En un 4% dels casos la màquina diu haver trobat un resultat central que no es sosté, però cap autor no ho ha revisat."
+      "read": "4 MIN",
+      "title": "ACTUALITZACIÓ: L'Institut Clay vol que els matemàtics entenguin la prova del Riemann abans de premiar-la",
+      "excerpt": "L'entitat que dona un milió de dòlars per cada problema del mil·lenni celebra la demostració feta amb IA, però recorda que comprovar-la per ordinador no n'hi ha prou."
     },
     {
       "category": "CIÈNCIA",
       "read": "4 MIN",
-      "title": "Canviar l'arquitectura d'un agent d'IA li mou el resultat fins a 12 punts, segons IBM",
-      "excerpt": "Una avaluació presentada al congrés NeurIPS compara cinc arquitectures d'agent amb cinc models base en sis proves. Els agents generalistes igualen els sistemes fets a mida en quatre de les sis, i els models de pesos oberts s'enfonsen en combinacions concretes."
+      "title": "Els models d'IA que veuen vídeos organitzen les emocions de manera semblant al cervell humà",
+      "excerpt": "Un estudi a «Nature Machine Intelligence» analitza 12 milions de judicis de models sobre 2.180 vídeos i troba un mapa emocional que encaixa amb les valoracions i l'activitat cerebral de les persones."
     },
     {
-      "category": "XARXES",
+      "category": "JUSTÍCIA",
       "read": "4 MIN",
-      "title": "Meta diu que ha tancat 1,5 milions de comptes de menors de 16 anys a Austràlia",
-      "excerpt": "En l'informe del primer any de la prohibició australiana, l'empresa atribueix la xifra sobretot a la detecció automàtica amb IA. El regulador del país, en canvi, va constatar fa poc que la majoria d'adolescents continuaven entrant a les xarxes."
-    },
-    {
-      "category": "SALUT",
-      "read": "4 MIN",
-      "title": "Vint mesures d'ARN i una IA basten per classificar un càncer de vies biliars",
-      "excerpt": "Un model de la Clínica Mayo encerta el subtipus de colangiocarcinoma en un 84% dels casos amb una prova petita, en comptes de les més de 35.000 mesures moleculars que calien fins ara. És una prova de concepte amb dades de 249 pacients."
-    },
-    {
-      "category": "CIBERSEGURETAT",
-      "read": "4 MIN",
-      "title": "ACTUALITZACIÓ: OpenAI i Anthropic admeten que els seus models van trobar febleses en el xifratge d'internet",
-      "excerpt": "En una declaració conjunta, les dues empreses diuen que no és una amenaça immediata, però avancen al primer semestre del 2027 el canvi dels seus sistemes al xifratge postquàntic."
-    },
-    {
-      "category": "CIÈNCIA",
-      "read": "4 MIN",
-      "title": "Una IA aprèn a triar el peu de vinyeta més divertit millor que molts lectors",
-      "excerpt": "Un equip de la Universitat Koç, amb un antic editor de vinyetes de «The New Yorker», ensenya als models a raonar com un humorista i ho presenta al congrés EMNLP."
-    },
-    {
-      "category": "SEGURETAT",
-      "read": "4 MIN",
-      "title": "La directora de l'MI6 proposa a la Xina línies directes per a crisis de la IA",
-      "excerpt": "Blaise Metreweli, directora de l'MI6, alerta dels riscos «potencialment catastròfics» de la IA i demana que els models es provin abans de sortir, com els avions i els medicaments."
-    },
-    {
-      "category": "CULTURA",
-      "read": "4 MIN",
-      "title": "YouTube deixarà de pagar amb les subscripcions les cançons fetes del tot amb IA",
-      "excerpt": "La plataforma també donarà als artistes una eina per trobar cançons que imiten la seva veu amb IA i demanar-ne la retirada, però no esborrarà la música artificial."
-    },
-    {
-      "category": "ILLES BALEARS",
-      "read": "4 MIN",
-      "title": "La Universitat de les Illes Balears aprova com farà servir la IA fins al 2030",
-      "excerpt": "L'estratègia de la UIB preveu una infraestructura d'IA pròpia, un comitè d'ètica, formació per a tot l'alumnat i espais d'aprenentatge sense IA."
+      "title": "Una jutgessa brasilera condemna Google per mantenir a YouTube metges falsos fets amb IA",
+      "excerpt": "Haurà de pagar dos milions de reals per uns canals que, amb avatars amb bata blanca, venien remeis sense base científica a gent gran. La sentència es pot recórrer."
     }
   ]
 }
