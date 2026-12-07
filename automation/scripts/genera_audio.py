@@ -89,6 +89,8 @@ MARQUES = re.compile(r"(?m)^[ \t]*(?:#{1,6}|•)[ \t]*")
 FIGURA = re.compile(r"!\[([^\]]*)\]\([^)\s]*\)")
 # Cursiva amb asteriscs (05.11.2026): «*Mind*» → «Mind», que la veu no llegeixi l'asterisc.
 CURSIVA = re.compile(r"\*(?=\S)([^*\n]*?\S)\*")
+# Enllaç amb text (07.12.2026): «[ICN2](https://icn2.cat/)» → «ICN2».
+ENLLAC = re.compile(r"\[([^\]\n]+)\]\(https?://[^\s)]+\)")
 
 
 def camp_com_a_text(valor) -> str:
@@ -98,6 +100,7 @@ def camp_com_a_text(valor) -> str:
     else:
         text = str(valor or "").strip()
     text = FIGURA.sub(lambda m: m.group(1), text)
+    text = ENLLAC.sub(lambda m: m.group(1), text)
     text = CURSIVA.sub(lambda m: m.group(1), text)
     return MARQUES.sub("", text).strip()
 
