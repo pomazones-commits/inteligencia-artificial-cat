@@ -1,8 +1,85 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-06T22:05:49.399Z",
+ "actualitzat": "2026-12-07T05:15:34.943Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "5c19a9fe0c65",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Sergi Solera, experto en tutores virtuales: “La IA suele estar entrenada para hacer lo que le digas, no para enseñarte”",
+   "url": "https://www.levante-emv.com/comunitat-valenciana/2026/12/07/sergi-solera-experto-tutores-virtuales-137245966.html",
+   "publicat": "2026-12-07T05:00:56.000Z"
+  },
+  {
+   "id": "8dccc9239c84",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Algunos expertos creen posible un apocalipsis de la IA: ¿Qué necesitas hacer para estar preparado?",
+   "url": "https://www.lavanguardia.com/neo/ia/20261207/11693193/expertos-creen-posible-apocalipsis-ia-que-necesitas-preparado.html",
+   "publicat": "2026-12-07T05:00:00.000Z"
+  },
+  {
+   "id": "cb307617c49e",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "“Un proyecto SEO requiere tiempo y dedicación, y más ahora con la IA”: así trabaja la agencia Paco Rubén",
+   "url": "https://www.lavanguardia.com/empresas-de-vanguardia/historias-de-exito/20261207/11701808/proyecto-seo-requiere-dedicacion-mas-ia-asi-trabaja-agencia-paco-ruben.html",
+   "publicat": "2026-12-07T05:00:00.000Z"
+  },
+  {
+   "id": "cf46e17d64da",
+   "mitja": "El País",
+   "font": "elpais-tec",
+   "icona": "/assets/premsa/el-pais.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Una comunicación irresponsable de los avances criptográficos de la IA",
+   "url": "https://elpais.com/tecnologia/2026-12-07/una-comunicacion-irresponsable-de-los-avances-criptograficos-de-la-ia.html",
+   "publicat": "2026-12-07T04:30:01.000Z"
+  },
+  {
+   "id": "62c7b240cee2",
+   "mitja": "El País",
+   "font": "elpais-tec",
+   "icona": "/assets/premsa/el-pais.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "España y Europa tratan de acelerar su paso a la criptografía postcuántica tras la alerta de EE UU",
+   "url": "https://elpais.com/tecnologia/2026-12-07/espana-y-europa-tratan-de-acelerar-su-paso-a-la-criptografia-postcuantica-tras-la-alerta-de-ee-uu.html",
+   "publicat": "2026-12-07T04:30:00.000Z"
+  },
+  {
+   "id": "a655d0c5fb1b",
+   "mitja": "El Periódico",
+   "font": "elperiodico",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Cançons fetes amb IA: ¿a qui aplaudim?",
+   "url": "https://www.elperiodico.cat/oci-i-cultura/20261207/cancons-fetes-amb-ia-qui-137250551",
+   "publicat": "2026-12-07T04:01:07.000Z"
+  },
+  {
+   "id": "de9a03af87db",
+   "mitja": "El Temps",
+   "font": "eltemps",
+   "icona": "/assets/premsa/el-temps.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "La IA que ajuda les llengües minoritàries",
+   "url": "https://www.eltemps.cat/article/68309/la-ia-que-ajuda-les-llengues-minoritaries",
+   "publicat": "2026-12-07T04:00:00.000Z"
+  },
   {
    "id": "478947f5e859",
    "mitja": "Diari de Girona",
@@ -2685,83 +2762,6 @@
    "titol": "Trump abre la puerta a la entrada del Gobierno estadounidense en el capital de Nvidia",
    "url": "https://cincodias.elpais.com/companias/2026-12-01/trump-abre-la-puerta-a-la-entrada-del-gobierno-estadounidense-en-el-capital-de-nvidia.html",
    "publicat": "2026-12-01T11:59:34.000Z"
-  },
-  {
-   "id": "0a1f3aa73088",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "De Kate Winslet a Emma Thompson: las estrellas del cine piden al Gobierno británico una ley que les proteja de la IA",
-   "url": "https://www.lavanguardia.com/gente/20261201/11697983/kate-winslet-emma-thompson-estrellas-cine-piden-gobierno-britanico-ley-les-proteja-ia.html",
-   "publicat": "2026-12-01T11:24:08.000Z"
-  },
-  {
-   "id": "e281a4c56165",
-   "mitja": "Levante-EMV",
-   "font": "levante-totes",
-   "icona": "/assets/premsa/levante-emv.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "El estafador del concierto de Estopa en València confiesa que vendió 1.000 entradas falsas creadas con IA en su móvil",
-   "url": "https://www.levante-emv.com/sucesos/2026/12/01/estafador-detenido-estopa-valencia-vendio-1000-entradas-falsas-ia-movil-137051777.html",
-   "publicat": "2026-12-01T11:23:19.000Z"
-  },
-  {
-   "id": "504368cd7683",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Las empresas de ciberseguridad están desbordadas: la ola de ataques con IA deja a las víctimas desatendidas",
-   "url": "https://www.lavanguardia.com/neo/seguridad/20261201/11697984/empresas-ciberseguridad-desbordadas-ataques-ia-victimas-desatendidas.html",
-   "publicat": "2026-12-01T11:22:44.000Z"
-  },
-  {
-   "id": "64fd62b67c53",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La red corporativa de la Junta de Andalucía incorporará en 2028 Inteligencia Artificial",
-   "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/01/2761473/red-corporativa-junta-andalucia-incorporara-2028-inteligencia-artificial.html",
-   "publicat": "2026-12-01T11:17:21.000Z"
-  },
-  {
-   "id": "5dc8ede19735",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La IA de Anthropic descubre un ataque teórico al cifrado poscuántico, sin riesgo para los estándares actuales",
-   "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/01/2761485/anthropic-descubre-ataque-teorico-cifrado-poscuantico-riesgo-para-estandares-actuales.html",
-   "publicat": "2026-12-01T11:04:00.000Z"
-  },
-  {
-   "id": "5bdce861e3b4",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Google permitirá habilitar el historial de los servicios de búsqueda sin que los datos que usen para entrenar su IA",
-   "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/01/2761449/google-permitira-habilitar-historial-servicios-busqueda-que-datos-usen-para-entrenar-ia.html",
-   "publicat": "2026-12-01T10:38:00.000Z"
-  },
-  {
-   "id": "c2d13942784a",
-   "mitja": "Ara",
-   "font": "ara",
-   "icona": "/assets/premsa/ara.svg",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "L’empresa de l’amant de Jensen Huang registra 11.900 M€ en contractes per productes de Nvidia",
-   "url": "https://www.ara.cat/economia/tecnologia/megaspeed-registra-13-000-m-contractes-productes-nvidia_1_5929396.html",
-   "publicat": "2026-12-01T10:31:26.000Z"
   }
  ]
 }
