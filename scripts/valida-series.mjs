@@ -10,7 +10,8 @@
 //   3. que el logo existeix a public/;
 //   4. que cada peça amb "serie" apunta a una sèrie que existeix;
 //   5. que cap veu de CIVICAi no és la tribuna ni l'estudi vigents (14.10.2026);
-//   6. que tribuna-arxiu.js va per data, de la més recent a la més antiga.
+//   6. que tribuna-arxiu.js va per data, de la més recent a la més antiga;
+//   7. que cada peça de «Veus d'empresa» porta la web de l'empresa (orgUrl, 07.12.2026).
 import { readFileSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -52,7 +53,7 @@ try {
 
 // Peces que apunten a una sèrie.
 const dades = { window: {} };
-for (const f of ['tribuna.js', 'tribuna-arxiu.js', 'estudis.js', 'estudis-arxiu.js']) {
+for (const f of ['tribuna.js', 'tribuna-arxiu.js', 'estudis.js', 'estudis-arxiu.js', 'empresa.js']) {
   vm.runInNewContext(readFileSync(join(arrel, f), 'utf8'), dades);
 }
 const w = dades.window;
@@ -103,6 +104,15 @@ const arxiu = w.IA_TRIBUNA_ARXIU || [];
 for (let i = 1; i < arxiu.length; i++) {
   if (clauData(arxiu[i].date) > clauData(arxiu[i - 1].date)) {
     errors.push(`tribuna-arxiu.js: «${arxiu[i].title}» (${arxiu[i].date}) és més recent que la peça que té al davant (${arxiu[i - 1].date})`);
+  }
+}
+
+// 7. Veus d'empresa (decisió d'en Rafael del 07.12.2026): cada peça porta l'enllaç
+//    a la web de l'empresa (org + orgUrl). Les altres empreses i entitats que hi surten
+//    s'enllacen dins del cos amb «[nom](https://…)».
+for (const p of w.IA_EMPRESA || []) {
+  if (!p || !p.org || !/^https?:\/\//.test(p.orgUrl || '')) {
+    errors.push(`empresa.js: «${p && p.title}» no porta «org» i «orgUrl» (la web de l'empresa)`);
   }
 }
 
