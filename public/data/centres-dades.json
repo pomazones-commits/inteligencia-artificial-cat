@@ -1,6 +1,6 @@
 {
- "actualitzat": "2026-11-30",
- "propera_revisio": "2026-12-07",
+ "actualitzat": "2026-12-07",
+ "propera_revisio": "2026-12-14",
  "nota": "Centres de dades i supercomputació als territoris de parla catalana. Manual: revisió setmanal a la tasca «Edicions» (vegeu CLAUDE.md). Pàgina: /centres-de-dades (public/centres-de-dades.php). Estats: en funcionament | en construcció | en tramitació | aturat | descartat. origen de cada xifra: promotor (ho diu l’empresa) | administració (ho anuncia un govern o un ajuntament) | oficial (consta en un tràmit o document públic: Miteco, DOGC, DOGV, BOIB, BOPA, BOE, llicència, contracte) | premsa (xifra publicada sense font primària). llocs = [[lat, lon], …] aproximades. polemica: sempre amb la resposta de l’empresa o de l’administració, o una nota que digui que no n’hem trobat. Contractacions: només amb document públic o comunicat de totes dues parts. Cap camp inventat.",
  "xifres": [
   {
@@ -62,7 +62,7 @@
  "debat": [
   {
    "titol": "Aigua",
-   "text": "Depèn del sistema de refrigeració. Els que evaporen aigua en torres de refrigeració en gasten molta; els de circuit tancat o refrigerats per aire en gasten molt poca o gens. Gairebé tots els projectes nous diuen que són d’aquest segon tipus: NxN a València, el centre del Govern balear, Quetta a Molins de Rei o els del Parc de l’Alba, que segons el Consorci no tenen refrigeració evaporativa. N’hi ha que sí que en preveuen: Serosense compta amb l’aigua del canal de Pinyana. La campanya «No als megacentres de dades» calcula que un centre de 100 MW pot consumir uns 150 milions de litres l’any. A Móra la Nova, les entitats temen un consum alt; el Govern i l’Ajuntament diuen que el circuit tancat no evapora aigua.",
+   "text": "Depèn del sistema de refrigeració. Els que evaporen aigua en torres de refrigeració en gasten molta; els de circuit tancat o refrigerats per aire en gasten molt poca o gens. Gairebé tots els projectes nous diuen que són d’aquest segon tipus: NxN a València, el centre del Govern balear, Quetta a Molins de Rei o els del Parc de l’Alba, que segons el Consorci no tenen refrigeració evaporativa. N’hi ha que sí que en preveuen: Serosense compta amb l’aigua del canal de Pinyana. La campanya «No als megacentres de dades» calcula que un centre de 100 MW pot consumir uns 150 milions de litres l’any. A Móra la Nova, les entitats temen un consum alt; el Govern i l’Ajuntament diuen que el circuit tancat no evapora aigua. El reial decret aprovat el 20 de novembre exigeix als centres nous la categoria A d’eficiència en l’ús de l’aigua; mentre no hi hagi la metodologia del Ministeri, el límit provisional és de 0,1 litres per kWh.",
    "fonts": [
     {
      "nom": "No als megacentres de dades",
@@ -75,12 +75,16 @@
     {
      "nom": "Canal Terres de l'Ebre",
      "url": "https://canalte.cat/actualitat/societat/el-projecte-de-la-gigafactoria-dia-de-mora-la-nova-ja-disposa-dels-54-mw-necessaris-per-comencar-la-primera-fase/"
+    },
+    {
+     "nom": "Demócrata (requisits del decret, 20.11.2026)",
+     "url": "https://www.democrata.es/politica/real-decreto-centros-datos-requisitos-novedades/"
     }
    ]
   },
   {
    "titol": "Electricitat i xarxa",
-   "text": "Si es fessin els 26 projectes catalans, el consum seria d’uns 12.000 GWh l’any, segons les entitats que demanen la moratòria: el doble del que consumeix la ciutat de Barcelona. A tot l’Estat, els centres de dades ja tenen 6.329 MW d’accés concedit a la xarxa de transport, segons Red Eléctrica, i cap no és encara en servei. El Govern espanyol prepara un reial decret per cribar-los: hauran de cobrir almenys el 80% del consum de cada hora amb renovables noves. El 22 d’octubre el ministre Óscar López no en va voler fixar la data; segons la premsa, el Govern el vol portar al Consell de Ministres entre finals d’octubre i principis de novembre, abans de les eleccions del 29 de novembre, i només hi falta el dictamen del Consell d’Estat; la CNMC demana flexibilitzar aquesta exigència, i el sector avisa que fins al 90% dels projectes podrien quedar fora. La Generalitat respon que la nova planificació elèctrica, amb 3.800 MW més per a Catalunya fins al 2030, ha de permetre encabir els projectes estratègics. Al Parc de l’Alba, el Consorci admet que el consum serà «especialment elevat» i diu que el reforç de la xarxa el paguen els promotors.",
+   "text": "Si es fessin els 26 projectes catalans, el consum seria d’uns 12.000 GWh l’any, segons les entitats que demanen la moratòria: el doble del que consumeix la ciutat de Barcelona. A tot l’Estat, els centres de dades ja tenen 6.329 MW d’accés concedit a la xarxa de transport, segons Red Eléctrica, i cap no és encara en servei. El Consell de Ministres va aprovar el 20 de novembre el reial decret que els criba (Reial decret 1032/2026, al BOE del 21 de novembre i en vigor l’endemà): els centres de 10 MW o més hauran de cobrir almenys el 80% del consum de cada hora amb renovables noves, amb un període de transició, i els projectes que ja es tramiten tenen sis mesos per adaptar-s’hi. El Govern diu que així s’evita un sobrecost d’uns 5.000 milions d’euros a la factura elèctrica. La CNMC havia demanat flexibilitzar l’exigència del 80%, i la patronal SpainDC, que la considera impossible de complir, va recórrer el decret al Tribunal Suprem el 25 de novembre i en demana la suspensió cautelar. El 3 de desembre el Suprem va admetre a tràmit els recursos de SpainDC, Merlin Properties i el Govern d’Aragó i va obrir una peça separada per decidir sobre la suspensió. La Generalitat respon que la nova planificació elèctrica, amb 3.800 MW més per a Catalunya fins al 2030, ha de permetre encabir els projectes estratègics. Al Parc de l’Alba, el Consorci admet que el consum serà «especialment elevat» i diu que el reforç de la xarxa el paguen els promotors.",
    "fonts": [
     {
      "nom": "No als megacentres de dades",
@@ -113,6 +117,22 @@
     {
      "nom": "El Periódico de la Energía (22.10.2026)",
      "url": "https://elperiodicodelaenergia.com/lopez-no-fija-fecha-para-real-decreto-de-centros-de-datos-y-garantiza-que-la-norma-asegurara-inversiones"
+    },
+    {
+     "nom": "Ara (aprovació del decret, 20.11.2026)",
+     "url": "https://es.ara.cat/economia/tecnologia/gobierno-espanol-aprueba-decreto-centros-datos-prevenir-impacto-5-000-m-factura-electrica_1_5917213.html"
+    },
+    {
+     "nom": "Cuatrecasas (Reial decret 1032/2026)",
+     "url": "https://www.cuatrecasas.com/es/latam/publico/art/centros-datos-real-decreto-1032-2026"
+    },
+    {
+     "nom": "Brainsre (recurs de SpainDC, 26.11.2026)",
+     "url": "https://brainsre.news/?p=320052"
+    },
+    {
+     "nom": "Iustel (el Suprem admet els recursos, 03.12.2026)",
+     "url": "https://www.iustel.com/diario_del_derecho_municipal/noticia.asp?ref_iustel=1271770"
     }
    ]
   },
@@ -212,7 +232,7 @@
     "Edged",
     "CoreWeave"
    ],
-   "verificat": "2026-10-26"
+   "verificat": "2026-12-07"
   },
   {
    "id": "digital-realty-bcn1",
@@ -280,7 +300,7 @@
    "paraules": [
     "Digital Realty"
    ],
-   "verificat": "2026-10-26"
+   "verificat": "2026-12-07"
   },
   {
    "id": "oxigen",
@@ -353,7 +373,7 @@
    "paraules": [
     "Oxigen"
    ],
-   "verificat": "2026-11-02"
+   "verificat": "2026-12-07"
   },
   {
    "id": "oxigen-sant-fruitos",
@@ -412,7 +432,7 @@
     "Oxigen",
     "Sant Fruitós de Bages"
    ],
-   "verificat": "2026-11-02"
+   "verificat": "2026-12-07"
   },
   {
    "id": "edgeconnex-viladecans",
@@ -476,7 +496,7 @@
     "EdgeConneX",
     "Viladecans"
    ],
-   "verificat": "2026-11-02"
+   "verificat": "2026-12-07"
   },
   {
    "id": "atlasedge-acer",
@@ -555,7 +575,7 @@
     "AtlasEdge",
     "Templus"
    ],
-   "verificat": "2026-11-02"
+   "verificat": "2026-12-07"
   },
   {
    "id": "estacio-cable-barcelona",
@@ -615,7 +635,7 @@
     "Medusa",
     "AFR-IX"
    ],
-   "verificat": "2026-10-26"
+   "verificat": "2026-12-07"
   },
   {
    "id": "marenostrum-5",
@@ -686,7 +706,7 @@
     "MareNostrum",
     "Barcelona Supercomputing Center"
    ],
-   "verificat": "2026-10-26"
+   "verificat": "2026-12-07"
   },
   {
    "id": "csuc-pirineus",
@@ -750,7 +770,7 @@
     "CSUC",
     "Pirineus"
    ],
-   "verificat": "2026-10-26"
+   "verificat": "2026-12-07"
   },
   {
    "id": "panattoni-parc-alba",
@@ -896,7 +916,7 @@
     "Parc de l'Alba",
     "Cerdanyola"
    ],
-   "verificat": "2026-11-09"
+   "verificat": "2026-12-07"
   },
   {
    "id": "aq-compute-bcn1",
@@ -994,7 +1014,7 @@
     "AQ Compute",
     "Parc de l'Alba"
    ],
-   "verificat": "2026-11-09"
+   "verificat": "2026-12-07"
   },
   {
    "id": "quetta-molins",
@@ -1098,7 +1118,7 @@
     "Quetta",
     "Molins de Rei"
    ],
-   "verificat": "2026-11-02"
+   "verificat": "2026-12-07"
   },
   {
    "id": "adam-parc-alba",
@@ -1181,7 +1201,7 @@
    "paraules": [
     "Parc de l'Alba"
    ],
-   "verificat": "2026-11-09"
+   "verificat": "2026-12-07"
   },
   {
    "id": "ai-factory-bsc",
@@ -1262,7 +1282,7 @@
    "paraules": [
     "MareNostrum"
    ],
-   "verificat": "2026-10-26"
+   "verificat": "2026-12-07"
   },
   {
    "id": "adequa-santa-barbara",
@@ -1334,7 +1354,7 @@
     "Santa Bàrbara",
     "Adequa"
    ],
-   "verificat": "2026-11-02"
+   "verificat": "2026-12-07"
   },
   {
    "id": "adequa-odena",
@@ -1434,7 +1454,7 @@
     "Can Morera",
     "Adequa"
    ],
-   "verificat": "2026-11-02"
+   "verificat": "2026-12-07"
   },
   {
    "id": "gigafactoria-mora-la-nova",
@@ -1620,7 +1640,7 @@
    "paraules": [
     "Móra la Nova"
    ],
-   "verificat": "2026-11-30"
+   "verificat": "2026-12-07"
   },
   {
    "id": "submer-flix",
@@ -1720,7 +1740,7 @@
     "Flix",
     "Submer"
    ],
-   "verificat": "2026-11-02"
+   "verificat": "2026-12-07"
   },
   {
    "id": "ark-maquinista",
@@ -1786,7 +1806,7 @@
     "Ark Data Centres",
     "Maquinista"
    ],
-   "verificat": "2026-11-02"
+   "verificat": "2026-12-07"
   },
   {
    "id": "gtr-parc-alba",
@@ -1860,7 +1880,7 @@
     "Global Technical Realty",
     "Parc de l'Alba"
    ],
-   "verificat": "2026-11-02"
+   "verificat": "2026-12-07"
   },
   {
    "id": "serosense-alcarras",
@@ -1931,7 +1951,7 @@
     "Alcarràs",
     "Serosense"
    ],
-   "verificat": "2026-11-02"
+   "verificat": "2026-12-07"
   },
   {
    "id": "atlasedge-barcelona-2",
@@ -1984,7 +2004,7 @@
    "paraules": [
     "AtlasEdge"
    ],
-   "verificat": "2026-10-26"
+   "verificat": "2026-12-07"
   },
   {
    "id": "mediterra-montmelo",
@@ -2080,7 +2100,7 @@
     "Mediterra",
     "Montmeló"
    ],
-   "verificat": "2026-11-02"
+   "verificat": "2026-12-07"
   },
   {
    "id": "ponentia",
@@ -2192,7 +2212,7 @@
     "Montblanc",
     "Espluga de Francolí"
    ],
-   "verificat": "2026-11-02"
+   "verificat": "2026-12-07"
   },
   {
    "id": "tirant-uv",
@@ -2245,7 +2265,7 @@
     "Tirant",
     "Universitat de València"
    ],
-   "verificat": "2026-10-26"
+   "verificat": "2026-12-07"
   },
   {
    "id": "nxn-vara-de-quart",
@@ -2348,7 +2368,7 @@
     "NxN",
     "Vara de Quart"
    ],
-   "verificat": "2026-11-02"
+   "verificat": "2026-12-07"
   },
   {
    "id": "digital-valley-picassent",
@@ -2483,7 +2503,7 @@
     "Digital Valley",
     "Picassent"
    ],
-   "verificat": "2026-11-16"
+   "verificat": "2026-12-07"
   },
   {
    "id": "vdpc-sagunt",
@@ -2555,7 +2575,7 @@
     "Sagunt",
     "Valencia Digital Port Connect"
    ],
-   "verificat": "2026-11-02"
+   "verificat": "2026-12-07"
   },
   {
    "id": "valfortec-monforte",
@@ -2629,7 +2649,7 @@
     "Valfortec",
     "Monforte del Cid"
    ],
-   "verificat": "2026-11-02"
+   "verificat": "2026-12-07"
   },
   {
    "id": "catadau",
@@ -2695,7 +2715,7 @@
    "paraules": [
     "Catadau"
    ],
-   "verificat": "2026-10-26"
+   "verificat": "2026-12-07"
   },
   {
    "id": "talaia-uib",
@@ -2761,7 +2781,7 @@
    "paraules": [
     "Talaia"
    ],
-   "verificat": "2026-11-02"
+   "verificat": "2026-12-07"
   },
   {
    "id": "cpd-govern-balear",
@@ -2814,7 +2834,7 @@
    "paraules": [
     "Govern balear"
    ],
-   "verificat": "2026-10-26"
+   "verificat": "2026-12-07"
   },
   {
    "id": "andorra-telecom",
@@ -2873,7 +2893,7 @@
    "paraules": [
     "Andorra Telecom"
    ],
-   "verificat": "2026-10-26"
+   "verificat": "2026-12-07"
   }
  ],
  "versio": 2,
