@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Castelló",
+    "category": "IA I SOCIETAT",
+    "date": "07.12.2026",
+    "title": "L'assistent d'IA de l'Ajuntament de Castelló ja respon en català després d'una queixa al Síndic",
+    "summary": "El consistori de Castelló de la Plana atribueix a un problema tècnic que l'assistent virtual de la seu electrònica no funcionés en la llengua pròpia; l'autor de la queixa, l'exsenador Carles Mulet, ho atribueix a una decisió política.",
+    "detail": "Cada vegada més ajuntaments posen assistents virtuals amb IA a les seves seus electròniques perquè la ciutadania pugui fer consultes i tràmits conversant. A la Comunitat Valenciana, la llei garanteix el dret a adreçar-se a l'administració en qualsevol de les dues llengües oficials, també quan l'interlocutor és un programa.\n\nSegons publica Diari La Veu, el 6 de juliol l'exsenador de Compromís Carles Mulet va intentar fer un tràmit en català amb l'assistent de la seu electrònica de l'Ajuntament de Castelló de la Plana, governat pel PP amb Vox. L'assistent li va respondre en castellà amb un missatge d'error. Mulet ho va denunciar a l'Ajuntament amb una captura de pantalla i, sense resposta, el 20 d'octubre va presentar una queixa al Síndic de Greuges, que la va admetre el 3 de novembre i va donar un mes al consistori per explicar-se. En la resposta del 4 de desembre, l'Ajuntament atribueix la fallada a un «problema tècnic de compatibilitat amb l'idioma» i assegura que ja l'ha resolt i que l'assistent també funciona en català.\n\nMulet no s'ho creu: «No era cap problema tècnic. Era una decisió política», ha dit, perquè algú va haver de configurar l'eina i triar-ne les llengües. El cas mostra un risc que la IA fa més visible: quan un servei públic passa per un assistent automàtic, la configuració tècnica pot decidir, sense que ningú ho voti, en quina llengua es pot parlar amb l'administració.\n\nLa informació prové de la versió de Mulet i de la resposta municipal que recull el diari. L'Ajuntament no hi ha fet més declaracions, i no s'ha fet pública cap anàlisi tècnica que permeti saber per què l'assistent no responia en català. Tampoc no se sap quantes persones el van intentar fer servir en aquesta llengua durant els mesos que no funcionava.",
+    "source": "Diari La Veu",
+    "url": "https://www.diarilaveu.cat/llengua/la-ia-de-castello-de-la-plana-excloia-el-valencia-per-decisio-politica-660951",
+    "image": "./assets/castello-assistent-ia-ajuntament-catala-sindic-20261207.jpg",
+    "slug": "castello-assistent-ia-ajuntament-catala-sindic"
+  },
+  {
     "place": "Illes Balears",
     "category": "IA I SOCIETAT",
     "date": "06.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://alicanteplaza.es/alicanteplaza/educacion1/los-premios-valgrai-reconcen-a-los-ocho-mejores-expedientes-academicos-de-masteres-relacionados-con-la-ia",
     "image": "./assets/premis-valgrai-masters-ia-elx-20261203.jpg",
     "slug": "premis-valgrai-masters-ia-elx"
-  },
-  {
-    "place": "Catalunya",
-    "category": "IA I SOCIETAT",
-    "date": "03.12.2026",
-    "title": "L'empresa de Jeff Dean i el català Oriol Vinyals capta 1.200 milions de dòlars",
-    "summary": "Discovery Loop, nascuda a l'agost i encara sense cap producte públic, vol fer servir agents d'IA que facin i aprenguin d'experiments per accelerar la recerca.",
-    "detail": "Jeff Dean, un dels enginyers més influents de la història de Google i durant anys cap científic de la companyia, va deixar l'empresa a l'agost per fundar Discovery Loop. Hi té com a socis tres veterans de la casa: Sanjay Ghemawat, el seu company de feina de fa dècades; Quoc Le, un dels membres fundadors de Google Brain, i el català Oriol Vinyals, fins ara investigador sènior de Google DeepMind i una de les cares del desenvolupament de Gemini.\n\nDean va anunciar dimecres a la xarxa X que l'empresa ha tancat una primera ronda de finançament de 1.200 milions de dòlars, una xifra molt poc habitual per a una empresa de quatre mesos. L'encapçalen els fons Radical Ventures i Khosla Ventures, i hi participen Lightspeed, Kleiner Perkins, Doerr Capital i Alphabet, la matriu de Google. També hi han posat diners més de 200 inversors particulars, entre els quals Geoffrey Hinton, Yann LeCun, Fei-Fei Li, Jennifer Doudna i Vint Cerf. No se n'ha fet pública la valoració.\n\nLa companyia, constituïda com a societat de benefici públic, té 43 treballadors i vol fer servir agents d'IA que dissenyin experiments, els executin i n'aprenguin, començant per la recerca en aprenentatge automàtic per passar després a la ciència i l'enginyeria. Segons Dean, l'objectiu és «portar els beneficis de la ciència i la tecnologia al món molt més de pressa». La ronda confirma l'apetit dels inversors per les empreses fundades per noms grans de la recerca, encara que no tinguin res a vendre.\n\nDiscovery Loop no ha explicat quin producte comercialitzarà ni quan. Dean assegura que l'equip és com a mínim deu vegades més productiu per persona del que ha vist en altres llocs i que ja comparteix resultats preliminars amb un grup reduït d'empreses, però són afirmacions de l'empresa que de moment ningú no ha pogut comprovar de manera independent.",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
-    "image": "./assets/discovery-loop-jeff-dean-vinyals-1200-milions-20261203.jpg",
-    "slug": "discovery-loop-jeff-dean-vinyals-1200-milions"
   }
 ];
