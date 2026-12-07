@@ -1,8 +1,151 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-07T09:11:52.554Z",
+ "actualitzat": "2026-12-07T13:15:51.516Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "33b0a0191608",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Anthropic indemniza con 8,6 millones de euros a la editorial de Harry Potter por usar sus libros sin permiso para entrenar a Claude",
+   "url": "https://www.lavanguardia.com/vida/20261207/11702711/anthropic-indemniza-8-6-millones-euros-editorial-harry-potter-libros-permiso-entrenar-claude.html",
+   "publicat": "2026-12-07T12:18:04.000Z"
+  },
+  {
+   "id": "f6935a9596a6",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Respuestas de la IA de Google, ChatGPT y Meta destacan los efectos positivos de las redes sociales en menores por delante de los negativos",
+   "url": "https://www.lavanguardia.com/vida/20261207/11702677/respuestas-ia-google-chatgpt-meta-destacan-efectos-positivos-redes-sociales-menores-delante-negativos.html",
+   "publicat": "2026-12-07T11:44:59.000Z"
+  },
+  {
+   "id": "58f88911b921",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Sam Altman, CEO de OpenAI, sobre la capacidad real de la IA: “Nuestras intuiciones sobre lo que es posible o no que hagan los modelos son erróneas”",
+   "url": "https://www.lavanguardia.com/neo/sociedad-neo/20261207/11702671/sam-altman-ceo-openai-capacidad-real-ia-intuiciones-modelos-erroneas.html",
+   "publicat": "2026-12-07T11:29:46.000Z"
+  },
+  {
+   "id": "b6d6e6e61a5d",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "L'Ibex 35 obri la setmana pla expectant pels dubtes sobre Nvidia i a l'espera de la Fed",
+   "url": "https://www.levante-emv.com/en-valencia/2026/12/07/libex-35-obri-setmana-pla-137259127.html",
+   "publicat": "2026-12-07T11:25:41.000Z"
+  },
+  {
+   "id": "fd636663daf2",
+   "mitja": "3CatInfo",
+   "font": "3catinfo",
+   "icona": "/assets/premsa/3catinfo.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "La foto de Feijóo amb el narcotraficant Sito Miñanco és falsa, està feta amb IA",
+   "url": "https://www.3cat.cat/3catinfo/la-foto-de-feijoo-amb-el-narcotraficant-sito-minanco-es-falsa-esta-feta-amb-ia/noticia/3444013",
+   "publicat": "2026-12-07T11:13:23.000Z"
+  },
+  {
+   "id": "bfc764fc8a5a",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Científics de Stanford descobreixen gràcies a la IA tres tipus de cervell ocults darrere del TDAH i l'ansietat",
+   "url": "https://www.elnacional.cat/ca/tecnologia/cientifics-stanford-descobreixen-gracies-ia-tres-tipus-cervell-ocults-darrere-tdah-ansietat_1736820_102.html",
+   "publicat": "2026-12-07T11:10:00.000Z"
+  },
+  {
+   "id": "e22e79d20171",
+   "mitja": "Diari La Veu",
+   "font": "diarilaveu",
+   "icona": "/assets/premsa/diari-la-veu.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "La IA de Castelló de la Plana excloïa el valencià per “decisió política”",
+   "url": "https://www.diarilaveu.cat/llengua/la-ia-de-castello-de-la-plana-excloia-el-valencia-per-decisio-politica-660951",
+   "publicat": "2026-12-07T10:56:01.000Z"
+  },
+  {
+   "id": "a8289fc372fb",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La inteligencia artificial analiza las letras de las canciones en español para detectar mensajes machistas",
+   "url": "https://www.levante-emv.com/tendencias21/2026/12/07/inteligencia-artificial-analiza-letras-canciones-137257484.html",
+   "publicat": "2026-12-07T10:35:05.000Z"
+  },
+  {
+   "id": "a2c2c8d31c26",
+   "mitja": "El Nacional",
+   "font": "elnacional-oneconomia",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "YouTube vol crear un detector de veus clonades i desmonetitzar la música amb IA",
+   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/youtube-vol-crear-detector-veus-clonades-desmonetitzar-musica-ia_1736754_102.html",
+   "publicat": "2026-12-07T09:49:11.000Z"
+  },
+  {
+   "id": "d3bcee96098a",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "YouTube cambia las normas contra la IA y dejará de repartir ingresos de suscripciones a canciones sintéticas: “Mi voz es mi historia”",
+   "url": "https://www.lavanguardia.com/neo/ia/20261207/11702570/youtube-normas-ia-ingresos-suscripciones-canciones-sinteticas.html",
+   "publicat": "2026-12-07T09:37:45.000Z"
+  },
+  {
+   "id": "66c9a9e75022",
+   "mitja": "Última Hora",
+   "font": "ultimahora-totes",
+   "icona": "/assets/premsa/ultima-hora.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Un equipo de la UPV y del IPN de México evalúa cómo la IA detecta mensajes misóginos en canciones en español",
+   "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/07/2765311/equipo-upv-del-ipn-mexico-evalua-como-detecta-mensajes-misoginos-canciones-espanol.html",
+   "publicat": "2026-12-07T09:31:55.000Z"
+  },
+  {
+   "id": "113dd9792612",
+   "mitja": "Última Hora",
+   "font": "ultimahora-totes",
+   "icona": "/assets/premsa/ultima-hora.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "YouTube dejará de pagar las regalías de suscripción por las canciones creadas totalmente con IA",
+   "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/07/2765193/youtube-dejara-pagar-regalias-suscripcion-por-canciones-creadas-totalmente-ia.html",
+   "publicat": "2026-12-07T09:21:12.000Z"
+  },
+  {
+   "id": "f2230c9b76fd",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "El Ibex 35 abre la semana plano expectante ante las dudas sobre Nvidia y a espera de la Fed",
+   "url": "https://www.elperiodico.com/es/economia/20261207/economia-ibex-abre-semana-plano-dudas-nvidia-espera-fed-137255244",
+   "publicat": "2026-12-07T09:16:50.000Z"
+  },
   {
    "id": "63e8affa8e9f",
    "mitja": "La Vanguardia",
@@ -2619,149 +2762,6 @@
    "titol": "Todo empezó en Almendralejo: el caso que llevó a España a liderar la batalla contra los desnudos hechos con IA",
    "url": "https://www.elperiodico.com/es/sociedad/20261201/almendralejo-fotos-desnudos-falsos-badajoz-espana-ue-parlamento-europeo-136686615",
    "publicat": "2026-12-01T18:01:04.000Z"
-  },
-  {
-   "id": "bff228193bbe",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "¿El fin de los desnudos falsos con IA? La UE prohíbe un negocio que mueve más de 100 millones de dólares al año entre dudas sobre su eficacia",
-   "url": "https://www.elperiodico.com/es/sociedad/20261201/desnudos-falsos-ia-ue-prohibe-dudas-eficacia-136686526",
-   "publicat": "2026-12-01T18:01:04.000Z"
-  },
-  {
-   "id": "c95320bad6ea",
-   "mitja": "El Nacional",
-   "font": "elnacional-totes",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "La IA d'Anthropic ha trobat una esquerda en el xifratge que havia de protegir-nos dels ordinadors quàntics",
-   "url": "https://www.elnacional.cat/ca/tecnologia/ia-anthropic-ha-trobat-esquerda-en-xifratge-havia-protegir-nos-ordinadors-quantics_1734218_102.html",
-   "publicat": "2026-12-01T18:00:00.000Z"
-  },
-  {
-   "id": "1d9739f9009c",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Swisscanto cambia los chips por la adopción de la IA y busca valor en industriales y sanitarias",
-   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-01/swisscanto-cambia-los-chips-por-la-adopcion-de-la-ia-y-busca-valor-en-industriales-y-sanitarias.html",
-   "publicat": "2026-12-01T17:25:22.000Z"
-  },
-  {
-   "id": "f92ebe7f4ba2",
-   "mitja": "El País",
-   "font": "elpais-tec",
-   "icona": "/assets/premsa/el-pais.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Reino Unido y Canadá denuncian ciberataques con IA a sus sistemas públicos: “El mundo se acerca a un peligroso punto de inflexión”",
-   "url": "https://elpais.com/tecnologia/2026-12-01/reino-unido-y-canada-denuncian-ciberataques-con-ia-a-sus-sistemas-publicos-el-mundo-se-acerca-a-un-peligroso-punto-de-inflexion.html",
-   "publicat": "2026-12-01T17:22:22.000Z"
-  },
-  {
-   "id": "07d6a753ccbe",
-   "mitja": "El Nacional",
-   "font": "elnacional-totes",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "La IA està avançant tan ràpidament que Anthropic ha decidit endarrerir el seu pròxim model",
-   "url": "https://www.elnacional.cat/ca/tecnologia/ia-esta-avancant-tan-rapid-anthropic-ha-decidit-endarrerir-seu-proxim-model_1734185_102.html",
-   "publicat": "2026-12-01T17:00:00.000Z"
-  },
-  {
-   "id": "91f01f1c780c",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Google anuncia nuevas herramientas para medir el impacto de las búsquedas con IA y mejorar la visibilidad web",
-   "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/01/2761785/google-anuncia-nuevas-herramientas-para-medir-impacto-busquedas-mejorar-visibilidad-web.html",
-   "publicat": "2026-12-01T16:36:00.000Z"
-  },
-  {
-   "id": "14672dcea7c7",
-   "mitja": "À Punt",
-   "font": "apunt",
-   "icona": "/assets/premsa/a-punt.ico",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "01.12.2026 | OR Design: construir una marca reconeixible en l’era de la intel·ligència artificial",
-   "url": "https://www.apuntmedia.es/programes/cadena-de-valor/l-entrevista-del-dia/01-12-2026-or-design-construir-una-marca-reconeixible-l-intel-ligencia-artificial_135_1912915.html",
-   "publicat": "2026-12-01T15:55:00.000Z"
-  },
-  {
-   "id": "4264b7309227",
-   "mitja": "3CatInfo",
-   "font": "3catinfo",
-   "icona": "/assets/premsa/3catinfo.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "El CEO de Nvidia diu que no creia que Alice Huang fos espia ni li va donar informació confidencial",
-   "url": "https://www.3cat.cat/3catinfo/el-ceo-de-nvidia-diu-que-no-creia-que-alice-huang-fos-espia-ni-li-va-donar-informacio-confidencial/noticia/3443127",
-   "publicat": "2026-12-01T15:51:20.000Z"
-  },
-  {
-   "id": "f5d67e0bae0e",
-   "mitja": "El Nacional",
-   "font": "elnacional-oneconomia",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Veolia preveu superar els 600 milions en vendes de tecnologies de l'aigua per a IA el 2026",
-   "url": "https://www.elnacional.cat/oneconomia/ca/empreses/veolia-preveu-superar-600-milions-vendes-tecnologies-aigua-ia-2026_1734143_102.html",
-   "publicat": "2026-12-01T15:49:46.000Z"
-  },
-  {
-   "id": "73e74fa21d54",
-   "mitja": "El Nacional",
-   "font": "elnacional-totes",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Ridícul de Roncero i el diari As: foto manipulada amb IA de les trampes de Belingham",
-   "url": "https://www.elnacional.cat/enblau/ca/televisio/ridicul-roncero-portada-as-foto-manipulada-ia-piscinasso-belingham_1734140_102.html",
-   "publicat": "2026-12-01T15:41:42.000Z"
-  },
-  {
-   "id": "299cfc638df7",
-   "mitja": "El Nacional",
-   "font": "elnacional-oneconomia",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Trump sopesa que el Govern d'EUA prengui una participació a Nvidia",
-   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/trump-sopesa-govern-eua-prengui-participacio-nvidia_1734059_102.html",
-   "publicat": "2026-12-01T14:26:00.000Z"
-  },
-  {
-   "id": "1c2b6aa172ec",
-   "mitja": "Las Provincias",
-   "font": "lasprovincias",
-   "icona": "/assets/premsa/las-provincias.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "El detenido por la estafa de Estopa queda en libertad tras reconocer que vendió 900 entradas generadas por IA",
-   "url": "https://www.lasprovincias.es/culturas/musica/detenido-estafa-entradas-falsas-concierto-estopa-roig-20261201100613-nt.html",
-   "publicat": "2026-12-01T14:19:44.000Z"
-  },
-  {
-   "id": "fe31671ae43f",
-   "mitja": "El Nacional",
-   "font": "elnacional-totes",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Google fa marxa enrere: podràs guardar el teu historial de cerca sense que s'usi per entrenar la seva IA",
-   "url": "https://www.elnacional.cat/ca/tecnologia/google-fa-marxa-enrere-podras-guardar-teu-historial-cerca-sense-usi-entrenar-seva-ia_1734047_102.html",
-   "publicat": "2026-12-01T14:05:00.000Z"
   }
  ]
 }
