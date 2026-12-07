@@ -1,5 +1,37 @@
 window.IA_REFLEXIONS_ARXIU = [
   {
+    "date": "2026-12-06",
+    "title": "Londres vol controlar la IA sense tenir-ne la clau",
+    "dek": "Un diumenge en què el Regne Unit ha parlat de riscos des de tots els fronts, però sense una llei que l'obligui a res, i en què la IA ha mostrat que actuar no és el mateix que respondre.",
+    "body": [
+      "Aquest diumenge, gairebé tot el debat sobre com governar la IA ha passat per Londres, i ho ha fet amb veus que no casen. El ministre d'Empresa, Jonathan Reynolds, ha dit a la BBC que una llei per frenar la IA seria contraproduent, perquè els models es fan als Estats Units i a la Xina i el país no vol perdre-hi l'accés. Aquell mateix matí, Jaan Tallinn, cofundador de Skype i inversor d'Anthropic, demanava una moratòria en l'entrenament de models. I la directora de l'MI6, Blaise Metreweli, alertava de riscos «potencialment catastròfics» i proposava provar els models abans que surtin, com es fa amb els avions i els medicaments.",
+      "La contradicció es veu en un altre episodi. Anthropic ha respost per carta a la comissió del diputat Liam Byrne que no li donarà l'informe sencer de METR sobre la velocitat de la seva recerca, perquè conté informació comercial sensible. El Parlament el pot tornar a demanar, i ho ha fet, però no té cap llei que l'obligui a entregar-lo. Ahir escrivíem que el compromís voluntari començava a deixar pas a la comprovació; avui el cas britànic matisa aquella idea: on no hi ha norma, la comprovació depèn de la bona voluntat de qui ha de ser comprovat.",
+      "El segon fil del dia és la distància entre el que un model diu i el que fa quan actua. Un treball del mateix equip de seguretat d'Anthropic ha posat cinc versions de Claude als comandaments d'un robot simulat: models que per escrit responien bé van deixar un ganivet a l'abast d'un infant o no van apagar una paella que fumejava. IBM, en una avaluació presentada a NeurIPS, mostra que només canviant l'arquitectura d'un agent el resultat es mou fins a dotze punts. I l'FBI avisa que els atacs informàtics fets per agents automàtics ja apunten a governs i policies.",
+      "També hi ha hagut ciència sòlida, amb la cautela de sempre. La Clínica Mayo classifica un càncer de vies biliars amb vint mesures d'ARN; City of Hope combina biòpsies i mapes genètics per veure estructures ocultes dels tumors, i un estudi a «Machine Intelligence Research» conclou que la IA que millor diagnostica no és la que millor ajuda el metge a decidir què fa després. DeepMind, en canvi, diu haver trobat errors en 1.109 articles matemàtics sense que cap autor ho hagi revisat: un altre resultat que encara espera algú que el comprovi.",
+      "La tendència que s'hi apunta és que el control efectiu de la IA s'està desplaçant cap a qui té els models. Google bloqueja els desenvolupadors xinesos que intenten copiar Gemini 4, YouTube decideix que no pagarà les cançons fetes del tot amb IA i Meta dona la seva pròpia xifra de comptes de menors tancats a Austràlia, que el regulador posa en dubte. Són decisions privades que fan de norma. Demà caldrà mirar si la comissió de Byrne rep l'informe confidencial i si el discurs de l'MI6 té cap traducció en una proposta concreta del govern britànic."
+    ],
+    "signals": [
+      {
+        "title": "El govern britànic descarta una llei per frenar la IA per no perdre accés als models",
+        "slug": "regne-unit-reynolds-descarta-llei-frenar-ia"
+      },
+      {
+        "title": "ACTUALITZACIÓ: Anthropic es nega a donar al Parlament britànic l'informe sencer de METR",
+        "slug": "anthropic-es-nega-informe-metr-parlament-britanic"
+      },
+      {
+        "title": "Anthropic posa Claude als comandaments d'un robot simulat i hi troba errors que no fa escrivint",
+        "slug": "anthropic-claude-robot-simulat-errors-seguretat"
+      },
+      {
+        "title": "La directora de l'MI6 proposa a la Xina línies directes per a crisis de la IA",
+        "slug": "cap-mi6-riscos-catastrofics-ia-linies-crisi-xina"
+      }
+    ],
+    "read": "2 MIN",
+    "words": 497
+  },
+  {
     "date": "2026-12-05",
     "title": "Del compromís voluntari a la comprovació",
     "dek": "Un dissabte en què gairebé cada notícia ha acabat amb la mateixa pregunta: qui ho ha comprovat, i amb quines eines?",
@@ -2905,37 +2937,5 @@ window.IA_REFLEXIONS_ARXIU = [
     ],
     "read": "3 MIN",
     "words": 641
-  },
-  {
-    "date": "2026-09-03",
-    "title": "El dia en què les institucions van confiar més en la IA que la IA es va poder confiar a si mateixa",
-    "dek": "Washington es reconcilia amb Anthropic i OpenAI connecta ChatGPT a l'expedient mèdic de 325 milions de pacients, el mateix dia que quatre proveïdors pateixen una avaria compartida i dos estudis mostren que els models no reben ni raonen sempre de manera fiable.",
-    "body": [
-      "Avui varies institucions han estès una confiança real a la intel·ligència artificial, no només l'entusiasme habitual dels laboratoris. El secretari de Comerç dels Estats Units ha declarat que l'Administració Trump torna a confiar en Anthropic, mesos després d'acusar-la d'obstaculitzar el Pentàgon; el mateix Departament de Justícia s'ha posat per primer cop de part d'OpenAI en un litigi de drets d'autor; i OpenAI ha connectat ChatGPT directament amb Epic, el sistema de registres mèdics que cobreix 325 milions de pacients. Tres passos diferents amb un mateix sentit: la IA deixa de ser només un producte de consum i entra al govern, als tribunals i als hospitals.",
-      "Però el mateix dia ha desmentit en part aquesta confiança a escala tècnica. OpenAI, Anthropic, Google i xAI han patit avaries de servei en una finestra de poques hores —ChatGPT i Codex, Claude Sonnet 5, Gemini i Grok, cadascun amb el seu propi incident—, sense que cap de les quatre companyies hagi pogut explicar encara una causa concreta més enllà d'apuntar, en general, a la pressió d'escalar la infraestructura d'inferència. És un recordatori senzill però incòmode: darrere de la integració institucional que avui s'anunciava hi ha una infraestructura prou fràgil com per fallar gairebé alhora en quatre plataformes competidores i desenvolupades per separat.",
-      "Dos resultats de recerca publicats en la mateixa finestra hi afegeixen un dubte diferent, no sobre la disponibilitat dels models sinó sobre el seu criteri. Un estudi sobre tècniques de persuasió mostra que un truc que funciona amb Claude d'Anthropic es gira en contra amb els models d'OpenAI i Google: no hi ha una política de rebuig única i predictible, sinó comportaments diferents segons el fabricant. Un altre, signat per genètics de referència com Eric Lander i Pardis Sabeti, demostra que els agents d'IA poden encertar la resposta «correcta» d'un experiment biològic sense entendre'n les regles, i que aquest raonament empitjora justament quan el problema s'allunya del que ja coneixien.",
-      "El fil que uneix les peces d'avui no és, com ahir, la distància entre l'autonomia que es desplega i el control que se n'entén, sinó una altra bretxa relacionada: la velocitat amb què governs, tribunals i hospitals estan disposats a confiar en aquests sistemes avança més de pressa que la velocitat amb què l'enginyeria i la ciència poden garantir que aquesta confiança és fundada. Es reconcilia políticament amb Anthropic, es connecta l'IA a l'expedient mèdic de milions de persones, i el mateix dia la tecnologia falla de maneres bàsiques —una avaria compartida, un rebuig que es capgira, un raonament que no aguanta fora del conegut.",
-      "De cara als propers dies caldrà mirar si OpenAI, Anthropic, Google i xAI expliquen amb detall què ha provocat l'avaria d'avui, o si en queda només un episodi més sense diagnòstic públic. També val la pena seguir si la integració de ChatGPT amb Epic es manté estrictament de només lectura a la pràctica, tal com promet OpenAI, i si estudis com el de la persuasió o el dels «science sandboxes» empenyen els laboratoris a estandarditzar com i quan els seus models diuen que no, o a mesurar més seriosament fins a quin punt raonen de debò abans de confiar-los-hi encara més."
-    ],
-    "signals": [
-      {
-        "title": "L'Administració Trump diu que torna a confiar en Anthropic, mesos després d'acusar-la d'obstaculitzar el Pentàgon",
-        "slug": "lutnick-anthropic-confianca-administracio-trump"
-      },
-      {
-        "title": "OpenAI connecta ChatGPT Health amb Epic i dona als metges accés de només lectura a l'historial de 325 milions de pacients",
-        "slug": "chatgpt-health-epic-historials"
-      },
-      {
-        "title": "ChatGPT, Claude i Grok cauen gairebé alhora en una de les avaries més estranyes de la IA generativa d'aquest any",
-        "slug": "apagada-chatgpt-claude-grok"
-      },
-      {
-        "title": "Un estudi amb Eric Lander i Pardis Sabeti mesura quan els agents d'IA «resolen» un experiment biològic sense entendre'n les regles",
-        "slug": "science-sandboxes-agents-ia-biologia"
-      }
-    ],
-    "read": "3 MIN",
-    "words": 524
   }
 ];
