@@ -105,20 +105,24 @@
       cos.textContent = ''; // peca.php ja hi deixa el text escrit al servidor (18.10.2026)
       // Les adreces web del text es converteixen en enllaços clicables (construïts
       // amb el DOM, mai amb innerHTML). La puntuació final no forma part de l'enllaç.
+      // Enllaç amb text (07.12.2026): «[ICN2](https://icn2.cat/)» → <a>ICN2</a>.
+      // Així s'enllacen dins del cos les empreses i entitats que hi surten.
       function ambEnllacos(el, text) {
-        var re = /https?:\/\/[^\s]+/g;
+        var re = /\[([^\]\n]+)\]\((https?:\/\/[^\s)]+)\)|https?:\/\/[^\s]+/g;
         var ultim = 0;
         var m;
         while ((m = re.exec(text))) {
-          var url = m[0].replace(/[).,;:!?»]+$/, '');
+          var url = m[1] ? m[2] : m[0].replace(/[).,;:!?»]+$/, '');
+          var llarg = m[1] ? m[0].length : url.length;
           el.appendChild(document.createTextNode(text.slice(ultim, m.index)));
           var a = document.createElement('a');
           a.href = url;
-          a.textContent = url;
+          a.textContent = m[1] || url;
           a.target = '_blank';
           a.rel = 'noopener noreferrer';
           el.appendChild(a);
-          ultim = m.index + url.length;
+          ultim = m.index + llarg;
+          re.lastIndex = ultim;
         }
         el.appendChild(document.createTextNode(text.slice(ultim)));
       }
@@ -138,7 +142,8 @@
         });
       }
       function senseAsteriscs(text) {
-        return String(text).replace(/\*{1,2}(?=\S)([^*\n]*?\S)\*{1,2}/g, '$1');
+        return String(text).replace(/\*{1,2}(?=\S)([^*\n]*?\S)\*{1,2}/g, '$1')
+          .replace(/\[([^\]\n]+)\]\(https?:\/\/[^\s)]+\)/g, '$1');
       }
       // Mateixes marques que «Estudis» (12.10.2026): «## » = subtítol, «• » = llista
       // de pics; la resta, paràgrafs. genera_audio.py ja les treu de l'àudio.

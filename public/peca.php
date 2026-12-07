@@ -126,7 +126,11 @@ foreach (preg_split('/\n\s*\n/', iacat_cos_text($item['body'] ?? '')) ?: [] as $
     }
     $bloc = trim((string) preg_replace('/^\s*(#{1,6}|[-*•]|\d+[.)])\s+/m', '', $bloc));
     // *cursiva* → <em> (05.11.2026), sobre el text ja escapat (l'escapament no toca els asteriscs).
-    if ($bloc !== '') { $paragrafs[] = '<p>' . nl2br((string) preg_replace('/\*{1,2}(?=\S)([^*\n]*?\S)\*{1,2}/u', '<em>$1</em>', $e($bloc)), false) . '</p>'; }
+    // «[text](https://…)» → enllaç (07.12.2026), també sobre el text ja escapat.
+    if ($bloc !== '') {
+        $cosHtml = (string) preg_replace('/\[([^\]\n]+)\]\((https?:\/\/[^\s)]+)\)/u', '<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>', $e($bloc));
+        $paragrafs[] = '<p>' . nl2br((string) preg_replace('/\*{1,2}(?=\S)([^*\n]*?\S)\*{1,2}/u', '<em>$1</em>', $cosHtml), false) . '</p>';
+    }
 }
 $preEscrit = [
     '/<h1 id="titol"><\/h1>/' => '<h1 id="titol">' . $e($peca['titol']) . '</h1>',
