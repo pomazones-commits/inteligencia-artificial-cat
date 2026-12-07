@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-07T13:16:48.484Z",
+  "generat": "2026-12-07T17:12:33.086Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -136,8 +136,8 @@
       "emissora": "RAB Ràdio",
       "programa": "Món Digital",
       "estat": "ok",
-      "audios": 22,
-      "sobre_ia": 1
+      "audios": 24,
+      "sobre_ia": 2
     },
     {
       "font": "wordpress",
@@ -165,7 +165,7 @@
       "nom_web": "Tarragona Ràdio - Notícies, programes i podcasts de Tarragona",
       "icona_web": "https://www.tarragonaradio.cat/wp-content/uploads/2021/02/cropped-cropped-logo-tarragona-radio-1.png",
       "estat": "ok",
-      "audios": 10,
+      "audios": 11,
       "sobre_ia": 0
     },
     {
@@ -173,9 +173,30 @@
       "emissora": "Ràdio Nacional d'Andorra",
       "programa": "",
       "estat": "ok",
-      "audios": 300,
+      "audios": 400,
       "sobre_ia": 3
     }
   ],
-  "candidats": []
+  "candidats": [
+    {
+      "id": "rab-22996",
+      "emissora": "RAB Ràdio",
+      "programa": "Món Digital",
+      "programa_url": "https://rab.cat/",
+      "data": "2026-12-07",
+      "durada": "",
+      "titol_original": "La IA accelera els ciberatacs: estem preparats per viure en un món hiperconnectat?",
+      "descripcio_original": "Carles Mateo analitza a Món Digital els nous riscos de la intel·ligència artificial, la privacitat de les converses amb ChatGPT i la vulnerabilitat dels electrodomèstics connectats a internet. IA i ciberatacs són una combinació que posa en perill la seguretat mundial.La intel·ligència artificial accelera la feina dels pirates informàticsQui té accés a les nostres converses …",
+      "descripcio_curta": false,
+      "ia_al_titol": true,
+      "url": "https://rab.cat/2026/12/07/ia-i-ciberatacs-privacitat-digital/",
+      "reproductor": {
+        "tipus": "youtube",
+        "id": "6KwX-xeZ-NU"
+      },
+      "etiquetes_web": [
+        "TECNOLOGIA"
+      ]
+    }
+  ]
 }
