@@ -1,8 +1,52 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-07T05:15:34.943Z",
+ "actualitzat": "2026-12-07T09:11:52.554Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "63e8affa8e9f",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "El bitcoin rebota tras la debacle cripto por la amenaza de la IA",
+   "url": "https://www.lavanguardia.com/economia/20261207/11702535/bitcoin-criptomonedas-ia-inteligencia-artificial-seguridad.html",
+   "publicat": "2026-12-07T08:50:22.000Z"
+  },
+  {
+   "id": "29ff26b8f853",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Las Bolsas lidian con las preocupaciones en torno a la IA",
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-07/la-bolsa-y-el-ibex-35.html",
+   "publicat": "2026-12-07T08:17:48.000Z"
+  },
+  {
+   "id": "d49f3a913031",
+   "mitja": "Última Hora",
+   "font": "ultimahora-totes",
+   "icona": "/assets/premsa/ultima-hora.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "El IBEX 35 abre plano en la apertura antes de los exámenes de la Fed y Nvidia",
+   "url": "https://www.ultimahora.es/noticias/nacional/2026/12/07/2765155/ibex-abre-plano-apertura-antes-examenes-fed-nvidia.html",
+   "publicat": "2026-12-07T08:14:00.000Z"
+  },
+  {
+   "id": "997a0d363414",
+   "mitja": "Ara",
+   "font": "ara",
+   "icona": "/assets/premsa/ara.svg",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Més IA a canvi de menys sobirania?",
+   "url": "https://www.ara.cat/internacional/mes-ia-canvi-menys-sobirania_129_5932555.html",
+   "publicat": "2026-12-07T06:00:19.000Z"
+  },
   {
    "id": "5c19a9fe0c65",
    "mitja": "Levante-EMV",
@@ -13,6 +57,17 @@
    "titol": "Sergi Solera, experto en tutores virtuales: “La IA suele estar entrenada para hacer lo que le digas, no para enseñarte”",
    "url": "https://www.levante-emv.com/comunitat-valenciana/2026/12/07/sergi-solera-experto-tutores-virtuales-137245966.html",
    "publicat": "2026-12-07T05:00:56.000Z"
+  },
+  {
+   "id": "636144d8fd8c",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "De los sueños de Hilbert a la IA: la evolución de los grandes problemas de las matemáticas",
+   "url": "https://www.lavanguardia.com/participacion/red-lectores/20261207/11700811/suenos-hilbert-ia-evolucion-grandes-problemas-matematicas.html",
+   "publicat": "2026-12-07T05:00:00.000Z"
   },
   {
    "id": "8dccc9239c84",
@@ -46,6 +101,17 @@
    "titol": "Una comunicación irresponsable de los avances criptográficos de la IA",
    "url": "https://elpais.com/tecnologia/2026-12-07/una-comunicacion-irresponsable-de-los-avances-criptograficos-de-la-ia.html",
    "publicat": "2026-12-07T04:30:01.000Z"
+  },
+  {
+   "id": "5faadd9a13cc",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Los ‘neoclouds’ se convierten en el epítome del riesgo extremo de la inversión en IA",
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-07/los-neoclouds-se-convierten-en-el-epitome-del-riesgo-extremo-de-la-inversion-en-ia.html",
+   "publicat": "2026-12-07T04:30:00.000Z"
   },
   {
    "id": "62c7b240cee2",
@@ -2696,72 +2762,6 @@
    "titol": "Google fa marxa enrere: podràs guardar el teu historial de cerca sense que s'usi per entrenar la seva IA",
    "url": "https://www.elnacional.cat/ca/tecnologia/google-fa-marxa-enrere-podras-guardar-teu-historial-cerca-sense-usi-entrenar-seva-ia_1734047_102.html",
    "publicat": "2026-12-01T14:05:00.000Z"
-  },
-  {
-   "id": "a672dcb94305",
-   "mitja": "Diario de Mallorca",
-   "font": "diariodemallorca-totes",
-   "icona": "/assets/premsa/diario-de-mallorca.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "De la intel·ligència artificial a la biodiversitat: set projectes de la UIB, premiats per la seva vocació emprenedora",
-   "url": "https://www.diariodemallorca.es/cronica-uib/2026/12/01/intelligencia-artificial-biodiversitat-set-projectes-premiats-vocacio-emprenedora-137060009.html",
-   "publicat": "2026-12-01T13:59:32.000Z"
-  },
-  {
-   "id": "36039569f231",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Más allá de ‘Terminator’ y ‘Matrix’: estas son las ocho formas silenciosas con las que la IA podría acabar con la humanidad para siempre",
-   "url": "https://www.lavanguardia.com/neo/ia/20261201/11698130/terminator-matrix-formas-silenciosas-ia-acabar-humanidad.html",
-   "publicat": "2026-12-01T13:10:19.000Z"
-  },
-  {
-   "id": "15b8000e63ad",
-   "mitja": "Información",
-   "font": "informacion-totes",
-   "icona": "/assets/premsa/informacion.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Cenid experimenta en la web de la Diputación de Alicante su aplicación de IA multidiomas",
-   "url": "https://www.informacion.es/economia/2026/12/01/cenid-experimenta-web-diputacion-alicante-uso-ia-multidiomas-137055863.html",
-   "publicat": "2026-12-01T13:09:04.000Z"
-  },
-  {
-   "id": "78bcb8e8b273",
-   "mitja": "Las Provincias",
-   "font": "lasprovincias",
-   "icona": "/assets/premsa/las-provincias.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Lockheed Martin apuesta por la inteligencia artificial para revolucionar el diseño de satélites a medida",
-   "url": "https://www.lasprovincias.es/ciencia/lockheed-martin-apuesta-inteligencia-rlt_esp-20261201011234-nt.html",
-   "publicat": "2026-12-01T13:00:34.000Z"
-  },
-  {
-   "id": "ecf507decbc9",
-   "mitja": "elDiario.es",
-   "font": "eldiario-tec",
-   "icona": "/assets/premsa/eldiario-es.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Anthropic afirma haber descubierto un potente sistema para descifrar la protección de datos: ¿en qué consiste?",
-   "url": "https://www.eldiario.es/tecnologia/anthropic-afirma-haber-descubierto-potente-sistema-descifrar-proteccion-datos-consiste_1_13707726.html",
-   "publicat": "2026-12-01T12:09:32.000Z"
-  },
-  {
-   "id": "709153915b47",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Trump abre la puerta a la entrada del Gobierno estadounidense en el capital de Nvidia",
-   "url": "https://cincodias.elpais.com/companias/2026-12-01/trump-abre-la-puerta-a-la-entrada-del-gobierno-estadounidense-en-el-capital-de-nvidia.html",
-   "publicat": "2026-12-01T11:59:34.000Z"
   }
  ]
 }
