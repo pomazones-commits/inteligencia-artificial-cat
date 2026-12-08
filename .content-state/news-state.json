@@ -1,9 +1,69 @@
 {
   "editionDate": "2026-12-08",
-  "updatedAt": "2026-12-08T13:26:58.200Z",
-  "batches": 5,
+  "updatedAt": "2026-12-08T17:11:46.585Z",
+  "batches": 6,
   "target": 20,
   "items": [
+    {
+      "category": "MODELS",
+      "read": "4 MIN",
+      "slug": "google-nano-banana-3-capes-edicio-imatge",
+      "title": "Google presenta Nano Banana 3, un model d'imatge que separa les fotos en capes editables",
+      "excerpt": "La tercera versió del generador d'imatges de Google permet seleccionar objectes, retocar-los un per un i exportar el text en format vectorial. Ja és a l'aplicació Gemini, al cercador i a eines com Adobe i Figma.",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "sourceDate": "8 de desembre de 2026",
+      "body": "Google ha presentat aquest dimarts Nano Banana 3, la tercera generació del seu model per crear i editar imatges. La primera versió va sortir l'agost del 2025 i la segona a principis del 2026, i segons l'empresa els usuaris ja n'han generat més de 50.000 milions d'imatges. Amb aquesta versió, Google apunta clarament al mercat de l'edició professional, fins ara dominat per programes com Photoshop.\n\nLa novetat principal és l'edició per capes. El model distingeix millor els objectes d'una imatge, de manera que l'usuari en pot seleccionar un tocant-lo, dibuixant-hi a sobre o descrivint-lo amb paraules, i canviar-ne el color o el tipus de lletra sense tocar la resta. També pot separar una imatge en capes, fer fons transparents, convertir un subjecte en icones o adhesius i exportar el text com a fitxer SVG, un format vectorial que es pot continuar editant. Les ombres s'ajusten soles quan un objecte canvia de forma o de lloc, i Google diu que el model segueix millor les guies d'estil i manté el fil en edicions de diverses passes.\n\nEl model ja és a l'aplicació Gemini, al cercador de Google, a Antigravity i a Gemini Notebook, i els abonats Pro i Ultra el poden fer servir a Docs, Slides i Google Pics. Els desenvolupadors hi accedeixen per l'API de Gemini, i també l'integren eines de tercers com Adobe, Figma, Comfy i Unreal Engine. Google prepara, a més, un editor nou dins de Gemini per comparar diverses versions d'una mateixa imatge i desar estils propis.\n\nTotes les imatges porten la marca d'aigua invisible SynthID, que permet identificar-les com a fetes amb IA. La informació publicada no inclou preus concrets ni proves independents de qualitat: de moment, les millores són les que descriu la mateixa empresa. Que l'edició per capes funcioni amb la precisió que demana un professional s'haurà de comprovar amb l'ús.",
+      "image": "./assets/google-nano-banana-3-capes-edicio-imatge-20261208.jpg"
+    },
+    {
+      "category": "CIÈNCIA",
+      "read": "5 MIN",
+      "slug": "ia-glioblastoma-estats-cellulars-nature-embl",
+      "title": "Una IA mostra que les cèl·lules del glioblastoma canvien d'estat seguint camins previsibles",
+      "excerpt": "Un equip de l'EMBL, el Centre Alemany de Recerca del Càncer i l'Institut Wellcome Sanger ha analitzat més d'un milió de cèl·lules de tumors de 12 pacients. En ratolins, activar un sol regulador va frenar el tumor, segons «Nature».",
+      "sourceName": "Nature (via ScienceDaily)",
+      "sourceUrl": "https://doi.org/10.1038/s41586-026-11177-0",
+      "sourceDate": "8 de desembre de 2026",
+      "body": "El glioblastoma és el càncer cerebral més agressiu en adults, i una de les raons és la seva plasticitat: les cèl·lules del tumor canvien d'estat i s'adapten als tractaments. Un equip del Laboratori Europeu de Biologia Molecular (EMBL), el Centre Alemany de Recerca del Càncer (DKFZ) i l'Institut Wellcome Sanger del Regne Unit publica ara a la revista «Nature» un atles molecular que intenta entendre aquests canvis.\n\nEls investigadors van estudiar els tumors de 12 pacients i en van analitzar l'ADN, les marques epigenètiques i l'ARN de més d'un milió de cèl·lules, també amb dades que indiquen on és cada cèl·lula dins del teixit. Per interpretar-ho, van crear scDORI, una eina d'aprenentatge profund que reconstrueix, cèl·lula a cèl·lula, la xarxa de gens que es regulen entre ells i n'identifica els reguladors clau. El resultat és que les transicions entre estats no són a l'atzar: segueixen camins coherents, i les cèl·lules de cada estat ocupen zones diferents del tumor, un patró que van trobar en tots els pacients.\n\nL'equip va posar a prova una de les prediccions. Van augmentar l'expressió d'un d'aquests reguladors, el gen MYT1L, en cèl·lules tumorals de pacients i les van trasplantar a ratolins: les cèl·lules van perdre plasticitat i agressivitat, i els animals van viure més que els del grup de control. Els autors creuen que modificar «només un grapat de reguladors» podria empènyer les cèl·lules del tumor cap a estats menys perillosos, i ho han comprovat també en organoides fets amb cèl·lules de pacients.\n\nÉs recerca preclínica. L'atles es basa en només 12 pacients, MYT1L és l'únic regulador que s'ha provat en animals i la nota de premsa no detalla les xifres de supervivència dels ratolins. Els mateixos investigadors avisen que el camí fins a un tractament per a persones encara pot ser llarg. El valor del treball és, sobretot, el mapa i l'eina: un punt de partida per buscar dianes noves en un càncer amb molt poques opcions.",
+      "image": "./assets/ia-glioblastoma-estats-cellulars-nature-embl-20261208.jpg"
+    },
+    {
+      "category": "CIÈNCIA",
+      "read": "4 MIN",
+      "slug": "ia-paneroles-ciborg-obstacles-sense-camera",
+      "title": "Una IA ajuda unes paneroles cíborg a superar obstacles sense càmeres externes",
+      "excerpt": "Investigadors de la Universitat d'Osaka i de la Universitat Diponegoro equipen paneroles amb una motxilla de sensors que detecta si l'insecte està encallat i l'estimula només quan cal. Totes van sortir del laberint en les 25 proves.",
+      "sourceName": "ROBOMECH Journal (via Tech Xplore)",
+      "sourceUrl": "https://doi.org/10.1186/s40648-026-00366-1",
+      "sourceDate": "8 de desembre de 2026",
+      "body": "Fa anys que diversos laboratoris treballen amb insectes cíborg, insectes vius que porten una petita electrònica per guiar-los, amb la idea que algun dia ajudin a buscar supervivents entre runes, on un robot convencional no arriba. El problema és que, fins ara, sovint calien càmeres externes que seguissin l'insecte per saber on era i què feia, una cosa impossible enmig d'un edifici esfondrat.\n\nUn equip de la Universitat d'Osaka (Japó) i de la Universitat Diponegoro (Indonèsia) publica a la revista revisada «ROBOMECH Journal» un sistema que ho resol amb sensors que porta el mateix insecte. Paneroles de Madagascar duen una motxilla sense fils amb un sensor de moviment i tres sensors de distància. Uns models d'IA classifiquen a cada moment si l'animal està aturat, enfilant-se, baixant o capgirat, i només llavors li envien una breu estimulació elèctrica perquè avanci, giri o es redreci. Si l'insecte es mou bé sol, no rep cap estímul. «En lloc d'obligar-les a moure's, volíem llegir el seu estat amb els sensors que porten i ajudar-les només quan cal», resumeixen els autors.\n\nEn un recinte de laboratori amb sorra, pedres, barreres de fusta i un petit turó, les paneroles amb el sistema d'IA van sortir-ne en les 25 proves, amb una mitjana d'uns 46 segons. Les que no portaven res només ho van aconseguir 6 vegades de 25, i les que rebien un simple estímul per avançar, 7 de 25, en tots dos casos amb més de 150 segons. Les primeres, a més, passaven menys temps resseguint les parets, un senyal que s'orientaven millor.\n\nEl sistema només s'ha provat en un entorn controlat de laboratori, i encara no s'ha comprovat entre runes reals. L'equip vol ara adaptar-lo a les diferències entre individus i provar-lo en espais més grans i complexos. Els insectes cíborg plantegen, a més, preguntes ètiques sobre l'ús d'animals vius com a plataforma tecnològica que el treball no aborda.",
+      "image": "./assets/ia-paneroles-ciborg-obstacles-sense-camera-20261208.jpg"
+    },
+    {
+      "category": "GEOPOLÍTICA",
+      "read": "4 MIN",
+      "slug": "acusacio-tres-homes-xips-nvidia-megaspeed",
+      "title": "ACTUALITZACIÓ: Els Estats Units acusen tres homes de desviar xips de Nvidia cap a Megaspeed",
+      "excerpt": "La fiscalia federal de Nova York amplia l'acusació contra tres intermediaris que haurien comprat uns 2.500 milions de dòlars en servidors amb xips B200 i H200 per revendre'ls a l'empresa de Singapur, en contra dels controls d'exportació.",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "sourceDate": "8 de desembre de 2026",
+      "body": "Fa setmanes que l'empresa de Singapur Megaspeed és al centre de les sospites sobre com arriben a la Xina xips de Nvidia que els Estats Units no hi deixen vendre. El 24 de novembre Washington va anunciar que la posaria a la llista negra comercial, i el 28 una investigació de Bloomberg va trobar xips Blackwell en un centre de dades de Xangai vinculat a l'empresa. El fiscal general havia dit el cap de setmana que no veia cap delicte de Nvidia.\n\nLa novetat d'aquest dimarts és judicial. La fiscalia federal del districte sud de Nova York ha fet pública una acusació ampliada contra tres homes, Shuwei Shao, Yih-Shyan Liaw i Ruei-Tsang Chang, per vulnerar la llei de control d'exportacions, conspirar per fer contraban i conspirar per estafar els Estats Units. Segons l'escrit, van comprar uns 2.500 milions de dòlars en equips de servidors, amb xips B200 i H200, amb la intenció de revendre'ls a Megaspeed i que acabessin a la Xina. L'operació hauria començat després que Nvidia bloquegés els subministraments a Megaspeed el febrer del 2025 i hauria continuat tot aquell any.\n\nL'acusació recull un detall: quan The New York Times va publicar l'octubre del 2025 la seva investigació sobre Megaspeed i els seus proveïdors, Liaw va enviar l'article a Shao, que hauria respost amb una emoticona plorant. Ni Megaspeed ni ningú de Nvidia no hi consta com a acusat: la fiscalia limita els càrrecs als intermediaris, tot i que l'escrit presenta Megaspeed com la destinatària dels equips.\n\nEl cas tornarà a posar el focus en la relació de Jensen Huang amb la directiva de Megaspeed Alice Huang, segons TechCrunch, i arriba la setmana en què el conseller delegat de Nvidia té previst comparèixer a porta tancada davant el comitè d'intel·ligència de la Cambra de Representants. Una acusació no és una condemna: els tres homes es presumeixen innocents i la informació publicada no recull cap resposta de les defenses.",
+      "image": "./assets/acusacio-tres-homes-xips-nvidia-megaspeed-20261208.jpg"
+    },
+    {
+      "category": "PRODUCTES",
+      "read": "3 MIN",
+      "slug": "roblox-build-crear-jocs-ia-estats-units",
+      "title": "Roblox porta als Estats Units Build, l'eina que crea videojocs a partir d'una frase",
+      "excerpt": "L'eina d'IA, pensada per al mòbil i sense saber programar, ja l'han fet servir més d'1,3 milions de jugadors, que hi han creat més de 300.000 jocs. Roblox vol estendre-la a tot el món l'any que ve.",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+      "sourceDate": "8 de desembre de 2026",
+      "body": "Roblox, la plataforma de videojocs on els mateixos usuaris creen els jocs, vol que per fer-ne un no calgui saber programar. Amb aquesta idea va llançar Build, una eina d'IA per al mòbil que converteix una descripció escrita en un joc senzill. Fins ara només era disponible al Canadà, Nova Zelanda, Singapur, Sèrbia i Tailàndia.\n\nAquest dimarts l'empresa ha anunciat que Build arriba als Estats Units, i que l'any que ve vol obrir-la a tot el món. Segons Roblox, més d'1,3 milions de jugadors ja l'han fet servir i hi han creat més de 300.000 jocs, que poden retocar i compartir. L'empresa avança que l'agent podrà entendre què mira el jugador: n'hi haurà prou d'assenyalar un objecte i demanar-li que el canviï, dibuixar un plànol o afegir-hi imatges de referència, i recordarà els objectius de cada usuari per suggerir-li idees quan s'encalli. «Creiem que la creació ha de viure en el món en 3D, no en una caixa de text», diu l'empresa.\n\nLa notícia s'emmarca en una cursa per posar la creació de videojocs a l'abast de tothom: Google va presentar fa poc Pillowfort, un creador de jocs per al web basat en els seus models Gemini 4. Per a Roblox, que viu del contingut dels seus usuaris, facilitar la creació vol dir més jocs i més temps a la plataforma.\n\nHi ha dubtes oberts. Fer jocs tan fàcilment pot omplir la plataforma de títols de poca qualitat i fer més difícil que es vegin els dels desenvolupadors que hi treballen de manera professional. A més, la informació publicada no diu quins límits d'edat ni quines mesures de seguretat té l'eina, una qüestió rellevant en una plataforma amb tants usuaris menors.",
+      "image": "./assets/roblox-build-crear-jocs-ia-estats-units-20261208.jpg"
+    },
     {
       "category": "POLÍTICA",
       "read": "5 MIN",
