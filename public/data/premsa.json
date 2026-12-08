@@ -1,6 +1,6 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-08T13:13:31.284Z",
+ "actualitzat": "2026-12-08T13:27:50.758Z",
  "fonts": 44,
  "articles": [
   {
@@ -92,6 +92,17 @@
    "publicat": "2026-12-08T07:51:17.000Z",
    "noticia": "urv-expedients-trampes-examens-ia",
    "noticiaTitol": "La URV obre deu expedients a estudiants per fer trampes amb la IA"
+  },
+  {
+   "id": "a543b579b155",
+   "mitja": "Las Provincias",
+   "font": "lasprovincias",
+   "icona": "/assets/premsa/las-provincias.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Una arquitectura de IA inspirada en el cerebro humano logra frenar las alucinaciones dividiendo los modelos en dos hemisferios",
+   "url": "https://www.lasprovincias.es/tecnologia/arquitectura-inspirada-cerebro-humano-rlt_arx-20261208071230-nt.html",
+   "publicat": "2026-12-08T07:25:30.000Z"
   },
   {
    "id": "25b1b2f8671f",
@@ -2757,17 +2768,6 @@
    "titol": "La norma europea que prohíbe los desnudos falsos con IA entra en vigor este miércoles",
    "url": "https://www.eldiario.es/tecnologia/norma-europea-prohibe-desnudos-falsos-ia-entra-vigor-miercoles_1_13710666.html",
    "publicat": "2026-12-02T11:35:01.000Z"
-  },
-  {
-   "id": "3570fc1658a2",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Google integra la conversación con Gemini en Family Link para gestionar los controles parentales con ayuda de la IA",
-   "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/02/2762217/google-integra-conversacion-gemini-family-link-para-gestionar-controles-parentales-ayuda-ia.html",
-   "publicat": "2026-12-02T11:13:00.000Z"
   }
  ]
 }
