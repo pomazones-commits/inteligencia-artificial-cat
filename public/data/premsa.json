@@ -1,8 +1,107 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-08T13:27:50.758Z",
+ "actualitzat": "2026-12-08T17:12:42.020Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "0b806f42859b",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Óscar Díez (Comisión Europea): “Si no hacemos nada en cuántica ahora, en diez años estaremos por detrás, como con la IA”",
+   "url": "https://www.elperiodico.com/es/economia/20261208/oscar-diez-comision-europea-cuantica-137284983",
+   "publicat": "2026-12-08T17:00:48.000Z"
+  },
+  {
+   "id": "ca561702b35b",
+   "mitja": "El Punt Avui",
+   "font": "elpuntavui-societat",
+   "icona": "/assets/premsa/el-punt-avui.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Microsoft reclama una llei per limitar els riscos de la intel·ligència artificial",
+   "url": "https://www.elpuntavui.cat/societat/article/15-ciencia/2696645-microsoft-reclama-una-llei-per-limitar-els-riscos-de-la-intel-ligencia-artificial.html",
+   "publicat": "2026-12-08T16:24:54.000Z"
+  },
+  {
+   "id": "175445c43d4b",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La IA puede hacer el trabajo, pero no enseñar el oficio",
+   "url": "https://www.elperiodico.com/es/opinion/20261208/ia-trabajo-ensenar-oficio-audiovisual-articulo-elena-neira-137289974",
+   "publicat": "2026-12-08T16:19:33.000Z"
+  },
+  {
+   "id": "da948e1983b4",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Varios directivos del principal cliente de Nvidia, y no solo la amante de Huang, estuvieron en contacto con el espionaje de China",
+   "url": "https://www.levante-emv.com/internacional/2026/12/08/directivos-empresa-cliente-nvidia-amante-huang-megaspeed-espia-china-contacto-eeuu-chips-contrabando-137289888.html",
+   "publicat": "2026-12-08T16:00:16.000Z"
+  },
+  {
+   "id": "14eabd53a4f0",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "OpenAI afirma haber refutado la conjetura de Poincaré suave en cuatro dimensiones",
+   "url": "https://www.lavanguardia.com/vida/20261208/11703282/openai-anuncia-haber-refutado-conjetura-poincare-suave-cuatro-dimensiones.html",
+   "publicat": "2026-12-08T15:35:24.000Z"
+  },
+  {
+   "id": "415069ee2d6f",
+   "mitja": "Ara",
+   "font": "ara",
+   "icona": "/assets/premsa/ara.svg",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "El ‘New York Times’ demanda l’empresa d’IA d’Elon Musk",
+   "url": "https://www.ara.cat/media/new-york-times-demanda-l-empresa-d-ia-d-elon-musk_25_5936708.html",
+   "publicat": "2026-12-08T15:35:07.000Z"
+  },
+  {
+   "id": "87e1c1003b5c",
+   "mitja": "À Punt",
+   "font": "apunt",
+   "icona": "/assets/premsa/a-punt.ico",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "La IA descarta el València del descens",
+   "url": "https://www.apuntmedia.es/esports/futbol/valencia-fort-fora-casa-descens_1_1914303.html",
+   "publicat": "2026-12-08T14:01:03.000Z"
+  },
+  {
+   "id": "cba37f50d968",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "El matemático que plantó cara a OpenAI entra en la lista de los diez científicos del año de Nature",
+   "url": "https://www.levante-emv.com/tendencias21/2026/12/08/matematico-planto-cara-openai-entra-137279484.html",
+   "publicat": "2026-12-08T14:01:02.000Z"
+  },
+  {
+   "id": "98def1116b2c",
+   "mitja": "3CatInfo",
+   "font": "3catinfo",
+   "icona": "/assets/premsa/3catinfo.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "El New York Times denuncia una filial de SpaceX per entrenar la IA Grok amb articles seus",
+   "url": "https://www.3cat.cat/3catinfo/el-new-york-times-denuncia-una-filial-de-spacex-per-entrenar-la-ia-grok-amb-articles-seus/noticia/3444162",
+   "publicat": "2026-12-08T13:25:11.000Z"
+  },
   {
    "id": "443c432763d8",
    "mitja": "Ara",
@@ -2669,105 +2768,6 @@
    "titol": "La UE veta les aplicacions d'intel·ligència artificial que permeten despullar persones sense consentiment",
    "url": "https://www.elnacional.cat/ca/internacional/ue-veta-aplicacions-intelligencia-artificial-permeten-despullar-persones-sense-consentiment_1734758_102.html",
    "publicat": "2026-12-02T15:29:29.000Z"
-  },
-  {
-   "id": "687b7c8f7b0c",
-   "mitja": "Ara",
-   "font": "ara",
-   "icona": "/assets/premsa/ara.svg",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "L’ús de la IA i la creació de ‘start-ups’ es dispara a l’àrea metropolitana de Barcelona",
-   "url": "https://www.ara.cat/economia/macroeconomia/l-us-ia-creacio-start-ups-dispara-l-area-metropolitana-barcelona_1_5930729.html",
-   "publicat": "2026-12-02T15:17:35.000Z"
-  },
-  {
-   "id": "b591386a06b6",
-   "mitja": "El Mundo",
-   "font": "elmundo-tec",
-   "icona": "/assets/premsa/el-mundo.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Los Dots, los agentes autónomos de ChatGPT, llegan por fin a Europa",
-   "url": "https://www.elmundo.es/tecnologia/innovacion/2026/12/02/6b10356ce85ece6d228b457f.html",
-   "publicat": "2026-12-02T15:13:02.000Z"
-  },
-  {
-   "id": "e99ec371106a",
-   "mitja": "elDiario.es",
-   "font": "eldiario-tec",
-   "icona": "/assets/premsa/eldiario-es.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Amazon se rinde al modelo chino con una IA barata para frenar a DeepSeek",
-   "url": "https://www.eldiario.es/tecnologia/amazon-rinde-modelo-chino-ia-barata-frenar-deepseek_1_13711430.html",
-   "publicat": "2026-12-02T14:58:14.000Z"
-  },
-  {
-   "id": "cf8467e9442b",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Loles León estalla contra Aldo Comas por un montaje suyo con IA: “Es un delito”",
-   "url": "https://www.lavanguardia.com/gente/20261202/11699134/loles-leon-estalla-aldo-comas-montaje-suyo-ia-delito.html",
-   "publicat": "2026-12-02T14:25:27.000Z"
-  },
-  {
-   "id": "f2768b64bb31",
-   "mitja": "El Nacional",
-   "font": "elnacional-oneconomia",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Les empreses catalanes superen les espanyoles i europees en l’ús d'eines d'IA",
-   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/empreses-catalanes-superen-espanyoles-europees-us-ia_1734662_102.html",
-   "publicat": "2026-12-02T13:45:00.000Z"
-  },
-  {
-   "id": "f08f9554e844",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Auren ficha a Jaime Viñuelas como nuevo director de IA y transformación digital",
-   "url": "https://cincodias.elpais.com/legal/2026-12-02/auren-ficha-a-jaime-vinuelas-como-nuevo-director-de-ia-y-transformacion-digital.html",
-   "publicat": "2026-12-02T12:42:31.000Z"
-  },
-  {
-   "id": "2be7301b94b7",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Amazon presenta Ergo, una IA de pesos abiertos para plantar cara a los modelos más potentes de China",
-   "url": "https://www.lavanguardia.com/neo/ia/20261202/11698980/amazon-ergo-ia-pesos-abiertos-modelos-potentes-china.html",
-   "publicat": "2026-12-02T11:59:13.000Z"
-  },
-  {
-   "id": "5a79997847ce",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "'Zoma', un drama judicial sobre la inteligencia artificial, inaugurará la Berlinale",
-   "url": "https://www.lavanguardia.com/cultura/20261202/11698941/zoma-drama-judicial-sobre-inteligencia-artificial-inaugurara-berlinale.html",
-   "publicat": "2026-12-02T11:50:19.000Z"
-  },
-  {
-   "id": "ca10577b8701",
-   "mitja": "elDiario.es",
-   "font": "eldiario-tec",
-   "icona": "/assets/premsa/eldiario-es.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "La norma europea que prohíbe los desnudos falsos con IA entra en vigor este miércoles",
-   "url": "https://www.eldiario.es/tecnologia/norma-europea-prohibe-desnudos-falsos-ia-entra-vigor-miercoles_1_13710666.html",
-   "publicat": "2026-12-02T11:35:01.000Z"
   }
  ]
 }
