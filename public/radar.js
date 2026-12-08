@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "València",
+    "category": "IA I SOCIETAT",
+    "date": "08.12.2026",
+    "title": "La UPV estudia on fallen les IA que busquen missatges masclistes en les cançons",
+    "summary": "Amb l'Institut Politècnic Nacional de Mèxic, la Universitat Politècnica de València ha creat un banc de 2.303 cançons en castellà per posar a prova els sistemes que detecten la misogínia a les lletres.",
+    "detail": "Detectar el masclisme en un text és una de les tasques en què la intel·ligència artificial encara ensopega, sobretot quan és implícit, i les lletres de les cançons en són un bon exemple: hi ha metàfores, argot i rimes que confonen els models. El projecte MiSonGyny, de la Universitat Politècnica de València (UPV) i l'Institut Politècnic Nacional (IPN) de Mèxic, vol posar xifres a aquestes fallades.\n\nL'equip, amb la investigadora de l'IPN Tania Alcántara com a primera autora i els investigadors de la UPV Paolo Rosso, membre de ValgrAI, i Elías Urios, ha reunit 2.303 cançons en castellà d'Espanya i de l'Amèrica Llatina. Quatre anotadors dels dos països van revisar cada lletra, van marcar els versos misògins i els van classificar en sexualització, violència o odi cap a les dones; la decisió final es prenia per majoria. Segons la UPV, 1.009 de les cançons, el 43,8%, es van classificar com a misògines. El conjunt també serveix per identificar estereotips de gènere.\n\nAquestes dades són la base d'una competició internacional, MiSonGyny, dins del fòrum de recerca IberLEF, on equips de diversos països hi proven els seus sistemes. A l'edició del 2026, celebrada al setembre a Lleó, hi van participar onze equips en la tasca principal, segons un dels articles presentats. L'objectiu, diuen els autors, és saber on s'equivoquen els sistemes actuals perquè es puguin millorar i, més endavant, fer-los servir en campanyes de prevenció i sensibilització.\n\nEls mateixos investigadors adverteixen que la mostra no és representativa de la música en castellà en general: es va fer amb una cerca expressa de lletres misògines, de manera que el 43,8% no es pot extrapolar a les cançons que sonen a la ràdio. La nota tampoc no detalla quins sistemes d'IA es van avaluar ni amb quins resultats, i les aplicacions pràctiques encara són una possibilitat, no un fet.",
+    "source": "Europa Press / Última Hora",
+    "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/07/2765311/equipo-upv-del-ipn-mexico-evalua-como-detecta-mensajes-misoginos-canciones-espanol.html",
+    "image": "./assets/upv-ia-missatges-masclistes-cancons-20261208.jpg",
+    "slug": "upv-ia-missatges-masclistes-cancons"
+  },
+  {
     "place": "Castelló",
     "category": "IA I SOCIETAT",
     "date": "07.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.accio.gencat.cat/ca/accio/premsa-comunicacio/cercador-premsa-actualitat/article/20261203-startup-catalana-any-tech-spirit",
     "image": "./assets/fabrex-startup-catalana-any-2026-agents-ia-fabriques-20261204.jpg",
     "slug": "fabrex-startup-catalana-any-2026-agents-ia-fabriques"
-  },
-  {
-    "place": "Elx",
-    "category": "IA I SOCIETAT",
-    "date": "03.12.2026",
-    "title": "Els premis ValgrAI reconeixen a Elx els millors estudiants de màsters d'IA valencians",
-    "summary": "La fundació, que agrupa la Generalitat Valenciana, les cinc universitats públiques valencianes i empreses, ha premiat vuit expedients de màster, un treball de fi de màster i una tesi doctoral.",
-    "detail": "ValgrAI és una fundació sense ànim de lucre formada per la Generalitat Valenciana, les cinc universitats públiques valencianes (Universitat de València, Politècnica de València, Universitat d'Alacant, Jaume I i Miguel Hernández) i empreses del sector, amb l'objectiu de formar i retenir talent en intel·ligència artificial. Cada any reconeix els millors estudiants i investigadors d'aquestes universitats.\n\nLa quarta edició dels premis es va lliurar dimecres a la Cinemateca de la Universitat Miguel Hernández d'Elx. Es van premiar els vuit millors expedients de màsters relacionats amb la IA i la ciència de dades: tres de la Politècnica de València, dos de la Universitat d'Alacant i un de la Universitat de València, la Miguel Hernández i la Jaume I.\n\nEl premi al millor treball de fi de màster va ser per a Jordi Cantavella Ferrero, per un sistema de diversos agents d'IA que permet consultar informació sobre una ciutat, amb València com a exemple. El de la millor tesi doctoral va ser per a Juan José Cabrera Mora, per un treball sobre com fer que els robots mòbils reconeguin llocs, tant a dins com a fora, i s'hi orientin i s'hi moguin sols.\n\nLa crònica no detalla si els premis tenen dotació econòmica ni a quines universitats pertanyen els autors del treball de fi de màster i de la tesi premiats.",
-    "source": "Alicante Plaza",
-    "url": "https://alicanteplaza.es/alicanteplaza/educacion1/los-premios-valgrai-reconcen-a-los-ocho-mejores-expedientes-academicos-de-masteres-relacionados-con-la-ia",
-    "image": "./assets/premis-valgrai-masters-ia-elx-20261203.jpg",
-    "slug": "premis-valgrai-masters-ia-elx"
   }
 ];
