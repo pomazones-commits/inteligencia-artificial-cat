@@ -1,8 +1,129 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-07T17:13:27.754Z",
+ "actualitzat": "2026-12-08T05:14:50.403Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "6d8e8877904d",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "De aparecer en Google a ser recomendado por la IA: el nuevo reto de las empresas",
+   "url": "https://www.lavanguardia.com/empresas-de-vanguardia/historias-de-exito/20261208/11680836/aparecer-google-recomendado-ia-nuevo-reto-empresas.html",
+   "publicat": "2026-12-08T05:09:11.000Z"
+  },
+  {
+   "id": "4b35b525d419",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Ni miedo ni entusiasmo: ante la IA, comprensión y conocimiento",
+   "url": "https://www.levante-emv.com/opinion/2026/12/08/miedo-entusiasmo-ia-comprension-conocimiento-137261281.html",
+   "publicat": "2026-12-08T05:02:04.000Z"
+  },
+  {
+   "id": "82072ada477e",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Ni chips ni inteligencia artificial: científicos utilizan neuronas humanas para crear una nueva generación de ordenadores",
+   "url": "https://www.lavanguardia.com/neo/ciencia-neo/20261208/11694162/chips-inteligencia-artificial-cientificos-utilizan-neuronas-humanas-crear-nueva-generacion-ordenadores.html",
+   "publicat": "2026-12-08T05:00:00.000Z"
+  },
+  {
+   "id": "2dc42fc6ef6f",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "El coste extra de fabricar los chips que sostienen la IA y qué hacer con sus residuos peligrosos",
+   "url": "https://elpais.com/economia/2026-12-08/el-coste-extra-de-fabricar-los-chips-que-sostienen-la-ia-y-que-hacer-con-sus-residuos-peligrosos.html",
+   "publicat": "2026-12-08T04:45:00.000Z"
+  },
+  {
+   "id": "8a54140320cb",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Un estudio pionero en Riba-roja revela el impacto ambiental de utilizar ChatGPT en la Administración pública",
+   "url": "https://www.levante-emv.com/comunitat-valenciana/camp-de-turia/2026/12/08/estudio-pionero-riba-roja-revela-137265834.html",
+   "publicat": "2026-12-08T04:30:37.000Z"
+  },
+  {
+   "id": "48d4bfc43197",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Aquest és el número que la intel·ligència artificial proposa per al Gordo de la Loteria de Nadal 2026",
+   "url": "https://www.elnacional.cat/ca/loteries/numero-intelligencia-artificial-gordo-loteria_1736814_102.html",
+   "publicat": "2026-12-08T04:30:00.000Z"
+  },
+  {
+   "id": "a7792be70b75",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "¿La IA tiene límites?",
+   "url": "https://www.lavanguardia.com/opinion/20261208/11702892/ia-limites.html",
+   "publicat": "2026-12-07T23:30:00.000Z"
+  },
+  {
+   "id": "2935493b7db7",
+   "mitja": "El Mundo",
+   "font": "elmundo-tec",
+   "icona": "/assets/premsa/el-mundo.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Meta lanza Muse en España, un asistente de IA que hace gestiones desde WhatsApp",
+   "url": "https://www.elmundo.es/tecnologia/innovacion/2026/12/07/6b173104fdddffe84d8b458d.html",
+   "publicat": "2026-12-07T22:23:58.000Z"
+  },
+  {
+   "id": "5441ffefeb70",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Samsung usa IA en rentadores, neveres i SmartThings: què és el que és capaç de fer i què no",
+   "url": "https://www.elnacional.cat/ca/tecnologia/samsung-usa-ia-en-rentadores-neveres-smartthings-es-es-capac-fer-no_1737114_102.html",
+   "publicat": "2026-12-07T20:00:00.000Z"
+  },
+  {
+   "id": "948d193d890d",
+   "mitja": "El Nacional",
+   "font": "elnacional-oneconomia",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Hernández de Cos situa els riscos de la IA en la banca entre les prioritats del BCE",
+   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/hernandez-cos-situa-riscos-ia-banca-prioritat-bce_1737108_102.html",
+   "publicat": "2026-12-07T19:18:00.000Z"
+  },
+  {
+   "id": "83002e021d80",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Estas gafas con IA parecen convencionales, pero esconden una pantalla y te ayudan a organizar el día",
+   "url": "https://cincodias.elpais.com/smartlife/gadgets/2026-12-08/vale-la-pena-comprar-unas-gafas-inteligentes-en-2026.html",
+   "publicat": "2026-12-07T17:30:00.000Z"
+  },
   {
    "id": "060ac6d7cd28",
    "mitja": "El Periódico",
@@ -2643,127 +2764,6 @@
    "titol": "Las Bolsas pierden impulso con Nvidia bajo la lupa",
    "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-02/la-bolsa-y-el-ibex-35.html",
    "publicat": "2026-12-02T05:24:39.000Z"
-  },
-  {
-   "id": "30273d5195fb",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "José Luis Vega de Seoane, ingeniero: “La IA ayudará al profesor a convertirse en mentor”",
-   "url": "https://www.lavanguardia.com/neo/ia/20261202/11691486/jose-luis-vega-seoane-ingeniero-ia-ayudara-profesor-convertirse-mentor.html",
-   "publicat": "2026-12-02T05:00:00.000Z"
-  },
-  {
-   "id": "65424e7008cd",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La consultora que ayuda a las pymes a evitar inversiones tecnológicas equivocadas en plena expansión de la inteligencia artificial",
-   "url": "https://www.lavanguardia.com/empresas-de-vanguardia/historias-de-exito/20261202/11694754/consultora-ayuda-pymes-evitar-inversiones-tecnologicas-equivocadas-plena-expansion-inteligencia-artificial.html",
-   "publicat": "2026-12-02T05:00:00.000Z"
-  },
-  {
-   "id": "e744524d814a",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La UE multará desde hoy a empresas que permitan crear desnudos con IA",
-   "url": "https://www.lavanguardia.com/vida/20261202/11698397/ue-multara-hoy-empresas-permitan-crear-desnudos-ia.html",
-   "publicat": "2026-12-02T05:00:00.000Z"
-  },
-  {
-   "id": "c38fd14f5e54",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Trump y Huang: alianza del trono y el altar de la IA",
-   "url": "https://cincodias.elpais.com/opinion/2026-12-02/trump-y-huang-alianza-del-trono-y-el-altar-de-la-ia.html",
-   "publicat": "2026-12-02T04:40:00.000Z"
-  },
-  {
-   "id": "d6800c7bb0c2",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Las claves: entender la IA es ya una responsabilidad de las cúpulas empresariales",
-   "url": "https://cincodias.elpais.com/opinion/2026-12-02/las-claves-entender-la-ia-es-ya-una-responsabilidad-de-las-cupulas-empresariales.html",
-   "publicat": "2026-12-02T04:40:00.000Z"
-  },
-  {
-   "id": "254695c4f50f",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Manual de la IA para directivos",
-   "url": "https://www.lavanguardia.com/economia/20261202/11695953/manual-ia-directivos.html",
-   "publicat": "2026-12-02T02:00:00.000Z"
-  },
-  {
-   "id": "fc7147e3c0ed",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La empresa que enfría los chips de la IA",
-   "url": "https://www.lavanguardia.com/dinero/20261202/11695987/ecolab-empresa-enfria-chips-ia.html",
-   "publicat": "2026-12-02T01:00:00.000Z"
-  },
-  {
-   "id": "8f779c2e01c9",
-   "mitja": "Las Provincias",
-   "font": "lasprovincias",
-   "icona": "/assets/premsa/las-provincias.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Expertos en IA, activos digitales y gestión del talento en el fútbol se reúnen en Valencia",
-   "url": "https://www.lasprovincias.es/economia/expertos-ia-activos-digitales-gestion-talento-futbol-20261130122504-nt.html",
-   "publicat": "2026-12-01T22:29:00.000Z"
-  },
-  {
-   "id": "c19540d4657c",
-   "mitja": "El Mundo",
-   "font": "elmundo-tec",
-   "icona": "/assets/premsa/el-mundo.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Nvidia muestra su primer superordenador diseñado para la órbita terrestre",
-   "url": "https://www.elmundo.es/tecnologia/2026/12/01/6b0f490afc6c831e798b45a2.html",
-   "publicat": "2026-12-01T22:27:53.000Z"
-  },
-  {
-   "id": "c3d1a5d7a4a1",
-   "mitja": "Información",
-   "font": "informacion-totes",
-   "icona": "/assets/premsa/informacion.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "¿Qué nos hace humanos en la era de la inteligencia artificial?",
-   "url": "https://www.informacion.es/elche/2026/12/01/humanos-inteligencia-artificial-bc-137059274.html",
-   "publicat": "2026-12-01T21:30:54.000Z"
-  },
-  {
-   "id": "5a62e07e6f98",
-   "mitja": "elDiario.es",
-   "font": "eldiario-tec",
-   "icona": "/assets/premsa/eldiario-es.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "De los derechos al rearme: el PP sitúa la inteligencia artificial como \"prioritaria\" en la industria militar",
-   "url": "https://www.eldiario.es/tecnologia/derechos-rearme-pp-situa-inteligencia-artificial-prioritaria-industria-militar_1_13707438.html",
-   "publicat": "2026-12-01T21:24:00.000Z"
   }
  ]
 }
