@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Tarragona",
+    "category": "EDUCACIÓ",
+    "date": "08.12.2026",
+    "title": "La URV obre deu expedients a estudiants per fer trampes amb la IA",
+    "summary": "La universitat de Tarragona, que la dècada passada en tramitava un o dos per any, detecta més auriculars i ulleres intel·ligents a les aules i ja pot demanar als alumnes que defensin de viva veu els treballs.",
+    "detail": "Les universitats catalanes busquen com adaptar l'avaluació a uns estudiants que tenen la intel·ligència artificial a l'abast del mòbil, de les ulleres o d'uns auriculars petits. La Universitat Rovira i Virgili (URV), amb seu a Tarragona i Reus, ha fet públiques ara les primeres xifres de l'impacte que això té en els seus processos disciplinaris.\n\nSegons ha explicat la universitat a l'Agència Catalana de Notícies (ACN), recollida pel Diari de Tarragona, aquest 2026 la URV ha obert deu expedients disciplinaris per l'ús indegut d'aparells electrònics i d'IA en exàmens i treballs, quan la dècada passada en tramitava de mitjana un o dos l'any. El professorat ha detectat més dispositius a les aules, com ara ulleres intel·ligents i auriculars. Si es confirma una irregularitat, l'estudiant pot suspendre l'assignatura i, en els casos molt greus, ser expulsat de la universitat de dos mesos a tres anys o perdre part de la matrícula. La vicerectora de Docència i Estudiantat, Montse Pinent, diu que l'objectiu és «educar», perquè el mal ús pot ser un frau acadèmic, i demana formació en IA per als alumnes.\n\nLa URV ha canviat les normes aquest curs. Les guies docents de cada assignatura diuen ara explícitament quins usos de la IA s'hi permeten, la universitat ha preparat una guia de bon ús per al professorat i, quan sospiten un ús inadequat, els docents poden demanar a l'estudiant que demostri de viva veu que el treball és seu. Pinent remarca que no és un examen paral·lel, sinó una conversa per comprovar l'autoria. Les defenses orals dels treballs de final de grau i de màster, on el tribunal pregunta sobre les fonts citades, també serveixen per detectar-ho.\n\nDeu expedients continuen sent pocs en el conjunt de la universitat, i la xifra només recull els casos detectats. El mateix professorat admet la dificultat: Ricardo Flores, professor del Departament d'Economia, explica que és difícil saber quina part del treball és de l'alumne i quina de la IA, i que detectar-ho és cada vegada més complicat a mesura que les eines milloren.",
+    "source": "Diari de Tarragona (ACN)",
+    "url": "https://www.diaridetarragona.com/educacion/277685/ia-dispara-trampas-examenes-urv-centro-abre-10-expedientes-tarragona.html",
+    "image": "./assets/urv-expedients-trampes-examens-ia-20261208.jpg",
+    "slug": "urv-expedients-trampes-examens-ia"
+  },
+  {
     "place": "València",
     "category": "IA I SOCIETAT",
     "date": "08.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.elnacional.cat/oneconomia/ca/empreses/mecalux-abre-centro-tecnologico-ia-software-almacenes_1735587_102.html",
     "image": "./assets/mecalux-centre-ia-magatzems-20261204.jpg",
     "slug": "mecalux-centre-ia-magatzems"
-  },
-  {
-    "place": "Barcelona",
-    "category": "IA I SOCIETAT",
-    "date": "04.12.2026",
-    "title": "Fabrex, que gestiona fàbriques amb agents d'IA, guanya el premi a la startup catalana de l'any",
-    "summary": "La plataforma automatitza els pressupostos, la planificació i el seguiment de les fàbriques que fan sèries curtes. Va guanyar la Catalan Pitch Competition d'ACCIÓ al Tech Spirit Barcelona.",
-    "detail": "Cada any, ACCIÓ, l'agència per a la competitivitat de l'empresa del Departament d'Empresa i Treball, tria la startup catalana de l'any a la Catalan Pitch Competition, que forma part del Tech Spirit Barcelona, la trobada de l'ecosistema tecnològic que impulsa Tech Barcelona. L'edició d'enguany s'ha fet dimecres i dijous a la Llotja de Mar de Barcelona. Els guanyadors dels dos anys anteriors van ser YPlasma i Shinephi.\n\nEl premi del 2026 ha estat per a Fabrex, una empresa que ha creat una plataforma d'agents d'intel·ligència artificial per gestionar fàbriques que treballen amb sèries de producció curtes i molt variables. Segons ACCIÓ, la plataforma rep cada encàrrec que arriba a la fàbrica, en calcula el preu segons les circumstàncies de cada cas, en planifica la producció i en fa el seguiment, i així digitalitza tràmits administratius que encara es fan a mà. Al concurs s'hi van presentar 140 empreses emergents, de les quals 24 van arribar a la final: el públic en va triar 15 dimecres i un jurat d'onze inversors de capital de risc va decidir el guanyador dijous. El premi el va lliurar el director executiu d'ACCIÓ, Joan Romero.\n\nEl guardó és un aparador per a una empresa d'IA aplicada a la indústria, un àmbit menys vistós que els assistents de consum però on l'automatització pot tenir efectes directes en la productivitat de les pimes. Entre els finalistes hi havia moltes altres empreses que fan servir la IA en salut, tecnologies de la informació i indústria, com Meadow AI, Timbal Tech o Apeiron Agents. Durant la trobada, ACCIÓ va organitzar més de 600 reunions entre empreses emergents i una setantena d'inversors.\n\nLa nota d'ACCIÓ no dona xifres de clients, de facturació ni de finançament de Fabrex, ni explica quins resultats ha obtingut la plataforma a les fàbriques que ja la fan servir. Segons el directori d'empreses emergents de Catalunya, Fabrex té la seu a Lleida i es va fundar el 2023. El premi reconeix la proposta i el model de negoci davant d'un jurat d'inversors, no és una avaluació independent de l'eficàcia de l'eina.",
-    "source": "ACCIÓ (Generalitat de Catalunya)",
-    "url": "https://www.accio.gencat.cat/ca/accio/premsa-comunicacio/cercador-premsa-actualitat/article/20261203-startup-catalana-any-tech-spirit",
-    "image": "./assets/fabrex-startup-catalana-any-2026-agents-ia-fabriques-20261204.jpg",
-    "slug": "fabrex-startup-catalana-any-2026-agents-ia-fabriques"
   }
 ];
