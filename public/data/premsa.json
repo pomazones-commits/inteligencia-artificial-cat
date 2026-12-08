@@ -1,8 +1,63 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-08T09:14:04.312Z",
+ "actualitzat": "2026-12-08T13:13:31.284Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "443c432763d8",
+   "mitja": "Ara",
+   "font": "ara",
+   "icona": "/assets/premsa/ara.svg",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Un inversor de Nvidia denuncia la junta per restituir Jensen Huang",
+   "url": "https://www.ara.cat/economia/tecnologia/inversor-nvidia-denuncia-junta-restituir-jensen-huang_1_5936598.html",
+   "publicat": "2026-12-08T12:14:04.000Z"
+  },
+  {
+   "id": "a28894cde0f0",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La BBC logra que dos asistentes de IA den instrucciones correctas para fabricar una bomba",
+   "url": "https://www.lavanguardia.com/vida/20261208/11703195/bbc-logra-dos-asistentes-ia-den-instrucciones-correctas-fabricar-bomba.html",
+   "publicat": "2026-12-08T11:49:15.000Z"
+  },
+  {
+   "id": "ffb69bf20ded",
+   "mitja": "Diari de Girona",
+   "font": "diaridegirona",
+   "icona": "/assets/premsa/diari-de-girona.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Dues noves IA d’Anthropic i OpenAI troben errors en els sistemes matemàtics que protegeixen les nostres dades a internet",
+   "url": "https://www.diaridegirona.cat/espanya-internacional/2026/12/08/noves-ia-anthropic-openai-troben-errors-seguretat-dades-internet-137283023.html",
+   "publicat": "2026-12-08T11:34:19.000Z"
+  },
+  {
+   "id": "080aa2da21ca",
+   "mitja": "El Periódico",
+   "font": "elperiodico",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "La URV de Tarragona detecta un augment notable de l’ús de dispositius electrònics i IA en exàmens i treballs acadèmics",
+   "url": "https://www.elperiodico.cat/tarragona/20261208/urv-universitat-tarragona-detecta-notable-augment-dispositius-electronics-intelligencia-artificial-137283314",
+   "publicat": "2026-12-08T10:37:04.000Z"
+  },
+  {
+   "id": "4781dd34a8cb",
+   "mitja": "Diari de Tarragona",
+   "font": "diaridetarragona",
+   "icona": "/assets/premsa/diari-de-tarragona.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La inteligencia artificial ayudará a combatir el mosquito tigre con miles de ejemplares estériles",
+   "url": "https://www.diaridetarragona.com/salud/277690/inteligencia-artificial-ayuda-combatir-mosquito-tigre-miles-ejemplares-esteriles.html",
+   "publicat": "2026-12-08T09:25:14.000Z"
+  },
   {
    "id": "6bbb0f5dd674",
    "mitja": "Levante-EMV",
@@ -34,7 +89,9 @@
    "ambit": "catala",
    "titol": "La IA dispara las trampas en los exámenes de la URV: el centro abre 10 expedientes en Tarragona",
    "url": "https://www.diaridetarragona.com/educacion/277685/ia-dispara-trampas-examenes-urv-centro-abre-10-expedientes-tarragona.html",
-   "publicat": "2026-12-08T07:51:17.000Z"
+   "publicat": "2026-12-08T07:51:17.000Z",
+   "noticia": "urv-expedients-trampes-examens-ia",
+   "noticiaTitol": "La URV obre deu expedients a estudiants per fer trampes amb la IA"
   },
   {
    "id": "25b1b2f8671f",
@@ -2711,61 +2768,6 @@
    "titol": "Google integra la conversación con Gemini en Family Link para gestionar los controles parentales con ayuda de la IA",
    "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/02/2762217/google-integra-conversacion-gemini-family-link-para-gestionar-controles-parentales-ayuda-ia.html",
    "publicat": "2026-12-02T11:13:00.000Z"
-  },
-  {
-   "id": "a690b426e1b9",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Cómo combatir tumores resistentes: Google DeepMind crea una IA que predice cómo reaccionan las células a los fármacos para tratamientos de cáncer",
-   "url": "https://www.lavanguardia.com/neo/ciencia-neo/20261202/11698891/tumores-resistentes-google-deepmind-ia-celulas-farmacos-tratamientos-cancer.html",
-   "publicat": "2026-12-02T10:49:03.000Z"
-  },
-  {
-   "id": "764a87bba719",
-   "mitja": "El Nacional",
-   "font": "elnacional-totes",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Corea del Nord té la seva pròpia IA, es diu \"Font de la Saviesa\" però hi ha preguntes prohibides",
-   "url": "https://www.elnacional.cat/ca/tecnologia/corea-nord-te-seva-propia-ia-es-diu-font-saviesa-pero-hi-ha-preguntes-prohibides_1734479_102.html",
-   "publicat": "2026-12-02T10:32:00.000Z"
-  },
-  {
-   "id": "aa4e93d7746f",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Los trabajadores digitales y la gobernanza de la IA marcarán la transformación empresarial en 2027",
-   "url": "https://www.ultimahora.es/noticias/comunicados-empresariales/2026/12/02/2762473/trabajadores-digitales-gobernanza-marcaran-transformacion-empresarial-2027.html",
-   "publicat": "2026-12-02T10:29:00.000Z"
-  },
-  {
-   "id": "f26e8629bd00",
-   "mitja": "Levante-EMV",
-   "font": "levante-totes",
-   "icona": "/assets/premsa/levante-emv.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Los expertos desmienten que la IA haya puesto en peligro el cifrado de Internet",
-   "url": "https://www.levante-emv.com/tendencias21/2026/12/02/expertos-desmienten-ia-haya-puesto-137088328.html",
-   "publicat": "2026-12-02T10:17:22.000Z"
-  },
-  {
-   "id": "fce1e5d59c8e",
-   "mitja": "Levante-EMV",
-   "font": "levante-totes",
-   "icona": "/assets/premsa/levante-emv.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "\"Ingenuo\" y \"ciego\" ante el espionaje: la declaración de Huang (Nvidia) indigna a demócratas y republicanos",
-   "url": "https://www.levante-emv.com/internacional/2026/12/02/ingenuo-ciego-espionaje-jensen-huang-nvidia-espia-china-ia-chips-137087916.html",
-   "publicat": "2026-12-02T10:09:29.000Z"
   }
  ]
 }
