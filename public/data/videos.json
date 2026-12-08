@@ -1,8 +1,56 @@
 {
  "nota": "GENERAT per automation/scripts/recull-videos.mjs (workflow videos.yml). No l'editis a mà: per treure un vídeo, posa'n l'identificador a \"exclou\" d'automation/video-channels.json.",
- "actualitzat": "2026-12-07T17:13:26.842Z",
+ "actualitzat": "2026-12-08T04:38:41.877Z",
  "canals": 19,
  "videos": [
+  {
+   "id": "QBOMbphmJQI",
+   "titol": "Reindustrializing America: Advanced Semiconductors and AI Supply Chains",
+   "canal": "NVIDIA",
+   "canalId": "UCHuiy8bXnmK5nisYHUd1J5g",
+   "grup": "empreses",
+   "categoria": "maquinari",
+   "idioma": "en",
+   "publicat": "2026-12-08T00:14:47.000Z",
+   "descripcio": "Explore how NVIDIA and its partners are investing in U.S. semiconductor manufacturing and the AI supply chain. This GTC Washington, D.C. panel looks at how bringing advanced manufacturing closer to home can strengthen supply chains, create jobs, and support local communities. Watch more GTC Washingt",
+   "miniatura": "/assets/videos/QBOMbphmJQI.jpg"
+  },
+  {
+   "id": "Jc46W--7qZ8",
+   "titol": "Securing AI Agents With Open Models and Real-Time Controls",
+   "canal": "NVIDIA",
+   "canalId": "UCHuiy8bXnmK5nisYHUd1J5g",
+   "grup": "empreses",
+   "categoria": "programacio",
+   "idioma": "en",
+   "publicat": "2026-12-07T22:57:00.000Z",
+   "descripcio": "\"How can teams control what AI agents access and do? This GTC Washington, D.C. panel explores limited permissions, real-time monitoring, and intervention to stop unsafe actions and how open models can give cyber defenders a speed and cost advantage. Watch more GTC Washington, D.C. talks: https://www",
+   "miniatura": "/assets/videos/Jc46W--7qZ8.jpg"
+  },
+  {
+   "id": "rS0mS78XcGY",
+   "titol": "How FurtherAI builds AI agents for insurance with GPT-6",
+   "canal": "OpenAI",
+   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
+   "grup": "empreses",
+   "categoria": "empreses",
+   "idioma": "en",
+   "publicat": "2026-12-07T20:26:37.000Z",
+   "descripcio": "FurtherAI uses GPT-6 and the OpenAI Agents SDK to build AI agents for insurance. They can take a customer’s address-change call all the way through to an updated policy, working inside the software insurers already use. Co-founders Aman Gour and Sashank Gondala brought deep technical expertise to in",
+   "miniatura": "/assets/videos/rS0mS78XcGY.jpg"
+  },
+  {
+   "id": "WZJYnB_Xme8",
+   "titol": "How NTT DATA Builds Sovereign AI With NVIDIA",
+   "canal": "NVIDIA",
+   "canalId": "UCHuiy8bXnmK5nisYHUd1J5g",
+   "grup": "empreses",
+   "categoria": "empreses",
+   "idioma": "en",
+   "publicat": "2026-12-07T17:00:01.000Z",
+   "descripcio": "Daiki Nozaki, Senior Vice President and Head of Technology Business Sector at NTT DATA Japan, explains how NTT DATA builds secure, sovereign AI infrastructure for regulated industries with NVIDIA to operationalize AI at scale. Learn more about how our customers across industries have achieved AI bre",
+   "miniatura": "/assets/videos/WZJYnB_Xme8.jpg"
+  },
   {
    "id": "NU07TAN2-Co",
    "titol": "Beyond the stats in the Premier League Hall of Fame",
@@ -457,6 +505,18 @@
    "miniatura": "/assets/videos/LmvFi7__9fc.jpg"
   },
   {
+   "id": "PGrboy9AscU",
+   "titol": "How OpenShell and CrowdStrike Check AI Agent Actions in Real Time",
+   "canal": "NVIDIA",
+   "canalId": "UCHuiy8bXnmK5nisYHUd1J5g",
+   "grup": "empreses",
+   "categoria": "programacio",
+   "idioma": "en",
+   "publicat": "2026-12-01T20:19:05.000Z",
+   "descripcio": "Every agent action needs a security check, and the check must finish before the action does. CrowdStrike has extended the OpenShell reference architecture with Falcon Guardian, its AI detection and response solution. The Falcon sensor collects what each agent is doing. Falcon Guardian's SafeMind dec",
+   "miniatura": "/assets/videos/PGrboy9AscU.jpg"
+  },
+  {
    "id": "rpBDJkxxut8",
    "titol": "Inside Quadrillion’s “research lab in a box”",
    "canal": "OpenAI",
@@ -467,6 +527,18 @@
    "publicat": "2026-12-01T20:14:44.000Z",
    "descripcio": "Quadrillion’s research agents have run experiments for over a month and found new insights right up to the last day. CEO E Chi shows how Qualia uses OpenAI models to suggest experiments and how its agents share what they learn to decide what to try next.",
    "miniatura": "/assets/videos/rpBDJkxxut8.jpg"
+  },
+  {
+   "id": "c_D02NbFzhk",
+   "titol": "Secure AI Agents in Your Private Network | Self Hosted Claude Managed Agents + OpenShell",
+   "canal": "NVIDIA",
+   "canalId": "UCHuiy8bXnmK5nisYHUd1J5g",
+   "grup": "empreses",
+   "categoria": "programacio",
+   "idioma": "en",
+   "publicat": "2026-12-01T20:08:41.000Z",
+   "descripcio": "Frontier capabilities you can't secure are capabilities you can't use. Agents reason, use tools, read knowledge, and increasingly work together, hundreds at a time. Asking them nicely not to leak API keys or confidential data isn't security. OpenShell is a secure runtime for agents, checking every r",
+   "miniatura": "/assets/videos/c_D02NbFzhk.jpg"
   },
   {
    "id": "JlOGuapN_5k",
@@ -1213,30 +1285,6 @@
    "publicat": "2026-11-17T09:45:10.000Z",
    "descripcio": "Revolut’s designers had spent seven years documenting how their design system works. Senior Designer Dmytro Pavlov shares how his team used Codex to turn that material into a format AI could read in a single day. Along the way, they spotted gaps in their templates and made the guidance clearer for t",
    "miniatura": "/assets/videos/hAASMPKkaXA.jpg"
-  },
-  {
-   "id": "uGZO6I-CJtM",
-   "titol": "Real-Time Discovery Starts With NVIDIA DAQIRI",
-   "canal": "NVIDIA",
-   "canalId": "UCHuiy8bXnmK5nisYHUd1J5g",
-   "grup": "empreses",
-   "categoria": "altres",
-   "idioma": "en",
-   "publicat": "2026-11-16T18:30:41.000Z",
-   "descripcio": "Every discovery begins with a signal. NVIDIA DAQIRI connects high-bandwidth instrument data to accelerated computing, so AI can process live sensor streams while an experiment or industrial process is still underway. Instead of capturing data, writing it to disk, and analyzing it later, workflows ca",
-   "miniatura": "/assets/videos/uGZO6I-CJtM.jpg"
-  },
-  {
-   "id": "v2I4vqz87fk",
-   "titol": "20 Years of CUDA: Honoring the Architects of Progress",
-   "canal": "NVIDIA",
-   "canalId": "UCHuiy8bXnmK5nisYHUd1J5g",
-   "grup": "empreses",
-   "categoria": "maquinari",
-   "idioma": "en",
-   "publicat": "2026-11-16T18:09:00.000Z",
-   "descripcio": "For 20 years, pioneers, researchers, developers, and creators have changed the world with CUDA. NVIDIA announced CUDA in 2006 as a different way to compute - giving developers direct access to the parallel power of the GPU. Two decades later, the CUDA platform is enabling work in scientific computin",
-   "miniatura": "/assets/videos/v2I4vqz87fk.jpg"
   },
   {
    "id": "_ESlXHZ1Cs4",
