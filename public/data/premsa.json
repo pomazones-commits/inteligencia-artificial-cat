@@ -1,8 +1,52 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-08T05:14:50.403Z",
+ "actualitzat": "2026-12-08T09:14:04.312Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "6bbb0f5dd674",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Dos nuevas IA de Anthropic y OpenAI encuentran fallos en los sistemas matemáticos que protegen nuestros datos en Internet",
+   "url": "https://www.levante-emv.com/tendencias21/2026/12/08/nuevas-ia-anthropic-openai-encuentran-137278815.html",
+   "publicat": "2026-12-08T08:40:02.000Z"
+  },
+  {
+   "id": "9a69a453fb96",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Las Bolsas recuperan el aliento mientras mejora el sentimiento sobre la IA",
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-08/la-bolsa-y-el-ibex-35.html",
+   "publicat": "2026-12-08T08:06:48.000Z"
+  },
+  {
+   "id": "57cd9892c066",
+   "mitja": "Diari de Tarragona",
+   "font": "diaridetarragona",
+   "icona": "/assets/premsa/diari-de-tarragona.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La IA dispara las trampas en los exámenes de la URV: el centro abre 10 expedientes en Tarragona",
+   "url": "https://www.diaridetarragona.com/educacion/277685/ia-dispara-trampas-examenes-urv-centro-abre-10-expedientes-tarragona.html",
+   "publicat": "2026-12-08T07:51:17.000Z"
+  },
+  {
+   "id": "25b1b2f8671f",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La brecha en el uso de la IA amenaza la competitividad de las pymes",
+   "url": "https://www.lavanguardia.com/empresas-de-vanguardia/historias-de-exito/20261208/11702313/brecha-ia-amenaza-competitividad-pymes.html",
+   "publicat": "2026-12-08T06:00:00.000Z"
+  },
   {
    "id": "6d8e8877904d",
    "mitja": "La Vanguardia",
@@ -70,6 +114,28 @@
    "publicat": "2026-12-08T04:30:00.000Z"
   },
   {
+   "id": "2292f42feaf0",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Lanzan desde Andalucía una nueva navegación aérea autónoma que utiliza IA",
+   "url": "https://cincodias.elpais.com/companias/2026-12-08/lanzan-desde-andalucia-una-nueva-navegacion-aerea-autonoma-que-utiliza-ia.html",
+   "publicat": "2026-12-08T04:15:00.000Z"
+  },
+  {
+   "id": "4b5931e80e69",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "La IA se consolida como prioridad para los consejeros delegados, pero supone un reto para los consejos de administración",
+   "url": "https://cincodias.elpais.com/companias/2026-12-08/la-ia-se-consolida-como-prioridad-para-los-consejeros-delegados-pero-supone-un-reto-para-los-consejos-de-administracion.html",
+   "publicat": "2026-12-08T04:15:00.000Z"
+  },
+  {
    "id": "a7792be70b75",
    "mitja": "La Vanguardia",
    "font": "lavanguardia-totes",
@@ -90,6 +156,17 @@
    "titol": "Meta lanza Muse en España, un asistente de IA que hace gestiones desde WhatsApp",
    "url": "https://www.elmundo.es/tecnologia/innovacion/2026/12/07/6b173104fdddffe84d8b458d.html",
    "publicat": "2026-12-07T22:23:58.000Z"
+  },
+  {
+   "id": "bbc6fe2753ac",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "El abogado de Nvidia al Congreso de Estados Unidos: “No sé en qué estaba pensando Jensen”",
+   "url": "https://elpais.com/us/2026-12-07/el-abogado-de-nvidia-al-congreso-de-estados-unidos-no-se-en-que-estaba-pensando-jensen.html",
+   "publicat": "2026-12-07T21:55:59.000Z"
   },
   {
    "id": "5441ffefeb70",
@@ -311,7 +388,9 @@
    "ambit": "catala",
    "titol": "Un equipo de la UPV y del IPN de México evalúa cómo la IA detecta mensajes misóginos en canciones en español",
    "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/07/2765311/equipo-upv-del-ipn-mexico-evalua-como-detecta-mensajes-misoginos-canciones-espanol.html",
-   "publicat": "2026-12-07T09:31:55.000Z"
+   "publicat": "2026-12-07T09:31:55.000Z",
+   "noticia": "upv-ia-missatges-masclistes-cancons",
+   "noticiaTitol": "La UPV estudia on fallen les IA que busquen missatges masclistes en les cançons"
   },
   {
    "id": "113dd9792612",
@@ -2687,83 +2766,6 @@
    "titol": "\"Ingenuo\" y \"ciego\" ante el espionaje: la declaración de Huang (Nvidia) indigna a demócratas y republicanos",
    "url": "https://www.levante-emv.com/internacional/2026/12/02/ingenuo-ciego-espionaje-jensen-huang-nvidia-espia-china-ia-chips-137087916.html",
    "publicat": "2026-12-02T10:09:29.000Z"
-  },
-  {
-   "id": "10c3f1aa4ceb",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Estos son todos los móviles de seguro recibirán la nueva IA Qira de Motorola",
-   "url": "https://cincodias.elpais.com/smartlife/smartphones/2026-12-02/motorola-lista-moviles-nueva-ia-qira.html",
-   "publicat": "2026-12-02T10:00:00.000Z"
-  },
-  {
-   "id": "5f2c4d937acd",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "El Papa pide a los premios Nobel que ayuden a que la inteligencia artificial sea un instrumento de Paz",
-   "url": "https://www.lavanguardia.com/internacional/20261202/11698786/papa-pide-premios-nobel-ayuden-inteligencia-artificial-sea-instrumento-paz.html",
-   "publicat": "2026-12-02T09:40:57.000Z"
-  },
-  {
-   "id": "0a1cde696012",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Sam Altman, CEO de OpenAI, insiste en poner límites al rápido desarrollo de la IA: “Podría escapar a nuestro control”",
-   "url": "https://www.lavanguardia.com/neo/ia/20261202/11698797/sam-altman-ceo-openai-limites-desarrollo-ia-escapar-control.html",
-   "publicat": "2026-12-02T09:28:57.000Z"
-  },
-  {
-   "id": "5a060ca1755e",
-   "mitja": "El Periódico",
-   "font": "elperiodico",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "«Ingenu» i «cec» davant l’espionatge: la declaració de Huang (Nvidia) indigna demòcrates i republicans",
-   "url": "https://www.elperiodico.cat/internacional/20261202/ingenu-cec-espionatge-jensen-huang-nvidia-espia-xina-ia-xips-137087909",
-   "publicat": "2026-12-02T09:09:29.000Z"
-  },
-  {
-   "id": "d653edf07dd4",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Amazon reta a Nvidia con un nuevo chip mientras dispara a 200.000 millones su captación de fondos en 2026",
-   "url": "https://elpais.com/economia/2026-12-02/amazon-reta-a-nvidia-con-un-nuevo-chip-mientras-dispara-a-200000-millones-su-captacion-de-fondos-en-2026.html",
-   "publicat": "2026-12-02T08:32:43.000Z"
-  },
-  {
-   "id": "df67f83d0197",
-   "mitja": "Diario de Mallorca",
-   "font": "diariodemallorca-totes",
-   "icona": "/assets/premsa/diario-de-mallorca.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Europa prohíbe los 'deepfakes' sexuales y la pornografía infantil con IA: estos son los casos de Mallorca",
-   "url": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/02/europa-prohibe-generar-deepfakes-sexuales-casos-mallorca-dvl-137054033.html",
-   "publicat": "2026-12-02T07:25:13.000Z"
-  },
-  {
-   "id": "465fd8b502e8",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Las Bolsas pierden impulso con Nvidia bajo la lupa",
-   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-02/la-bolsa-y-el-ibex-35.html",
-   "publicat": "2026-12-02T05:24:39.000Z"
   }
  ]
 }
