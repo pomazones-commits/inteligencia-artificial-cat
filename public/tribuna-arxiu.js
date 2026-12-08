@@ -15,7 +15,7 @@ window.IA_TRIBUNA_ARXIU = [
     "eix": "ment-etica-i-humanisme",
     "title": "Jorge Luis Marzo (BAU): «Les imatges predictives ens miren a nosaltres, ja no els cal el nostre esguard»",
     "excerpt": "Per a l’historiador de l’art Jorge Luis Marzo, les imatges que fa la IA no imaginen: calculen correlacions a partir de les dades amb què s’han entrenat. Repassa els precedents, des de l’antropometria del segle XIX fins als sistemes que vigilen el rostre dels conductors, i defensa que les escoles d’art ensenyin a programar i a crear altres bancs de dades.",
-    "quote": "Les imatges predictives ens miren a nosaltres, ja no els cal el nostre esguard.",
+    "quote": "Hauríem de deixar de pensar míticament sobre la IA.",
     "photo": "./assets/tribuna-jorge-luis-marzo-20270108.jpg",
     "photoAlt": "Retrat de Jorge Luis Marzo, historiador de l’art i professor a BAU Centre Universitari d’Arts i Disseny de Barcelona",
     "origin": "Entrevista per escrit. Respostes originals en català.",
