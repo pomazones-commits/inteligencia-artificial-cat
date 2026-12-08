@@ -1,8 +1,20 @@
 {
  "nota": "GENERAT per automation/scripts/recull-videos.mjs (workflow videos.yml). No l'editis a mà: per treure un vídeo, posa'n l'identificador a \"exclou\" d'automation/video-channels.json.",
- "actualitzat": "2026-12-08T13:13:32.268Z",
+ "actualitzat": "2026-12-08T17:12:44.726Z",
  "canals": 19,
  "videos": [
+  {
+   "id": "Np09kWcQXzU",
+   "titol": "Nano Banana 3: Built for creative work",
+   "canal": "Google DeepMind",
+   "canalId": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+   "grup": "empreses",
+   "categoria": "models",
+   "idioma": "en",
+   "publicat": "2026-12-08T16:56:53.000Z",
+   "descripcio": "Nano Banana 3 moves beyond one-shot image generation to give you hands-on control over your visuals. Instead of starting over with every turn, the model understands the individual parts of your image, so you can isolate, move, or resize elements while keeping the rest of your picture consistent, usi",
+   "miniatura": "/assets/videos/Np09kWcQXzU.jpg"
+  },
   {
    "id": "QBOMbphmJQI",
    "titol": "Reindustrializing America: Advanced Semiconductors and AI Supply Chains",
@@ -1213,18 +1225,6 @@
    "noticia": "openai-gpt-6-2-astra-sol",
    "noticiaTitol": "OpenAI presenta GPT-6.2 Astra i Sol, i admet per primera vegada que un model seu pot accelerar de manera notable la recerca en IA",
    "resum": "Vídeo oficial d'OpenAI, en anglès, amb què l'empresa presenta GPT-6.2 Astra i GPT-6.2 Sol com a models pensats per a la feina real. Va sortir el 17 de novembre, el mateix dia del llançament."
-  },
-  {
-   "id": "aRIFzzr_Mi0",
-   "titol": "EmbeddingGemma 2: How natively multimodal embeddings work",
-   "canal": "Google for Developers",
-   "canalId": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
-   "grup": "empreses",
-   "categoria": "programacio",
-   "idioma": "en",
-   "publicat": "2026-11-17T17:00:29.000Z",
-   "descripcio": "Learn how EmbeddingGemma 2, Google's open, lightweight multimodal embedding model, maps text, code, images, video, and audio into a single, unified embedding space. The video covers: * How modality-specific encoders and a bidirectional transformer turn multimodal data into a single representation. *",
-   "miniatura": "/assets/videos/aRIFzzr_Mi0.jpg"
   },
   {
    "id": "_ESlXHZ1Cs4",
