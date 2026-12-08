@@ -1,8 +1,32 @@
 {
  "nota": "GENERAT per automation/scripts/recull-videos.mjs (workflow videos.yml). No l'editis a mà: per treure un vídeo, posa'n l'identificador a \"exclou\" d'automation/video-channels.json.",
- "actualitzat": "2026-12-08T17:12:44.726Z",
+ "actualitzat": "2026-12-08T19:47:47.778Z",
  "canals": 19,
  "videos": [
+  {
+   "id": "xs5EmF0Wg_g",
+   "titol": "How Sierra used Codex to test 100+ pull requests",
+   "canal": "OpenAI",
+   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
+   "grup": "empreses",
+   "categoria": "programacio",
+   "idioma": "en",
+   "publicat": "2026-12-08T18:38:59.000Z",
+   "descripcio": "Sierra engineer Allen Chen rebuilt role-based access controls for Pinecone, the company’s internal AI platform, in two days with Codex. He estimates the work would have taken him at least three months without it. Allen explains how Codex agents wrote pull requests in parallel and how he had Codex te",
+   "miniatura": "/assets/videos/xs5EmF0Wg_g.jpg"
+  },
+  {
+   "id": "rlro5E4qhkw",
+   "titol": "Your Spark, Your Story: Gerardo Delgado Cabrera | NVIDIA RTX Spark",
+   "canal": "NVIDIA",
+   "canalId": "UCHuiy8bXnmK5nisYHUd1J5g",
+   "grup": "empreses",
+   "categoria": "maquinari",
+   "idioma": "en",
+   "publicat": "2026-12-08T17:54:40.000Z",
+   "descripcio": "“RTX Spark is the first system where I don’t have to compromise.” Gerardo uses on-device AI to turn his family's ideas into personalized bedtime stories, all on the same laptop he takes on the road for work and gaming. Learn more about RTX Spark: https://www.nvidia.com/en-us/products/rtx-spark/",
+   "miniatura": "/assets/videos/rlro5E4qhkw.jpg"
+  },
   {
    "id": "Np09kWcQXzU",
    "titol": "Nano Banana 3: Built for creative work",
@@ -1174,42 +1198,6 @@
    "noticia": "microsoft-ignite-autopilot-copilot-agent-autonom",
    "noticiaTitol": "Microsoft presenta Autopilot, un agent d'IA que treballa sol i sense parar dins de Teams i Outlook, i diu que Copilot és el nou sistema operatiu de la feina",
    "resum": "Discurs inaugural de Microsoft Ignite 2026, publicat al canal oficial de Microsoft, en què Satya Nadella presenta les novetats de Copilot per a les empreses. Segons els capítols de la descripció, hi ha un apartat sobre Copilot com a «nou sistema operatiu de la feina». És en anglès."
-  },
-  {
-   "id": "tKoDPOrLMX0",
-   "titol": "Building 3D video sets with GPT-6.2 Astra",
-   "canal": "OpenAI",
-   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
-   "grup": "empreses",
-   "categoria": "models",
-   "idioma": "en",
-   "publicat": "2026-11-17T18:41:32.000Z",
-   "descripcio": "GPT-6.2 Astra is our new flagship model, delivering a step up in capability with cleaner code, better frontends and 3D models, and more efficient tool use. Recreate a room from just two video frames with GPT-6.2 Astra in Codex. See how it builds the set in Blender, changes the decor and lighting, an",
-   "miniatura": "/assets/videos/tKoDPOrLMX0.jpg"
-  },
-  {
-   "id": "Jwp2aZDSVss",
-   "titol": "Introducing Copilot Workspaces | Microsoft Ignite 2026",
-   "canal": "Microsoft",
-   "canalId": "UCFtEEv80fQVKkD4h1PF-Xqw",
-   "grup": "empreses",
-   "categoria": "models",
-   "idioma": "en",
-   "publicat": "2026-11-17T18:18:58.000Z",
-   "descripcio": "Copilot is now multiplayer. From shared projects in Copilot Workspaces to working alongside your Autopilot in Microsoft Teams, Copilot is now built for people and agents. At Ignite 2026, Satya Nadella announced Copilot Workspaces. Watch the full keynote: https://www.youtube.com/watch?v=ZR4v1c4CClc M",
-   "miniatura": "/assets/videos/Jwp2aZDSVss.jpg"
-  },
-  {
-   "id": "I7ovGye-ACc",
-   "titol": "A moment unlike any other | Microsoft Ignite 2026",
-   "canal": "Microsoft",
-   "canalId": "UCFtEEv80fQVKkD4h1PF-Xqw",
-   "grup": "empreses",
-   "categoria": "altres",
-   "idioma": "en",
-   "publicat": "2026-11-17T18:06:58.000Z",
-   "descripcio": "This moment is about ensuring the benefits of AI reach us all. That's why Microsoft is building a frontier ecosystem - where technology amplifies human ambition and turns into real-world impact. The open video for Microsoft Ignite 2026. Watch the full keynote: https://www.youtube.com/watch?v=ZR4v1c4",
-   "miniatura": "/assets/videos/I7ovGye-ACc.jpg"
   },
   {
    "id": "C1zYX5jwqq4",
