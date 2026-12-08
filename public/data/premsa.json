@@ -1,8 +1,74 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-08T17:12:42.020Z",
+ "actualitzat": "2026-12-08T19:08:40.938Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "86f9e98bb14a",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Dots de ChatGPT: 15 trucos y consejos para sacarle partido a tu nuevo agente de IA",
+   "url": "https://cincodias.elpais.com/smartlife/lifestyle/2026-12-08/dot-chatgpt-trucos-consejos-sacarle-mas-partido.html",
+   "publicat": "2026-12-08T19:01:55.000Z"
+  },
+  {
+   "id": "e91ab0b40e59",
+   "mitja": "Diari de Girona",
+   "font": "diaridegirona",
+   "icona": "/assets/premsa/diari-de-girona.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Preocupació a la universitat per l'increment d'ús de dispositius electrònics i IA en exàmens i treballs acadèmics",
+   "url": "https://www.diaridegirona.cat/educacio/2026/12/08/preocupacio-universitat-per-lincrement-dus-137293210.html",
+   "publicat": "2026-12-08T19:00:36.000Z"
+  },
+  {
+   "id": "cc357aefe9be",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Microsoft: “la IA avanza más rápido que nuestra capacidad para garantizar la seguridad”",
+   "url": "https://www.lavanguardia.com/vida/20261208/11703359/microsoft-ia-avanza-mas-rapido-nuestra-capacidad-garantizar-seguridad.html",
+   "publicat": "2026-12-08T18:35:32.000Z"
+  },
+  {
+   "id": "f34f5d2fe4d0",
+   "mitja": "Ara",
+   "font": "ara",
+   "icona": "/assets/premsa/ara.svg",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "El president de Microsoft reclama límits legals a les “capacitats més perilloses” de la IA",
+   "url": "https://www.ara.cat/economia/tecnologia/president-microsoft-reclama-limits-legals-capacitats-mes-perilloses-ia_1_5936757.html",
+   "publicat": "2026-12-08T18:02:54.000Z"
+  },
+  {
+   "id": "1dd2adee8561",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Muere el consejero del grupo IAG Bruno Matheu",
+   "url": "https://cincodias.elpais.com/companias/2026-12-08/muere-el-consejero-del-grupo-iag-bruno-matheu.html",
+   "publicat": "2026-12-08T17:38:57.000Z"
+  },
+  {
+   "id": "cfaebe82b0ff",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "El escándalo de Nvidia desplaza a Europa el tráfico ilegal de chips hacia China",
+   "url": "https://www.levante-emv.com/internacional/2026/12/08/europa-epicentro-red-contrabando-chips-ia-nvidia-china-restriccion-eeuu-huang-137292160.html",
+   "publicat": "2026-12-08T17:19:19.000Z"
+  },
   {
    "id": "0b806f42859b",
    "mitja": "El Periódico",
@@ -13,6 +79,17 @@
    "titol": "Óscar Díez (Comisión Europea): “Si no hacemos nada en cuántica ahora, en diez años estaremos por detrás, como con la IA”",
    "url": "https://www.elperiodico.com/es/economia/20261208/oscar-diez-comision-europea-cuantica-137284983",
    "publicat": "2026-12-08T17:00:48.000Z"
+  },
+  {
+   "id": "d7431e7780d8",
+   "mitja": "Las Provincias",
+   "font": "lasprovincias",
+   "icona": "/assets/premsa/las-provincias.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La tecnología que dotará a los satélites de inteligencia artificial propia y comunicaciones cuánticas seguras",
+   "url": "https://www.lasprovincias.es/ciencia/tecnologia-dotara-satelites-inteligencia-rlt_esp-20261208041225-nt.html",
+   "publicat": "2026-12-08T16:30:25.000Z"
   },
   {
    "id": "ca561702b35b",
@@ -43,7 +120,7 @@
    "icona": "/assets/premsa/levante-emv.png",
    "llengua": "es",
    "ambit": "catala",
-   "titol": "Varios directivos del principal cliente de Nvidia, y no solo la amante de Huang, estuvieron en contacto con el espionaje de China",
+   "titol": "Estados Unidos imputa a un cuarto directivo del principal cliente de Nvidia por el contrabando de sus chips a China",
    "url": "https://www.levante-emv.com/internacional/2026/12/08/directivos-empresa-cliente-nvidia-amante-huang-megaspeed-espia-china-contacto-eeuu-chips-contrabando-137289888.html",
    "publicat": "2026-12-08T16:00:16.000Z"
   },
@@ -2691,83 +2768,6 @@
    "titol": "La IA avanza más rápido que la capacidad de la sociedad para utilizarla con seguridad: expertos alertan en Elche de sus riesgos",
    "url": "https://www.informacion.es/elche/2026/12/02/ia-avanza-rapido-sociedad-premios-umh-elche-137112659.html",
    "publicat": "2026-12-02T17:49:30.000Z"
-  },
-  {
-   "id": "9ffb0dda43ba",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Vanguard prevé que la IA impulse a EE UU en 2027, pero alerta de riesgos en la transición tecnológica",
-   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-02/vanguard-preve-que-la-ia-impulse-a-ee-uu-en-2027-pero-alerta-de-riesgos-en-la-transicion-tecnologica.html",
-   "publicat": "2026-12-02T17:24:07.000Z"
-  },
-  {
-   "id": "eebd69ae4e30",
-   "mitja": "3CatInfo",
-   "font": "3catinfo",
-   "icona": "/assets/premsa/3catinfo.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "La UE prohibeix les aplicacions per generar deepfakes pornogràfics i avisa de sancions milionàries",
-   "url": "https://www.3cat.cat/3catinfo/la-ue-prohibeix-les-aplicacions-per-generar-deepfakes-pornografics-i-avisa-de-sancions-milionaries/noticia/3443400",
-   "publicat": "2026-12-02T17:09:19.000Z"
-  },
-  {
-   "id": "e2ad57e6547f",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Una multinacional holandesa de software con IA se muda de l'Hospitalet al 22@ con una gran sede junto a Can Ricart",
-   "url": "https://www.elperiodico.com/es/barcelona/20261202/barcelona-multinacional-holandesa-softwares-22-can-ricart-137108667",
-   "publicat": "2026-12-02T17:04:54.000Z"
-  },
-  {
-   "id": "b12b4bcc5852",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Meta penalizará a los creadores que no etiqueten los contenidos realistas generados con IA en Facebook e Instagram",
-   "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/02/2762585/meta-penalizara-creadores-etiqueten-contenidos-realistas-generados-facebook-instagram.html",
-   "publicat": "2026-12-02T16:50:21.000Z"
-  },
-  {
-   "id": "d10d82928f75",
-   "mitja": "El Nacional",
-   "font": "elnacional-totes",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Ja pots tenir Claude a l'Apple Watch, Anthropic acaba de llançar l'aplicació",
-   "url": "https://www.elnacional.cat/ca/tecnologia/ja-pots-tenir-claude-apple-watch-anthropic-acaba-llancar-aplicacio_1734779_102.html",
-   "publicat": "2026-12-02T16:30:00.000Z"
-  },
-  {
-   "id": "4c8f61abf6ec",
-   "mitja": "El Nacional",
-   "font": "elnacional-totes",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Google desenvolupa una IA que pot trobar tractaments contra el càncer abans de provar-los",
-   "url": "https://www.elnacional.cat/ca/tecnologia/google-desenvolupa-ia-pot-trobar-tractaments-contra-cancer-abans-provar-los_1734752_102.html",
-   "publicat": "2026-12-02T15:30:00.000Z"
-  },
-  {
-   "id": "1d67105f481c",
-   "mitja": "El Nacional",
-   "font": "elnacional-totes",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "La UE veta les aplicacions d'intel·ligència artificial que permeten despullar persones sense consentiment",
-   "url": "https://www.elnacional.cat/ca/internacional/ue-veta-aplicacions-intelligencia-artificial-permeten-despullar-persones-sense-consentiment_1734758_102.html",
-   "publicat": "2026-12-02T15:29:29.000Z"
   }
  ]
 }
