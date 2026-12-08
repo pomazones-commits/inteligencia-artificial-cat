@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-07T17:12:33.086Z",
+  "generat": "2026-12-08T04:33:16.824Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -16,7 +16,7 @@
       "programa": "Catalunya nit",
       "estat": "ok",
       "audios": 60,
-      "sobre_ia": 3
+      "sobre_ia": 4
     },
     {
       "font": "3cat",
@@ -126,7 +126,7 @@
       "font": "apunt",
       "emissora": "À Punt Ràdio",
       "programa": "",
-      "resultats": 5,
+      "resultats": 4,
       "estat": "ok",
       "audios": 0,
       "sobre_ia": 0
@@ -136,7 +136,7 @@
       "emissora": "RAB Ràdio",
       "programa": "Món Digital",
       "estat": "ok",
-      "audios": 24,
+      "audios": 23,
       "sobre_ia": 2
     },
     {
@@ -173,11 +173,28 @@
       "emissora": "Ràdio Nacional d'Andorra",
       "programa": "",
       "estat": "ok",
-      "audios": 400,
+      "audios": 300,
       "sobre_ia": 3
     }
   ],
   "candidats": [
+    {
+      "id": "3cat-1300188",
+      "emissora": "Catalunya Ràdio",
+      "programa": "Catalunya nit",
+      "programa_url": "https://www.3cat.cat/3cat/catalunya-nit/",
+      "data": "2026-12-07",
+      "durada": "",
+      "titol_original": "Pablo Aguiar, director de FundiPau: \"Més armes no significa més seguretat, és una falsa sensació\"",
+      "descripcio_original": "El negoci de les armes no toca sostre: la facturació de les principals empreses militars del món ha superat els 700.000 milions d'euros, amb la intel·ligència artificial com a nou motor de creixement. Què hi ha darrere d'aquest rearmament global? Quins riscos obre l'entrada de la IA al camp militar? Ho analitzem amb Pablo Aguiar, director de FundiPau i professor de Relacions Internacionals a la UAB.",
+      "descripcio_curta": false,
+      "ia_al_titol": false,
+      "url": "https://www.3cat.cat/3cat/pablo-aguiar-director-de-fundipau-mes-armes-no-significa-mes-seguretat-es-una-fa/audio/1300188/",
+      "reproductor": {
+        "tipus": "3cat",
+        "id": "1300188"
+      }
+    },
     {
       "id": "rab-22996",
       "emissora": "RAB Ràdio",
