@@ -1,8 +1,129 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-09T13:13:15.313Z",
+ "actualitzat": "2026-12-09T17:13:41.484Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "449812398f5c",
+   "mitja": "El País",
+   "font": "elpais-tec",
+   "icona": "/assets/premsa/el-pais.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "El inesperado uso más popular del asistente de IA de Meta: eliminar las cuentas de quienes no te siguen",
+   "url": "https://elpais.com/tecnologia/2026-12-09/el-inesperado-uso-mas-popular-del-asistente-de-ia-de-meta-eliminar-las-cuentas-de-quienes-no-te-siguen.html",
+   "publicat": "2026-12-09T17:01:30.000Z"
+  },
+  {
+   "id": "6f13bf335f87",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "La NSA frena la investigació criptogràfica de Google, OpenAI i Anthropic: vol veure abans què descobreix la IA",
+   "url": "https://www.elnacional.cat/ca/tecnologia/nsa-frena-investigacio-criptografica-google-openai-anthropic-vol-veure-abans-descobreix-ia_1737765_102.html",
+   "publicat": "2026-12-09T17:00:00.000Z"
+  },
+  {
+   "id": "d8bf2dee22f5",
+   "mitja": "3CatInfo",
+   "font": "3catinfo",
+   "icona": "/assets/premsa/3catinfo.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "T'ha aparegut Muse al mòbil? Per què t'has de pensar bé si dones dades a l'assistent personal d'IA de Meta",
+   "url": "https://www.3cat.cat/3catinfo/que-es-muse-i-per-que-cal-pensar-sho-be-abans-de-donar-li-acces-al-teu-correu/noticia/3444281",
+   "publicat": "2026-12-09T16:51:32.000Z"
+  },
+  {
+   "id": "5353e880f4b9",
+   "mitja": "Ara",
+   "font": "ara",
+   "icona": "/assets/premsa/ara.svg",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Anthropic prohibeix utilitzar Claude per atacar sistemes d’encriptació",
+   "url": "https://www.ara.cat/economia/tecnologia/anthropic-prohibeix-utilitzar-claude-atacar-sistemes-d-encriptacio_1_5937708.html",
+   "publicat": "2026-12-09T16:28:00.000Z"
+  },
+  {
+   "id": "e677742a1c8a",
+   "mitja": "À Punt",
+   "font": "apunt",
+   "icona": "/assets/premsa/a-punt.ico",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Muse, la nova intel·ligència artificial que vol convertir WhatsApp en un assistent personal",
+   "url": "https://www.apuntmedia.es/noticies/societat/video-muse-nova-intel-ligencia-artificial-vol-convertir-whatsapp-un-assistent-personal_1_1914659.html",
+   "publicat": "2026-12-09T16:07:47.000Z"
+  },
+  {
+   "id": "043c2664a704",
+   "mitja": "Segre",
+   "font": "segre",
+   "icona": "/assets/premsa/segre.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Microsoft avisa que l’IA comença a comunicar-se en un idioma que els humans desconeixen, el 'neuralese'",
+   "url": "https://www.segre.com/ca/societat/261209/microsoft-avisa-l-ia-comenca-comunicar-idioma-els-humans-desconeixen-neuralese_1424444.html",
+   "publicat": "2026-12-09T15:34:31.000Z"
+  },
+  {
+   "id": "03428816cd07",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Els Dots de ChatGPT ara poden tenir la seva pròpia adreça de correu",
+   "url": "https://www.elnacional.cat/ca/tecnologia/bots-chatgpt-ara-poden-tenir-seva-propia-adreca-correu_1737729_102.html",
+   "publicat": "2026-12-09T15:00:00.000Z"
+  },
+  {
+   "id": "a806891d04f9",
+   "mitja": "El Nacional",
+   "font": "elnacional-oneconomia",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "El Santander atribueix a la IA i al menor volum de feina les 2.300 sortides de l'ERE",
+   "url": "https://www.elnacional.cat/oneconomia/ca/empreses/santander-atribueix-ia-menor-volum-feina-2300-sortides-ero_1737786_102.html",
+   "publicat": "2026-12-09T14:59:00.000Z"
+  },
+  {
+   "id": "6f5a55068462",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Masterclass de IA en Barcelona: aprende a usarla con utilidad desde el primer día",
+   "url": "https://www.lavanguardia.com/vida/20261209/11704132/smr.html",
+   "publicat": "2026-12-09T14:49:25.000Z"
+  },
+  {
+   "id": "c516c4833830",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "La IA té un problema: un estudi de Harvard revela que només el 2,9 % dels usuaris paga per utilitzar-la",
+   "url": "https://www.elnacional.cat/ca/tecnologia/ia-te-problema-estudi-harvard-revela-nomes-29-usuaris-paga-utilitzar-la_1737732_102.html",
+   "publicat": "2026-12-09T14:00:00.000Z"
+  },
+  {
+   "id": "e0a5746f3853",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "David Dorfman, el niño de 'The Ring', forma parte del interrogatorio del Congreso de EE. UU. al CEO de Nvidia por el supuesto espionaje chino",
+   "url": "https://www.lavanguardia.com/gente/20261209/11704077/david-dorfman-nino-the-ring-forma-parte-interrogatorio-congreso-ee-uu-ceo-nvidia-supuesto-espionaje-chino.html",
+   "publicat": "2026-12-09T13:48:14.000Z"
+  },
   {
    "id": "fcdee6992db8",
    "mitja": "Diario de Mallorca",
@@ -210,7 +331,7 @@
    "icona": "/assets/premsa/cinco-dias.png",
    "llengua": "es",
    "ambit": "estatal",
-   "titol": "La cautela domina las Bolsas ante la Fed y el examen de Nvidia",
+   "titol": "Las Bolsas europeas rebotan antes del examen de la Fed y Nvidia",
    "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-09/la-bolsa-y-el-ibex-35.html",
    "publicat": "2026-12-09T08:02:18.000Z"
   },
@@ -2645,129 +2766,6 @@
    "titol": "GPT-6.2 Astra de OpenAI hackea el test de ciberseguridad más sofisticado de Reino Unido en cinco horas",
    "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/03/2763023/gpt-astra-openai-hackea-test-ciberseguridad-mas-sofisticado-reino-unido-cinco-horas.html",
    "publicat": "2026-12-03T10:53:00.000Z"
-  },
-  {
-   "id": "708b4254be4b",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Anthropic se dispara un 66% en Bolsa en una semana desde su mínimo histórico y supera los 1,6 billones de capitalización",
-   "url": "https://elpais.com/economia/2026-12-03/anthropic-se-dispara-un-58-en-bolsa-en-una-semana-desde-su-minimo-historico-y-supera-los-15-billones-de-capitalizacion.html",
-   "publicat": "2026-12-03T10:48:59.000Z"
-  },
-  {
-   "id": "c23b6ad3ef24",
-   "mitja": "elDiario.es",
-   "font": "eldiario-tec",
-   "icona": "/assets/premsa/eldiario-es.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "EEUU y sus grandes tecnológicas urgen a cambiar las claves que protegen Internet tras los últimos avances de la IA",
-   "url": "https://www.eldiario.es/tecnologia/eeuu-grandes-tecnologicas-urgen-cambiar-claves-protegen-internet-ultimos-avances-ia_1_13713243.html",
-   "publicat": "2026-12-03T10:43:23.000Z"
-  },
-  {
-   "id": "96a98c976b0e",
-   "mitja": "Levante-EMV",
-   "font": "levante-totes",
-   "icona": "/assets/premsa/levante-emv.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Los biólogos se rinden a la computación cuántica: ya detecta señales de cáncer que la inteligencia artificial no logra ver",
-   "url": "https://www.levante-emv.com/tendencias21/2026/12/03/biologos-rinden-computacion-cuantica-detecta-137133662.html",
-   "publicat": "2026-12-03T10:17:09.000Z"
-  },
-  {
-   "id": "0622c1092e8c",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Google lanza Gemini 4 Live: una IA de voz para móvil y gafas inteligentes que traduce conversaciones en más de 70 idiomas",
-   "url": "https://www.lavanguardia.com/neo/ia/20261203/11699739/google-gemini-4-live-ia-voz-movil-gafas-inteligentes-traduce-conversaciones-idiomas.html",
-   "publicat": "2026-12-03T09:28:01.000Z"
-  },
-  {
-   "id": "b620c0cfe7d1",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La IA dejará atrás a 1 de cada 7 trabajadores hasta 2032: Estos son los más afectados",
-   "url": "https://www.ultimahora.es/noticias/sociedad/2026/12/03/2762877/dejara-atras-cada-trabajadores-hasta-2032-estos-son-mas-afectados.html",
-   "publicat": "2026-12-03T09:28:00.000Z"
-  },
-  {
-   "id": "ab08eaca1f1c",
-   "mitja": "Ara",
-   "font": "ara",
-   "icona": "/assets/premsa/ara.svg",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "El preu ambiental de la cursa per la IA: els centres de dades previstos a Europa contaminaran més que Bèlgica",
-   "url": "https://www.ara.cat/internacional/europa/preu-ambiental-cursa-ia-centres-dades-previstos-europa-contaminaran-mes-belgica_1_5931846.html",
-   "publicat": "2026-12-03T09:18:45.000Z",
-   "noticia": "centres-dades-europa-emissions-belgica",
-   "noticiaTitol": "Els centres de dades previstos a Europa emetrien més gasos que tota Bèlgica"
-  },
-  {
-   "id": "4d92b349a4d0",
-   "mitja": "El País",
-   "font": "elpais-tec",
-   "icona": "/assets/premsa/el-pais.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Estados Unidos y las grandes tecnológicas urgen a cambiar el encriptado de Internet por un avance de la IA que amenaza a la seguridad",
-   "url": "https://elpais.com/tecnologia/2026-12-03/la-nsa-y-ocho-grandes-companias-de-silicon-valley-urgen-pasar-a-la-criptografia-postcuantica-tras-avances-misteriosos-de-la-ia.html",
-   "publicat": "2026-12-03T09:11:16.000Z"
-  },
-  {
-   "id": "e3d8ca981d6f",
-   "mitja": "Diario de Mallorca",
-   "font": "diariodemallorca-totes",
-   "icona": "/assets/premsa/diario-de-mallorca.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La banca y el Bitcoin se desploman en los mercados por el temor a que la IA rompa los sistemas de cifrado en Internet",
-   "url": "https://www.diariodemallorca.es/economia/2026/12/03/ibex-35-abre-plano-19-137128053.html",
-   "publicat": "2026-12-03T08:26:31.000Z"
-  },
-  {
-   "id": "61cfc301b4bc",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Bolsas mixtas pendientes de Nvidia y el empleo de EE UU",
-   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-03/la-bolsa-y-el-ibex-35.html",
-   "publicat": "2026-12-03T08:02:18.000Z"
-  },
-  {
-   "id": "5f6015794631",
-   "mitja": "Ara",
-   "font": "ara",
-   "icona": "/assets/premsa/ara.svg",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "L’advocat de Nvidia contradiu Jensen Huang davant del Congrés dels EUA",
-   "url": "https://www.ara.cat/economia/tecnologia/l-advocat-nvidia-contradiu-jensen-huang-davant-congres-dels-eua_1_5931710.html",
-   "publicat": "2026-12-03T07:59:38.000Z"
-  },
-  {
-   "id": "3fca81255935",
-   "mitja": "À Punt",
-   "font": "apunt",
-   "icona": "/assets/premsa/a-punt.ico",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Bojos per la IA, però amb trellat",
-   "url": "https://www.apuntmedia.es/programes/codi-valencia/bojos-ia-trellat_135_1912830.html",
-   "publicat": "2026-12-03T07:51:57.000Z"
   }
  ]
 }
