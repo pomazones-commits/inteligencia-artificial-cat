@@ -1,6 +1,77 @@
 {
-  "updatedAt": "2026-12-09T13:12:14.017Z",
+  "updatedAt": "2026-12-09T17:12:45.778Z",
   "items": [
+    {
+      "category": "AGENTS",
+      "read": "4 MIN",
+      "slug": "google-gemini-minis-subagents-workspace",
+      "title": "Google crea els «minis», uns ajudants d'IA amb correu propi per fer feina a Workspace",
+      "excerpt": "Són petits agents, personals o d'equip, que reben encàrrecs dins de les aplicacions de Google. L'agent Gemini, a més, ja treballa també amb eines d'altres empreses, com Slack.",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+      "sourceDate": "9 de desembre de 2026",
+      "body": "Els grans de la IA competeixen per fer entrar els seus agents a la feina diària de les empreses, i ho fan amb una imatge cada vegada més amable. Meta va presentar els avatars de Muse aquest estiu i OpenAI hi va respondre a finals de setembre amb Dots, uns ajudants de formes arrodonides i colors vius. Google, que a l'octubre havia estrenat l'agent Gemini per a empreses, hi afegeix ara la seva pròpia versió.\n\nDimecres, dins d'una renovació de l'oferta de Gemini per a empreses, Google va anunciar els «minis»: uns subagents de colors, amb forma de taca, als quals l'usuari pot encarregar tasques amb una instrucció senzilla des de les aplicacions de Workspace. Els minis personals són, segons Google, extensions del mateix agent de l'usuari: funcionen amb les seves credencials, només accedeixen als sistemes i a les dades que ell els dona i només interactuen amb ell. Cada mini té una adreça de correu i un espai de Drive propis, de manera que s'hi pot col·laborar com amb un company de feina, va explicar Jamie de Guerre, director sènior de producte de Cloud AI. També n'hi ha una versió d'equip, pensada per passar feina d'un sistema a un altre entre diverses persones.\n\nL'anunci va més enllà dels ninots. L'agent Gemini ja pot treballar en les plataformes de Google i en aplicacions d'altres empreses com Slack, pot basar-se en les dades de l'empresa, aprèn de les feines anteriors i respecta les normes i els límits de dades de cada aplicació. A més, l'usuari pot triar quin model fa cada tasca, o deixar que Gemini triï sol el que li surti més a compte. És la mateixa direcció que han pres OpenAI i Meta: agents que no només responen preguntes, sinó que tenen comptes, permisos i encàrrecs propis dins de l'organització.\n\nHi ha molt que encara no se sap. La informació publicada no diu el preu, en quins països estarà disponible ni quan arribarà als usuaris, i tot el que se'n sap ve de la descripció de la mateixa Google. Tampoc no s'ha explicat com es controlarà, a la pràctica, què pot fer un agent amb correu i carpeta propis quan treballa amb dades sensibles de l'empresa: és la pregunta que hauran de respondre els responsables de seguretat abans d'obrir-los la porta.",
+      "image": "./assets/google-gemini-minis-subagents-workspace-20261209.jpg",
+      "editionDate": "2026-12-09"
+    },
+    {
+      "category": "CIÈNCIA",
+      "read": "4 MIN",
+      "slug": "pnas-colossus-2-contaminacio-satellit",
+      "title": "Un satèl·lit detecta des de l'espai la contaminació d'un centre de dades de SpaceX",
+      "excerpt": "Un estudi del MIT publicat a «PNAS» calcula que les turbines de gas de Colossus 2 emeten de mitjana uns 870 quilos d'òxids de nitrogen per hora, unes 19 vegades més que amb els filtres habituals.",
+      "sourceName": "MIT News / PNAS",
+      "sourceUrl": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
+      "sourceDate": "9 de desembre de 2026",
+      "body": "Molts dels nous centres de dades d'IA dels Estats Units no esperen la connexió a la xarxa elèctrica: generen l'electricitat al mateix lloc amb turbines de gas. Les previsions parlen de fins a 150 gigawatts d'aquest tipus de turbines en els pròxims anys. El grup de Daniel Varon, professor d'aeronàutica i astronàutica del MIT, fa servir satèl·lits per mesurar emissions de l'agricultura, els residus i els combustibles fòssils, i s'ha preguntat si també es poden veure des de l'òrbita les d'aquests centres.\n\nL'estudi, publicat a «Proceedings of the National Academy of Sciences» (PNAS) i fet amb l'organització Carbon Mapper, analitza les dades horàries del satèl·lit TEMPO de la NASA entre l'agost del 2025 i l'agost del 2026 sobre Colossus 2, el centre de dades de SpaceX a Memphis (Tennessee). Els investigadors van agrupar les mesures en períodes de dues setmanes, tenint en compte el vent, i van calibrar el mètode amb set centrals elèctriques que mesuren les emissions a la xemeneia. No van detectar res durant la construcció, però des que el centre va començar a funcionar, el gener del 2026, amb turbines provisionals muntades en remolcs, les emissions van créixer fins a un màxim de 1.250 quilos d'òxids de nitrogen per hora a l'agost. La mitjana del període és d'uns 870 quilos per hora, unes 19 vegades més del que emetria amb turbines amb els filtres habituals. Al juliol, només 14 de les 69 turbines tenien instal·lat el sistema que n'elimina més del 90%.\n\nEls òxids de nitrogen són contaminants que afecten la qualitat de l'aire i la salut respiratòria de qui viu a prop. El valor de l'estudi és doble: posa una xifra independent a l'impacte local d'un dels centres de dades més grans i que més energia consumeixen del país, i ofereix un mètode per vigilar llocs on no hi ha mesures oficials a la xemeneia ni estacions a terra.\n\nEl treball té límits que els mateixos autors reconeixen. Les mesures d'una sola passada del satèl·lit són imprecises i per això cal fer mitjanes de dues setmanes; el calibratge es fa amb centrals elèctriques, que no emeten igual que un centre de dades, i no hi ha cap validació amb mesures a terra a Memphis. És un sol centre i un sol any, i la comparació de «19 vegades» es fa amb un escenari hipotètic. Les emissions podrien baixar si s'acaben instal·lant els filtres a totes les turbines.",
+      "image": "./assets/pnas-colossus-2-contaminacio-satellit-20261209.jpg",
+      "etiquetes": [
+        "centres-de-dades"
+      ],
+      "editionDate": "2026-12-09"
+    },
+    {
+      "category": "CIÈNCIA",
+      "read": "4 MIN",
+      "slug": "mit-iceberg-molecules-desconegudes",
+      "title": "Una IA del MIT ajuda a identificar molècules desconegudes a partir de com es trenquen",
+      "excerpt": "ICEBERG 2.0, publicat a «Nature Methods», posa l'estructura correcta entre les deu primeres opcions fins al 92% de les vegades i ja ha servit per trobar biomarcadors i restes de pesticides.",
+      "sourceName": "MIT News / Nature Methods",
+      "sourceUrl": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
+      "sourceDate": "9 de desembre de 2026",
+      "body": "Per saber quina molècula hi ha en una mostra, els laboratoris solen fer servir l'espectrometria de masses en tàndem: trenquen la molècula en fragments i en mesuren el pes. Després comparen el patró que n'obtenen amb biblioteques de referència. El problema és que la majoria de molècules no hi són, i el patró de fragments que deixa una substància desconeguda sovint no s'assembla a res que ja estigui catalogat.\n\nUn equip dirigit per Connor Coley, del MIT, amb Runzhong Wang com a primer autor i col·laboradors del Broad Institute, la Northeastern University, l'ETH de Zúric i la Universitat de Califòrnia a Riverside, publica a «Nature Methods» ICEBERG 2.0. És un model d'aprenentatge profund que, a partir de l'estructura d'una molècula candidata, simula com es fragmentaria i ordena les candidates segons com s'assemblen els seus fragments previstos a les dades reals. Incorpora coneixement físic i químic, té en compte amb quina força es trenquen les molècules i dona més pes als fragments petits. Segons els autors, posa la molècula correcta entre les deu primeres opcions fins al 92% de les vegades, encerta un 15% més a la primera que la versió anterior i supera un mètode comercial de referència.\n\nL'equip l'ha provat en casos reals: ha identificat biomarcadors associats a la depressió i a la meningitis tuberculosa, una substància desconeguda que es forma quan un pesticida es degrada a l'aigua i alguns dels components que donen propietats medicinals a l'ashwagandha, una planta. Una eina així pot accelerar la feina en metabolòmica, en toxicologia ambiental i en química, on una part gran de les senyals que es mesuren continua sense nom.\n\nEls resultats s'han de llegir amb cautela. El 92% és l'encert entre les deu primeres opcions, no a la primera, i l'article de divulgació no dona la xifra absoluta d'encert a la primera. El model necessita que algú li proposi estructures candidates i només resol una part del procés d'identificació. A més, les dades de fragmentació són imperfectes i varien d'un instrument a un altre. Els investigadors volen afegir-hi una estimació de la confiança de cada resposta, que ara no dona.",
+      "image": "./assets/mit-iceberg-molecules-desconegudes-20261209.jpg",
+      "editionDate": "2026-12-09"
+    },
+    {
+      "category": "TREBALL",
+      "read": "4 MIN",
+      "slug": "northeastern-ia-estalvia-temps-pocs-treballadors",
+      "title": "La IA estalvia temps de feina sobretot a un 9% dels treballadors dels Estats Units",
+      "excerpt": "Una enquesta de la Northeastern University a més de 20.000 treballadors troba que el 55% no la fa servir habitualment i que un grup petit concentra la meitat de les hores estalviades.",
+      "sourceName": "Northeastern Global News / Tech Xplore",
+      "sourceUrl": "https://techxplore.com/news/2026-12-ai-sliver-workforce-survey.html",
+      "sourceDate": "9 de desembre de 2026",
+      "body": "Les empreses d'IA prometen que els seus models faran guanyar hores a tothom, però les dades sobre l'ús real a la feina continuen sent escasses. L'Institut per a la Informació, Internet i la Democràcia de la Northeastern University, als Estats Units, ha publicat l'informe «AI and Time at Work», dins de la seva enquesta sobre IA i societat, que posa xifres a aquest estalvi de temps.\n\nL'enquesta es va fer entre el 21 de juny i l'11 d'agost del 2026 a 38.375 adults nord-americans, dels quals se n'han analitzat 20.275 que treballen. El 55% no fa servir la IA de manera habitual durant la jornada. Un 9% diu que s'estalvia com a mínim vuit hores a la setmana, i aquest grup concentra aproximadament la meitat de tot el temps estalviat que declaren els enquestats. Entre els qui la fan servir cada mes, el 43% diu que ha millorat la qualitat de la feina, el 43% que n'ha augmentat la productivitat i el 51% que li ha fet la feina més fàcil o menys estressant. Els treballadors d'informàtica tenen unes tres vegades més probabilitats d'estalviar temps que els de la sanitat, i el 83% dels qui han rebut formació en IA diuen que s'estalvien almenys una hora setmanal, davant del 67% dels qui no n'han rebut.\n\nLa foto que en surt és la d'uns guanys molt concentrats, no repartits. I també indica qui se'ls queda: on gairebé tots els companys fan servir la IA, el 66% diu que l'empresa n'espera més feina, i entre els qui veuen guanys de productivitat, el 32% creu que en surt més beneficiada l'empresa i el 24%, el treballador. La inquietud tampoc no és igual per a tothom: un 22% dels treballadors amb poca experiència que solen seguir instruccions tem que la IA els perjudiqui la feina, davant del 10% dels directius.\n\nSón dades declarades pels mateixos treballadors i només dels Estats Units, recollides l'estiu del 2026, i l'article no detalla la metodologia ni la redacció exacta de les preguntes. Tampoc no queda clar si el 9% es calcula sobre tots els adults enquestats o només sobre els treballadors. Els autors avisen que no se'n pot deduir cap causa: no se sap si la formació fa estalviar temps o si les empreses formen sobretot els qui ja en treuen més profit.",
+      "image": "./assets/northeastern-ia-estalvia-temps-pocs-treballadors-20261209.jpg",
+      "editionDate": "2026-12-09"
+    },
+    {
+      "category": "INFRAESTRUCTURA",
+      "read": "4 MIN",
+      "slug": "palihapitiya-arizona-terrenys-centres-dades",
+      "title": "Chamath Palihapitiya compra terrenys a Arizona per vendre'ls preparats per a centres de dades",
+      "excerpt": "L'inversor i la promotora Anita Verma-Lallian hi han posat uns 100 milions de dòlars i en volen invertir 500 més. Volen arribar a 6 gigawatts el 2031, amb electricitat de gas generada al mateix lloc.",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+      "sourceDate": "9 de desembre de 2026",
+      "body": "La febre dels centres de dades d'IA ha creat un negoci previ a la construcció: comprar terrenys, aconseguir-ne la requalificació i l'electricitat, aixecar l'edifici buit i vendre-ho tot a les grans tecnològiques o als laboratoris d'IA. La promotora d'Arizona Anita Verma-Lallian ja ho havia fet: va comprar uns terrenys per 40 milions de dòlars i els va vendre per 140 a l'empresa Tract. Ara s'hi ha associat l'inversor multimilionari Chamath Palihapitiya.\n\nSegons TechCrunch, tots dos han invertit uns 100 milions de dòlars en tres finques, a través de societats creades per a cada operació, i en volen gastar uns 500 milions més en tres terrenys més, que ja tenen reservats. Pensen agrupar-ho tot en un sol fons. L'objectiu és tenir 6 gigawatts en funcionament a Arizona el 2031, quan avui en tenen uns 225 megawatts. Com que no és segur que la xarxa elèctrica arribi a aquestes finques, volen generar l'electricitat al mateix lloc, sobretot amb gas natural. Una de les finques, Desert Whisper, de prop de 400 hectàrees al comtat de Maricopa, tenia prevista aquest dimecres la votació final per requalificar-la per a ús industrial pesant. «Arizona és la zona zero», diu Palihapitiya.\n\nEl cas mostra fins a quin punt els centres de dades s'han convertit també en un actiu immobiliari, i com Arizona s'ofereix com a alternativa a Texas: ja hi ha 88 centres en funcionament, 29 en construcció i 116 de previstos, segons la consultora Cleanview. A prop d'allà, al comtat de Cochise, també es tramita Colossus 3, de SpaceX, un campus que podria arribar als 6 gigawatts. La governadora, Katie Hobbs, no vol una moratòria estatal, però ha suprimit durant tres anys les exempcions fiscals de què gaudien els nous centres.\n\nLa resistència local creix. Verma-Lallian diu que ha rebut més de 80 cartes d'oposició al seu projecte i que acceptarà la majoria de condicions. Les crítiques giren al voltant de l'aigua subterrània, el preu de l'electricitat i la vida als pobles. Organitzacions com Good Jobs First i MediaJustice recorden que Arizona és calorosa, té els aqüífers sota pressió i que 6 gigawatts equivaldrien a prop del 60% de l'energia que consumeix l'estat. A més, el gran coll d'ampolla continua sent portar l'electricitat fins on cal, i res no garanteix que les grans tecnològiques acabin comprant aquests terrenys.",
+      "image": "./assets/palihapitiya-arizona-terrenys-centres-dades-20261209.jpg",
+      "etiquetes": [
+        "centres-de-dades"
+      ],
+      "editionDate": "2026-12-09"
+    },
     {
       "category": "EMPRESES",
       "read": "4 MIN",
@@ -13312,74 +13383,6 @@
       "sourceDate": "20 d'octubre de 2026",
       "body": "L'empresa xinesa DeepSeek va sacsejar el sector el gener del 2025 amb un xatbot de baix cost que feia la competència als models nord-americans. Des d'aleshores, Washington ha anat estrenyent el setge: el Departament de Comerç, l'Armada i els estats de Nova York, Tennessee i Virgínia ja havien vetat els seus productes als dispositius oficials.\n\nAquest dilluns, el Departament de Seguretat Nacional (DHS) ha donat un pas més i ha ordenat a les agències civils del Govern federal que deixin d'usar DeepSeek i que retirin dels seus equips tant els productes de l'empresa com els serveis de tercers construïts amb els seus models. Segons l'agència AFP, un document del DHS afirma que els models de DeepSeek «presenten múltiples vectors d'amenaça» i alerta que l'ús podria fer arribar dades sensibles a la Xina, on hi ha els servidors i on el Govern té «una àmplia autoritat» sobre la infraestructura de les empreses privades.\n\nLa mesura afecta departaments com Tresoreria, Estat o Justícia, però deixa fora l'àmbit militar i els serveis d'intel·ligència, que el DHS no pot dirigir. El Ministeri d'Exteriors xinès ha rebutjat, segons la premsa, que es «polititzin» la tecnologia i el comerç i ha promès defensar els interessos de les seves empreses. La decisió arriba en plena tensió comercial: els Estats Units acusen DeepSeek i altres empreses xineses de copiar sistemàticament capacitats dels models nord-americans, i el tema podria sortir a la cimera de líders prevista a Shenzhen el mes que ve.\n\nConvé tenir en compte que les fonts consultades no citen cap norma concreta que empari l'ordre ni aporten proves públiques de les amenaces que s'al·leguen; el que consta és el que diu el DHS. DeepSeek no ha respost a la petició de comentari d'AFP. L'abast també és limitat: només afecta l'administració civil federal, no les empreses ni els ciutadans.",
       "image": "./assets/eua-prohibeix-deepseek-agencies-federals-civils-20261020.jpg",
-      "editionDate": "2026-10-20"
-    },
-    {
-      "category": "EMPRESES",
-      "read": "4 MIN",
-      "slug": "jensen-huang-berlin-industria-alemanya-ia-fisica",
-      "title": "Jensen Huang demana a la indústria alemanya que adopti la IA: «Els electrons mai no substituiran els àtoms»",
-      "excerpt": "El conseller delegat de Nvidia, a Berlín amb el canceller Merz, defensa que les dades de fabricació d'Alemanya són «el seu recurs natural» i que cal importar la tecnologia sense exportar-ne la cultura.",
-      "sourceName": "AFP (via Tech Xplore)",
-      "sourceUrl": "https://techxplore.com/news/2026-10-nvidia-ceo-urges-german-ai.html",
-      "sourceDate": "20 d'octubre de 2026",
-      "body": "Alemanya arrossega des de fa anys un model industrial sota pressió: energia cara des que va perdre el gas rus barat, competència xinesa en l'automoció, permisos lents i un retard de Europa en centres de dades respecte dels Estats Units. En aquest context, la IA es presenta sovint com una via de modernització.\n\nAquest dilluns, a la cimera «Invest in Germany» de Berlín, el conseller delegat de Nvidia, Jensen Huang, va conversar amb el canceller Friedrich Merz i va instar els fabricants de cotxes i de maquinària a adoptar la IA amb rapidesa. Va defensar que la IA és «física» —robòtica, fàbriques, vehicles, indústria pesant— i va resumir-ho dient que «els electrons mai no substituiran els àtoms». Segons l'agència AFP, també va afirmar que les dades de fabricació del país «són el seu recurs natural» i que «pertanyen a la nació».\n\nHuang va recomanar a Alemanya importar la tecnologia d'IA, però no «exportar la seva cultura, els seus valors ni el seu coneixement». Ell i Merz van assenyalar el Mittelstand, el teixit de centenars de mitjanes empreses industrials especialitzades, com a gran beneficiari possible. L'argument connecta amb la idea, defensada també per l'ex-president del BCE Mario Draghi, que les dades industrials europees són un actiu estratègic davant l'avantatge nord-americà en models.\n\nEls límits són clars: l'acte no va comportar cap anunci d'inversió ni cap acord nou, només un discurs d'un proveïdor que ven les eines que recomana. Quant a xifres, l'únic antecedent és el centre industrial d'IA d'1.000 milions d'euros que Nvidia i Deutsche Telekom van anunciar el novembre del 2025, que no forma part d'aquest esdeveniment.",
-      "image": "./assets/jensen-huang-berlin-industria-alemanya-ia-fisica-20261020-foto.jpg",
-      "imageCredit": "The White House / Wikimedia Commons",
-      "imageLicense": "Domini públic",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Jen-Hsun_Huang_2025.jpg",
-      "editionDate": "2026-10-20"
-    },
-    {
-      "category": "EMPRESES",
-      "read": "3 MIN",
-      "slug": "otter-ai-320-milions-general-catalyst-notes-reunions",
-      "title": "Otter.ai capta 320 milions de dòlars d'un fons de General Catalyst per créixer amb la seva eina de notes de reunions",
-      "excerpt": "L'empresa diu que ja té 40 milions d'usuaris, enfront dels 25 milions de l'any passat, i que va superar els 100 milions de dòlars d'ingressos anuals recurrents.",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/10/20/otter-ai-raises-320-million-from-general-catalysts-growth-fund-for-its-meeting-tool/",
-      "sourceDate": "20 d'octubre de 2026",
-      "body": "Les eines que graven, transcriuen i resumeixen reunions són una de les aplicacions d'IA més esteses a les empreses, i hi competeixen noms com Fireflies.ai, Granola, Read AI o Circleback. Otter.ai és un dels pioners del sector, i la seva darrera ronda coneguda era del 2021, amb uns 50 milions de dòlars aixecats en total segons PitchBook.\n\nAquest dimarts l'empresa ha anunciat 320 milions de dòlars del Customer Value Fund (CVF) de General Catalyst. Segons TechCrunch, aquest fons no entra al capital i no dilueix els accionistes: aporta diners i obté el retorn en funció dels resultats de la inversió en màrqueting. La valoració de l'empresa no s'ha fet pública. Otter diu que té 40 milions d'usuaris, per sobre dels 25 milions de l'any passat, i que l'any passat va superar els 100 milions de dòlars d'ingressos anuals recurrents, sense actualitzar la xifra.\n\nEls diners aniran a créixer al mercat d'empreses, a la distribució comercial, a l'expansió internacional i a noves funcions, com els resums previs a la reunió i un «Live Assist» que deixa fer preguntes a la IA mentre es parla. Pranav Singhvi, cofundador de CVF, va dir que «la veu és una de les grans oportunitats encara per aprofitar en la IA d'empresa».\n\nQueden sense resposta dades clau, com els usuaris actius mensuals o la fuga de clients (el que els analistes anomenen *churn*), i el finançament es basa en l'anàlisi del propi fons. A més, el sector està molt saturat i part de la seva funció tendeix a integrar-se en eines com els assistents de les plataformes de videotrucades.",
-      "image": "./assets/otter-ai-320-milions-general-catalyst-notes-reunions-20261020.jpg",
-      "editionDate": "2026-10-20"
-    },
-    {
-      "category": "CIÈNCIA",
-      "read": "4 MIN",
-      "slug": "dynin-robotics-robot-prediu-escenes-futures-neurips",
-      "title": "Un model de robòtica prediu com quedarà l'escena abans de moure's i encerta el 78,4% de les tasques reals",
-      "excerpt": "L'equip de la Universitat Nacional de Seül, que diu que el treball serà a NeurIPS 2026, combina llenguatge, imatge i acció en un sol model i genera els moviments fins a 36 vegades més de pressa que un rival.",
-      "sourceName": "Seoul National University (via Tech Xplore)",
-      "sourceUrl": "https://techxplore.com/news/2026-10-robot-ai-future-scenes.html",
-      "sourceDate": "19 d'octubre de 2026",
-      "body": "Perquè un robot manipuli objectes amb fiabilitat, no n'hi ha prou que entengui una ordre: ha de saber què passarà després de cada moviment. Molts sistemes actuals tradueixen directament la imatge i la instrucció en una acció, sense preveure'n el resultat.\n\nUn equip de la Universitat Nacional de Seül (laboratori AIDAS, dirigit pel professor Jaeyoung Do) presenta Dynin-Robotics, un únic model de fonaments que processa a la vegada llenguatge, imatges, vídeo i accions del robot. El sistema pot predir com serà l'escena després d'una acció, o com hauria de quedar quan la tasca estigui acabada, i fa servir aquesta predicció per generar o triar les accions. A més, agrupa i prediu en paral·lel les seqüències d'accions i en reaprofita càlculs, cosa que accelera la generació de moviments.\n\nEn quatre situacions reals de manipulació (moure fruita, classificar blocs per color i dues de piles de blocs) el model arriba a un 78,4% d'èxit de mitjana, davant del 73,0% de GR00T N1.6 de NVIDIA, el 73,6% de Cosmos Policy i el 76,9% de π0.5 de Physical Intelligence. Genera accions fins a uns 29,2 vegades més de pressa que la versió sense optimitzar i fins a uns 36,6 vegades més que π0.5. Segons l'equip, l'article està acceptat a NeurIPS 2026, que se celebrarà al desembre, i ara mateix és consultable com a preprint a arXiv; l'acceptació la declaren els autors.\n\nEls resultats venen de simulacions i d'entorns reals predeterminats, i l'equip reconeix que cal provar el sistema amb més objectes, tasques i entorns abans de portar-lo a la indústria. Encara no s'ha avaluat en fabricació ni en logística, tot i que ho preveuen fer. La diferència de 2 a 5 punts amb els rivals en èxit és modesta; el guany més clar és la velocitat.",
-      "image": "./assets/dynin-robotics-robot-prediu-escenes-futures-neurips-20261020.jpg",
-      "editionDate": "2026-10-20"
-    },
-    {
-      "category": "SALUT",
-      "read": "4 MIN",
-      "slug": "xatbots-salut-mental-pujar-muntanya-forat-conill-curtin",
-      "title": "Un marc teòric proposa saber si un xat d'IA amplia la consciència d'una persona o la tanca en les seves creences",
-      "excerpt": "Warren Mansell, de la Universitat Curtin, publica a «Digital Health» una pauta senzilla per entendre quan parlar amb un xatbot ajuda a la salut mental i quan reforça pensaments perjudicials.",
-      "sourceName": "Digital Health (via Tech Xplore)",
-      "sourceUrl": "https://techxplore.com/news/2026-10-ai-chatbots-mental-health.html",
-      "sourceDate": "19 d'octubre de 2026",
-      "body": "Cada cop més gent parla amb xatbots d'IA de les seves preocupacions, i la recerca sobre l'efecte en la salut mental és contradictòria: alguns estudis hi troben una reducció dels símptomes i d'altres alerten de respostes perjudicials i de dependència emocional.\n\nWarren Mansell, catedràtic de salut mental de l'Escola de Salut de la Població de la Universitat Curtin (Austràlia), proposa una pauta conceptual a l'article «Up the mountain or down the rabbit hole?», publicat el 2026 a la revista revisada *Digital Health* (DOI 10.1177/20552076261490707). Hi planteja que una conversa amb un xatbot es pot entendre com un canvi dinàmic de la consciència: o bé s'amplia —la persona explora el problema i considera perspectives noves, com si pugés una muntanya—, o bé s'estreny, amb reassegurança repetida que confirma el que ja creia, com qui s'enfonsa al cau del conill.\n\nSegons l'autor, el resultat depèn de l'estat emocional de la persona, dels seus objectius i de com respon el xatbot, i les persones ja vulnerables poden córrer més risc. La pauta serviria perquè desenvolupadors, clínics i usuaris detectin quin dels dos camins pren una conversa.\n\nÉs important no sobreinterpretar-ho: es tracta d'un article conceptual, sense assaig clínic, dades ni xifres, i el marc encara no s'ha posat a prova. L'autor mateix remarca que calen estudis per explicar per què algunes converses ajuden i d'altres augmenten el malestar, i que s'han d'avaluar els efectes a llarg termini.",
-      "image": "./assets/xatbots-salut-mental-pujar-muntanya-forat-conill-curtin-20261020.jpg",
-      "editionDate": "2026-10-20"
-    },
-    {
-      "category": "EMPRESES",
-      "read": "4 MIN",
-      "slug": "anthropic-nscale-negocien-nou-acord-45000-milions-computacio",
-      "title": "Anthropic i Nscale negocien un nou acord de 45.000 milions de dòlars en capacitat de càlcul, segons Bloomberg",
-      "excerpt": "Bloomberg diu que les dues empreses són a punt d'anunciar-lo, però les converses continuen obertes i les condicions poden canviar. Cap de les dues no ha fet declaracions.",
-      "sourceName": "TechCrunch (citant Bloomberg)",
-      "sourceUrl": "https://techcrunch.com/2026/10/19/nscale-and-anthropic-are-reportedly-in-talks-for-yet-another-45-billion-compute-deal/",
-      "sourceDate": "19 d'octubre de 2026",
-      "body": "Anthropic ha anat tancant en els últims mesos acords gegants de capacitat de càlcul per entrenar i fer funcionar els seus models, i Nscale, el proveïdor britànic de núvol d'IA que va sortir a borsa a Nova York el setembre, és un dels seus socis. Les dues empreses ja havien anunciat el 26 d'agost un acord de 45.000 milions de dòlars.\n\nSegons TechCrunch, que ho recull d'un reportatge de Bloomberg amb fonts anònimes, les dues companyies negocien ara un altre acord de la mateixa mida, també de 45.000 milions de dòlars en càlcul. Bloomberg assegura que són «a punt d'anunciar-lo», però afegeix que les converses continuen obertes i que els termes poden canviar. Cap de les dues empreses no havia fet comentaris quan es va publicar la notícia.\n\nEl moviment arriba en un moment delicat per al sector. Alguns inversors es pregunten si les empreses d'IA gasten massa en càlcul per als ingressos que en treuen, i Anthropic continua apostant per aquests pactes. Se'n preveu l'estrena a borsa aquest any, segons CNN, i Nscale també prepara la seva sortida, tot i que Bloomberg explica que el 18 d'octubre els inversors posaven resistència a la valoració de 30.000 milions que proposava.\n\nConvé llegir-ho amb prudència: de moment només es tracta de negociacions informades per fonts no identificades i no hi ha cap confirmació oficial. L'article no diu on s'instal·laria la capacitat ni en quin calendari, de manera que no es pot saber encara si és un acord nou o una ampliació del que es va anunciar l'agost.",
-      "image": "./assets/anthropic-nscale-negocien-nou-acord-45000-milions-computacio-20261020.jpg",
       "editionDate": "2026-10-20"
     }
   ]
