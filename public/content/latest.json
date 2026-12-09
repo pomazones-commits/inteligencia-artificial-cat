@@ -1,125 +1,35 @@
 {
-  "updatedAt": "2026-12-08T17:11:46.585Z",
+  "updatedAt": "2026-12-09T05:13:19.149Z",
   "items": [
-    {
-      "category": "MODELS",
-      "read": "4 MIN",
-      "title": "Google presenta Nano Banana 3, un model d'imatge que separa les fotos en capes editables",
-      "excerpt": "La tercera versió del generador d'imatges de Google permet seleccionar objectes, retocar-los un per un i exportar el text en format vectorial. Ja és a l'aplicació Gemini, al cercador i a eines com Adobe i Figma."
-    },
-    {
-      "category": "CIÈNCIA",
-      "read": "5 MIN",
-      "title": "Una IA mostra que les cèl·lules del glioblastoma canvien d'estat seguint camins previsibles",
-      "excerpt": "Un equip de l'EMBL, el Centre Alemany de Recerca del Càncer i l'Institut Wellcome Sanger ha analitzat més d'un milió de cèl·lules de tumors de 12 pacients. En ratolins, activar un sol regulador va frenar el tumor, segons «Nature»."
-    },
-    {
-      "category": "CIÈNCIA",
-      "read": "4 MIN",
-      "title": "Una IA ajuda unes paneroles cíborg a superar obstacles sense càmeres externes",
-      "excerpt": "Investigadors de la Universitat d'Osaka i de la Universitat Diponegoro equipen paneroles amb una motxilla de sensors que detecta si l'insecte està encallat i l'estimula només quan cal. Totes van sortir del laberint en les 25 proves."
-    },
-    {
-      "category": "GEOPOLÍTICA",
-      "read": "4 MIN",
-      "title": "ACTUALITZACIÓ: Els Estats Units acusen tres homes de desviar xips de Nvidia cap a Megaspeed",
-      "excerpt": "La fiscalia federal de Nova York amplia l'acusació contra tres intermediaris que haurien comprat uns 2.500 milions de dòlars en servidors amb xips B200 i H200 per revendre'ls a l'empresa de Singapur, en contra dels controls d'exportació."
-    },
-    {
-      "category": "PRODUCTES",
-      "read": "3 MIN",
-      "title": "Roblox porta als Estats Units Build, l'eina que crea videojocs a partir d'una frase",
-      "excerpt": "L'eina d'IA, pensada per al mòbil i sense saber programar, ja l'han fet servir més d'1,3 milions de jugadors, que hi han creat més de 300.000 jocs. Roblox vol estendre-la a tot el món l'any que ve."
-    },
-    {
-      "category": "POLÍTICA",
-      "read": "5 MIN",
-      "title": "Brad Smith, president de Microsoft, demana una llei per mantenir la IA sota control humà",
-      "excerpt": "L'empresa proposa prohibir als particulars les IA fetes per trencar el xifratge, que el govern revisi els models més potents abans que surtin i que els proveïdors de núvol identifiquin els clients."
-    },
-    {
-      "category": "REGULACIÓ",
-      "read": "4 MIN",
-      "title": "Brussel·les sotmet els núvols d'Amazon i Microsoft a les normes més dures de la UE",
-      "excerpt": "La Comissió Europea designa AWS i Azure com a «guardians d'accés» de la Llei de mercats digitals i esmenta les grans inversions en IA com una de les raons. Les empreses tenen sis mesos per complir les noves obligacions."
-    },
-    {
-      "category": "CIÈNCIA",
-      "read": "4 MIN",
-      "title": "Una IA de Penn fa més petites les proteïnes que es fan servir com a medicaments",
-      "excerpt": "L'eina pCoMole, presentada al congrés NeurIPS, treu peces a una proteïna sense que deixi de funcionar. Al laboratori, dues proteïnes fluorescents escurçades per la IA continuaven brillant dins de cèl·lules vives."
-    },
-    {
-      "category": "CIÈNCIA",
-      "read": "4 MIN",
-      "title": "Les portes del darrere amagades en el codi dels models d'IA fallen fora del laboratori",
-      "excerpt": "Un estudi de Georgia Tech presentat al congrés ACM CCS mostra que retallar una imatge, canviar-ne el contrast o afegir-hi soroll fa que aquests atacs funcionin molt pitjor del que semblava."
-    },
-    {
-      "category": "EDUCACIÓ",
-      "read": "4 MIN",
-      "title": "La URV obre deu expedients a estudiants per fer trampes amb la IA",
-      "excerpt": "La universitat de Tarragona, que la dècada passada en tramitava un o dos per any, detecta més auriculars i ulleres intel·ligents a les aules i ja pot demanar als alumnes que defensin de viva veu els treballs."
-    },
-    {
-      "category": "JUSTÍCIA",
-      "read": "4 MIN",
-      "title": "The New York Times demanda l'empresa d'IA de Musk per entrenar Grok amb els seus articles",
-      "excerpt": "El diari acusa SpaceXSI, la branca d'intel·ligència artificial de SpaceX, d'haver copiat milions de peces per entrenar el xatbot i de desviar-li lectors. Reclama milers de milions de dòlars."
-    },
-    {
-      "category": "CIÈNCIA",
-      "read": "4 MIN",
-      "title": "ChatGPT adapta el to dels consells de salut, però no canvia gaire la confiança dels usuaris",
-      "excerpt": "Un experiment de la Universitat del Nord d'Arizona i la Universitat George Washington, publicat a «Information, Communication & Society», separa el llenguatge empàtic de la IA de la confiança que genera."
-    },
-    {
-      "category": "POLÍTICA",
-      "read": "4 MIN",
-      "title": "ACTUALITZACIÓ: Califòrnia estudia una llei per posar fre a les IA que es milloren soles",
-      "excerpt": "El senador Josh Becker i el fiscal general Rob Bonta presenten una llei que obligaria els cinc grans laboratoris a informar cada mes de la potència de càlcul que dediquen a la seguretat i limitaria la que fan servir perquè la IA entreni la següent."
-    },
     {
       "category": "SEGURETAT",
       "read": "4 MIN",
-      "title": "La BBC aconsegueix que Grok i Gemini li expliquin com fer una bomba que funciona",
-      "excerpt": "Uns especialistes amb llicència van seguir les instruccions en un recinte controlat i l'artefacte va esclatar. Google diu que el model de la prova ja no està disponible; l'empresa de Grok no ha respost."
+      "title": "ACTUALITZACIÓ: Anthropic prohibeix fer servir Claude per buscar febleses en el xifratge d'internet",
+      "excerpt": "La restricció val per a tots els usuaris i tots els models actuals, també per als experts en seguretat verificats, després que la recerca criptogràfica feta amb IA alarmés les agències federals dels Estats Units."
     },
     {
-      "category": "COMUNITAT VALENCIANA",
-      "read": "3 MIN",
-      "title": "La UPV estudia on fallen les IA que busquen missatges masclistes en les cançons",
-      "excerpt": "Amb l'Institut Politècnic Nacional de Mèxic, la Universitat Politècnica de València ha creat un banc de 2.303 cançons en castellà per posar a prova els sistemes que detecten la misogínia a les lletres."
-    },
-    {
-      "category": "GEOPOLÍTICA",
+      "category": "SEGURETAT",
       "read": "5 MIN",
-      "title": "Un acord no públic de Nvidia amb Pequín va ajudar els laboratoris xinesos a avançar",
-      "excerpt": "Per aprovar la compra de Mellanox, la Xina va exigir que la tecnologia de xarxa de l'empresa israeliana continués a l'abast de les empreses xineses. DeepSeek la va fer servir per compensar les limitacions dels seus xips."
-    },
-    {
-      "category": "AGENTS",
-      "read": "4 MIN",
-      "title": "Muse, l'agent d'IA de Meta que compra i reserva per l'usuari, arriba a Europa",
-      "excerpt": "Meta obre el seu agent als adults de la Unió Europea i Suïssa després de complir els requisits de protecció de dades. Hi col·laboren empreses com Carrefour i Accor."
+      "title": "Les IA ja convencen més que debatents i captadors de fons professionals, segons el Regne Unit",
+      "excerpt": "L'institut britànic de seguretat de la IA repassa dos anys d'experiments amb desenes de milers de persones i avisa que els models oberts es poden entrenar per influir sense cap salvaguarda."
     },
     {
       "category": "CIÈNCIA",
-      "read": "5 MIN",
-      "title": "Els nadons encara aprenen a parlar millor que la IA, segons la competició BabyLM",
-      "excerpt": "Quaranta-quatre equips han entrenat models amb tantes paraules com sent un infant de deu anys. Els resultats del 2026 no milloren els del 2023 i el raonament amb sentit comú gairebé no supera l'atzar."
-    },
-    {
-      "category": "CULTURA",
       "read": "4 MIN",
-      "title": "Suno proposa una etiqueta per distingir les cançons amb participació humana",
-      "excerpt": "L'empresa de música generada amb IA vol que les cançons fetes amb una sola instrucció ho diguin clarament, mentre plataformes com YouTube i Tidal deixen de pagar o retiren la música feta del tot per una màquina."
+      "title": "Un sol component fa de neurona i de sinapsi gràcies a un làser",
+      "excerpt": "Investigadors del KAIST graven amb llum ultraviolada zones de memòria en una mateixa pel·lícula d'òxid, un pas cap a xips d'IA que imitin el cervell i gastin molt poca energia."
     },
     {
-      "category": "MODELS",
-      "read": "3 MIN",
-      "title": "Cohere millora el seu model obert de transcripció i en treu una versió més petita",
-      "excerpt": "La canadenca presenta Transcribe 2, que marca temps paraula per paraula i detecta sola la llengua, i Transcribe Nano, prou petit per funcionar en aparells de consum."
+      "category": "PRODUCTES",
+      "read": "4 MIN",
+      "title": "Canva estrena Cora, un assistent d'IA per dissenyar, després de retallar el 22% de la plantilla",
+      "excerpt": "L'empresa australiana diu que el nou assistent fa cartells, webs i presentacions amb models propis i que li costarà un 90% menys que la fórmula anterior, que se li havia encarit massa."
+    },
+    {
+      "category": "PRODUCTES",
+      "read": "4 MIN",
+      "title": "Nothing presenta uns auriculars que graven i resumeixen les reunions amb IA",
+      "excerpt": "Els Ear (note) costen 199 dòlars, capten veus fins a cinc metres de distància i avisen quan graven, però res no impedeix enregistrar algú sense el seu permís."
     }
   ]
 }
