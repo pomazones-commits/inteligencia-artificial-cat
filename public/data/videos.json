@@ -1,8 +1,32 @@
 {
  "nota": "GENERAT per automation/scripts/recull-videos.mjs (workflow videos.yml). No l'editis a mà: per treure un vídeo, posa'n l'identificador a \"exclou\" d'automation/video-channels.json.",
- "actualitzat": "2026-12-08T19:47:47.778Z",
+ "actualitzat": "2026-12-09T05:14:18.967Z",
  "canals": 19,
  "videos": [
+  {
+   "id": "wr_RP850CIY",
+   "titol": "What Googlers built with Gemini 4 Neon",
+   "canal": "Google for Developers",
+   "canalId": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+   "grup": "empreses",
+   "categoria": "models",
+   "idioma": "en",
+   "publicat": "2026-12-09T00:00:37.000Z",
+   "descripcio": "Jack and Sam walk through seven builds Googlers made with Gemini 4 Neon, from 3D worlds and generative art to knowledge work in Google Sheets and Drive. Try Gemini 4 Neon today in Google AI Studio and Google Antigravity. What the video covers: *An alpine ski simulator built from Mont Blanc elevation",
+   "miniatura": "/assets/videos/wr_RP850CIY.jpg"
+  },
+  {
+   "id": "5dsbNngehvs",
+   "titol": "Now available: ChatGPT for Real Estate",
+   "canal": "OpenAI",
+   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
+   "grup": "empreses",
+   "categoria": "models",
+   "idioma": "en",
+   "publicat": "2026-12-08T23:25:27.000Z",
+   "descripcio": "Just listed 🏡: ChatGPT for Real Estate. Here’s what our new Real Estate Agent plugin and partner plugins can help you do: - Build personalized home search sites - Draft buyer follow-ups with Cloze and Follow Up Boss - Virtually stage rooms with Pedra and QuickStage - Build closing checklists from D",
+   "miniatura": "/assets/videos/5dsbNngehvs.jpg"
+  },
   {
    "id": "xs5EmF0Wg_g",
    "titol": "How Sierra used Codex to test 100+ pull requests",
@@ -37,7 +61,10 @@
    "idioma": "en",
    "publicat": "2026-12-08T16:56:53.000Z",
    "descripcio": "Nano Banana 3 moves beyond one-shot image generation to give you hands-on control over your visuals. Instead of starting over with every turn, the model understands the individual parts of your image, so you can isolate, move, or resize elements while keeping the rest of your picture consistent, usi",
-   "miniatura": "/assets/videos/Np09kWcQXzU.jpg"
+   "miniatura": "/assets/videos/Np09kWcQXzU.jpg",
+   "noticia": "google-nano-banana-3-capes-edicio-imatge",
+   "noticiaTitol": "Google presenta Nano Banana 3, un model d'imatge que separa les fotos en capes editables",
+   "resum": "Vídeo de presentació de Google DeepMind sobre Nano Banana 3. Segons la descripció oficial, mostra com el model entén les parts d'una imatge per poder aïllar, moure o canviar la mida d'un element sense haver de tornar a començar i mantenint coherent la resta de la fotografia."
   },
   {
    "id": "QBOMbphmJQI",
@@ -1147,42 +1174,6 @@
    "publicat": "2026-11-18T11:00:32.000Z",
    "descripcio": "Hugging Face co-founder Thomas Wolf and ServiceNow’s Amanda Grady, SVP of AI Platform Security, join the NVIDIA AI Podcast to explain how to keep AI agents safe when telling a model “please don’t” is no longer enough. They cover why firm boundaries beat persuadable models, what happened when Hugging",
    "miniatura": "/assets/videos/y9AALMeAeGI.jpg"
-  },
-  {
-   "id": "8Wtr78o1wnI",
-   "titol": "Satya Nadella's Ignite Keynote in under 5 minutes | Microsoft Ignite 2026",
-   "canal": "Microsoft",
-   "canalId": "UCFtEEv80fQVKkD4h1PF-Xqw",
-   "grup": "empreses",
-   "categoria": "altres",
-   "idioma": "en",
-   "publicat": "2026-11-18T03:03:23.000Z",
-   "descripcio": "At Microsoft Ignite 2026, Satya Nadella discussed building the frontier ecosystem and turning fast-growing AI capability into real outcomes. Catch up on the top moments and announcements from Satya's open to the Microsoft Ignite 2026 opening keynote. Watch full keynote: https://youtube.com/live/ZR4v",
-   "miniatura": "/assets/videos/8Wtr78o1wnI.jpg"
-  },
-  {
-   "id": "Nv8-Km25Qj4",
-   "titol": "Satya Nadella opens Microsoft Ignite 2026",
-   "canal": "Microsoft",
-   "canalId": "UCFtEEv80fQVKkD4h1PF-Xqw",
-   "grup": "empreses",
-   "categoria": "models",
-   "idioma": "en",
-   "publicat": "2026-11-18T03:03:07.000Z",
-   "descripcio": "Get a closer look at Satya Nadella's opening keynote at Microsoft Ignite 2026. See how Microsoft is building the frontier ecosystem, from Copilot and Foundry to Azure and Fabric, plus the major announcements from the stage. Watch full keynote: https://youtube.com/live/ZR4v1c4CClc",
-   "miniatura": "/assets/videos/Nv8-Km25Qj4.jpg"
-  },
-  {
-   "id": "pmOJIq7Ah00",
-   "titol": "Introducing ChatGPT for Sales",
-   "canal": "OpenAI",
-   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
-   "grup": "empreses",
-   "categoria": "models",
-   "idioma": "en",
-   "publicat": "2026-11-17T23:24:04.000Z",
-   "descripcio": "Spend less time on busywork and more time selling with ChatGPT for Sales. The new Sales plugin and 30+ new and expanded partner plugins bring your customer context and sales tools together in ChatGPT. Prepare for calls, tailor proposals, and follow up faster with insights from the tools your team al",
-   "miniatura": "/assets/videos/pmOJIq7Ah00.jpg"
   },
   {
    "id": "ZR4v1c4CClc",
