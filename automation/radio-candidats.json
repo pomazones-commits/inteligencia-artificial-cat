@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-08T17:11:47.296Z",
+  "generat": "2026-12-09T09:12:16.983Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -24,7 +24,7 @@
       "programa": "El matí de Catalunya Ràdio",
       "estat": "ok",
       "audios": 60,
-      "sobre_ia": 1
+      "sobre_ia": 2
     },
     {
       "font": "3cat",
@@ -136,7 +136,7 @@
       "emissora": "RAB Ràdio",
       "programa": "Món Digital",
       "estat": "ok",
-      "audios": 25,
+      "audios": 24,
       "sobre_ia": 2
     },
     {
@@ -155,7 +155,7 @@
       "nom_web": "Ràdio Capital. La ràdio de l'Empordà",
       "icona_web": "https://i0.wp.com/www.radiocapital.cat/wp-content/uploads/2014/09/cropped-logo_tune_in.png?fit=512%2C512&ssl=1",
       "estat": "ok",
-      "audios": 18,
+      "audios": 19,
       "sobre_ia": 2
     },
     {
@@ -177,5 +177,23 @@
       "sobre_ia": 3
     }
   ],
-  "candidats": []
+  "candidats": [
+    {
+      "id": "3cat-1300218",
+      "emissora": "Catalunya Ràdio",
+      "programa": "El matí de Catalunya Ràdio",
+      "programa_url": "https://www.3cat.cat/3cat/el-mati-de-catalunya-radio/",
+      "data": "2026-12-08",
+      "durada": "1 h 0 min",
+      "titol_original": "El matí, de 10 a 11 h (Magazín) - 08/12/2026",
+      "descripcio_original": "Entrevista a Ramón López de Mántaras, professor d'investigació de l'Institut d'Investigació en Intel·ligència Artificial.",
+      "descripcio_curta": true,
+      "ia_al_titol": false,
+      "url": "https://www.3cat.cat/3cat/el-mati-de-10-a-11-h-magazin-08122026/audio/1300218/",
+      "reproductor": {
+        "tipus": "3cat",
+        "id": "1300218"
+      }
+    }
+  ]
 }
