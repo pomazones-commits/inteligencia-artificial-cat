@@ -1,8 +1,140 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-09T09:12:05.654Z",
+ "actualitzat": "2026-12-09T13:13:15.313Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "fcdee6992db8",
+   "mitja": "Diario de Mallorca",
+   "font": "diariodemallorca-totes",
+   "icona": "/assets/premsa/diario-de-mallorca.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "El Reino Unido refuerza los poderes de policía y jueces ante la alarma de ciberseguridad disparada por la IA",
+   "url": "https://www.diariodemallorca.es/internacional/2026/12/09/reino-unido-refuerza-poderes-policia-jueces-alarma-cibernetica-ia-137315062.html",
+   "publicat": "2026-12-09T12:52:52.000Z"
+  },
+  {
+   "id": "b6a27ce0c937",
+   "mitja": "Información",
+   "font": "informacion-totes",
+   "icona": "/assets/premsa/informacion.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Pablo Chico, médico de Alicante: \"Tenemos que aprovechar la digitalización y la inteligencia artificial para anticiparnos a las epidemias\"",
+   "url": "https://www.informacion.es/alicante/2026/12/09/pablo-chico-medico-preventivista-alicante-vacunacion-vigilancia-epidemiologica-sanidad-137160324.html",
+   "publicat": "2026-12-09T12:35:15.000Z"
+  },
+  {
+   "id": "49474f4687a3",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Greg Brockman, cofundador de OpenAI, sobre el desarrollo de la IA: “Preferimos no construir la superinteligencia a que rinda el control de la humanidad”",
+   "url": "https://www.lavanguardia.com/neo/ia/20261209/11703891/greg-brockman-cofundador-openai-desarrollo-ia-construir-superinteligencia-control-humanidad.html",
+   "publicat": "2026-12-09T12:21:34.000Z"
+  },
+  {
+   "id": "15416bd39ea2",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Red.es respalda con un millón la incorporación de IA conversacional en la plataforma de gestión de compras de Fullstep",
+   "url": "https://cincodias.elpais.com/companias/2026-12-09/redes-respalda-con-un-millon-la-incorporacion-de-ia-conversacional-en-la-plataforma-de-gestion-de-compras-de-fullstep.html",
+   "publicat": "2026-12-09T12:02:59.000Z"
+  },
+  {
+   "id": "e1989fb9a97a",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Cora llega a Canva: su IA creativa capaz de diseñar a partir de una idea",
+   "url": "https://cincodias.elpais.com/smartlife/lifestyle/2026-12-09/cora-canva-nueva-ia-creativa.html",
+   "publicat": "2026-12-09T12:00:00.000Z"
+  },
+  {
+   "id": "f0921665da30",
+   "mitja": "Diario de Mallorca",
+   "font": "diariodemallorca",
+   "icona": "/assets/premsa/diario-de-mallorca.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La IA mapea estados cerebrales compartidos para predecir crisis epilépticas",
+   "url": "https://www.diariodemallorca.es/tendencias21/2026/12/09/ia-mapea-estados-cerebrales-compartidos-137311416.html",
+   "publicat": "2026-12-09T11:47:36.000Z"
+  },
+  {
+   "id": "fa5f95d53692",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "L'Ibex 35 obri amb una pujada del 0,18 % amb Nvidia i la Fed en el focus",
+   "url": "https://www.levante-emv.com/en-valencia/2026/12/09/libex-35-obri-amb-pujada-137309869.html",
+   "publicat": "2026-12-09T11:26:35.000Z"
+  },
+  {
+   "id": "bf086b503afd",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La amenaza de la IA contra el cifrado de las criptomonedas provoca que Bitcoin alcance mínimos históricos",
+   "url": "https://www.lavanguardia.com/neo/ia/20261209/11703799/amenaza-ia-cifrado-criptomonedas-bitcoin-minimos-historicos.html",
+   "publicat": "2026-12-09T10:48:26.000Z"
+  },
+  {
+   "id": "7d88f73dc7dd",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La inteligencia artificial de OpenAI asegura haber resuelto el último gran enigma de la conjetura de Poincaré",
+   "url": "https://www.levante-emv.com/tendencias21/2026/12/09/inteligencia-artificial-openai-asegura-haber-137306345.html",
+   "publicat": "2026-12-09T10:28:00.000Z"
+  },
+  {
+   "id": "03ab40b2efa8",
+   "mitja": "Última Hora",
+   "font": "ultimahora-totes",
+   "icona": "/assets/premsa/ultima-hora.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Anthropic prohíbe el uso de Claude para crear ataques criptográficos",
+   "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/09/2766237/anthropic-prohibe-uso-claude-para-crear-ataques-criptograficos.html",
+   "publicat": "2026-12-09T09:49:04.000Z"
+  },
+  {
+   "id": "96712fccf2e5",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Muse llega a España: así funciona el agente de IA de Meta que gestiona tareas y realiza compras por ti",
+   "url": "https://www.lavanguardia.com/neo/ia/20261209/11703713/muse-llega-espana-agente-ia-meta-gestiona-tareas-compras.html",
+   "publicat": "2026-12-09T09:36:13.000Z"
+  },
+  {
+   "id": "f4ec45000f8f",
+   "mitja": "Información",
+   "font": "informacion-totes",
+   "icona": "/assets/premsa/informacion.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Turrones Picó resucita con inteligencia artificial al mítico abuelo de sus anuncios de Navidad de los 80",
+   "url": "https://www.informacion.es/alacanti/2026/12/09/turrones-pico-abuelo-anuncio-navidad-inteligencia-artificial-jijona-137303100.html",
+   "publicat": "2026-12-09T09:12:46.000Z"
+  },
   {
    "id": "31e2eb9fd6e3",
    "mitja": "Información",
@@ -45,7 +177,9 @@
    "ambit": "estatal",
    "titol": "Samsung hace la mayor compra de su historia para enfriar los centros de datos de la inteligencia artificial",
    "url": "https://www.eldiario.es/tecnologia/samsung-mayor-compra-historia-enfriar-centros-datos-inteligencia-artificial_1_13723313.html",
-   "publicat": "2026-12-09T08:47:14.000Z"
+   "publicat": "2026-12-09T08:47:14.000Z",
+   "noticia": "samsung-compra-modexus-refrigeracio-centres-dades",
+   "noticiaTitol": "Samsung farà la compra més gran de la seva història per refredar centres de dades d'IA"
   },
   {
    "id": "8af1449e009b",
@@ -219,7 +353,7 @@
    "icona": "/assets/premsa/la-vanguardia.webp",
    "llengua": "es",
    "ambit": "catala",
-   "titol": "Microsoft: “la IA avanza más rápido que nuestra capacidad para garantizar la seguridad”",
+   "titol": "Microsoft: “La IA avanza más rápido que nuestra capacidad para garantizar la seguridad”",
    "url": "https://www.lavanguardia.com/vida/20261208/11703359/microsoft-ia-avanza-mas-rapido-nuestra-capacidad-garantizar-seguridad.html",
    "publicat": "2026-12-08T18:35:32.000Z"
   },
@@ -2634,140 +2768,6 @@
    "titol": "Bojos per la IA, però amb trellat",
    "url": "https://www.apuntmedia.es/programes/codi-valencia/bojos-ia-trellat_135_1912830.html",
    "publicat": "2026-12-03T07:51:57.000Z"
-  },
-  {
-   "id": "c339e336c77f",
-   "mitja": "Levante-EMV",
-   "font": "levante-totes",
-   "icona": "/assets/premsa/levante-emv.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Foro España 360: financiación, cambio climático, inmigración e IA centran el debate en clave territorial de la primera jornada",
-   "url": "https://www.levante-emv.com/economia/2026/12/03/directo-foro-espana-360-madrid-137126581.html",
-   "publicat": "2026-12-03T07:30:59.000Z"
-  },
-  {
-   "id": "cf38c427ecf7",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "El gran riesgo del futuro es que no se genere suficiente IA para todos y deba racionarse",
-   "url": "https://www.lavanguardia.com/vida/20261203/11698885/smr.html",
-   "publicat": "2026-12-03T07:00:00.000Z"
-  },
-  {
-   "id": "10da0ce73be5",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "El 36% de las grandes empresas europeas ya ha superado su presupuesto anual para utilizar la inteligencia artificial",
-   "url": "https://www.elperiodico.com/es/economia/20261203/grandes-empresas-europeas-superan-presupuesto-anual-para-utilizar-inteligencia-artificial-137105732",
-   "publicat": "2026-12-03T06:01:04.000Z"
-  },
-  {
-   "id": "de5713d75553",
-   "mitja": "Ara",
-   "font": "ara",
-   "icona": "/assets/premsa/ara.svg",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "La gestoria catalana amb IA Melso viatjarà a Silicon Valley",
-   "url": "https://www.ara.cat/economia/tecnologia/gestoria-catalana-ia-melso-viatjara-silicon-valley_1_5931189.html",
-   "publicat": "2026-12-03T06:00:53.000Z",
-   "noticia": "melso-gestoria-ia-y-combinator",
-   "noticiaTitol": "La gestoria catalana Melso, que porta la comptabilitat amb agents d'IA, entra a Y Combinator"
-  },
-  {
-   "id": "0704f958acb6",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Huang reconoce que se desviaron a China chips de IA de Nvidia",
-   "url": "https://www.lavanguardia.com/economia/20261203/11699609/huang-reconoce-desviaron-china-chips-ia-nvidia.html",
-   "publicat": "2026-12-03T06:00:00.000Z"
-  },
-  {
-   "id": "f7a8fad41be0",
-   "mitja": "Diari de Girona",
-   "font": "diaridegirona",
-   "icona": "/assets/premsa/diari-de-girona.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Sergio Álvarez Leiva: \"Podrà haver-hi intel·ligència artificial, però algú ha de posar el seny, algú ha de saber si una cosa està bé o no\"",
-   "url": "https://www.diaridegirona.cat/societat/2026/12/03/sergio-alvarez-leiva-podra-haver-137113208.html",
-   "publicat": "2026-12-03T05:30:12.000Z"
-  },
-  {
-   "id": "d4d0fb214ada",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La IA que facilitará dejar de probar medicamentos en ratones y conduce uno de los fundadores de Vueling e Iryo",
-   "url": "https://www.elperiodico.com/es/economia/20261203/organaid-ia-facilitara-dejar-probar-medicamentos-ratones-136845653",
-   "publicat": "2026-12-03T05:01:10.000Z"
-  },
-  {
-   "id": "5f2db2e66a72",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Los clientes VIP de Bankinter multiplican por cuatro su inversión en Anthropic de la mano del 'rey' español de las startups",
-   "url": "https://www.elperiodico.com/es/economia/20261203/programado-clientes-vip-bankinter-multiplican-137097246",
-   "publicat": "2026-12-03T05:00:48.000Z"
-  },
-  {
-   "id": "3f7b4c8355a7",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Huang se compromete ante el Senado a reforzar el control interno en Nvidia para evitar el contrabando de chips a China",
-   "url": "https://elpais.com/us/2026-12-03/huang-se-compromete-ante-el-senado-a-reforzar-el-control-interno-en-nvidia-para-evitar-el-contrabando-de-chips-a-china.html",
-   "publicat": "2026-12-03T04:43:49.000Z"
-  },
-  {
-   "id": "fbef07b9b972",
-   "mitja": "Diari d'Andorra",
-   "font": "diariandorra",
-   "icona": "/assets/premsa/diari-d-andorra.ico",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Mare IA",
-   "url": "https://www.diariandorra.ad/opinio/foc-i-lloc/261203/mare-ia_210208.html",
-   "publicat": "2026-12-03T04:42:42.000Z"
-  },
-  {
-   "id": "6138b8c7b8a2",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "El empleo se transforma en la era de la IA",
-   "url": "https://cincodias.elpais.com/opinion/2026-12-03/el-empleo-se-transforma-en-la-era-de-la-ia.html",
-   "publicat": "2026-12-03T04:40:00.000Z"
-  },
-  {
-   "id": "cf50638fefd4",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Autentic AI, una startup para estudios de mercado inteligentes",
-   "url": "https://www.lavanguardia.com/dinero/20261203/11695959/autentic-ai-startup-estudios-mercado-inteligentes.html",
-   "publicat": "2026-12-03T02:00:00.000Z"
   }
  ]
 }
