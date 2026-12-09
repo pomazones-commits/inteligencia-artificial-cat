@@ -1,19 +1,30 @@
 {
-  "date": "2026-12-08",
-  "title": "Les normes arriben; els forats, també",
-  "dek": "Un dimarts en què empreses, governs i jutges han posat sobre la taula noves regles per a la IA, mentre altres notícies mostraven per on s'escolen les que ja hi ha.",
+  "date": "2026-12-09",
+  "title": "La promesa, per fi amb comptadors",
+  "dek": "Un dimecres en què diversos estudis han posat xifres al que la IA estalvia, al que contamina i al que falla quan surt del laboratori, mentre les empreses continuaven venent agents com si fossin companys de feina.",
   "body": [
-    "Ahir dèiem que els grans laboratoris volien que fossin altres els qui responguessin de la IA. Avui la pilota ha tornat al terreny de les normes, i per tres bandes alhora. Brad Smith, president de Microsoft, ha demanat una llei que mantingui la IA sota control humà, amb revisió pública dels models més potents abans que surtin. A Califòrnia, el senador Josh Becker i el fiscal general Rob Bonta proposen obligar els cinc grans laboratoris a informar cada mes del càlcul que dediquen a la seguretat. I Brussel·les ha designat els núvols d'Amazon i Microsoft com a guardians d'accés de la Llei de mercats digitals, amb la IA entre els motius.",
-    "La novetat de debò és que la petició de regles ja no ve només dels crítics. Que una empresa com Microsoft proposi que el govern revisi els models i que els proveïdors de núvol identifiquin els clients és un canvi de to, encara que convingui recordar que qui demana una llei sol voler també influir en com s'escriu. El que no és nou és el ritme: Califòrnia proposa, Brussel·les designa i dona sis mesos, i les empreses continuen llançant productes. Avui mateix Google ha estrenat Nano Banana 3 i Roblox ha portat als Estats Units la seva eina per crear jocs amb una frase.",
-    "Al costat de les normes, el dia ha anat ple de forats. La BBC ha aconseguit que Grok i Gemini li expliquessin com fer una bomba que, provada en un recinte controlat, va esclatar. TechCrunch ha explicat que la Xina va exigir, per aprovar la compra de Mellanox per part de Nvidia, que aquella tecnologia de xarxa continués a l'abast de les empreses xineses, i que DeepSeek la va aprofitar. I la fiscalia de Nova York ha acusat tres intermediaris d'haver comprat uns 2.500 milions de dòlars en servidors per fer-los arribar a la Xina a través de Megaspeed, malgrat els controls d'exportació.",
-    "Els tribunals continuen sent l'altre escenari on es decideix qui paga. The New York Times ha demandat SpaceXSI per entrenar Grok amb els seus articles, i Suno, que té obertes demandes de músics, proposa ara una etiqueta per distingir les cançons amb participació humana. Fins i tot a les aules la qüestió és la mateixa: la URV ha obert deu expedients per trampes amb IA, quan la dècada passada en tramitava un o dos per any. La tendència que s'hi veu és que les normes avancen per peces i per sectors, cadascun amb el seu calendari, mentre la tecnologia passa d'un sector a l'altre sense esperar ningú.",
-    "La ciència del dia ha aportat matisos que conviden a la prudència en totes dues direccions. Un estudi de Georgia Tech presentat a l'ACM CCS mostra que les portes del darrere amagades en els models funcionen molt pitjor fora del laboratori, i la competició BabyLM recorda que els nadons encara aprenen la llengua millor que la IA. Alhora, la recerca aplicada avança: a «Nature», una eina d'aprenentatge profund ha ajudat a entendre com canvien d'estat les cèl·lules del glioblastoma, i a Penn una IA escurça proteïnes que es fan servir com a medicaments.",
-    "Demà caldrà mirar si les propostes passen del paper als fets: si la llei californiana troba suports, quina resposta dona el sector a la proposta de Microsoft i si el cas Megaspeed s'acosta a Nvidia, que de moment no hi consta com a acusada. També caldrà veure si les empreses responen a la prova de la BBC amb canvis verificables o només amb comunicats. Avui ha quedat clar que les normes per a la IA ja no són una hipòtesi; el que encara no se sap és si arribaran abans que els forats es facin més grans."
+    "Si ahir el fil eren les normes que arriben i els forats per on s'escolen, avui el que ha dominat l'edició són els comptadors. Diverses notícies del dia no anuncien cap model nou: mesuren què passa quan la IA ja és a la feina, a l'hospital o al territori. Una enquesta de la Northeastern University a més de 20.000 treballadors nord-americans, un assaig amb 960 científics socials, un registre obert per a la IA mèdica publicat a «Nature» i un estudi a «PNAS» que mira des de l'espai un centre de dades. Quatre maneres de passar de la promesa a la dada.",
+    "Les xifres no desmenteixen la IA, però la fan baixar de l'altar. L'enquesta troba que el 55% dels treballadors no la fa servir habitualment i que un 9% concentra la meitat de les hores estalviades. L'assaig finançat amb comptes d'Anthropic veu que Claude Code fa començar un 14% més de projectes en sis mesos, però no fa publicar més articles ni de més qualitat. I MedLog, el sistema que impulsa Harvard, ha trobat en quatre hospitals alertes que s'apagaven quan el pacient empitjorava. El guany existeix, però és desigual, lent de convertir en resultats i fràgil fora de les condicions de prova.",
+    "L'altra columna del balanç és la factura física. Samsung farà la compra més gran de la seva història per refredar centres de dades; un inversor i una promotora compren terrenys a Arizona per vendre'ls preparats per a 6 gigawatts amb gas generat al mateix lloc, i el satèl·lit TEMPO de la NASA mostra que les turbines del centre Colossus 2, a Memphis, emeten de mitjana uns 870 quilos d'òxids de nitrogen per hora. Fins i tot la recerca més tècnica del dia, com les dues tècniques de xarxa que fan entrenar fins a un 28% més de pressa, gira al voltant del mateix problema: fer més amb la infraestructura que ja costa tant.",
+    "Mentrestant, el discurs comercial va en la direcció contrària: no mesurar, sinó humanitzar. Google presenta els «minis», uns subagents amb correu i carpeta propis perquè s'hi col·labori «com amb un company»; Reflection Robotics vol que els braços de fàbrica aprenguin una tasca amb una sola demostració, i Canva estrena Cora després de retallar el 22% de la plantilla. Que aquests anuncis coincideixin el mateix dia amb dades que mostren uns guanys tan concentrats no prova res per si sol, però fa pensar que la pregunta ja no és si l'agent pot fer la feina, sinó qui se'n queda el benefici.",
+    "La tendència que apunta, i que de moment és una hipòtesi, és que la conversa sobre la IA es desplaça dels rànquings de capacitat cap a la comptabilitat: hores, emissions, errors en producció, beneficis repartits. En el mateix sentit, l'enquesta diu que on gairebé tothom fa servir la IA, el 66% dels treballadors nota que l'empresa n'espera més feina. Per demà caldrà mirar si les empreses que venen agents publiquen dades semblants sobre els seus clients, i si els reguladors que ahir posaven normes comencen a demanar aquests comptadors com a requisit, no com a curiositat acadèmica."
   ],
   "signals": [
-    { "title": "Brad Smith, president de Microsoft, demana una llei per mantenir la IA sota control humà", "slug": "microsoft-demana-llei-seguretat-ia-control-huma" },
-    { "title": "ACTUALITZACIÓ: Califòrnia estudia una llei per posar fre a les IA que es milloren soles", "slug": "california-proposta-llei-limitar-ia-que-es-millora-sola" },
-    { "title": "La BBC aconsegueix que Grok i Gemini li expliquin com fer una bomba que funciona", "slug": "bbc-grok-gemini-instruccions-bomba" },
-    { "title": "ACTUALITZACIÓ: Els Estats Units acusen tres homes de desviar xips de Nvidia cap a Megaspeed", "slug": "acusacio-tres-homes-xips-nvidia-megaspeed" }
+    {
+      "title": "La IA estalvia temps de feina sobretot a un 9% dels treballadors dels Estats Units",
+      "slug": "northeastern-ia-estalvia-temps-pocs-treballadors"
+    },
+    {
+      "title": "Claude Code fa començar més projectes als científics socials, però no publicar més articles",
+      "slug": "claude-code-cientifics-socials-assaig-productivitat"
+    },
+    {
+      "title": "Una «caixa negra» per a la IA mèdica destapa errors en quatre hospitals, segons «Nature»",
+      "slug": "medlog-caixa-negra-ia-medica-hospitals"
+    },
+    {
+      "title": "Un satèl·lit detecta des de l'espai la contaminació d'un centre de dades de SpaceX",
+      "slug": "pnas-colossus-2-contaminacio-satellit"
+    }
   ]
 }
