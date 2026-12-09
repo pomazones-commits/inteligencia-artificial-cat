@@ -1,6 +1,6 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-09T05:09:24.170Z",
+ "actualitzat": "2026-12-09T05:14:16.964Z",
  "fonts": 44,
  "articles": [
   {
@@ -13,6 +13,17 @@
    "titol": "La nueva amenaza cuántica de la IA pone en alerta al sector bancario",
    "url": "https://www.lavanguardia.com/economia/20261209/11703346/nueva-amenaza-cuantica-ia-pone-alerta-sector-bancario.html",
    "publicat": "2026-12-09T05:00:00.000Z"
+  },
+  {
+   "id": "ce911c68dbd2",
+   "mitja": "Diari d'Andorra",
+   "font": "diariandorra",
+   "icona": "/assets/premsa/diari-d-andorra.ico",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Conferència sobre IA al servei de l’empresa",
+   "url": "https://www.diariandorra.ad/nacional/261209/conferencia-sobre-ia-servei-l-empresa_210633.html",
+   "publicat": "2026-12-09T04:56:52.000Z"
   },
   {
    "id": "638a20525430",
@@ -2757,17 +2768,6 @@
    "titol": "Líderes de la UE y grandes tecnológicas sellan en París una alianza para impulsar la soberanía digital europea en IA",
    "url": "https://elpais.com/tecnologia/2026-12-02/lideres-de-la-ue-y-grandes-tecnologicas-sellan-en-paris-una-alianza-para-impulsar-la-soberania-digital-europea-en-ia.html",
    "publicat": "2026-12-02T19:55:29.000Z"
-  },
-  {
-   "id": "9d5be3f2eae1",
-   "mitja": "Ara",
-   "font": "ara",
-   "icona": "/assets/premsa/ara.svg",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "“Que no hi hagi alternativa a la IA resulta aclaparador”",
-   "url": "https://llegim.ara.cat/comic/marcos-prior-danide-premi-ara-ia-hypertrofia_128_5929841.html",
-   "publicat": "2026-12-02T19:55:12.000Z"
   }
  ]
 }
