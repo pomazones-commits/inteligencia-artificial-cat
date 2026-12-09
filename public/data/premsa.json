@@ -1,8 +1,52 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-09T17:13:41.484Z",
+ "actualitzat": "2026-12-09T21:48:06.496Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "14591751e692",
+   "mitja": "Información",
+   "font": "informacion-totes",
+   "icona": "/assets/premsa/informacion.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Inteligencia artificial, cuidados e inercia sanitaria",
+   "url": "https://www.informacion.es/opinion/2026/12/09/inteligencia-artificial-cuidados-inercia-sanitaria-137322032.html",
+   "publicat": "2026-12-09T21:00:21.000Z"
+  },
+  {
+   "id": "4288abcc1ddd",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "En l'any de la IA això va ser el més buscat a Google el 2026 pels espanyols",
+   "url": "https://www.elnacional.cat/ca/tecnologia/en-any-ia-aixo-va-ser-mes-buscat-google-2026-espanyols_1738011_102.html",
+   "publicat": "2026-12-09T21:00:00.000Z"
+  },
+  {
+   "id": "8feab3b6203b",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Escrivá pide un acuerdo global sobre la IA aunque recuerda que es solo software",
+   "url": "https://www.lavanguardia.com/economia/20261209/11704438/escriva-pide-acuerdo-global-sobre-ia-recuerda-software.html",
+   "publicat": "2026-12-09T19:58:32.000Z"
+  },
+  {
+   "id": "1bf9970961f7",
+   "mitja": "El Nacional",
+   "font": "elnacional-oneconomia",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Canva presenta Cora, el seu nou agent d'IA",
+   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/canva-presenta-cora-seu-nou-agent-ia_1737936_102.html",
+   "publicat": "2026-12-09T18:04:04.000Z"
+  },
   {
    "id": "449812398f5c",
    "mitja": "El País",
@@ -2722,50 +2766,6 @@
    "titol": "Anthropic, Google y OpenAI respaldan la adopción de criptografía postcuántica para proteger infraestructura digital",
    "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/03/2763059/anthropic-google-openai-respaldan-adopcion-criptografia-postcuantica-para-proteger-infraestructura-digital.html",
    "publicat": "2026-12-03T11:25:00.000Z"
-  },
-  {
-   "id": "71c7c5c24509",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Meta castigará sin visibilidad a los usuarios de Instagram y Facebook que publiquen fotos o vídeos de IA sin indicarlo",
-   "url": "https://www.lavanguardia.com/neo/ia/20261203/11699842/meta-visibilidad-usuarios-instagram-facebook-fotos-videos-ia-indicarlo.html",
-   "publicat": "2026-12-03T11:07:09.000Z"
-  },
-  {
-   "id": "3cd104da89d5",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "El bitcoin cae a mínimos de dos años por el temor a que la IA amenace la seguridad del encriptado de internet",
-   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-03/el-bitcoin-cae-a-minimos-de-dos-anos-por-el-temor-a-que-la-ia-amenace-la-seguridad-del-encriptado-de-internet.html",
-   "publicat": "2026-12-03T11:06:18.000Z"
-  },
-  {
-   "id": "b86afdff9ee8",
-   "mitja": "El Nacional",
-   "font": "elnacional-totes",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Mustafa Suleyman, CEO de Microsoft AI, assegura: \"La IA ja està deixant algunes persones sense feina\"",
-   "url": "https://www.elnacional.cat/ca/tecnologia/mustafa-suleyman-ceo-microsoft-ai-assegura-ia-ja-esta-deixant-algunes-persones-sense-feina_1735134_102.html",
-   "publicat": "2026-12-03T11:00:00.000Z"
-  },
-  {
-   "id": "d9d8b4d183f7",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "GPT-6.2 Astra de OpenAI hackea el test de ciberseguridad más sofisticado de Reino Unido en cinco horas",
-   "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/03/2763023/gpt-astra-openai-hackea-test-ciberseguridad-mas-sofisticado-reino-unido-cinco-horas.html",
-   "publicat": "2026-12-03T10:53:00.000Z"
   }
  ]
 }
