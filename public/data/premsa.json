@@ -1,8 +1,85 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-08T19:08:40.938Z",
+ "actualitzat": "2026-12-09T05:09:24.170Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "f047611cf656",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La nueva amenaza cuántica de la IA pone en alerta al sector bancario",
+   "url": "https://www.lavanguardia.com/economia/20261209/11703346/nueva-amenaza-cuantica-ia-pone-alerta-sector-bancario.html",
+   "publicat": "2026-12-09T05:00:00.000Z"
+  },
+  {
+   "id": "638a20525430",
+   "mitja": "El Periódico",
+   "font": "elperiodico",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "La IA: treball, sí; ofici, no",
+   "url": "https://www.elperiodico.cat/opinio/20261209/ia-treball-ofici-137298726",
+   "publicat": "2026-12-09T00:02:18.000Z"
+  },
+  {
+   "id": "921d75d45c9f",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Anthropic bloquea a Claude para evitar ataques contra el cifrado",
+   "url": "https://www.levante-emv.com/vida-y-estilo/tecnologia/2026/12/08/anthropic-bloquea-claude-evitar-ataques-137298424.html",
+   "publicat": "2026-12-08T22:56:08.000Z"
+  },
+  {
+   "id": "27e6eb53fe49",
+   "mitja": "El Periódico",
+   "font": "elperiodico",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Óscar Díez, cap del sector de computació quàntica de la Comissió Europea: \"Si no fem res ara en quàntica, en 10 anys estarem per darrere, com amb la IA\"",
+   "url": "https://www.elperiodico.cat/economia/20261209/oscar-diez-cap-sector-computacio-137298701",
+   "publicat": "2026-12-08T22:49:28.000Z"
+  },
+  {
+   "id": "52051382425a",
+   "mitja": "El Mundo",
+   "font": "elmundo-tec",
+   "icona": "/assets/premsa/el-mundo.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Microsoft alerta de que la IA está \"escapándose del control humano\" y pide más regulación",
+   "url": "https://www.elmundo.es/tecnologia/innovacion/2026/12/08/6b18821721efa08c278b4576.html",
+   "publicat": "2026-12-08T22:19:33.000Z"
+  },
+  {
+   "id": "2eedd0fdf0ba",
+   "mitja": "3CatInfo",
+   "font": "3catinfo",
+   "icona": "/assets/premsa/3catinfo.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Els EUA acusen tres persones de desviar tecnologia de Nvidia cap a la Xina a través de Megaspeed",
+   "url": "https://www.3cat.cat/3catinfo/els-eua-acusen-tres-persones-de-desviar-tecnologia-de-nvidia-cap-a-la-xina-a-traves-de-megaspeed/noticia/3444218",
+   "publicat": "2026-12-08T21:27:00.000Z"
+  },
+  {
+   "id": "ac47f242a20a",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Sam Altman assegura que la IA avança a un ritme «sorprenent» i a finals del 2027 ho tornarà a canviar tot",
+   "url": "https://www.elnacional.cat/ca/tecnologia/sam-altman-assegura-ia-avanca-ritme-assenyat-finals-2027-ho-canviara-tot-altra-vegada_1737387_102.html",
+   "publicat": "2026-12-08T20:04:53.000Z"
+  },
   {
    "id": "86f9e98bb14a",
    "mitja": "Cinco Días",
@@ -2691,83 +2768,6 @@
    "titol": "“Que no hi hagi alternativa a la IA resulta aclaparador”",
    "url": "https://llegim.ara.cat/comic/marcos-prior-danide-premi-ara-ia-hypertrofia_128_5929841.html",
    "publicat": "2026-12-02T19:55:12.000Z"
-  },
-  {
-   "id": "dda06e3b28c1",
-   "mitja": "Valencia Plaza",
-   "font": "valenciaplaza",
-   "icona": "/assets/premsa/valencia-plaza.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Tierra de empresas | À Punt Ràdio estrena 'Codi Valencià', pódcast dedicado a la IA",
-   "url": "https://valenciaplaza.com/valenciaplaza/tierra-de-empresas/a-punt-radio-estrena-codi-valencia-podcast-dedicado-a-la-ia-2026-12-02",
-   "publicat": "2026-12-02T19:44:25.000Z"
-  },
-  {
-   "id": "01a748f5ecf0",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "El uso de la IA crece hasta el 24% en la empresa catalana",
-   "url": "https://www.lavanguardia.com/economia/20261202/11699320/ia-crece-24-empresa-catalana.html",
-   "publicat": "2026-12-02T18:36:45.000Z"
-  },
-  {
-   "id": "631e604f0890",
-   "mitja": "Ara",
-   "font": "ara",
-   "icona": "/assets/premsa/ara.svg",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Un assaig sobre el ‘hype’ de la IA, Premi ARA de Còmic",
-   "url": "https://llegim.ara.cat/comic/premi-ara-comic-hype-ia-marcos-prior-danide_1_5929667.html",
-   "publicat": "2026-12-02T18:31:53.000Z"
-  },
-  {
-   "id": "a366603c6d64",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Santander plantea despedir a 2.308 trabajadores de su filial tecnológica, más de la mitad afectados por la IA y la digitalización",
-   "url": "https://www.elperiodico.com/es/economia/20261202/santander-plantea-despedir-2-308-137116135",
-   "publicat": "2026-12-02T18:28:00.000Z"
-  },
-  {
-   "id": "8500f8d4b27e",
-   "mitja": "Levante-EMV",
-   "font": "levante-totes",
-   "icona": "/assets/premsa/levante-emv.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La IA descubre cómo burlar la censura de Internet impuesta por los gobiernos: lo ha logrado en China, Irán y otros países",
-   "url": "https://www.levante-emv.com/tendencias21/2026/12/02/ia-descubre-burlar-censura-internet-137115337.html",
-   "publicat": "2026-12-02T18:11:53.000Z"
-  },
-  {
-   "id": "e996f5e5a230",
-   "mitja": "El Nacional",
-   "font": "elnacional-totes",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "El cas de The New York Times demostra que detectar textos escrits amb IA és gairebé impossible",
-   "url": "https://www.elnacional.cat/ca/tecnologia/cas-the-new-york-times-demostrat-detectar-textos-escrits-ia-es-impossible_1734860_102.html",
-   "publicat": "2026-12-02T18:02:00.000Z"
-  },
-  {
-   "id": "b8b0c9cbeda8",
-   "mitja": "Información",
-   "font": "informacion-totes",
-   "icona": "/assets/premsa/informacion.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La IA avanza más rápido que la capacidad de la sociedad para utilizarla con seguridad: expertos alertan en Elche de sus riesgos",
-   "url": "https://www.informacion.es/elche/2026/12/02/ia-avanza-rapido-sociedad-premios-umh-elche-137112659.html",
-   "publicat": "2026-12-02T17:49:30.000Z"
   }
  ]
 }
