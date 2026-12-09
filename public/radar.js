@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Barcelona",
+    "category": "IA I SOCIETAT",
+    "date": "09.12.2026",
+    "title": "Salesforce incorpora el català a les seves aplicacions al núvol per a empreses i administracions",
+    "summary": "L'empresa nord-americana, que ven programari de gestió de clients i agents d'IA, ho ha anunciat durant la visita del president Salvador Illa a la seva seu de Nova York. Fins ara el català només hi arribava amb adaptacions de tercers.",
+    "detail": "Que les eines digitals que fan servir cada dia empreses i administracions funcionin en català és una de les condicions perquè la llengua no quedi arraconada a la feina. Les grans plataformes de programari al núvol, que cada vegada porten més funcions d'IA, sovint no l'inclouen o només ho fan a través d'adaptacions d'altres empreses.\n\nSalesforce, l'empresa de San Francisco coneguda pel seu programari d'atenció al client i de màrqueting, ha incorporat el català de manera nativa a dos dels seus serveis al núvol: un per a empreses privades i un altre per a administracions públiques. Fins ara, el català només hi era disponible amb adaptacions de tercers. La resta d'aplicacions de l'empresa l'aniran afegint a la seva interfície en els propers mesos. L'anunci s'ha fet aquest dimecres durant la visita del president de la Generalitat, Salvador Illa, a la seu de l'empresa a Nova York. Illa ho ha qualificat de «pas de gegant» perquè es pugui viure en català en l'àmbit digital i ha dit que espera que tingui un «efecte catalitzador». Natalia Escobedo, vicepresidenta i directora general de Salesforce a la península Ibèrica, ha explicat que han prioritzat el català perquè Catalunya és un client «molt important».\n\nSalesforce és present a Barcelona des del 2023 i té clients catalans com CaixaBank, Aigües de Barcelona, Fluidra o Ferrer, a més de diversos departaments de la Generalitat, el Servei Català de la Salut i Barcelona de Serveis Municipals. L'any passat l'empresa ja va anunciar que la seva eina per desplegar agents d'IA dins de les organitzacions estaria disponible en català. Que un fabricant d'aquesta mida situï el català per davant d'altres llengües pot servir d'argument perquè altres proveïdors facin el mateix.\n\nL'anunci no concreta quines aplicacions concretes tindran el català ni quan, més enllà dels «propers mesos», ni si les funcions d'IA generativa i els agents respondran en català amb la mateixa qualitat que en anglès. Tampoc no hi ha xifres d'usuaris afectats ni de cap inversió vinculada.",
+    "source": "Catalan News",
+    "url": "https://www.catalannews.com/tech-science/item/salesforce-adds-catalan-to-its-cloud-applications-for-businesses-and-the-public-sector",
+    "image": "./assets/salesforce-catala-aplicacions-nuvol-illa-nova-york-20261209.jpg",
+    "slug": "salesforce-catala-aplicacions-nuvol-illa-nova-york"
+  },
+  {
     "place": "Tarragona",
     "category": "EDUCACIÓ",
     "date": "08.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://rab.cat/2026/12/04/refugiats-guerra-civil-barcelona-ia/",
     "image": "./assets/ia-refugiats-guerra-civil-casa-misericordia-barcelona-20261204.jpg",
     "slug": "ia-refugiats-guerra-civil-casa-misericordia-barcelona"
-  },
-  {
-    "place": "Barcelona",
-    "category": "IA I SOCIETAT",
-    "date": "04.12.2026",
-    "title": "La catalana Mecalux obre un centre d'IA i programari per gestionar magatzems",
-    "summary": "L'empresa de Cornellà de Llobregat (Barcelona) estrena a Gijón unes instal·lacions de 10.000 metres quadrats. Els primers projectes són agents d'IA per als responsables de magatzem i un simulador que calcula l'estoc ideal.",
-    "detail": "Mecalux, el grup de la família Carrillo amb seu a Cornellà de Llobregat (Barcelona), és un dels grans fabricants mundials de sistemes d'emmagatzematge: té 12 centres de producció, 7 de recerca i desenvolupament i més de 5.500 treballadors. Des de fa anys, una part creixent del negoci és el programari que governa els magatzems, i en aquest camp col·labora amb el Centre de Transport i Logística del Massachusetts Institute of Technology (MIT CTL).\n\nSegons informa El Nacional, l'empresa ha obert un centre tecnològic d'IA i programari per a magatzems al Parc Científic Tecnològic de Gijón, en unes instal·lacions de 10.000 metres quadrats. Els primers projectes són una nova generació d'agents d'IA per ajudar els responsables de magatzem en les decisions estratègiques i GENESIS, un simulador desenvolupat amb el MIT que fa servir l'aprenentatge automàtic per provar milers d'escenaris i decidir quin estoc ha de tenir cada magatzem i quan s'ha de reposar, en un entorn virtual que no toca l'operativa real. «L'objectiu és determinar amb rapidesa quines noves tecnologies aporten un valor real a l'operativa dels nostres clients», diu el conseller delegat, Javier Carrillo.\n\nLa logística és un dels sectors on la IA passa més de pressa de la prova pilot a la feina diària. En un informe conjunt de Mecalux i el MIT CTL sobre la IA generativa i els agents als magatzems, el 57% de les organitzacions enquestades esperen que l'any 2028 la IA prengui o executi sola més d'una quarta part de les decisions operatives del magatzem, i el 90% preveuen augmentar-hi la inversió en els propers dos o tres anys.\n\nLa informació no detalla quant ha costat el centre ni quantes persones hi treballaran. Les xifres de l'informe provenen d'una enquesta feta per la mateixa empresa amb el MIT CTL, que rep inversió de Mecalux, i reflecteixen expectatives de les empreses, no resultats mesurats.",
-    "source": "El Nacional (ONE Economia)",
-    "url": "https://www.elnacional.cat/oneconomia/ca/empreses/mecalux-abre-centro-tecnologico-ia-software-almacenes_1735587_102.html",
-    "image": "./assets/mecalux-centre-ia-magatzems-20261204.jpg",
-    "slug": "mecalux-centre-ia-magatzems"
   }
 ];

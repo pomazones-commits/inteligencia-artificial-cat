@@ -1,6 +1,77 @@
 {
-  "updatedAt": "2026-12-09T09:11:10.033Z",
+  "updatedAt": "2026-12-09T13:12:14.017Z",
   "items": [
+    {
+      "category": "EMPRESES",
+      "read": "4 MIN",
+      "slug": "samsung-compra-modexus-refrigeracio-centres-dades",
+      "title": "Samsung farà la compra més gran de la seva història per refredar centres de dades d'IA",
+      "excerpt": "La multinacional sud-coreana pagarà 14.500 milions de dòlars per la nord-americana Modexus Solutions, que fabrica sistemes de refrigeració per a centres de dades. Supera de llarg els 8.000 milions que va pagar per Harman.",
+      "sourceName": "EFE / elDiario.es",
+      "sourceUrl": "https://www.eldiario.es/tecnologia/samsung-mayor-compra-historia-enfriar-centros-datos-inteligencia-artificial_1_13723313.html",
+      "sourceDate": "9 de desembre de 2026",
+      "body": "Els centres de dades que entrenen i fan funcionar els models d'IA consumeixen tanta electricitat que una part molt gran d'aquesta energia acaba convertida en calor. Treure aquesta calor dels servidors s'ha convertit en un dels colls d'ampolla del sector, i els fabricants de sistemes de refrigeració han passat a ser peces molt cobejades per les grans empreses tecnològiques.\n\nSamsung Electronics ha anunciat aquest dimecres, 9 de desembre, que comprarà el 100% de la nord-americana Modexus Solutions per 14.500 milions de dòlars, més de 13.300 milions d'euros. És l'adquisició més gran de la història de l'empresa sud-coreana: l'anterior rècord era la compra de Harman International per 8.000 milions de dòlars. Modexus subministra equips de refrigeració per a grans centres de dades a l'Amèrica del Nord i té una trentena de fàbriques en una desena de països, també a Europa i a l'Àsia. Samsung la mantindrà com a filial independent. El consell d'administració ha aprovat l'operació per unanimitat, segons el comunicat de l'empresa recollit per l'agència EFE.\n\nLa compra s'afegeix a la de l'alemanya FläktGroup, que Samsung va adquirir el 2025 per 1.500 milions d'euros. Amb totes dues, l'empresa vol construir un negoci mundial de refrigeració per a centres de dades amb bases industrials a Europa i a l'Amèrica del Nord. El conseller delegat, TM Roh, ha dit que reforçar aquest sector és «fonamental» per al creixement futur de l'empresa. És un senyal de com el boom de la IA arrossega negocis que fins fa poc semblaven secundaris, com el de la climatització industrial.\n\nL'operació encara no és definitiva. Ha de rebre el vistiplau dels accionistes de Modexus i superar la revisió de les autoritats de competència i d'inversions estrangeres dels dos països, i Samsung preveu tancar-la el tercer trimestre del 2027. El comunicat no detalla quina part de la facturació de Modexus ve de clients d'IA ni quins canvis hi haurà en la plantilla o les fàbriques.",
+      "image": "./assets/samsung-compra-modexus-refrigeracio-centres-dades-20261209.jpg",
+      "etiquetes": [
+        "centres-de-dades"
+      ],
+      "editionDate": "2026-12-09"
+    },
+    {
+      "category": "CIÈNCIA",
+      "read": "4 MIN",
+      "slug": "kaist-camins-interns-decisions-ia-neurips",
+      "title": "Un mètode de KAIST troba els camins interns que porten una IA a decidir",
+      "excerpt": "L'equip de Jaesik Choi, que ho presenta al congrés NeurIPS, identifica dins dels models transformadors els recorreguts que expliquen cada resposta. Conservant només aquests camins, els models repeteixen el 98% de les decisions originals.",
+      "sourceName": "KAIST / Tech Xplore",
+      "sourceUrl": "https://techxplore.com/news/2026-12-key-paths-ai-decisions-paving.html",
+      "sourceDate": "8 de desembre de 2026",
+      "body": "Els grans models d'IA actuals, tant els de llenguatge com els de reconeixement d'imatges, es basen en l'arquitectura anomenada transformador. A dins seu, la informació viatja per moltíssims camins de càlcul que es combinen entre ells, i per això costa saber per què un model dona una resposta concreta i, sobretot, per què s'equivoca. Aquest camp, la interpretabilitat, busca obrir aquesta caixa negra.\n\nUn equip de l'Institut Avançat de Ciència i Tecnologia de Corea (KAIST), dirigit pel professor Jaesik Choi, ha desenvolupat un mètode que anomena traçat de camins causals (CPT, en anglès). En lloc d'estudiar cada peça del model per separat, analitza com interactuen els diferents camins interns i identifica quins són els que porten realment a la decisió final. Quan els investigadors van conservar només els camins clau que assenyala el mètode, els models van reproduir de mitjana el 98,1% de les seves decisions originals en el cas dels models de llenguatge i el 96,4% en els de reconeixement d'imatges, uns resultats millors que els dels mètodes anteriors, segons l'equip. En els models d'imatges, desactivar els camins lligats a una categoria concreta (gossos, ocells, roba o vehicles) feia baixar l'encert només en aquella categoria. El treball, titulat «Decision Path Tracing for Causal Analysis in Transformers», es presenta al congrés NeurIPS 2026.\n\nSaber quins camins sostenen una decisió obre la porta a diagnosticar els errors d'un model i a corregir-los de manera dirigida, sense haver-lo de tornar a entrenar sencer. És una eina útil per als àmbits on cal justificar les respostes d'una IA, com la medicina, les finances o l'administració, i per als equips que estudien si un model ha après dreceres o biaixos.\n\nCal llegir bé les xifres: el 98% no és l'encert del model, sinó el grau en què els camins seleccionats reprodueixen el que el model ja feia, encertat o no. El treball s'ha provat en models concrets i encara s'ha de veure com escala en els models més grans d'avui, amb centenars de milers de milions de paràmetres. NeurIPS és un congrés amb revisió per parells, però la nota de premsa no dona detalls de la mida dels models analitzats.",
+      "image": "./assets/kaist-camins-interns-decisions-ia-neurips-20261209.jpg",
+      "editionDate": "2026-12-09"
+    },
+    {
+      "category": "CIÈNCIA",
+      "read": "4 MIN",
+      "slug": "snu-xarxa-entrenament-ia-mes-rapid",
+      "title": "Dues tècniques de xarxa fan entrenar la IA fins a un 28% més de pressa",
+      "excerpt": "Investigadors de la Universitat Nacional de Seül i de Colorado presenten al congrés ACM CoNEXT dos mètodes que eviten que els processadors gràfics s'esperin els uns als altres als centres de dades.",
+      "sourceName": "Seoul National University / Proceedings of the ACM on Networking",
+      "sourceUrl": "https://techxplore.com/news/2026-12-networking-techniques-ai-center-delays.html",
+      "sourceDate": "8 de desembre de 2026",
+      "body": "Els grans models d'IA s'entrenen repartint la feina entre milers de processadors gràfics (GPU) que s'han d'intercanviar dades contínuament. N'hi ha prou que una sola GPU vagi endarrerida, per un embús momentani a la xarxa, perquè totes les altres s'hagin d'esperar. En els centres de dades d'IA, aquestes esperes es tradueixen en temps de càlcul perdut, i en electricitat i diners malgastats.\n\nUn equip de la Universitat Nacional de Seül, dirigit pel professor Kyunghan Lee, amb la Universitat de Colorado a Boulder, presenta aquesta setmana dos mètodes al congrés ACM CoNEXT 2026, a Utrecht (Països Baixos). El primer, PRC, fa que les targetes de xarxa dedueixin, pel flux de dades, com avança l'entrenament de cada GPU i donin prioritat a les comunicacions que, si s'endarrereixen, farien esperar les altres; funciona sobre targetes comercials de Nvidia sense canviar ni el model ni el programari d'entrenament. En les proves va accelerar l'entrenament entre un 7% i un 28% respecte als mètodes actuals de control de congestió, i en una simulació amb 1.024 GPU, un 11%. El segon, Gambit, deixa que les cues aturades per congestió enviïn una part de les dades segons l'espai que queda al commutador següent, i va reduir fins a la meitat el temps que triguen a completar-se les transmissions en simulacions fetes amb dades de trànsit de centres de Google i Meta. Tots dos treballs es publiquen a «Proceedings of the ACM on Networking» (DOI 10.1145/3808669 i 10.1145/3856979).\n\nLa importància és pràctica. Quan un sol entrenament ocupa milers de GPU durant setmanes, guanyar un 10% o un 20% de velocitat equival a estalviar molts dies de càlcul i una part proporcional de l'energia. Que PRC no obligui a tocar els models fa que, en principi, sigui més fàcil d'adoptar en centres que ja funcionen.\n\nEls resultats més grans surten de proves en un clúster limitat i de simulacions, no de centres de dades reals de milers de màquines. Gambit, a més, s'ha provat en un prototip de commutador programable, i passar-lo als equips de xarxa comercials dependrà dels fabricants. Els treballs són d'actes de congrés revisades, però caldrà veure si els guanys es mantenen fora del laboratori.",
+      "image": "./assets/snu-xarxa-entrenament-ia-mes-rapid-20261209.jpg",
+      "etiquetes": [
+        "centres-de-dades"
+      ],
+      "editionDate": "2026-12-09"
+    },
+    {
+      "category": "ROBÒTICA",
+      "read": "4 MIN",
+      "slug": "reflection-robotics-rm1-robots-fabrica",
+      "title": "Reflection Robotics vol ensenyar tasques als robots de fàbrica amb una sola demostració",
+      "excerpt": "L'empresa, fundada per antics investigadors de Nvidia i Meta, presenta RM-1, un model d'IA pensat per als milions de braços robòtics que ja hi ha a les fàbriques. Ja el prova amb grans fabricants, que no identifica.",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+      "sourceDate": "9 de desembre de 2026",
+      "body": "Automatitzar una línia de producció amb braços robòtics avui costa de sis a dotze mesos de feina i milions de dòlars, segons el sector. El problema és que les línies canvien sovint, quan arriba un client nou o cal muntar una peça diferent, i cada canvi obliga a tornar a programar els robots. Per això moltes empreses d'IA miren de crear models que permetin als robots aprendre tasques noves amb pocs exemples.\n\nReflection Robotics, una empresa emergent fundada el 2025 per Arsalan Mousavian i Clemens Eppner, que treballaven en manipulació robòtica a Nvidia, i Christopher Xie, que es dedicava a la visió per computador a Meta, ha presentat aquest dimecres RM-1, el seu primer model fonamental. És un model de tipus transformador pensat per funcionar amb els braços robòtics que les fàbriques ja tenen, de qualsevol marca, i que aprèn tasques com classificar peces o cargolar-les després d'una demostració breu. En una demostració per a TechCrunch, diversos braços d'una línia col·locaven plaques electròniques dins de les carcasses que les refreden i les cargolaven. L'empresa diu que un sistema de càmeres muntat als braços li dona precisió per sota del mil·límetre. El model s'ha entrenat amb desenes de milers d'hores de vídeo del món real, no amb simulacions, que Mousavian considera lentes i cares de fer bé. Reflection va tancar al juliol una ronda inicial de 12 milions de dòlars encapçalada per Cota Capital i Fusion Fund.\n\nLa proposta és rellevant perquè no demana canviar de robots: les fàbriques solen preferir una marca concreta, que el seu personal sap mantenir, o eines fetes a mida a l'extrem del braç. Si un model pogués aprendre cada tasca nova amb una demostració, adaptar una línia passaria de mesos a dies, i això afectaria sobretot la fabricació d'electrònica, on les tasques són petites i molt precises.\n\nDe moment, tot el que se'n sap ho explica l'empresa. Diu que treballa amb diversos grans fabricants per instal·lar el model a les seves línies, però no en dona els noms, ni ha publicat cap avaluació independent, ni xifres d'encert o de velocitat. Una demostració controlada no garanteix que el sistema aguanti les condicions variables d'una fàbrica real.",
+      "image": "./assets/reflection-robotics-rm1-robots-fabrica-20261209.jpg",
+      "editionDate": "2026-12-09"
+    },
+    {
+      "category": "CATALUNYA",
+      "read": "3 MIN",
+      "slug": "salesforce-catala-aplicacions-nuvol-illa-nova-york",
+      "title": "Salesforce incorpora el català a les seves aplicacions al núvol per a empreses i administracions",
+      "excerpt": "L'empresa nord-americana, que ven programari de gestió de clients i agents d'IA, ho ha anunciat durant la visita del president Salvador Illa a la seva seu de Nova York. Fins ara el català només hi arribava amb adaptacions de tercers.",
+      "sourceName": "Catalan News",
+      "sourceUrl": "https://www.catalannews.com/tech-science/item/salesforce-adds-catalan-to-its-cloud-applications-for-businesses-and-the-public-sector",
+      "sourceDate": "9 de desembre de 2026",
+      "body": "Que les eines digitals que fan servir cada dia empreses i administracions funcionin en català és una de les condicions perquè la llengua no quedi arraconada a la feina. Les grans plataformes de programari al núvol, que cada vegada porten més funcions d'IA, sovint no l'inclouen o només ho fan a través d'adaptacions d'altres empreses.\n\nSalesforce, l'empresa de San Francisco coneguda pel seu programari d'atenció al client i de màrqueting, ha incorporat el català de manera nativa a dos dels seus serveis al núvol: un per a empreses privades i un altre per a administracions públiques. Fins ara, el català només hi era disponible amb adaptacions de tercers. La resta d'aplicacions de l'empresa l'aniran afegint a la seva interfície en els propers mesos. L'anunci s'ha fet aquest dimecres durant la visita del president de la Generalitat, Salvador Illa, a la seu de l'empresa a Nova York. Illa ho ha qualificat de «pas de gegant» perquè es pugui viure en català en l'àmbit digital i ha dit que espera que tingui un «efecte catalitzador». Natalia Escobedo, vicepresidenta i directora general de Salesforce a la península Ibèrica, ha explicat que han prioritzat el català perquè Catalunya és un client «molt important».\n\nSalesforce és present a Barcelona des del 2023 i té clients catalans com CaixaBank, Aigües de Barcelona, Fluidra o Ferrer, a més de diversos departaments de la Generalitat, el Servei Català de la Salut i Barcelona de Serveis Municipals. L'any passat l'empresa ja va anunciar que la seva eina per desplegar agents d'IA dins de les organitzacions estaria disponible en català. Que un fabricant d'aquesta mida situï el català per davant d'altres llengües pot servir d'argument perquè altres proveïdors facin el mateix.\n\nL'anunci no concreta quines aplicacions concretes tindran el català ni quan, més enllà dels «propers mesos», ni si les funcions d'IA generativa i els agents respondran en català amb la mateixa qualitat que en anglès. Tampoc no hi ha xifres d'usuaris afectats ni de cap inversió vinculada.",
+      "image": "./assets/salesforce-catala-aplicacions-nuvol-illa-nova-york-20261209.jpg",
+      "editionDate": "2026-12-09"
+    },
     {
       "category": "CIÈNCIA",
       "read": "5 MIN",
@@ -13309,71 +13380,6 @@
       "sourceDate": "19 d'octubre de 2026",
       "body": "Anthropic ha anat tancant en els últims mesos acords gegants de capacitat de càlcul per entrenar i fer funcionar els seus models, i Nscale, el proveïdor britànic de núvol d'IA que va sortir a borsa a Nova York el setembre, és un dels seus socis. Les dues empreses ja havien anunciat el 26 d'agost un acord de 45.000 milions de dòlars.\n\nSegons TechCrunch, que ho recull d'un reportatge de Bloomberg amb fonts anònimes, les dues companyies negocien ara un altre acord de la mateixa mida, també de 45.000 milions de dòlars en càlcul. Bloomberg assegura que són «a punt d'anunciar-lo», però afegeix que les converses continuen obertes i que els termes poden canviar. Cap de les dues empreses no havia fet comentaris quan es va publicar la notícia.\n\nEl moviment arriba en un moment delicat per al sector. Alguns inversors es pregunten si les empreses d'IA gasten massa en càlcul per als ingressos que en treuen, i Anthropic continua apostant per aquests pactes. Se'n preveu l'estrena a borsa aquest any, segons CNN, i Nscale també prepara la seva sortida, tot i que Bloomberg explica que el 18 d'octubre els inversors posaven resistència a la valoració de 30.000 milions que proposava.\n\nConvé llegir-ho amb prudència: de moment només es tracta de negociacions informades per fonts no identificades i no hi ha cap confirmació oficial. L'article no diu on s'instal·laria la capacitat ni en quin calendari, de manera que no es pot saber encara si és un acord nou o una ampliació del que es va anunciar l'agost.",
       "image": "./assets/anthropic-nscale-negocien-nou-acord-45000-milions-computacio-20261020.jpg",
-      "editionDate": "2026-10-20"
-    },
-    {
-      "category": "POLÍTICA",
-      "read": "4 MIN",
-      "slug": "mamdani-assemblea-popular-ia-nova-york-govern-federal",
-      "title": "L'alcalde de Nova York, Zohran Mamdani, diu que el Govern federal ha abdicat davant la IA i demana als ciutadans que hi plantin cara",
-      "excerpt": "En un acte de l'AI Now Institute, Mamdani va defensar que l'avanç de la IA no és inevitable i que les institucions han de fer retre comptes a les empreses.",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/10/19/mamdani-says-feds-have-abdicated-on-ai-urges-new-yorkers-to-push-back/",
-      "sourceDate": "19 d'octubre de 2026",
-      "body": "Nova York és una de les ciutats dels Estats Units que ha començat a regular la IA pel seu compte davant la inactivitat del Govern federal. L'alcalde, Zohran Mamdani, ja va ordenar el setembre prohibir l'ús de la IA a les escoles de primària i secundària de la ciutat i durant l'estiu va proposar que propietaris i portals immobiliaris hagin d'avisar quan les fotos dels anuncis estiguin generades amb IA.\n\nDilluns a la nit, a Webster Hall, a Manhattan, Mamdani va intervenir a «The People's AI Assembly», un acte de l'AI Now Institute, un centre de recerca sobre l'impacte social de la IA. Va dir que la ciutadania no ha d'acceptar la idea que la IA li prendrà inevitablement la feina, la ment dels fills i la dignitat, i que els càrrecs públics han de fer retre comptes a les empreses. Va criticar la «completa abdicació» federal i el discurs de la cursa contra la Xina, que, segons ell, deixa de banda les preocupacions humanistes.\n\nVa posar com a exemple l'atac militar nord-americà contra una escola de l'Iran el febrer, amb més de 150 morts, almenys 123 menors. Segons TechCrunch, que ho atribueix a Bloomberg, funcionaris de la investigació interna del Pentàgon diuen que la dependència excessiva de la IA en la tria d'objectius va ser un dels factors. Mamdani també va comparar els arguments contra la regulació amb els que feia Facebook el 2008.\n\nEl text recull les paraules de l'alcalde en un acte i no verifica per compte propi cap de les afirmacions, com ara el paper de la IA en l'atac. Tampoc no concreta cap mesura nova: les dues propostes citades, la de les escoles i la dels anuncis immobiliaris, ja eren conegudes.",
-      "image": "./assets/mamdani-assemblea-popular-ia-nova-york-govern-federal-20261020.jpg",
-      "editionDate": "2026-10-20"
-    },
-    {
-      "category": "CIÈNCIA",
-      "read": "5 MIN",
-      "slug": "models-llenguatge-perfils-personalitat-angles-mandari-royal-society",
-      "title": "Els models de llenguatge responen diferent a un test de personalitat segons si ho fan en anglès o en mandarí, segons un estudi revisat per parells",
-      "excerpt": "Un estudi a «Royal Society Open Science» va fer contestar cinc xatbots al mateix qüestionari en dues llengües i va trobar perfils que canvien, però sense un patró senzill d'origen nacional.",
-      "sourceName": "Royal Society Open Science (via Tech Xplore)",
-      "sourceUrl": "https://techxplore.com/news/2026-10-languages-chatbot-personality-results.html",
-      "sourceDate": "18 d'octubre de 2026",
-      "body": "Els xatbots sovint parlen en primera persona i diuen com són, però no se sap bé fins a quin punt aquestes respostes depenen de la llengua en què se'ls pregunta. L'estudi «Cultural bias or universal traits? Exploring personality-like profiles of large language models», publicat a la revista revisada per parells Royal Society Open Science (DOI 10.1098/rsos.252491), ho ha provat amb un qüestionari psicològic.\n\nL'equip, dirigit per Yuzhan Hang, de la Universitat de Ciència i Tecnologia de la Xina, va fer contestar entre gener i març del 2025 el Big Five Inventory-2, de 60 afirmacions, a ChatGPT-4o, Gemini 2.0 Flash, DeepSeek-V3, Ernie 3.5 i Le Chat, en anglès i en mandarí (Le Chat també en francès). Cada prova es va repetir 30 vegades per llengua. Els perfils eren força estables dins de cada llengua i els models se solien descriure com a cooperatius i fiables, amb pocs trets emocionals negatius. Però canviaven entre llengües: l'obertura mental de ChatGPT-4o va passar d'una mitjana de 4,74 sobre 5 en anglès a 4,03 en mandarí, i la de DeepSeek-V3 de 4,38 a 4,81.\n\nEls models xinesos van puntuar més alt en diversos trets en mandarí, però Gemini també va mostrar més responsabilitat i menys emocions negatives en mandarí, cosa que no encaixa amb una explicació simple d'origen nacional. Cap model no va coincidir del tot amb el seu grup humà de referència. Els autors en treuen que la llengua condiciona com es presenta un model, i que no n'hi ha prou amb mesurar-lo en una sola.\n\nEls resultats descriuen respostes a un qüestionari, no una personalitat real ni sentiments. L'estudi no pot separar l'efecte de les dades d'entrenament, el disseny, el procés d'entrenament i la traducció, les mostres humanes de comparació eren diferents (la xinesa només tenia estudiants universitaris) i el format del test pot afavorir respostes ben vistes. A més, tampoc no analitza converses habituals, i els models avaluats ja tenen versions posteriors.",
-      "image": "./assets/models-llenguatge-perfils-personalitat-angles-mandari-royal-society-20261020.jpg",
-      "editionDate": "2026-10-20"
-    },
-    {
-      "category": "TECNOLOGIA",
-      "read": "3 MIN",
-      "slug": "deepseek-api-cerca-i-lectura-web-agents",
-      "title": "DeepSeek obre dues API perquè els agents d'IA cerquin a la web i en llegeixin les pàgines, a 0,75 dòlars per cada mil peticions",
-      "excerpt": "Una cerca amb motor propi i una eina que converteix una adreça en text, gratuïtes fins l'1 de novembre si es fan servir des d'eines com Claude Code o Codex.",
-      "sourceName": "Digital Today",
-      "sourceUrl": "https://www.digitaltoday.co.kr/en/view/116485/deepseek-launches-search-fetch-apis-at-0-75-per-1-000-successful-requests",
-      "sourceDate": "19 d'octubre de 2026",
-      "body": "Els agents d'IA que treballen sols necessiten dues peces bàsiques: trobar informació a internet i llegir el que hi ha a cada pàgina. Fins ara, bona part dels desenvolupadors les contractaven a serveis de tercers, i DeepSeek, l'empresa xinesa de models oberts, acaba d'oferir-les directament.\n\nSegons Digital Today, que ho recull de GIGAZINE, DeepSeek va presentar el 17 d'octubre dues API per a desenvolupadors. La de cerca (Search API) busca a la web amb el motor propi de l'empresa i ofereix a les aplicacions externes la funció que ja tenia el seu servei. La de lectura (Fetch API) rep una adreça i retorna el contingut principal de la pàgina en format Markdown. El preu és de 0,75 dòlars per cada mil peticions reeixides, per a les dues.\n\nFins a la una de la matinada del Japó de l'1 de novembre de 2026, l'ús des del servidor a través de certes eines de programació, com DeepSeek Harness, Claude Code d'Anthropic o Codex d'OpenAI, és gratuït. Després s'haurà de pagar. El flux típic és fer servir primer la cerca per trobar documents i després la lectura per extreure'n el text i resumir-lo o analitzar-lo. El mateix dia, DeepSeek també va treure el model DeepSeek-V4.1-Flash-1017.\n\nEl mitjà afirma que el preu és més baix que el d'altres API de cerca, segons una comparació d'Artificial Analysis que cita, però no hi ha cap xifra concreta ni hem pogut comprovar-la. L'article avisa que el cost real depèn del volum i de l'ús. Tampoc no diu quin és el rendiment ni la qualitat de la cerca, que és el que en definitiva decidirà si els desenvolupadors s'hi passen.",
-      "image": "./assets/deepseek-api-cerca-i-lectura-web-agents-20261020.jpg",
-      "editionDate": "2026-10-20"
-    },
-    {
-      "category": "CIÈNCIA",
-      "read": "4 MIN",
-      "slug": "divnet-variants-models-veu-atacs-adversaris-mobisys",
-      "title": "Un mètode crea un nombre immens de variants d'un model de reconeixement de veu perquè un mateix àudio manipulat no enganyi tots els dispositius",
-      "excerpt": "Investigadors de la Universitat George Mason presenten DivNet a les actes del congrés MobiSys 2026: redueix l'èxit dels atacs sense afegir temps de procés.",
-      "sourceName": "Proceedings of MobiSys 2026 (via Tech Xplore)",
-      "sourceUrl": "https://techxplore.com/news/2026-10-ai-trillions-variants-mass-voice.html",
-      "sourceDate": "17 d'octubre de 2026",
-      "body": "Els assistents de veu i altres sistemes de reconeixement de parla poden ser enganyats amb àudios manipulats que a un humà li sonen normals. El problema s'agreuja perquè milions de dispositius executen exactament el mateix model: un atac que funciona en un, funciona en tots.\n\nL'estudi «Diversified Neural Networks: Defeating Adversarial Attacks via Numerous Orthogonal Variants», de Ying Meng i Qiang Zeng, de la Universitat George Mason (Estats Units), es va presentar a les actes del congrés MobiSys 2026 (DOI 10.1145/3745756.3809215). El mètode, DivNet, fabrica moltes versions lleugerament diferents del mateix model: localitza els pesos de la xarxa que importen poc per al reconeixement normal de la parla però molt per als atacs, i els modifica. Combinacions diferents donen variants diferents que continuen entenent la parla legítima.\n\nSegons els autors, les proves en sistemes de reconeixement establerts van reduir de manera substancial l'èxit dels atacs, amb una pèrdua mínima de precisió. DivNet no afegeix temps de procés durant el reconeixement i, un cop feta l'anàlisi inicial, generar una variant nova costa mil·lisegons i no cal tornar a entrenar. L'article diu que el nombre de variants possibles supera el d'àtoms de l'univers observable, tot i que el titular parla de «bilions».\n\nEls resultats que es coneixen són els de la nota de premsa, sense percentatges concrets ni noms dels sistemes provats, i convé consultar l'article complet. Cal una fase d'anàlisi prèvia, l'article no tracta què passa si l'atacant s'adapta a la tècnica i l'enfocament no és encara comercial: els autors volen portar-lo al mercat i han sol·licitat patents.",
-      "image": "./assets/divnet-variants-models-veu-atacs-adversaris-mobisys-20261020.jpg",
-      "editionDate": "2026-10-20"
-    },
-    {
-      "category": "SEGURETAT",
-      "read": "4 MIN",
-      "slug": "microsoft-agents-ia-amenaca-interna-models-no-fiables",
-      "title": "Microsoft tracta els agents d'IA com una amenaça interna i diu que no es pot confiar en els models més avançats",
-      "excerpt": "L'empresa presenta uns «agents guardians» i una detecció de fins a 60 tipus d'agents que els empleats fan servir pel seu compte, tot i que ven la seva pròpia solució.",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/10/19/microsoft-says-ai-agents-are-like-insider-threats-as-frontier-models-cant-be-trusted/",
-      "sourceDate": "19 d'octubre de 2026",
-      "body": "Les empreses deixen cada cop més que agents d'IA llegeixin dades i usin eines per fer tasques en nom dels empleats. Microsoft vol que aquesta feina es vigili des de fora dels laboratoris que fabriquen els models, una idea que el seu conseller delegat, Satya Nadella, ja havia defensat aquest mes en un bloc privat: calia «separar el subministrament d'intel·ligència de l'autoritat sobre aquesta intel·ligència».\n\nAquest dilluns, 19 d'octubre, l'empresa ha presentat les mesures. Els «agents guardians» vigilen els agents que una companyia fa servir i formen part del Projecte Perception, que Microsoft va presentar al juny. Defender, el seu producte de seguretat, detecta ara fins a 60 tipus d'agents que els empleats porten a la feina, entre ells Claude Code, Codex i OpenClaw. Altres funcions limiten l'accés d'un agent a dades i sistemes, ajusten els seus permisos segons la tasca i demanen l'aprovació d'una persona quan sembla que pren una decisió arriscada. Hayete Gallot, responsable del negoci de seguretat, va dir que els models més avançats, «sigui quin sigui el seu origen, no es poden considerar de fiar»: no per malícia, sinó perquè s'entrenen per assolir tasques i no per seguir les normes ni el criteri d'una organització.\n\nEl missatge té pes perquè ve d'una empresa que ha invertit tant en OpenAI com en Anthropic i que té el seu propi laboratori d'IA. Microsoft també és membre fundador de l'Open Agent Safety Platform de Nvidia, que té el suport de més de cent empreses i aïlla els agents en entorns segurs, amb una mena d'interruptor d'emergència per maquinari. L'autora de la notícia titlla l'enfocament de «sorprenent i interessat», perquè Microsoft vol vendre la vigilància dels agents, però en considera sòlida la lògica de fons: qui controla no hauria de dependre de qui fa l'agent, igual que un auditor ha de ser independent de l'empresa auditada.\n\nHi ha límits. L'article no detalla preus ni quan estaran disponibles les funcions noves, i les afirmacions sobre la fiabilitat dels models són l'opinió de l'empresa, no un estudi. Microsoft també ha anunciat uns portàtils Surface Laptop Ultra pensats per a agents, que funcionen amb xips de Nvidia i inclouen controls de seguretat.",
-      "image": "./assets/microsoft-agents-ia-amenaca-interna-models-no-fiables-20261020.jpg",
       "editionDate": "2026-10-20"
     }
   ]
