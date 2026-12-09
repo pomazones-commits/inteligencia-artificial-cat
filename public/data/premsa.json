@@ -1,8 +1,96 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-09T05:14:16.964Z",
+ "actualitzat": "2026-12-09T09:12:05.654Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "31e2eb9fd6e3",
+   "mitja": "Información",
+   "font": "informacion",
+   "icona": "/assets/premsa/informacion.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "El mítico abuelo de Turrones Picó regresa con IA para reivindicar la inteligencia artesanal",
+   "url": "https://www.informacion.es/videos/alacanti/2026/12/09/mitico-abuelo-turrones-pico-regresa-137303221.html",
+   "publicat": "2026-12-09T09:10:15.000Z"
+  },
+  {
+   "id": "2e78e1fd2793",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Nothing presenta Ear (note) y Essential: auriculares de alta gama con grabación e inteligencia artificial",
+   "url": "https://www.elperiodico.com/es/tecnologia/20261209/nothing-presenta-ear-note-essential-137302456",
+   "publicat": "2026-12-09T08:56:48.000Z"
+  },
+  {
+   "id": "a75454e4dbd4",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Elon Musk va avisar a Obama sobre el perill de la IA el 2015: \"Si no fem res, destruirà la humanitat\"",
+   "url": "https://www.elnacional.cat/ca/tecnologia/elon-musk-va-avisar-obama-sobre-perill-ia-2015-si-no-fem-res-destruira-humanitat_1737486_102.html",
+   "publicat": "2026-12-09T08:54:30.000Z"
+  },
+  {
+   "id": "bc0156a08ec3",
+   "mitja": "elDiario.es",
+   "font": "eldiario-tec",
+   "icona": "/assets/premsa/eldiario-es.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Samsung hace la mayor compra de su historia para enfriar los centros de datos de la inteligencia artificial",
+   "url": "https://www.eldiario.es/tecnologia/samsung-mayor-compra-historia-enfriar-centros-datos-inteligencia-artificial_1_13723313.html",
+   "publicat": "2026-12-09T08:47:14.000Z"
+  },
+  {
+   "id": "8af1449e009b",
+   "mitja": "El Nacional",
+   "font": "elnacional-oneconomia",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Anthropic restringeix Claude per protegir el xifrat",
+   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/anthropic-restringeix-claude-protegir-xifrat_1737468_102.html",
+   "publicat": "2026-12-09T08:19:23.000Z"
+  },
+  {
+   "id": "f2c25dc38484",
+   "mitja": "Diario de Mallorca",
+   "font": "diariodemallorca-totes",
+   "icona": "/assets/premsa/diario-de-mallorca.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "El Ibex 35 abre con una subida del 0,18% con Nvidia y la Fed en el foco",
+   "url": "https://www.diariodemallorca.es/economia/2026/12/09/ibex-35-abre-subida-0-137301396.html",
+   "publicat": "2026-12-09T08:04:33.000Z"
+  },
+  {
+   "id": "e7426222f5c4",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "La cautela domina las Bolsas ante la Fed y el examen de Nvidia",
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-09/la-bolsa-y-el-ibex-35.html",
+   "publicat": "2026-12-09T08:02:18.000Z"
+  },
+  {
+   "id": "437aa42138a2",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "El cofundador de la matriz de TikTok dirigirá personalmente el desarrollo de modelos de IA",
+   "url": "https://cincodias.elpais.com/companias/2026-12-09/el-cofundador-de-la-matriz-de-tiktok-dirigira-personalmente-el-desarrollo-de-modelos-de-ia.html",
+   "publicat": "2026-12-09T06:58:54.000Z"
+  },
   {
    "id": "f047611cf656",
    "mitja": "La Vanguardia",
@@ -24,6 +112,17 @@
    "titol": "Conferència sobre IA al servei de l’empresa",
    "url": "https://www.diariandorra.ad/nacional/261209/conferencia-sobre-ia-servei-l-empresa_210633.html",
    "publicat": "2026-12-09T04:56:52.000Z"
+  },
+  {
+   "id": "e0625e8b8a56",
+   "mitja": "Diari de Tarragona",
+   "font": "diaridetarragona",
+   "icona": "/assets/premsa/diari-de-tarragona.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Mosquits i IA: armes contra picades",
+   "url": "https://www.diaridetarragona.com/opinion/calidoscopi/277710/mosquits-i-ia-armes-picades.html",
+   "publicat": "2026-12-09T04:00:00.000Z"
   },
   {
    "id": "638a20525430",
@@ -733,7 +832,7 @@
    "ambit": "catala",
    "titol": "YouTube dejará de pagar las regalías de suscripción por las canciones creadas totalmente con IA",
    "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/07/2765193/youtube-dejara-pagar-regalias-suscripcion-por-canciones-creadas-totalmente-ia.html",
-   "publicat": "2026-12-07T09:21:12.000Z"
+   "publicat": "2026-12-07T09:21:00.000Z"
   },
   {
    "id": "f2230c9b76fd",
@@ -2669,105 +2768,6 @@
    "titol": "Autentic AI, una startup para estudios de mercado inteligentes",
    "url": "https://www.lavanguardia.com/dinero/20261203/11695959/autentic-ai-startup-estudios-mercado-inteligentes.html",
    "publicat": "2026-12-03T02:00:00.000Z"
-  },
-  {
-   "id": "e5863e6920c9",
-   "mitja": "Las Provincias",
-   "font": "lasprovincias",
-   "icona": "/assets/premsa/las-provincias.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Un Grado en Marketing diseñado para el mercado de hoy: la UCV apuesta por la IA y los casos reales desde primero",
-   "url": "https://www.lasprovincias.es/sociedad/educacion/ucv-transforma-grado-marketing-arriba-abajo-adaptarse-20261127133046-nt.html",
-   "publicat": "2026-12-03T01:30:00.000Z"
-  },
-  {
-   "id": "c72fdc325e61",
-   "mitja": "Diari de Girona",
-   "font": "diaridegirona",
-   "icona": "/assets/premsa/diari-de-girona.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "La IA que facilita deixar de provar medicaments en ratolins",
-   "url": "https://www.diaridegirona.cat/societat/2026/12/03/ia-facilita-deixar-provar-medicaments-137123940.html",
-   "publicat": "2026-12-03T00:42:25.000Z"
-  },
-  {
-   "id": "9ff3a821eb39",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Dario Amodei, el fundador de Anthropic que grita “¡Vamos a morir!”",
-   "url": "https://www.lavanguardia.com/opinion/20261203/11699067/ia-anthropic-dario-amodei.html",
-   "publicat": "2026-12-02T23:30:00.000Z"
-  },
-  {
-   "id": "29d2c03296cd",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "“Si no quieres que te sustituya la IA, busca trabajos con mucho lío”",
-   "url": "https://www.lavanguardia.com/lacontra/20261203/11699308/luis-garicano-quieres-te-sustituya-ia-busca-trabajos-lio.html",
-   "publicat": "2026-12-02T23:05:00.000Z"
-  },
-  {
-   "id": "759a4d43a18a",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "La mutación del empleo en tiempos de la IA: 16 millones menos de puestos de oficina y 30 millones más en sanidad y construcción",
-   "url": "https://elpais.com/economia/2026-12-03/la-mutacion-del-empleo-en-tiempos-de-la-ia-16-millones-menos-de-puestos-de-oficina-y-30-millones-mas-en-sanidad-y-construccion.html",
-   "publicat": "2026-12-02T23:01:00.000Z"
-  },
-  {
-   "id": "aa6dec84e48d",
-   "mitja": "El Mundo",
-   "font": "elmundo-tec",
-   "icona": "/assets/premsa/el-mundo.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Instagram restringirá circulación de audios, fotos y videos creados con IA sin etiquetar",
-   "url": "https://www.elmundo.es/tecnologia/2026/12/02/6b10991dfdddff83638b457f.html",
-   "publicat": "2026-12-02T22:26:11.000Z"
-  },
-  {
-   "id": "307d1053b794",
-   "mitja": "Información",
-   "font": "informacion-totes",
-   "icona": "/assets/premsa/informacion.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "“Necesitamos verificadores cualificados de contenidos generados por IA que combatan la desinformación y los discursos de odio en el entorno digital”",
-   "url": "https://www.informacion.es/alicante/2026/12/02/verificadores-inteligencia-artificial-debate-electoral-bulos-bc-136837773.html",
-   "publicat": "2026-12-02T21:30:45.000Z"
-  },
-  {
-   "id": "0957bfe6356e",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "La ‘start-up’ de Oriol Vinyals y el ex científico jefe de Google levanta 1.100 millones para su IA de aprendizaje",
-   "url": "https://elpais.com/economia/2026-12-02/la-start-up-de-oriol-vinyals-y-el-ex-cientifico-jefe-de-google-levanta-1100-millones-para-su-ia-de-aprendizaje.html",
-   "publicat": "2026-12-02T20:24:40.000Z"
-  },
-  {
-   "id": "5eb538fbee1e",
-   "mitja": "El País",
-   "font": "elpais-tec",
-   "icona": "/assets/premsa/el-pais.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Líderes de la UE y grandes tecnológicas sellan en París una alianza para impulsar la soberanía digital europea en IA",
-   "url": "https://elpais.com/tecnologia/2026-12-02/lideres-de-la-ue-y-grandes-tecnologicas-sellan-en-paris-una-alianza-para-impulsar-la-soberania-digital-europea-en-ia.html",
-   "publicat": "2026-12-02T19:55:29.000Z"
   }
  ]
 }
