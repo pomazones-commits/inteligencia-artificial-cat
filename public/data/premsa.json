@@ -1,8 +1,63 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-10T05:13:29.257Z",
+ "actualitzat": "2026-12-10T09:13:45.478Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "efbdfa5c0988",
+   "mitja": "Información",
+   "font": "informacion",
+   "icona": "/assets/premsa/informacion.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Anthropic restringe el trabajo de criptografía de Claude frente a las preocupaciones por el vertiginoso desarrollo de la IA",
+   "url": "https://www.informacion.es/tendencias21/2026/12/10/anthropic-restringe-trabajo-criptografia-claude-137339352.html",
+   "publicat": "2026-12-10T08:40:48.000Z"
+  },
+  {
+   "id": "f32577e86bd8",
+   "mitja": "Diario de Mallorca",
+   "font": "diariodemallorca-totes",
+   "icona": "/assets/premsa/diario-de-mallorca.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "El IBEX 35 cae el 0,20 % tras la apertura, pendiente de la inflación y Nvidia",
+   "url": "https://www.diariodemallorca.es/economia/2026/12/10/ibex-35-cae-0-20-137339191.html",
+   "publicat": "2026-12-10T08:36:18.000Z"
+  },
+  {
+   "id": "be54520d0f56",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Nvidia recorta el salario de Jensen Huang a un dólar y le retira todo incentivo adicional hasta el 2028",
+   "url": "https://www.lavanguardia.com/economia/20261210/11704727/nvidia-recorta-salario-jensen-huang-dolar-le-retira-incentivo-adicional-2028.html",
+   "publicat": "2026-12-10T08:20:25.000Z"
+  },
+  {
+   "id": "4fe56531179c",
+   "mitja": "elDiario.es",
+   "font": "eldiario-tec",
+   "icona": "/assets/premsa/eldiario-es.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Nvidia reduce el salario de Jensen Huang a 1 dólar hasta enero de 2028",
+   "url": "https://www.eldiario.es/tecnologia/nvidia-reduce-salario-jensen-huang-1-dolar-enero-2028_1_13725962.html",
+   "publicat": "2026-12-10T08:17:39.000Z"
+  },
+  {
+   "id": "30332e76f17d",
+   "mitja": "À Punt",
+   "font": "apunt",
+   "icona": "/assets/premsa/a-punt.ico",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Adeu, ratolí; hola, IA",
+   "url": "https://www.apuntmedia.es/programes/codi-valencia/adeu-ratoli-hola-ia_135_1913055.html",
+   "publicat": "2026-12-10T08:00:56.000Z"
+  },
   {
    "id": "9c8f50271ef5",
    "mitja": "El Periódico",
@@ -12,7 +67,9 @@
    "ambit": "catala",
    "titol": "Factorial compra dos nuevas empresas y abre un laboratorio de investigación en IA en Barcelona",
    "url": "https://www.elperiodico.com/es/economia/20261210/factorial-compra-nuevas-empresas-abre-laboratorio-ia-barcelona-137323209",
-   "publicat": "2026-12-10T05:01:09.000Z"
+   "publicat": "2026-12-10T05:01:09.000Z",
+   "noticia": "factorial-compra-kenjo-agyn-laboratori-ia-barcelona",
+   "noticiaTitol": "Factorial compra dues empreses i obre un laboratori d'IA a Barcelona"
   },
   {
    "id": "376a1e8aecf2",
@@ -34,7 +91,9 @@
    "ambit": "catala",
    "titol": "Comunitat Valenciana | Sanidad prepara una red de comités de ética para evaluar la investigación con IA y datos de salud",
    "url": "https://valenciaplaza.com/valenciaplaza/comunitat-valenciana1/sanidad-prepara-una-red-de-comites-de-etica-para-evaluar-la-investigacion-con-ia-y-datos-de-salud",
-   "publicat": "2026-12-10T05:00:06.000Z"
+   "publicat": "2026-12-10T05:00:06.000Z",
+   "noticia": "sanitat-gva-xarxa-comites-etica-recerca-ia-dades-salut",
+   "noticiaTitol": "Sanitat prepara una xarxa de comitès d'ètica per avaluar la recerca valenciana amb IA"
   },
   {
    "id": "e79bbe6c73af",
@@ -90,6 +149,17 @@
    "titol": "Onada d’estafes en cursos d’IA",
    "url": "https://www.diariandorra.ad/nacional/261210/onada-d-estafes-cursos-d-ia_210692.html",
    "publicat": "2026-12-10T04:17:25.000Z"
+  },
+  {
+   "id": "692f70d2320e",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "La senadora de EE UU Elizabeth Warren, inquisidora de Jensen Huang: “Las tostadoras están mejor reguladas que la inteligencia artificial”",
+   "url": "https://elpais.com/us/2026-12-10/la-senadora-de-ee-uu-elizabeth-warren-inquisidora-de-jensen-huang-las-tostadoras-estan-mejor-reguladas-que-la-inteligencia-artificial.html",
+   "publicat": "2026-12-10T03:39:32.000Z"
   },
   {
    "id": "e7016af02d81",
@@ -287,7 +357,7 @@
    "icona": "/assets/premsa/el-nacional.webp",
    "llengua": "ca",
    "ambit": "catala",
-   "titol": "La IA té un problema: un estudi de Harvard revela que només el 2,9 % dels usuaris paga per utilitzar-la",
+   "titol": "La IA té un problema: un estudi de Harvard revela que només el 2,9% dels usuaris paga per utilitzar-la",
    "url": "https://www.elnacional.cat/ca/tecnologia/ia-te-problema-estudi-harvard-revela-nomes-29-usuaris-paga-utilitzar-la_1737732_102.html",
    "publicat": "2026-12-09T14:00:00.000Z"
   },
@@ -465,7 +535,7 @@
    "ambit": "catala",
    "titol": "Elon Musk va avisar a Obama sobre el perill de la IA el 2015: \"Si no fem res, destruirà la humanitat\"",
    "url": "https://www.elnacional.cat/ca/tecnologia/elon-musk-va-avisar-obama-sobre-perill-ia-2015-si-no-fem-res-destruira-humanitat_1737486_102.html",
-   "publicat": "2026-12-09T08:54:30.000Z"
+   "publicat": "2026-12-09T08:54:00.000Z"
   },
   {
    "id": "bc0156a08ec3",
@@ -621,7 +691,7 @@
    "ambit": "catala",
    "titol": "Sam Altman assegura que la IA avança a un ritme «sorprenent» i a finals del 2027 ho tornarà a canviar tot",
    "url": "https://www.elnacional.cat/ca/tecnologia/sam-altman-assegura-ia-avanca-ritme-assenyat-finals-2027-ho-canviara-tot-altra-vegada_1737387_102.html",
-   "publicat": "2026-12-08T20:04:53.000Z"
+   "publicat": "2026-12-08T20:04:00.000Z"
   },
   {
    "id": "86f9e98bb14a",
@@ -2702,72 +2772,6 @@
    "titol": "Huang reconoce que se han introducido chips de Nvidia de contrabando en China",
    "url": "https://www.ultimahora.es/noticias/internacional/2026/12/03/2763249/huang-reconoce-han-introducido-chips-nvidia-contrabando-china.html",
    "publicat": "2026-12-03T15:55:00.000Z"
-  },
-  {
-   "id": "fc31489a864f",
-   "mitja": "Información",
-   "font": "informacion-totes",
-   "icona": "/assets/premsa/informacion.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Jensen Huang, CEO de Nvidia, admite ante el Senado que sus chips llegaron a China de contrabando",
-   "url": "https://www.informacion.es/internacional/2026/12/03/huang-nvidia-congreso-eeuu-espia-contrabando-chips-china-137152258.html",
-   "publicat": "2026-12-03T15:40:32.000Z"
-  },
-  {
-   "id": "b2579f7d4360",
-   "mitja": "Ara",
-   "font": "ara",
-   "icona": "/assets/premsa/ara.svg",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Huang admet que hi va haver desviament de xips de Nvidia a la Xina",
-   "url": "https://www.ara.cat/economia/tecnologia/huang-nega-nvidia-vengues-xips-empreses-desviessin-xina_1_5932318.html",
-   "publicat": "2026-12-03T15:27:32.000Z"
-  },
-  {
-   "id": "f76a6204b823",
-   "mitja": "Levante-EMV",
-   "font": "levante-totes",
-   "icona": "/assets/premsa/levante-emv.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Estados Unidos y los gigantes tecnológicos urgen a reforzar \"de inmediato\" la seguridad de Internet ante los avances de la IA",
-   "url": "https://www.levante-emv.com/internacional/2026/12/03/estados-unidos-gigantes-tecnologicos-urgen-ciberseguridad-internet-cifrado-ia-peligro-google-amazon-137151069.html",
-   "publicat": "2026-12-03T15:17:50.000Z"
-  },
-  {
-   "id": "ad1cc8cac31d",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Crítica de 'Cupertino' (Movistar Plus): la venganza de las series contra los excesos de la IA y sus desarrolladores",
-   "url": "https://www.elperiodico.com/es/ocio-y-cultura/20261203/critica-cupertino-movistar-plus-michelle-y-robert-king-137134780",
-   "publicat": "2026-12-03T15:00:57.000Z"
-  },
-  {
-   "id": "e48510a62129",
-   "mitja": "Información",
-   "font": "informacion-totes",
-   "icona": "/assets/premsa/informacion.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Administraciones y empresas cierran filas ante la IA: transformar la educación para generar nuevas oportunidades",
-   "url": "https://www.informacion.es/economia/2026/12/03/administraciones-empresas-cierran-filas-revolucion-137146036.html",
-   "publicat": "2026-12-03T13:28:17.000Z"
-  },
-  {
-   "id": "37ca9050a490",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Sin talento, la IA se queda en nada: los empresarios catalanes buscan cómo retener a sus jóvenes",
-   "url": "https://www.elperiodico.com/es/economia/20261203/talento-ia-queda-empresarios-catalanes-137130135",
-   "publicat": "2026-12-03T13:21:15.000Z"
   }
  ]
 }
