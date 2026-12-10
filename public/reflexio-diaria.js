@@ -1,32 +1,32 @@
 window.IA_REFLEXIO_DIARIA = {
-  "date": "2026-12-09",
-  "title": "La promesa, per fi amb comptadors",
-  "dek": "Un dimecres en què diversos estudis han posat xifres al que la IA estalvia, al que contamina i al que falla quan surt del laboratori, mentre les empreses continuaven venent agents com si fossin companys de feina.",
+  "date": "2026-12-10",
+  "title": "Els fonaments de formigó i de deute",
+  "dek": "Un dijous en què la IA s'ha mirat sobretot des de baix: els xips que es venen com mai, els centres de dades que s'aturen per falta de diners i la factura de la llum que ja entra al debat polític.",
   "body": [
-    "Si ahir el fil eren les normes que arriben i els forats per on s'escolen, avui el que ha dominat l'edició són els comptadors. Diverses notícies del dia no anuncien cap model nou: mesuren què passa quan la IA ja és a la feina, a l'hospital o al territori. Una enquesta de la Northeastern University a més de 20.000 treballadors nord-americans, un assaig amb 960 científics socials, un registre obert per a la IA mèdica publicat a «Nature» i un estudi a «PNAS» que mira des de l'espai un centre de dades. Quatre maneres de passar de la promesa a la dada.",
-    "Les xifres no desmenteixen la IA, però la fan baixar de l'altar. L'enquesta troba que el 55% dels treballadors no la fa servir habitualment i que un 9% concentra la meitat de les hores estalviades. L'assaig finançat amb comptes d'Anthropic veu que Claude Code fa començar un 14% més de projectes en sis mesos, però no fa publicar més articles ni de més qualitat. I MedLog, el sistema que impulsa Harvard, ha trobat en quatre hospitals alertes que s'apagaven quan el pacient empitjorava. El guany existeix, però és desigual, lent de convertir en resultats i fràgil fora de les condicions de prova.",
-    "L'altra columna del balanç és la factura física. Samsung farà la compra més gran de la seva història per refredar centres de dades; un inversor i una promotora compren terrenys a Arizona per vendre'ls preparats per a 6 gigawatts amb gas generat al mateix lloc, i el satèl·lit TEMPO de la NASA mostra que les turbines del centre Colossus 2, a Memphis, emeten de mitjana uns 870 quilos d'òxids de nitrogen per hora. Fins i tot la recerca més tècnica del dia, com les dues tècniques de xarxa que fan entrenar fins a un 28% més de pressa, gira al voltant del mateix problema: fer més amb la infraestructura que ja costa tant.",
-    "Mentrestant, el discurs comercial va en la direcció contrària: no mesurar, sinó humanitzar. Google presenta els «minis», uns subagents amb correu i carpeta propis perquè s'hi col·labori «com amb un company»; Reflection Robotics vol que els braços de fàbrica aprenguin una tasca amb una sola demostració, i Canva estrena Cora després de retallar el 22% de la plantilla. Que aquests anuncis coincideixin el mateix dia amb dades que mostren uns guanys tan concentrats no prova res per si sol, però fa pensar que la pregunta ja no és si l'agent pot fer la feina, sinó qui se'n queda el benefici.",
-    "La tendència que apunta, i que de moment és una hipòtesi, és que la conversa sobre la IA es desplaça dels rànquings de capacitat cap a la comptabilitat: hores, emissions, errors en producció, beneficis repartits. En el mateix sentit, l'enquesta diu que on gairebé tothom fa servir la IA, el 66% dels treballadors nota que l'empresa n'espera més feina. Per demà caldrà mirar si les empreses que venen agents publiquen dades semblants sobre els seus clients, i si els reguladors que ahir posaven normes comencen a demanar aquests comptadors com a requisit, no com a curiositat acadèmica."
+    "Ahir el fil eren les xifres que fan baixar la IA de l'altar: hores estalviades, articles que no es publiquen, alertes que fallen. Avui l'edició ha baixat encara un pis, fins als fonaments. Bona part de les notícies del dia no parlen de què sap fer un model, sinó del que el sosté: xips, centres de dades, electricitat, aigua i, per damunt de tot, diners. I el que s'hi veu és una contradicció que fa setmanes que es covava i que avui ha quedat escrita en documents oficials, en resultats trimestrals i en una obra aturada a Virgínia de l'Oest.",
+    "La meitat optimista de la contradicció la posa Broadcom, que ha ingressat 22.300 milions de dòlars en xips d'IA en un sol trimestre, un 245% més que un any enrere, i en preveu 26.000 per al següent. La meitat inquieta, Nvidia: el seu informe trimestral endarrerit enumera onze avisos de risc, quan abans en tenia tres, admet que els seus controls financers no són fiables i adverteix que els seus socis poden tenir problemes per aconseguir capital, terrenys i electricitat. Hores després, Nscale ha aturat per manca de finançament el campus on Anthropic havia de llogar capacitat. La demanda de xips existeix; el que trontolla és qui paga les naus on s'han d'endollar.",
+    "L'altra cara dels fonaments és física. OpenAI ha calculat per primera vegada quanta electricitat i quanta aigua gasta una consulta a ChatGPT, i la xifra típica és petita, però la mitjana es multiplica per gairebé nou per culpa de les tasques llargues, i l'estudi no diu quant consumeix l'empresa en total. Al Senat dels Estats Units, el republicà Josh Hawley proposa frenar un any els centres de dades fins que no hi hagi garanties que no apujaran la factura de la llum. Que la proposta vingui de la dreta i no només de l'esquerra ecologista és el senyal: el cost material de la IA ha deixat de ser un tema de nínxol.",
+    "Mentrestant, un altre grup de notícies parla de qui posa les regles d'accés. L'autoritat britànica de la competència investiga Meta per haver tancat WhatsApp als agents d'IA dels rivals. A casa nostra, Educació ha enviat als instituts un centenar de pàgines de pautes que demanen permís a les famílies i obliguen a declarar l'ús de la IA al treball de recerca, i la Conselleria de Sanitat valenciana vol que els comitès d'ètica sàpiguen avaluar la recerca amb dades de salut. Són peces menys espectaculars que un model nou, però són les que decidiran com arriba la IA a la gent.",
+    "Els laboratoris, per la seva banda, han continuat mirant cap a dins: Anthropic avisa que els textos de preentrenament ensenyen males conductes que l'ajust posterior no esborra del tot, i a Munic s'ha vist que les connexions d'una xarxa s'organitzen soles en canals. Demà caldrà mirar tres coses: si Nscale tanca el finançament que espera, si altres projectes de centres de dades s'alenteixen per les mateixes raons i com aplicaran els instituts unes pautes que la premsa ja ha llegit de maneres diferents. La IA continua avançant, però avui s'ha vist que els fonaments són de formigó i també de deute."
   ],
   "signals": [
     {
-      "title": "La IA estalvia temps de feina sobretot a un 9% dels treballadors dels Estats Units",
-      "slug": "northeastern-ia-estalvia-temps-pocs-treballadors"
+      "title": "ACTUALITZACIÓ: Nscale atura per manca de finançament el centre de dades d'Anthropic a Virgínia de l'Oest",
+      "slug": "nscale-atura-centre-dades-anthropic-virginia-oest"
     },
     {
-      "title": "Claude Code fa començar més projectes als científics socials, però no publicar més articles",
-      "slug": "claude-code-cientifics-socials-assaig-productivitat"
+      "title": "Broadcom ingressa 22.300 milions per xips d'IA en un trimestre, un 245% més",
+      "slug": "broadcom-ingressos-xips-ia-creixen-245"
     },
     {
-      "title": "Una «caixa negra» per a la IA mèdica destapa errors en quatre hospitals, segons «Nature»",
-      "slug": "medlog-caixa-negra-ia-medica-hospitals"
+      "title": "OpenAI calcula per primera vegada quanta aigua i electricitat gasta cada consulta a ChatGPT",
+      "slug": "openai-aigua-electricitat-consulta-chatgpt"
     },
     {
-      "title": "Un satèl·lit detecta des de l'espai la contaminació d'un centre de dades de SpaceX",
-      "slug": "pnas-colossus-2-contaminacio-satellit"
+      "title": "Educació recomana als instituts demanar permís a les famílies perquè els alumnes facin servir la IA",
+      "slug": "educacio-recomana-autoritzacio-families-ia-instituts"
     }
   ],
   "read": "3 MIN",
-  "words": 514
+  "words": 526
 };
