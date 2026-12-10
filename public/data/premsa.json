@@ -1,8 +1,30 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-10T17:32:55.771Z",
+ "actualitzat": "2026-12-10T20:19:54.435Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "e77e0b2b65cc",
+   "mitja": "3CatInfo",
+   "font": "3catinfo",
+   "icona": "/assets/premsa/3catinfo.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "La IA, de nou protagonista de l'any: Time escull Dario Amodei, d'Anthropic, personatge del 2026",
+   "url": "https://www.3cat.cat/3catinfo/la-ia-de-nou-protagonista-de-lany-time-escull-dario-amodei-danthropic-personatge-del-2026/noticia/3444608",
+   "publicat": "2026-12-10T17:50:29.000Z"
+  },
+  {
+   "id": "769713ed1dac",
+   "mitja": "3CatInfo",
+   "font": "3catinfo",
+   "icona": "/assets/premsa/3catinfo.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Nvidia reconeix investigacions judicials i redueix a un dòlar a l'any el sou de Jensen Huang",
+   "url": "https://www.3cat.cat/3catinfo/nvidia-reconeix-investigacions-judicials-i-redueix-a-un-dolar-a-lany-el-sou-de-jensen-huang/noticia/3444556",
+   "publicat": "2026-12-10T17:49:07.000Z"
+  },
   {
    "id": "e41bc799adb1",
    "mitja": "El Periódico",
@@ -43,7 +65,7 @@
    "icona": "/assets/premsa/cinco-dias.png",
    "llengua": "es",
    "ambit": "estatal",
-   "titol": "Las Bolsas recortan posiciones en plena resaca de la Fed y de las cuentas de Nvidia",
+   "titol": "Wall Street agrava las caídas ante las dudas sobre la IA y en plena resaca de la Fed",
    "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-10/la-bolsa-y-el-ibex-35.html",
    "publicat": "2026-12-10T16:47:26.000Z"
   },
@@ -87,7 +109,7 @@
    "icona": "/assets/premsa/cinco-dias.png",
    "llengua": "es",
    "ambit": "estatal",
-   "titol": "Las acciones de Nvidia aceleran su caída tras los resultados y ya pierden un 45% desde máximos",
+   "titol": "Las acciones de Nvidia aceleran su caída tras los resultados y ya pierden un 47% desde máximos",
    "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-10/las-acciones-de-nvidia-reaccionan-tras-un-informe-de-resultados-que-deja-a-los-inversores-entre-el-temor-y-el-alivio.html",
    "publicat": "2026-12-10T15:11:11.000Z"
   },
@@ -2750,28 +2772,6 @@
    "titol": "Bioordenadores con 200.000 neuronas humanas: ya se alquilan y entrenan como alternativa a la IA",
    "url": "https://www.informacion.es/tendencias21/2026/12/04/bioordenadores-200-000-neuronas-humanas-137171674.html",
    "publicat": "2026-12-04T08:40:42.000Z"
-  },
-  {
-   "id": "e300ddb2aaa5",
-   "mitja": "Diario de Mallorca",
-   "font": "diariodemallorca-totes",
-   "icona": "/assets/premsa/diario-de-mallorca.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "El CEO de Nvidia, Jensen Huang, pudo acceder a secretos nucleares de Estados Unidos",
-   "url": "https://www.diariodemallorca.es/internacional/2026/12/04/jensen-huang-pudo-acceder-secretos-nucleares-estados-unidos-137171411.html",
-   "publicat": "2026-12-04T08:34:11.000Z"
-  },
-  {
-   "id": "94003ee267d5",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La Bolsa española abre con una caída del 0,48 % afectada por las nuevas dudas sobre la IA",
-   "url": "https://www.ultimahora.es/noticias/nacional/2026/12/04/2763577/bolsa-espanola-abre-una-caida-del-afectada-por-nuevas-dudas-sobre-ia.html",
-   "publicat": "2026-12-04T08:19:00.000Z"
   }
  ]
 }
