@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Andorra",
+    "category": "IA I SOCIETAT",
+    "date": "10.12.2026",
+    "title": "Andorra obre un expedient sancionador a una empresa del Tarter per cursos d'IA",
+    "summary": "Alumnes denuncien que van pagar més de 3.000 euros per un curs en línia que prometia pràctiques pagades. Consum tramita les queixes des del maig.",
+    "detail": "L'interès per aprendre a fer servir la IA ha fet néixer una oferta enorme de cursos en línia, i amb ella també les queixes de clients. A Andorra, l'Àrea de Comerç, Competència i Consum del Govern rep des del 27 de maig reclamacions contra una empresa amb seu al Tarter que ven formació en IA, segons publica el Diari d'Andorra.\n\nEls alumnes expliquen que, després d'una classe gratuïta i d'una entrevista amb un comercial, se'ls oferia un curs de tres mesos de més de 3.000 euros amb la promesa de pràctiques pagades des del primer mes: uns ingressos garantits de 625 euros i un mínim de cinc projectes mensuals a través d'una empresa tecnològica externa. El contracte, però, excloïa qualsevol garantia sobre el volum de feina, i aquest és el centre de les queixes. A qui no podia pagar se l'adreçava a un préstec al consum d'una entitat financera externa, i els alumnes diuen que se'ls demanava renunciar al dret de desistiment. El Govern ha obert un expedient sancionador a l'empresa i tramita les reclamacions una per una; algunes ja s'han resolt a favor dels clients.\n\nEl cas il·lustra un risc de la febre de la IA: la promesa de feina ràpida en un sector de moda com a ganxo per vendre formació cara. Els afectats avisen que s'estan oferint cursos semblants, i el Govern recorda que les reclamacions es poden presentar amb el formulari oficial del web de l'administració.\n\nLes xifres que donen els denunciants, més de tres milions d'euros i centenars d'afectats, no són oficials: el Govern no n'ha confirmat ni el nombre de víctimes ni l'abast econòmic. L'executiu diu que no ha iniciat cap actuació coordinada amb les autoritats espanyoles ni amb la policia, i l'expedient és administratiu, no penal.",
+    "source": "Diari d'Andorra",
+    "url": "https://www.diariandorra.ad/nacional/261210/onada-d-estafes-cursos-d-ia_210692.html",
+    "image": "./assets/andorra-consum-expedient-estafes-cursos-ia-20261210.jpg",
+    "slug": "andorra-consum-expedient-estafes-cursos-ia"
+  },
+  {
     "place": "Barcelona",
     "category": "IA I SOCIETAT",
     "date": "10.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.diarilaveu.cat/llengua/la-ia-de-castello-de-la-plana-excloia-el-valencia-per-decisio-politica-660951",
     "image": "./assets/castello-assistent-ia-ajuntament-catala-sindic-20261207.jpg",
     "slug": "castello-assistent-ia-ajuntament-catala-sindic"
-  },
-  {
-    "place": "Illes Balears",
-    "category": "IA I SOCIETAT",
-    "date": "06.12.2026",
-    "title": "La Universitat de les Illes Balears aprova com farà servir la IA fins al 2030",
-    "summary": "L'estratègia de la UIB preveu una infraestructura d'IA pròpia, un comitè d'ètica, formació per a tot l'alumnat i espais d'aprenentatge sense IA.",
-    "detail": "Les universitats fa tres anys que intenten respondre a una mateixa pregunta: què fer amb la IA generativa a les aules, als laboratoris i a les oficines. Entre prohibir-la i deixar-la fer, moltes han optat per guies i normatives parcials. La Universitat de les Illes Balears (UIB) ha volgut fer-ho amb un pla global.\n\nAquesta setmana la UIB ha presentat la seva Estratègia d'intel·ligència artificial 2026-2030, segons informa dBalears. El document defensa una «habilitació responsable», que no prohibeix les eines però tampoc no les adopta sense criteri, i diu que la IA ha de servir les persones, no substituir el coneixement, el criteri professional ni els llocs de treball. Entre les mesures hi ha crear una infraestructura d'IA institucional, gestionada com un servei, que garanteixi la seguretat, la privacitat i la traçabilitat; un Comitè d'Ètica i Supervisió d'IA que analitzarà cada sistema abans d'implantar-lo, i un Observatori de la IA que farà el seguiment del pla i mantindrà una guia d'ús responsable.\n\nA la docència, l'estratègia preveu un mòdul de formació en IA que es pugui integrar als graus, als màsters i als doctorats, amb continguts com la verificació de la informació, els biaixos dels models, la protecció de dades i la sostenibilitat ambiental, i un programa de formació per al professorat en diversos nivells. També revisarà a poc a poc els sistemes d'avaluació, farà protocols per als treballs de fi de grau, de màster i les tesis, i crearà espais d'aprenentatge sense IA per reforçar competències com el raonament o l'argumentació. Segons la universitat, el pla l'han fet més de 40 persones de la comunitat universitària i ha passat per un període d'exposició pública.\n\nL'estratègia fixa objectius i estructures, però la informació publicada no diu quin pressupost hi haurà, quan entrarà en funcionament la infraestructura pròpia ni amb quina tecnologia es farà. Tampoc no concreta quantes hores tindrà el mòdul per a l'alumnat ni si serà obligatori. Totes les actuacions s'hauran d'ajustar al Reglament europeu d'IA i a la normativa de protecció de dades.",
-    "source": "dBalears",
-    "url": "https://www.dbalears.cat/balears/balears/2026/12/05/424661/uib-aprova-estrategia-institucional-per-afrontar-els-reptes-intel-ligencia-artificial-ambit-universitari.html",
-    "image": "./assets/uib-estrategia-intelligencia-artificial-2026-2030-20261206.jpg",
-    "slug": "uib-estrategia-intelligencia-artificial-2026-2030"
   }
 ];
