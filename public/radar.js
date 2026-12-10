@@ -2,6 +2,18 @@ window.IA_RADAR = [
   {
     "place": "Barcelona",
     "category": "IA I SOCIETAT",
+    "date": "10.12.2026",
+    "title": "Una empresa barcelonina prova en gairebé 40 residències una tauleta amb IA contra la soledat",
+    "summary": "AiMA Beyond AI, nascuda el 2023 amb el suport de Barcelona Activa, vol treure al mercat l'estiu del 2027 una «humana digital» que conversa amb la gent gran i avisa els cuidadors.",
+    "detail": "Segons l'Idescat, a Catalunya més de 350.000 persones de 65 anys o més viuen soles, i s'estima que la meitat pateixen soledat no desitjada. Les projeccions indiquen que cap al 2060 gairebé un terç de la població tindrà més de 65 anys, mentre que el sector de les cures ja té dificultats per trobar personal. «La falta de mans per a les cures és demencial i encara anirà a pitjor», resumeix Alex Izquierdo, fundador i conseller delegat d'AiMA Beyond AI, una empresa emergent de Barcelona creada el 2023 amb el suport de Barcelona Activa.\n\nL'empresa ha desenvolupat un sistema d'atenció a casa basat en una tauleta amb «una humana digital», un personatge virtual mogut per IA que manté converses, s'adapta a l'estat emocional i cognitiu de l'usuari i li estimula la memòria i l'atenció. També recorda quan cal prendre la medicació, segueix les rutines diàries i envia avisos preventius als cuidadors o als professionals sanitaris. Funciona sobretot amb la veu i la visió per computador, i l'empresa diu que processa les dades al mateix aparell, sense necessitat d'una connexió permanent a internet, per protegir la privacitat i facilitar-ne l'ús a gent amb poca experiència digital.\n\nAra mateix l'utilitzen unes 40 persones a casa seva i gairebé 40 residències, sobretot a Catalunya; a les residències fa companyia als usuaris, ajuda el personal i recull informació sobre el benestar de cada resident. L'equip és d'onze persones i ha mobilitzat més de 2 milions d'euros, uns 800.000 dels quals de recursos propis. Izquierdo afirma que ja han signat acords per desplegar el sistema a Corea del Sud i al Japó, i preveu que arribi al mercat l'estiu del 2027.\n\nLes dades són les que dona l'empresa en una entrevista en una secció de VIA Empresa feta amb l'Ajuntament de Barcelona, i encara no hi ha resultats clínics publicats: el sistema és en fase de validació legal i d'assajos amb usuaris. Tampoc no s'ha verificat de manera independent com protegeix les dades personals. La gran pregunta d'aquestes eines, que una companyia artificial pugui reduir la soledat sense substituir el contacte humà, encara no té resposta.",
+    "source": "VIA Empresa",
+    "url": "https://www.viaempresa.cat/empresa/aima-beyond-ai-fi-soledat-no-desitjada_2244712_102.html",
+    "image": "./assets/aima-beyond-ai-tauleta-soledat-residencies-20261210.jpg",
+    "slug": "aima-beyond-ai-tauleta-soledat-residencies"
+  },
+  {
+    "place": "Barcelona",
+    "category": "IA I SOCIETAT",
     "date": "09.12.2026",
     "title": "Salesforce incorpora el català a les seves aplicacions al núvol per a empreses i administracions",
     "summary": "L'empresa nord-americana, que ven programari de gestió de clients i agents d'IA, ho ha anunciat durant la visita del president Salvador Illa a la seva seu de Nova York. Fins ara el català només hi arribava amb adaptacions de tercers.",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.ultimahora.es/noticias/local/2026/12/04/2763863/valoraciones-orales-aparecen-uib-como-formula-docente-ante-uso-por-alumnos.html",
     "image": "./assets/uib-estrategia-intelligencia-artificial-2026-2030-20261204.jpg",
     "slug": "uib-estrategia-intelligencia-artificial-2026-2030"
-  },
-  {
-    "place": "Barcelona",
-    "category": "IA I SOCIETAT",
-    "date": "04.12.2026",
-    "title": "Una IA recupera els noms de 2.686 refugiats de la Guerra Civil a Barcelona",
-    "summary": "L'arxiu històric de la Fundació Casa de Misericòrdia ha fet servir una eina d'IA pròpia per llegir sis volums de registres manuscrits del 1936 i el 1937. Tres de cada quatre refugiats eren infants.",
-    "detail": "Durant la Guerra Civil, Catalunya va acollir prop d'un milió de refugiats. A Barcelona, la Generalitat va prendre el control de l'edifici de la Casa de Misericòrdia el 1936, i el centre va arribar a acollir fins a 13.000 persones. Les dades de qui hi va passar, però, eren repartides en sis volums de documentació, amb moltes pàgines escrites a mà i difícils de llegir.\n\nL'arxiu històric de la Fundació Casa de Misericòrdia de Barcelona ha fet servir una eina d'intel·ligència artificial desenvolupada per la mateixa institució per identificar 2.686 refugiats que hi van passar entre l'octubre del 1936 i el maig del 1937. L'eina relaciona la informació de fons documentals diferents (registres d'entrada, permisos de sortida, llistes d'evacuats, expedients i comunicacions de l'hospital), reconeix les diverses grafies d'un mateix cognom i dona la referència exacta del document de cada persona. 990 dels noms, un 37%, surten de pàgines que mai no s'havien estudiat a fons.\n\nLes dades dibuixen qui eren: el 76% eren infants, molts d'entre 10 i 14 anys, i hi van arribar 215 mares amb els fills; la persona més gran tenia 86 anys. El 71% venien de Madrid i s'hi estaven una mitjana de cinc dies. Després, el 45% anaven a Barcelona, el 32% a altres poblacions catalanes i el 17% a França. El març del 1937 va ser el mes amb més sortides documentades, més de 400.\n\nLa IA no té l'última paraula: els resultats es comparen amb els documents originals, els noms que no es poden llegir amb prou seguretat es marquen com a lectures dubtoses i el criteri dels arxivers és imprescindible. L'eina, de moment, és d'ús intern, i no consta que la llista de noms es pugui consultar en línia.",
-    "source": "RAB Ràdio",
-    "url": "https://rab.cat/2026/12/04/refugiats-guerra-civil-barcelona-ia/",
-    "image": "./assets/ia-refugiats-guerra-civil-casa-misericordia-barcelona-20261204.jpg",
-    "slug": "ia-refugiats-guerra-civil-casa-misericordia-barcelona"
   }
 ];
