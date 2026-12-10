@@ -1,8 +1,173 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-10T13:11:40.562Z",
+ "actualitzat": "2026-12-10T17:18:07.715Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "e41bc799adb1",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Nvidia pierde cerca del 45% en Bolsa desde máximos y admite fallos en sus controles financieros en pleno escándalo de espionaje",
+   "url": "https://www.elperiodico.com/es/economia/20261210/nvidia-pierde-cerca-45-maximos-137365676",
+   "publicat": "2026-12-10T17:03:28.000Z"
+  },
+  {
+   "id": "503bbba65a06",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "El cofundador de Siri avisa: els agents d'IA que et compren coses, per a qui treballen realment?",
+   "url": "https://www.elnacional.cat/ca/tecnologia/cofundador-siri-avisa-agents-ia-compren-coses-qui-treballen-realment_1738467_102.html",
+   "publicat": "2026-12-10T17:00:00.000Z"
+  },
+  {
+   "id": "bfa8427380ba",
+   "mitja": "El Nacional",
+   "font": "elnacional-oneconomia",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "La IA allibera 30 minuts per hora per a pensament creatiu i planificació estratègica",
+   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/ia-allibera-30-minuts-hora-pensament-creatiu-planificacio-estrategica_1738479_102.html",
+   "publicat": "2026-12-10T16:51:56.000Z"
+  },
+  {
+   "id": "dfbe3a84e526",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Las Bolsas recortan posiciones en plena resaca de la Fed y de las cuentas de Nvidia",
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-10/la-bolsa-y-el-ibex-35.html",
+   "publicat": "2026-12-10T16:47:26.000Z"
+  },
+  {
+   "id": "be6617738a4a",
+   "mitja": "Diari d'Andorra",
+   "font": "diariandorra",
+   "icona": "/assets/premsa/diari-d-andorra.ico",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Andorra finançarà amb 800.000 euros una empresa d’intel·ligència artificial contra el càncer",
+   "url": "https://www.diariandorra.ad/nacional/261210/andorra-financara-amb-800-000-euros-empresa-d-intel-ligencia-artificial-cancer_210765.html",
+   "publicat": "2026-12-10T16:35:19.000Z"
+  },
+  {
+   "id": "ec1e9759f8b3",
+   "mitja": "Regió7",
+   "font": "regio7",
+   "icona": "/assets/premsa/regio7.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "La ciberresiliència en l’era de la IA centra una nova edició del \"8:30 h Esmorzar Tecnològic-Empresarial\"",
+   "url": "https://www.regio7.cat/economia/2026/12/10/ciberresiliencia-l-ia-centra-nova-137360459.html",
+   "publicat": "2026-12-10T15:38:47.000Z"
+  },
+  {
+   "id": "6dffa34b97d4",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Llums i ombres de l'ús de la IA a les aules en una guia: el Govern fixa límits als docents",
+   "url": "https://www.elnacional.cat/ca/societat/llums-ombres-us-ia-aules-en-guia-govern-fixa-limits-docents_1738431_102.html",
+   "publicat": "2026-12-10T15:31:50.000Z"
+  },
+  {
+   "id": "03ff9bfa8f12",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Las acciones de Nvidia aceleran su caída tras los resultados y ya pierden un 45% desde máximos",
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-10/las-acciones-de-nvidia-reaccionan-tras-un-informe-de-resultados-que-deja-a-los-inversores-entre-el-temor-y-el-alivio.html",
+   "publicat": "2026-12-10T15:11:11.000Z"
+  },
+  {
+   "id": "60c99299933d",
+   "mitja": "Diari d'Andorra",
+   "font": "diariandorra",
+   "icona": "/assets/premsa/diari-d-andorra.ico",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Magistrats, batlles i fiscals es formaran en intel·ligència artificial aplicada a la justícia",
+   "url": "https://www.diariandorra.ad/nacional/261210/magistrats-batlles-i-fiscals-formaran-intel-ligencia-artificial-aplicada-justicia_210763.html",
+   "publicat": "2026-12-10T15:05:00.000Z"
+  },
+  {
+   "id": "c67092453dd8",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Dario Amodei, consejero delegado de Anthropic, elegido Persona del Año 2026 por la revista Time",
+   "url": "https://www.lavanguardia.com/gente/20261210/11705116/dario-amodei-consejero-delegado-anthropic-elegido-persona-ano-2026-revista-time.html",
+   "publicat": "2026-12-10T14:46:37.000Z"
+  },
+  {
+   "id": "203df27e29a4",
+   "mitja": "À Punt",
+   "font": "apunt",
+   "icona": "/assets/premsa/a-punt.ico",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "El CEO d'Anthropic, Dario Amodei, persona de l'any",
+   "url": "https://www.apuntmedia.es/noticies/mon/ceo-d-anthropic-dario-amodei-persona-l-any_1_1914882.html",
+   "publicat": "2026-12-10T14:45:29.000Z"
+  },
+  {
+   "id": "8e8c41391077",
+   "mitja": "Nació Digital",
+   "font": "naciodigital-totes",
+   "icona": "/assets/premsa/nacio-digital.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Educació concreta la resposta a la IA a les aules: orientacions pels alumnes i autorització de les famílies",
+   "url": "https://naciodigital.cat/societat/educacio-concreta-la-resposta-a-la-ia-a-les-aules-orientacions-pels-alumnes-i-autoritzacio-de-les-families.html",
+   "publicat": "2026-12-10T14:37:41.000Z"
+  },
+  {
+   "id": "e737f922e57a",
+   "mitja": "Información",
+   "font": "informacion-totes",
+   "icona": "/assets/premsa/informacion.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Dario Amodei, director ejecutivo de Anthropic, elegido personaje del año por la revista 'Time'",
+   "url": "https://www.informacion.es/internacional/2026/12/10/dario-amodei-maximo-ejecutivo-anthropic-137357943.html",
+   "publicat": "2026-12-10T14:18:58.000Z"
+  },
+  {
+   "id": "dd5baa00f22a",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Google lanza minis, así es el rival que quiere competir con Dots de OpenAI",
+   "url": "https://cincodias.elpais.com/smartlife/lifestyle/2026-12-10/google-minis-competir-dots-openai.html",
+   "publicat": "2026-12-10T14:00:00.000Z"
+  },
+  {
+   "id": "38ecb1fefa86",
+   "mitja": "El Periódico",
+   "font": "elperiodico-tec",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Dario Amodei, director executiu d’Anthropic, elegit personatge de l’any per la revista Time’",
+   "url": "https://www.elperiodico.cat/internacional/20261210/dario-amodei-maxim-executiu-anthropic-137357931",
+   "publicat": "2026-12-10T13:18:58.000Z"
+  },
   {
    "id": "d2ac1f6672dc",
    "mitja": "Levante-EMV",
@@ -10,7 +175,7 @@
    "icona": "/assets/premsa/levante-emv.png",
    "llengua": "es",
    "ambit": "catala",
-   "titol": "Macron avisa de una \"nueva era de la guerra\" marcada por la IA y la robótica y llama a la UE a cooperar en rearme",
+   "titol": "Macron avisa de una \"nueva era de la guerra\" marcada por la IA y la robótica y urge a la UE a cooperar en rearme",
    "url": "https://www.levante-emv.com/internacional/2026/12/10/macron-advierte-inteligencia-artificial-abre-nueva-era-guerra-137354196.html",
    "publicat": "2026-12-10T13:07:22.000Z"
   },
@@ -21,7 +186,7 @@
    "icona": "/assets/premsa/la-vanguardia.webp",
    "llengua": "es",
    "ambit": "catala",
-   "titol": "Los alumnos de 14 años podrán utilizar la IA en la escuela sin consentimiento de los padres",
+   "titol": "Educació aconseja pedir permiso a las familias para usar la IA en clase, aunque la ley no lo exige",
    "url": "https://www.lavanguardia.com/vida/20261210/11704984/alumnos-podran-utilizar-ia-clase-partir-14-anos-consentimiento-padres.html",
    "publicat": "2026-12-10T12:59:16.000Z"
   },
@@ -32,9 +197,20 @@
    "icona": "/assets/premsa/el-periodico.png",
    "llengua": "es",
    "ambit": "catala",
-   "titol": "Catalunya pide al alumnado de Bachillerato declarar todo uso de la IA en los Treball de Recerca y detallar los 'prompts' utilizados en un anexo",
+   "titol": "Catalunya pide al alumnado de Bachillerato que detalle en los Treballs de Recerca todo uso de la IA y los 'prompts' empleados",
    "url": "https://www.elperiodico.com/es/sociedad/20261210/catalunya-pide-alumnado-bachillerato-declarar-uso-ia-treball-de-recerca-tr-anexo-137343097",
    "publicat": "2026-12-10T12:45:21.000Z"
+  },
+  {
+   "id": "d22279b99b36",
+   "mitja": "El Periódico",
+   "font": "elperiodico",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Recuperar la confiança en Rodalies, la connexió nord-sud de l’àrea de Barcelona i l’aplicació de la IA, grans reptes de la mobilitat metropolitana",
+   "url": "https://www.elperiodico.cat/barcelona/20261210/recuperar-confianca-rodalies-connexio-nord-sud-aplicacio-intelligencia-artificial-reptes-mobilitat-metropolitana-137346055",
+   "publicat": "2026-12-10T12:39:28.000Z"
   },
   {
    "id": "4ddb9a0332c0",
@@ -67,7 +243,7 @@
    "ambit": "catala",
    "titol": "Muse, el agente personal de IA de Meta, ya funciona en Messenger y Facebook",
    "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/10/2767211/muse-agente-personal-meta-funciona-messenger-facebook.html",
-   "publicat": "2026-12-10T12:05:38.000Z"
+   "publicat": "2026-12-10T12:05:00.000Z"
   },
   {
    "id": "41c4e0f97bb7",
@@ -111,7 +287,7 @@
    "ambit": "catala",
    "titol": "YouTube extiende a todos los usuarios la herramienta de detecta 'deepfakes' con su imagen",
    "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/10/2767149/youtube-extiende-todos-usuarios-herramienta-detecta-deepfakes-imagen.html",
-   "publicat": "2026-12-10T11:14:44.000Z"
+   "publicat": "2026-12-10T11:14:00.000Z"
   },
   {
    "id": "ef74d4772958",
@@ -153,7 +329,7 @@
    "icona": "/assets/premsa/diari-d-andorra.ico",
    "llengua": "ca",
    "ambit": "catala",
-   "titol": "Caiguda mundial de ChatGPT: una incidència dificulta l'accés a les converses dels usuaris",
+   "titol": "Restablert l'accés a ChatGPT després d'una incidència en el servei que ha durat hores",
    "url": "https://www.diariandorra.ad/nacional/261210/caiguda-mundial-chatgpt-incidencia-dificulta-l-acces-les-converses-dels-usuaris_210747.html",
    "publicat": "2026-12-10T10:15:30.000Z"
   },
@@ -2594,184 +2770,6 @@
    "titol": "La Bolsa española abre con una caída del 0,48 % afectada por las nuevas dudas sobre la IA",
    "url": "https://www.ultimahora.es/noticias/nacional/2026/12/04/2763577/bolsa-espanola-abre-una-caida-del-afectada-por-nuevas-dudas-sobre-ia.html",
    "publicat": "2026-12-04T08:19:00.000Z"
-  },
-  {
-   "id": "ea548ef6e547",
-   "mitja": "Las Provincias",
-   "font": "lasprovincias",
-   "icona": "/assets/premsa/las-provincias.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Investigadores desarrollan una IA capaz de programar sobre la marcha y multiplicar por seis la precisión en visión tridimensional",
-   "url": "https://www.lasprovincias.es/tecnologia/investigadores-desarrollan-capaz-programar-rlt_arx-20261204071234-nt.html",
-   "publicat": "2026-12-04T07:25:34.000Z"
-  },
-  {
-   "id": "ce4557382924",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La IA entra en clase con nuevas reglas",
-   "url": "https://www.ultimahora.es/noticias/economico/2026/12/04/2762549/entra-clase-nuevas-reglas.html",
-   "publicat": "2026-12-04T06:53:16.000Z"
-  },
-  {
-   "id": "f041e1a3c48a",
-   "mitja": "Ara",
-   "font": "ara",
-   "icona": "/assets/premsa/ara.svg",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Els nous controls de xips dels EUA afectaran durament la indústria de la IA xinesa",
-   "url": "https://empreses.ara.cat/empreses/nous-controls-xips-dels-eua-afectaran-durament-industria-ia-xinesa_1_5931996.html",
-   "publicat": "2026-12-04T06:00:27.000Z"
-  },
-  {
-   "id": "c34fd5763525",
-   "mitja": "Ara",
-   "font": "ara",
-   "icona": "/assets/premsa/ara.svg",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Quan la IA ets tu",
-   "url": "https://www.ara.cat/ciencia-medi-ambient/ia_129_5904728.html",
-   "publicat": "2026-12-04T06:00:22.000Z"
-  },
-  {
-   "id": "a88d8fc0b71d",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "La corrección se agrava en las Bolsas por la presión sobre la IA",
-   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-04/la-correccion-se-agrava-en-las-bolsas-por-las-dudas-sobre-la-ia.html",
-   "publicat": "2026-12-04T05:48:32.000Z"
-  },
-  {
-   "id": "ed1ea45ff7ab",
-   "mitja": "Regió7",
-   "font": "regio7",
-   "icona": "/assets/premsa/regio7.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "El CEO de Nvidia admet que xips de contraban van arribar a la Xina",
-   "url": "https://www.regio7.cat/arreu-catalunya-espanya-mon/2026/12/04/ceo-nvidia-admet-xips-contraban-137167190.html",
-   "publicat": "2026-12-04T05:01:36.000Z"
-  },
-  {
-   "id": "133c9672ba43",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Milei difunde un vídeo de IA en el que golpea y mata a reconocidos periodistas argentinos",
-   "url": "https://www.lavanguardia.com/internacional/20261204/11700312/milei-difunde-video-ia-golpea-mata-reconocidos-periodistas-argentinos.html",
-   "publicat": "2026-12-04T05:00:00.000Z"
-  },
-  {
-   "id": "5bf4de2121ba",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La inteligencia artificial se vuelve contra Google: los anuncios de su buscador cada vez dan menos dinero",
-   "url": "https://www.lavanguardia.com/neo/ia/20261204/11692855/inteligencia-artificial-vuelve-google-anuncios-buscador-vez-dan-dinero.html",
-   "publicat": "2026-12-04T05:00:00.000Z"
-  },
-  {
-   "id": "ddf79ff5f95b",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Juvenal Soto, escritor: “Los sinvergüenzas que usan IA para ganar premios literarios no me molestan; que los miembros del jurado no detecten el fraude, sí”",
-   "url": "https://www.lavanguardia.com/neo/sociedad-neo/20261204/11693476/juvenal-soto-escritor-sinvergueenzas-ia-ganar-premios-literarios-me-molestan-miembros-jurado-detecten-fraude.html",
-   "publicat": "2026-12-04T05:00:00.000Z"
-  },
-  {
-   "id": "c5814ae5d7f6",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "El curioso caso del perro de la IA que no ha ladrado",
-   "url": "https://cincodias.elpais.com/opinion/2026-12-04/el-curioso-caso-del-perro-de-la-ia-que-no-ha-ladrado.html",
-   "publicat": "2026-12-04T04:40:00.000Z"
-  },
-  {
-   "id": "e5e6ca06af51",
-   "mitja": "El País",
-   "font": "elpais-tec",
-   "icona": "/assets/premsa/el-pais.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Cómo afecta a tu vida la amenaza de la IA a la criptografía tal y como la conocemos",
-   "url": "https://elpais.com/tecnologia/2026-12-04/como-afecta-a-tu-vida-la-amenaza-de-la-ia-a-la-criptografia-tal-y-como-la-conocemos.html",
-   "publicat": "2026-12-04T04:30:01.000Z"
-  },
-  {
-   "id": "4723ccde602c",
-   "mitja": "El Nacional",
-   "font": "elnacional-oneconomia",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "L'últim secret de la intel·ligència artificial",
-   "url": "https://www.elnacional.cat/oneconomia/ca/opinio/ultim-secret-intelligencia-artificial-mookie-tenembaum_1735413_102.html",
-   "publicat": "2026-12-04T04:30:00.000Z"
-  },
-  {
-   "id": "74023f35ea69",
-   "mitja": "El Nacional",
-   "font": "elnacional-oneconomia",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Mecalux obre un centre tecnològic d'IA i programari per a magatzems",
-   "url": "https://www.elnacional.cat/oneconomia/ca/empreses/mecalux-abre-centro-tecnologico-ia-software-almacenes_1735587_102.html",
-   "publicat": "2026-12-04T04:30:00.000Z",
-   "noticia": "mecalux-centre-ia-magatzems",
-   "noticiaTitol": "La catalana Mecalux obre un centre d'IA i programari per gestionar magatzems"
-  },
-  {
-   "id": "904a4937ce98",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La IA en la educación superior, innovación tecnológica y desafío",
-   "url": "https://www.lavanguardia.com/participacion/lectores-corresponsales/20261204/11699682/ia-educacion-superior-innovacion-tecnologica-desafio-nuestra-esencia-humana.html",
-   "publicat": "2026-12-04T03:45:00.000Z"
-  },
-  {
-   "id": "867626b5cd91",
-   "mitja": "Información",
-   "font": "informacion",
-   "icona": "/assets/premsa/informacion.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "El consejero delegado de Nvidia reconoce que se produjo contrabando de chips a China",
-   "url": "https://www.informacion.es/videos/internacional/2026/12/03/consejero-delegado-nvidia-reconoce-produjo-137165217.html",
-   "publicat": "2026-12-03T22:28:12.000Z"
-  },
-  {
-   "id": "5d0dcd866685",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Xiaomi presenta su particular HomePod mini, pero con pantalla a color e inteligencia artificial",
-   "url": "https://cincodias.elpais.com/smartlife/gadgets/2026-12-03/xiaomi-presenta-su-particular-homepod-mini-pero-con-pantalla-a-color-e-inteligencia-artificial.html",
-   "publicat": "2026-12-03T20:44:00.000Z"
   }
  ]
 }
