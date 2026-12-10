@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Catalunya",
+    "category": "EDUCACIÓ",
+    "date": "10.12.2026",
+    "title": "Educació recomana als instituts demanar permís a les famílies perquè els alumnes facin servir la IA",
+    "summary": "El Departament ha enviat als centres dos documents, d'un centenar de pàgines, amb pautes per a l'ús de la IA a partir dels 14 anys. Els alumnes de batxillerat hauran d'explicar en un annex com l'han feta servir al treball de recerca.",
+    "detail": "Al setembre, el president de la Generalitat, Salvador Illa, va anunciar la voluntat del Govern de prohibir l'ús de la IA als menors de 14 anys a les escoles. Faltava concretar com s'havia de fer servir a partir d'aquesta edat. Segons ha publicat aquest dijous el diari Ara, el Departament d'Educació ha enviat a les escoles i els instituts dos documents, d'un centenar de pàgines en total, amb recomanacions sobre com fer servir la IA amb els alumnes.\n\nLes pautes recomanen que els centres demanin a les famílies dels alumnes de més de 14 anys una autorització per fer servir models d'IA, tot i que el mateix document recorda que l'ús ordinari d'aquestes eines en l'activitat educativa té una base legal d'interès públic i que, en general, no necessita el consentiment de l'alumne ni de les famílies. Els estudiants no hi han d'introduir dades personals pròpies ni d'altres persones, i es recomana desactivar les funcions de memòria i d'entrenament amb les dades dels usuaris. Cada centre ha de crear un grup de treball que proposi com incorporar-la, i abans cal valorar la competència del professorat. Els menors de 14 anys no la faran servir, però sí que se'ls ha d'ensenyar què és i com funciona, també a les tutories, parlant del seu ús ètic, crític i responsable.\n\nOn les pautes són més concretes és en el treball de recerca de batxillerat. Els alumnes hauran de detallar en un annex com han fet servir la IA, per exemple les preguntes que han fet a eines com ChatGPT o si l'han feta servir per trobar bibliografia. Els tutors hauran de seguir aquest ús a les reunions habituals i comprovar si els alumnes contrasten la informació amb altres fonts. El document recomana fer servir la IA després d'haver escrit el text, per revisar-lo, i no abans, perquè fer-ho al principi pot impedir que l'alumne estructuri el seu propi text i en pot esborrar la reflexió personal. També demana que els alumnes qüestionin els biaixos de la IA, i dona més pes a la defensa oral: segons el text, és «més important que mai fer emergir la veu pròpia de l'estudiant».\n\nLes recomanacions deixen preguntes obertes. La combinació d'una autorització recomanada amb una base legal que diu que no cal consentiment pot generar dubtes als centres, i de fet la premsa del dia ha interpretat el text de maneres diferents. Tampoc no està clar com es comprovarà que un annex reflecteixi tot l'ús real de la IA, ni amb quins recursos els centres faran la formació del professorat que la mateixa guia considera prèvia. Són recomanacions, no una norma, i caldrà veure com les apliquen els instituts.",
+    "source": "Ara",
+    "url": "https://www.ara.cat/societat/educacio/educacio-recomana-als-instituts-demanin-families-autoritzacio-ia_1_5938374.html",
+    "image": "./assets/educacio-recomana-autoritzacio-families-ia-instituts-20261210.jpg",
+    "slug": "educacio-recomana-autoritzacio-families-ia-instituts"
+  },
+  {
     "place": "Andorra",
     "category": "IA I SOCIETAT",
     "date": "10.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/07/2765311/equipo-upv-del-ipn-mexico-evalua-como-detecta-mensajes-misoginos-canciones-espanol.html",
     "image": "./assets/upv-ia-missatges-masclistes-cancons-20261208.jpg",
     "slug": "upv-ia-missatges-masclistes-cancons"
-  },
-  {
-    "place": "Castelló",
-    "category": "IA I SOCIETAT",
-    "date": "07.12.2026",
-    "title": "L'assistent d'IA de l'Ajuntament de Castelló ja respon en català després d'una queixa al Síndic",
-    "summary": "El consistori de Castelló de la Plana atribueix a un problema tècnic que l'assistent virtual de la seu electrònica no funcionés en la llengua pròpia; l'autor de la queixa, l'exsenador Carles Mulet, ho atribueix a una decisió política.",
-    "detail": "Cada vegada més ajuntaments posen assistents virtuals amb IA a les seves seus electròniques perquè la ciutadania pugui fer consultes i tràmits conversant. A la Comunitat Valenciana, la llei garanteix el dret a adreçar-se a l'administració en qualsevol de les dues llengües oficials, també quan l'interlocutor és un programa.\n\nSegons publica Diari La Veu, el 6 de juliol l'exsenador de Compromís Carles Mulet va intentar fer un tràmit en català amb l'assistent de la seu electrònica de l'Ajuntament de Castelló de la Plana, governat pel PP amb Vox. L'assistent li va respondre en castellà amb un missatge d'error. Mulet ho va denunciar a l'Ajuntament amb una captura de pantalla i, sense resposta, el 20 d'octubre va presentar una queixa al Síndic de Greuges, que la va admetre el 3 de novembre i va donar un mes al consistori per explicar-se. En la resposta del 4 de desembre, l'Ajuntament atribueix la fallada a un «problema tècnic de compatibilitat amb l'idioma» i assegura que ja l'ha resolt i que l'assistent també funciona en català.\n\nMulet no s'ho creu: «No era cap problema tècnic. Era una decisió política», ha dit, perquè algú va haver de configurar l'eina i triar-ne les llengües. El cas mostra un risc que la IA fa més visible: quan un servei públic passa per un assistent automàtic, la configuració tècnica pot decidir, sense que ningú ho voti, en quina llengua es pot parlar amb l'administració.\n\nLa informació prové de la versió de Mulet i de la resposta municipal que recull el diari. L'Ajuntament no hi ha fet més declaracions, i no s'ha fet pública cap anàlisi tècnica que permeti saber per què l'assistent no responia en català. Tampoc no se sap quantes persones el van intentar fer servir en aquesta llengua durant els mesos que no funcionava.",
-    "source": "Diari La Veu",
-    "url": "https://www.diarilaveu.cat/llengua/la-ia-de-castello-de-la-plana-excloia-el-valencia-per-decisio-politica-660951",
-    "image": "./assets/castello-assistent-ia-ajuntament-catala-sindic-20261207.jpg",
-    "slug": "castello-assistent-ia-ajuntament-catala-sindic"
   }
 ];
