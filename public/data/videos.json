@@ -1,8 +1,80 @@
 {
  "nota": "GENERAT per automation/scripts/recull-videos.mjs (workflow videos.yml). No l'editis a mà: per treure un vídeo, posa'n l'identificador a \"exclou\" d'automation/video-channels.json.",
- "actualitzat": "2026-12-09T17:13:41.249Z",
+ "actualitzat": "2026-12-10T05:13:26.202Z",
  "canals": 19,
  "videos": [
+  {
+   "id": "zWJG0_u9ClU",
+   "titol": "Driving Mission Impact in Government With Accelerated Computing",
+   "canal": "NVIDIA",
+   "canalId": "UCHuiy8bXnmK5nisYHUd1J5g",
+   "grup": "empreses",
+   "categoria": "societat",
+   "idioma": "en",
+   "publicat": "2026-12-10T00:36:20.000Z",
+   "descripcio": "Hear how government leaders are moving AI from pilots to measurable results. This GTC Washington, D.C. panel explores how mission needs shape choices about data, models, infrastructure, security, and deployment, and what it takes to scale trusted AI across agencies. Watch more GTC Washington, D.C. t",
+   "miniatura": "/assets/videos/zWJG0_u9ClU.jpg"
+  },
+  {
+   "id": "7af1WflDD2U",
+   "titol": "Architecting Networks at Gigascale: Networking for the Million-GPU AI Factory",
+   "canal": "NVIDIA",
+   "canalId": "UCHuiy8bXnmK5nisYHUd1J5g",
+   "grup": "empreses",
+   "categoria": "maquinari",
+   "idioma": "en",
+   "publicat": "2026-12-09T22:18:23.000Z",
+   "descripcio": "See what it takes to make a million GPUs work as one AI factory. This GTC Washington, D.C. Spotlight Session covers how to design compute and networking together, how co-packaged optics can improve power efficiency and resiliency, and which metrics show whether the network is keeping GPUs productive",
+   "miniatura": "/assets/videos/7af1WflDD2U.jpg"
+  },
+  {
+   "id": "8Goad9DKtM0",
+   "titol": "Build decision workflows with Decisions API",
+   "canal": "OpenAI",
+   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
+   "grup": "empreses",
+   "categoria": "programacio",
+   "idioma": "en",
+   "publicat": "2026-12-09T21:33:10.000Z",
+   "descripcio": "OpenAI’s Isabel Wallace shows how to use the Decisions API to route a support ticket to billing, product support, or onboarding. See how to set a confidence threshold so a teammate can review ambiguous requests. Try the Decisions Playground: https://platform.openai.com/decisions Read the guide: http",
+   "miniatura": "/assets/videos/8Goad9DKtM0.jpg"
+  },
+  {
+   "id": "-bVgfKB3t-g",
+   "titol": "Super Intelligence (SI) for a Healthier America: Expanding Access, Accelerating Breakthroughs",
+   "canal": "NVIDIA",
+   "canalId": "UCHuiy8bXnmK5nisYHUd1J5g",
+   "grup": "empreses",
+   "categoria": "salut",
+   "idioma": "en",
+   "publicat": "2026-12-09T20:36:14.000Z",
+   "descripcio": "See how AI can give clinicians more time with patients, help extend specialist care to rural and underserved communities, and speed up the search for new medicines. This GTC Washington, D.C. Spotlight Session explores where AI can help address rising costs, workforce shortages, and gaps in access. W",
+   "miniatura": "/assets/videos/-bVgfKB3t-g.jpg"
+  },
+  {
+   "id": "q3b7xJ_6svY",
+   "titol": "How coding agents like Codex are expanding Netlify’s audience",
+   "canal": "OpenAI",
+   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
+   "grup": "empreses",
+   "categoria": "programacio",
+   "idioma": "en",
+   "publicat": "2026-12-09T18:10:59.000Z",
+   "descripcio": "Thanks to Codex and other coding agents, Netlify is onboarding an average of 95,000 new users a day. Netlify helps people publish apps on the web and keep improving them once they’re live. Co-founder and CEO Matt Biilmann says coding agents have expanded Netlify’s potential audience from 17 million ",
+   "miniatura": "/assets/videos/q3b7xJ_6svY.jpg"
+  },
+  {
+   "id": "wPoXRWqbUe4",
+   "titol": "How to Use AI to Accelerate Quantum Computing",
+   "canal": "NVIDIA",
+   "canalId": "UCHuiy8bXnmK5nisYHUd1J5g",
+   "grup": "empreses",
+   "categoria": "altres",
+   "idioma": "en",
+   "publicat": "2026-12-09T17:30:50.000Z",
+   "descripcio": "Get the latest on NVIDIA quantum computing and the broader quantum ecosystem. This GTC Washington, D.C. Spotlight Session looks at progress in quantum error correction and what it will take to move toward fault-tolerant quantum computing. Watch more GTC Washington, D.C. talks: https://www.nvidia.com",
+   "miniatura": "/assets/videos/wPoXRWqbUe4.jpg"
+  },
   {
    "id": "dZ47mLPSqGY",
    "titol": "Why Most Drug Candidates Fail, and How AI Can Help | NVIDIA AI Podcast",
@@ -25,7 +97,10 @@
    "idioma": "ca",
    "publicat": "2026-12-09T15:14:55.000Z",
    "descripcio": "L'eina d'intel·ligència artificial es vol convertir en l'assistent personal de tothom que se la instal·li. Subscriu-te al canal oficial de 3CatInfo a YouTube i no et perdis l'actualitat de Catalunya i el món: 👉https://www.youtube.com/@3catinfo?sub_confirmation=1 Vols rebre cada setmana el butlletí ",
-   "miniatura": "/assets/videos/azJtSOwW-cU.jpg"
+   "miniatura": "/assets/videos/azJtSOwW-cU.jpg",
+   "noticia": "meta-muse-arriba-unio-europea",
+   "noticiaTitol": "Muse, l'agent d'IA de Meta que compra i reserva per l'usuari, arriba a Europa",
+   "resum": "Peça de 3CatInfo sobre Muse, l'assistent personal d'intel·ligència artificial de Meta que ara arriba als usuaris europeus i que vol fer de secretari personal de tothom que se l'instal·li."
   },
   {
    "id": "wr_RP850CIY",
@@ -1123,54 +1198,6 @@
    "noticia": "openai-dots-agents-chatgpt-plus",
    "noticiaTitol": "OpenAI comença a provar els Dots, els seus agents que treballen sols, amb usuaris de la versió de 20 dòlars de ChatGPT",
    "resum": "Vídeo d'OpenAI que mostra com fan servir els Dots dos directius de l'empresa de viatges britànica Holiday Extras: un parla amb el seu agent de camí a la feina per repassar les reunions del dia i en rep un informe quan arriba a la taula."
-  },
-  {
-   "id": "AhmCKHNqhB8",
-   "titol": "Introducing ChatGPT for Accounting",
-   "canal": "OpenAI",
-   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
-   "grup": "empreses",
-   "categoria": "models",
-   "idioma": "en",
-   "publicat": "2026-11-18T21:01:26.000Z",
-   "descripcio": "ChatGPT for Accounting helps take the busywork out of your month-end close. Watch how ChatGPT finds completed jobs in your email and drafts QuickBooks invoices for your review, flagging anything unclear along the way. The Accounting plugin also helps you reconcile transactions, process invoices and ",
-   "miniatura": "/assets/videos/AhmCKHNqhB8.jpg"
-  },
-  {
-   "id": "f2bpv9mFUeE",
-   "titol": "Google Antigravity and Gemini 4: Building a custom groovebox on a $40 macro pad",
-   "canal": "Google for Developers",
-   "canalId": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
-   "grup": "empreses",
-   "categoria": "models",
-   "idioma": "en",
-   "publicat": "2026-11-18T20:00:24.000Z",
-   "descripcio": "Watch music producer, DJ, and pianist Arlander Taylor transform a generic $40 16-key, 3-knob gaming macro pad into a custom groovebox and polyrhythmic synthesizer in a single shot using Gemini 4 Carbon and Antigravity. What custom hardware would you build with Gemini 4 Carbon or upcoming Gemini mode",
-   "miniatura": "/assets/videos/f2bpv9mFUeE.jpg"
-  },
-  {
-   "id": "uJG53ligJt4",
-   "titol": "NVIDIA SC26 Special Address",
-   "canal": "NVIDIA",
-   "canalId": "UCHuiy8bXnmK5nisYHUd1J5g",
-   "grup": "empreses",
-   "categoria": "ciencia",
-   "idioma": "en",
-   "publicat": "2026-11-18T18:36:18.000Z",
-   "descripcio": "Scientific computing is entering the era of agentic AI. Bringing simulation, AI, and agents together gives researchers new ways to tackle complex problems and accelerate scientific discovery. Watch Ian Buck, VP of Hyperscale and HPC at NVIDIA, highlight the latest cutting-edge breakthroughs revoluti",
-   "miniatura": "/assets/videos/uJG53ligJt4.jpg"
-  },
-  {
-   "id": "pVc6KkjeCfU",
-   "titol": "Behind the scenes with Genie 4",
-   "canal": "Google DeepMind",
-   "canalId": "UCP7jMXSY2xbc3KCAE0MHQ-A",
-   "grup": "empreses",
-   "categoria": "programacio",
-   "idioma": "en",
-   "publicat": "2026-11-18T18:12:24.000Z",
-   "descripcio": "Go behind the scenes of our recent Genie 4 film as we explore our most realistic and interactive world model yet. Instead of generating static video, Genie 4 simulates dynamic worlds in real time. Watch how our team used Genie 4 and Project Genie to turn text prompts into explorable environments in ",
-   "miniatura": "/assets/videos/pVc6KkjeCfU.jpg"
   },
   {
    "id": "EDp4IoAUsXY",
