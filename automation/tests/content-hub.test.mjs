@@ -2111,3 +2111,23 @@ test('canvia-titol posa el titular nou a l’edició del dia, l’hemeroteca i e
   const cap = run(['canvia-titol', '--slug', 'no-existeix', '--title', 'X', '--public-dir', root, '--state-dir', state], root);
   assert.notEqual(cap.status, 0);
 });
+
+test('Peça sense àudio: "audio": false no fa MP3 ni posa cap lector (10.12.2026)', async () => {
+  const arrel = resolve(import.meta.dirname, '..', '..');
+  const py = spawnSync('python3', ['-c', [
+    'import importlib.util',
+    `spec = importlib.util.spec_from_file_location("g", ${JSON.stringify(join(arrel, 'automation', 'scripts', 'genera_audio.py'))})`,
+    'g = importlib.util.module_from_spec(spec); spec.loader.exec_module(g)',
+    'print(g.sense_audio({"title": "x", "audio": False}))',
+    'print(g.sense_audio({"title": "x"}))',
+    'print(g.sense_audio({"title": "x", "audio": True}))',
+  ].join('\n')], { encoding: 'utf8' });
+  assert.equal(py.status, 0, py.stderr);
+  assert.deepEqual(py.stdout.trim().split('\n'), ['True', 'False', 'False']);
+  const gen = readFileSync(join(arrel, 'automation', 'scripts', 'genera_audio.py'), 'utf8');
+  assert.match(gen, /if sense_audio\(data\):\s*\n\s*print\([^\n]*\)\s*\n\s*continue/);
+  for (const [fitxer, v] of [['tribuna.html', 't'], ['empresa.html', 't'], ['estudi.html', 'e']]) {
+    const html = readFileSync(join(arrel, 'public', fitxer), 'utf8');
+    assert.match(html, new RegExp(`if \\(${v}\\.audio === false\\) \\{ document\\.getElementById\\('lector'\\)\\.hidden = true; \\}\\s*else window\\.IALector\\.init\\(`), fitxer);
+  }
+});

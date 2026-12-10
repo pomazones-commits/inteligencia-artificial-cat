@@ -315,7 +315,9 @@
         : (e.serie === 'veus-de-l-administracio' && isoEstudi >= '2026-10-22' && window.IAPeces)
           ? 'admin-estudi-' + isoEstudi + '-' + window.IAPeces.slug(e.author || '')
           : 'estudi-' + isoEstudi;
-      window.IALector.init({
+      // "audio": false (10.12.2026): l'autor ha demanat publicar-la sense àudio; cap lector, ni la veu del navegador.
+      if (e.audio === false) { document.getElementById('lector').hidden = true; }
+      else window.IALector.init({
         container: document.getElementById('lector'),
         audioUrl: d ? './assets/audio/' + nomEstudi + '.mp3' : null,
         parts: [e.title, e.excerpt || ''].concat(abstract).concat(perAlLector).filter(Boolean)

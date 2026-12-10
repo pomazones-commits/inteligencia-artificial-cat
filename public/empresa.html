@@ -200,7 +200,9 @@
       // Lector: MP3 neural si existeix (empresa-AAAA-MM-DD.mp3), veu del navegador si no.
       var m = /^(\d{2})\.(\d{2})\.(\d{4})$/.exec(t.date || '');
       var audioUrl = m ? './assets/audio/empresa-' + m[3] + '-' + m[2] + '-' + m[1] + '.mp3' : null;
-      window.IALector.init({
+      // "audio": false (10.12.2026): l'autor ha demanat publicar-la sense àudio; cap lector, ni la veu del navegador.
+      if (t.audio === false) { document.getElementById('lector').hidden = true; }
+      else window.IALector.init({
         container: document.getElementById('lector'),
         audioUrl: audioUrl,
         parts: [t.title, t.excerpt || ''].concat(perAlLector).filter(Boolean)

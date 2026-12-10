@@ -180,6 +180,13 @@ _SLUG_MAPA = str.maketrans({
 })
 
 
+def sense_audio(peca: dict) -> bool:
+    """Peça amb "audio": false (decisió d'en Rafael del 10.12.2026): l'autor ha
+    demanat que es publiqui sense àudio. No se'n fa cap MP3 (ni amb «regenera»
+    ni amb «refes_edicio») i les pàgines no hi posen cap lector."""
+    return isinstance(peca, dict) and peca.get("audio") is False
+
+
 def slug_text(text: str) -> str:
     """Còpia exacta d'iacat_slug() (inc/peces.php) i IAPeces.slug() (peces.js)."""
     t = str(text or "").lower().translate(_SLUG_MAPA)
@@ -890,6 +897,9 @@ def main() -> int:
             if not data or not iso:
                 continue
             slug = nom or f"{prefix}-{iso}"
+            if sense_audio(data):
+                print(f"Sense àudio per decisió de l'autor: {slug} (\"audio\": false).")
+                continue
             if slug in forcades:
                 print(f"Regeneració forçada de {slug}.mp3 (peça)")
             elif not refes and transport.ja_existeix(slug):
