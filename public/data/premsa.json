@@ -1,8 +1,140 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-09T21:48:06.496Z",
+ "actualitzat": "2026-12-10T05:13:29.257Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "9c8f50271ef5",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Factorial compra dos nuevas empresas y abre un laboratorio de investigación en IA en Barcelona",
+   "url": "https://www.elperiodico.com/es/economia/20261210/factorial-compra-nuevas-empresas-abre-laboratorio-ia-barcelona-137323209",
+   "publicat": "2026-12-10T05:01:09.000Z"
+  },
+  {
+   "id": "376a1e8aecf2",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Ángel Urbina, científico de datos: \"Un falso positivo por parte de una IA puede arruinar la vida de una persona\"",
+   "url": "https://www.elperiodico.com/es/ser-feliz/20261210/angel-urbina-cientifico-datos-falso-137049733",
+   "publicat": "2026-12-10T05:00:54.000Z"
+  },
+  {
+   "id": "301ec674d93c",
+   "mitja": "Valencia Plaza",
+   "font": "valenciaplaza",
+   "icona": "/assets/premsa/valencia-plaza.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Comunitat Valenciana | Sanidad prepara una red de comités de ética para evaluar la investigación con IA y datos de salud",
+   "url": "https://valenciaplaza.com/valenciaplaza/comunitat-valenciana1/sanidad-prepara-una-red-de-comites-de-etica-para-evaluar-la-investigacion-con-ia-y-datos-de-salud",
+   "publicat": "2026-12-10T05:00:06.000Z"
+  },
+  {
+   "id": "e79bbe6c73af",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La loca carrera de la IA",
+   "url": "https://www.lavanguardia.com/opinion/20261210/11704465/loca-carrera-ia.html",
+   "publicat": "2026-12-10T05:00:00.000Z"
+  },
+  {
+   "id": "eaa50bdc0799",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Siete IA’s distintas te dan el mismo consejo",
+   "url": "https://www.lavanguardia.com/economia/20261210/11703750/consejos-empresas-ia-pablo-foncillas-pf-video-seo-lv.html",
+   "publicat": "2026-12-10T05:00:00.000Z"
+  },
+  {
+   "id": "9f0589ecb0ee",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "De Google a ChatGPT: descubre cómo mejorar la visibilidad de tu empresa en la era de la IA",
+   "url": "https://www.lavanguardia.com/empresas-de-vanguardia/workshops/20261210/11704136/google-chatgpt-descubre-como-mejorar-visibilidad-empresa-ia.html",
+   "publicat": "2026-12-10T04:50:00.000Z"
+  },
+  {
+   "id": "54a50093afbb",
+   "mitja": "El Nacional",
+   "font": "elnacional-oneconomia",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Quan la IA amenaça la criptografia",
+   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/quan-ia-amenaca-criptografia_1737681_102.html",
+   "publicat": "2026-12-10T04:30:00.000Z"
+  },
+  {
+   "id": "4fbb17af2bd9",
+   "mitja": "Diari d'Andorra",
+   "font": "diariandorra",
+   "icona": "/assets/premsa/diari-d-andorra.ico",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Onada d’estafes en cursos d’IA",
+   "url": "https://www.diariandorra.ad/nacional/261210/onada-d-estafes-cursos-d-ia_210692.html",
+   "publicat": "2026-12-10T04:17:25.000Z"
+  },
+  {
+   "id": "e7016af02d81",
+   "mitja": "Última Hora",
+   "font": "ultimahora-totes",
+   "icona": "/assets/premsa/ultima-hora.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Así funciona Muse, la nueva IA de Meta: te dice desde quién te ha dejado de seguir en Instagram hasta qué publicar para gustar más al algoritmo",
+   "url": "https://www.ultimahora.es/xaloc/dudas-respuestas/2026/12/10/2766487/asi-funciona-muse-nueva-meta-dice-desde-quien-dejado-seguir-instagram-hasta-publicar-para-gustar-mas-algoritmo.html",
+   "publicat": "2026-12-10T02:59:01.000Z"
+  },
+  {
+   "id": "e2e3143a9e8b",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Nvidia reduce el salario de Jensen Huang a un dólar hasta enero de 2028",
+   "url": "https://www.elperiodico.com/es/economia/20261210/nvidia-reduce-salario-jensen-huang-137335693",
+   "publicat": "2026-12-09T23:20:05.000Z"
+  },
+  {
+   "id": "8d0a69a79df4",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Nvidia detecta “debilidades materiales” en sus controles internos y admite que está siendo investigada por su relación con Megaspeed",
+   "url": "https://elpais.com/us/2026-12-09/nvidia-detecta-debilidades-materiales-en-sus-controles-internos.html",
+   "publicat": "2026-12-09T22:07:51.000Z"
+  },
+  {
+   "id": "e3a891744617",
+   "mitja": "elDiario.es",
+   "font": "eldiario-tec",
+   "icona": "/assets/premsa/eldiario-es.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "La letra pequeña de Muse, el nuevo agente de IA de Zuckerberg que ya lidera las descargas en España",
+   "url": "https://www.eldiario.es/tecnologia/letra-pequena-muse-nuevo-agente-ia-zuckerberg-lidera-descargas-espana_1_13723372.html",
+   "publicat": "2026-12-09T21:51:58.000Z"
+  },
   {
    "id": "14591751e692",
    "mitja": "Información",
@@ -133,7 +265,9 @@
    "ambit": "catala",
    "titol": "El Santander atribueix a la IA i al menor volum de feina les 2.300 sortides de l'ERE",
    "url": "https://www.elnacional.cat/oneconomia/ca/empreses/santander-atribueix-ia-menor-volum-feina-2300-sortides-ero_1737786_102.html",
-   "publicat": "2026-12-09T14:59:00.000Z"
+   "publicat": "2026-12-09T14:59:00.000Z",
+   "noticia": "santander-ia-acomiadaments-filials-tecnologiques",
+   "noticiaTitol": "El Santander justifica en part amb la IA l'acomiadament de 2.308 treballadors tecnològics"
   },
   {
    "id": "6f5a55068462",
@@ -2634,138 +2768,6 @@
    "titol": "Sin talento, la IA se queda en nada: los empresarios catalanes buscan cómo retener a sus jóvenes",
    "url": "https://www.elperiodico.com/es/economia/20261203/talento-ia-queda-empresarios-catalanes-137130135",
    "publicat": "2026-12-03T13:21:15.000Z"
-  },
-  {
-   "id": "28337ee656eb",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Un agente de vigilancia de Perplexity bloquea el ataque de una IA autónoma contra sus sistema",
-   "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/03/2763159/agente-vigilancia-perplexity-bloquea-ataque-autonoma-contra-sistema.html",
-   "publicat": "2026-12-03T13:03:00.000Z"
-  },
-  {
-   "id": "209121d1b033",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Bitcoin se desploma por las dudas sobre su seguridad frente a la IA",
-   "url": "https://www.lavanguardia.com/economia/20261203/11699924/bitcoin-desploma-dudas-seguridad-ia.html",
-   "publicat": "2026-12-03T12:51:13.000Z"
-  },
-  {
-   "id": "32bef7c763b5",
-   "mitja": "El País",
-   "font": "elpais-tec",
-   "icona": "/assets/premsa/el-pais.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Los gigantes de la IA evitan comprometerse a controlar el enorme impacto climático de su negocio",
-   "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-03/los-gigantes-de-la-ia-evitan-comprometerse-a-controlar-el-enorme-impacto-climatico-de-su-negocio.html",
-   "publicat": "2026-12-03T12:48:26.000Z"
-  },
-  {
-   "id": "fdd1c778ecfd",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Carme Artigas (Nazca Capital): \"Pensar que la IA es ChatGPT es como pensar que la electricidad es una bombilla\"",
-   "url": "https://www.elperiodico.com/es/economia/20261203/carme-artigas-nazca-capital-pensar-137143057",
-   "publicat": "2026-12-03T12:43:32.000Z"
-  },
-  {
-   "id": "8e36d47b1cee",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "El senador Bernie Sanders quiere frenar el desarrollo de la IA: “Es una emergencia nacional, hay que prohibir la superinteligencia”",
-   "url": "https://www.lavanguardia.com/neo/sociedad-neo/20261203/11699959/senador-bernie-sanders-frenar-desarrollo-ia-emergencia-nacional-prohibir-superinteligencia.html",
-   "publicat": "2026-12-03T12:40:23.000Z"
-  },
-  {
-   "id": "f5dc67526cc5",
-   "mitja": "Nació Digital",
-   "font": "naciodigital-totes",
-   "icona": "/assets/premsa/nacio-digital.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Les grans tecnològiques alerten de l'amenaça de la IA pels seus sistemes de seguretat",
-   "url": "https://naciodigital.cat/societat/les-grans-tecnologiques-alerten-de-lamenaca-de-la-ia-pels-seus-sistemes-de-seguretat.html",
-   "publicat": "2026-12-03T12:33:22.000Z"
-  },
-  {
-   "id": "257a4556c084",
-   "mitja": "El Periódico",
-   "font": "elperiodico",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Administracions i empreses tanquen files davant la IA: transformar l’educació per generar noves oportunitats",
-   "url": "https://www.elperiodico.cat/economia/20261203/administracions-empreses-tanquen-files-revolucio-137146045",
-   "publicat": "2026-12-03T12:28:17.000Z"
-  },
-  {
-   "id": "2c88fb36db02",
-   "mitja": "El Nacional",
-   "font": "elnacional-totes",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Apple, Anthropic, Google, Microsoft i OpenAI s'uneixen per protegir internet de l'amenaça quàntica",
-   "url": "https://www.elnacional.cat/ca/tecnologia/apple-anthropic-google-microsoft-openai-uneixen-protegir-internet-amenaca-quantica_1735248_102.html",
-   "publicat": "2026-12-03T12:02:00.000Z"
-  },
-  {
-   "id": "901bc6e2d95a",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Android Auto mejora: Gemini ya puede gestionar Gmail sin apartar la vista de la carretera",
-   "url": "https://cincodias.elpais.com/smartlife/motor/2026-12-03/android-auto-gmail-gemini.html",
-   "publicat": "2026-12-03T12:00:00.000Z"
-  },
-  {
-   "id": "a020fecc8a75",
-   "mitja": "Diari La Veu",
-   "font": "diarilaveu",
-   "icona": "/assets/premsa/diari-la-veu.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "À Punt estrena un pòdcast sobre Intel·ligència Artificial",
-   "url": "https://www.diarilaveu.cat/societat/a-punt-estrena-un-podcast-sobre-intelligencia-artificial-660411",
-   "publicat": "2026-12-03T11:50:50.000Z"
-  },
-  {
-   "id": "8bfdf8b5cfc4",
-   "mitja": "Alicante Plaza",
-   "font": "alicanteplaza",
-   "icona": "/assets/premsa/alicante-plaza.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Educación | Los Premios ValgrAI reconcen a los ocho mejores expedientes académicos de másteres relacionados con la IA",
-   "url": "https://alicanteplaza.es/alicanteplaza/educacion1/los-premios-valgrai-reconcen-a-los-ocho-mejores-expedientes-academicos-de-masteres-relacionados-con-la-ia",
-   "publicat": "2026-12-03T11:48:37.000Z"
-  },
-  {
-   "id": "b3b1e1c10e95",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Anthropic, Google y OpenAI respaldan la adopción de criptografía postcuántica para proteger infraestructura digital",
-   "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/03/2763059/anthropic-google-openai-respaldan-adopcion-criptografia-postcuantica-para-proteger-infraestructura-digital.html",
-   "publicat": "2026-12-03T11:25:00.000Z"
   }
  ]
 }
