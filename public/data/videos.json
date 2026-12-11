@@ -1,8 +1,56 @@
 {
  "nota": "GENERAT per automation/scripts/recull-videos.mjs (workflow videos.yml). No l'editis a mà: per treure un vídeo, posa'n l'identificador a \"exclou\" d'automation/video-channels.json.",
- "actualitzat": "2026-12-10T17:18:09.654Z",
+ "actualitzat": "2026-12-11T05:14:53.335Z",
  "canals": 19,
  "videos": [
+  {
+   "id": "FGd_XePbvM8",
+   "titol": "Building with Nano Banana 3",
+   "canal": "Google for Developers",
+   "canalId": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+   "grup": "empreses",
+   "categoria": "programacio",
+   "idioma": "en",
+   "publicat": "2026-12-11T00:00:04.000Z",
+   "descripcio": "We’re bringing you 5 real builds made with Nano Banana 3, our best image model yet. Each project shows different Nano Banana 3 capabilities at work. *Results for illustrative purposes. Sequences shortened.* Try Nano Banana 3 in Google Antigravity, build with the Gemini API paid tier, and try it in G",
+   "miniatura": "/assets/videos/FGd_XePbvM8.jpg"
+  },
+  {
+   "id": "d9N7uHxCRFY",
+   "titol": "El CEO d'Anthropic, escollit persona de l'any",
+   "canal": "3CatInfo",
+   "canalId": "UCKseJ43xWvnywQzl6kYbf0g",
+   "grup": "catala",
+   "categoria": "altres",
+   "idioma": "ca",
+   "publicat": "2026-12-10T22:36:58.000Z",
+   "descripcio": "El president d'Accent Obert, Genís Roca, valora la figura de Dario Amodei, reconegut per la revista \"Time\". Subscriu-te al canal oficial de 3CatInfo a YouTube i no et perdis l'actualitat de Catalunya i el món: 👉https://www.youtube.com/@3catinfo?sub_confirmation=1 Vols rebre cada setmana el butlletí",
+   "miniatura": "/assets/videos/d9N7uHxCRFY.jpg"
+  },
+  {
+   "id": "yMjaeaVdmm8",
+   "titol": "You & Dot",
+   "canal": "OpenAI",
+   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
+   "grup": "empreses",
+   "categoria": "empreses",
+   "idioma": "en",
+   "publicat": "2026-12-10T19:07:27.000Z",
+   "descripcio": "Meet your dot in ChatGPT— it can help you with just about anything. Available now to Plus, Pro, Business, and Enterprise users in ChatGPT.",
+   "miniatura": "/assets/videos/yMjaeaVdmm8.jpg"
+  },
+  {
+   "id": "aR-FiR0kMeQ",
+   "titol": "Turn Forecasts Into Action: SI for Disaster Readiness",
+   "canal": "NVIDIA",
+   "canalId": "UCHuiy8bXnmK5nisYHUd1J5g",
+   "grup": "empreses",
+   "categoria": "ciencia",
+   "idioma": "en",
+   "publicat": "2026-12-10T18:45:59.000Z",
+   "descripcio": "See how NVIDIA Earth-2 and geospatial AI can bring together weather forecasts, Earth observation, and infrastructure data to help communities prepare for disasters. This GTC Washington, D.C. panel explores how researchers, government, and industry can adapt open models to local needs and help people",
+   "miniatura": "/assets/videos/aR-FiR0kMeQ.jpg"
+  },
   {
    "id": "2JThQ9PPw7s",
    "titol": "Getting started with ChatGPT Space",
@@ -1144,42 +1192,6 @@
    "publicat": "2026-11-20T05:32:52.000Z",
    "descripcio": "Give your team a report they can read, discuss, and work on together. In this walkthrough, turn the fictional Acme sales analysis into a Page in Space, with the highlights, quarterly comparisons, and charts in one place. See how to choose who can access the report, copy a link for your meeting, edit",
    "miniatura": "/assets/videos/3_fayTbZrW8.jpg"
-  },
-  {
-   "id": "sof3vW4mHTs",
-   "titol": "The making of Anthropic",
-   "canal": "Anthropic",
-   "canalId": "UCrDwWp7EBBv4NwvScIpBDOA",
-   "grup": "empreses",
-   "categoria": "altres",
-   "idioma": "en",
-   "publicat": "2026-11-19T21:03:23.000Z",
-   "descripcio": "Anthropic’s co-founders on why they started the company, what they’ve learned, and the work still ahead. Told by Dario Amodei, Daniela Amodei, Tom Brown, Jack Clark, Jared Kaplan, Sam McCandlish, and Chris Olah.",
-   "miniatura": "/assets/videos/sof3vW4mHTs.jpg"
-  },
-  {
-   "id": "N5YwZjN4_oI",
-   "titol": "Europe’s AI Future With Judith Dada | Pub Conversations",
-   "canal": "NVIDIA",
-   "canalId": "UCHuiy8bXnmK5nisYHUd1J5g",
-   "grup": "empreses",
-   "categoria": "altres",
-   "idioma": "en",
-   "publicat": "2026-11-19T20:00:07.000Z",
-   "descripcio": "What does Europe need to get right about AI? Langdock Co-CEO Judith Dada joins NVIDIA’s Chris Alexiuk to talk about Europe’s AI future, from building computing infrastructure to bringing AI’s benefits to everyday life. They discuss her move from venture capital to Langdock, the scenario she co-wrote",
-   "miniatura": "/assets/videos/N5YwZjN4_oI.jpg"
-  },
-  {
-   "id": "FORdPIWOH5k",
-   "titol": "Is Gemini our path to AGI?",
-   "canal": "Google DeepMind",
-   "canalId": "UCP7jMXSY2xbc3KCAE0MHQ-A",
-   "grup": "empreses",
-   "categoria": "models",
-   "idioma": "en",
-   "publicat": "2026-11-19T19:58:06.000Z",
-   "descripcio": "Seven years after their last conversation at Google DeepMind’s London office, Professor Hannah Fry reunites with Koray Kavukcuoglu, SVP at Google DeepMind and Chief AI Architect at Google. Back then, DeepMind was focused on specialized breakthroughs; today, Koray is leading the charge toward general",
-   "miniatura": "/assets/videos/FORdPIWOH5k.jpg"
   },
   {
    "id": "06uhmzB7mAE",
