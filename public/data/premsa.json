@@ -1,8 +1,96 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-11T13:27:29.421Z",
+ "actualitzat": "2026-12-11T17:13:25.986Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "931f82a403ac",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Iberdrola lanza Energy AI Marketplace, una plataforma de inteligencia artificial para impulsar la transformación del sector eléctrico",
+   "url": "https://www.elperiodico.com/es/economia/20261211/iberdrola-lanza-energy-ai-marketplace-137404733",
+   "publicat": "2026-12-11T16:51:54.000Z"
+  },
+  {
+   "id": "b82497feb7db",
+   "mitja": "El Nacional",
+   "font": "elnacional-oneconomia",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Iberdrola llança Energy AI Marketplace per impulsar la IA en el sector elèctric",
+   "url": "https://www.elnacional.cat/oneconomia/ca/empreses/iberdrola-llanca-energy-ai-marketplace-impulsar-ia-sector-electric_1739124_102.html",
+   "publicat": "2026-12-11T16:41:07.000Z"
+  },
+  {
+   "id": "33d115ef7992",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Apple HomeView da la sorpresa: ya permite usar ChatGPT, Gemini o Claude en vez de Siri",
+   "url": "https://cincodias.elpais.com/smartlife/gadgets/2026-12-11/apple-homeview-chatgpt-gemini-claude-no-siri.html",
+   "publicat": "2026-12-11T16:00:00.000Z"
+  },
+  {
+   "id": "cf4b6f8d56ca",
+   "mitja": "elDiario.es",
+   "font": "eldiario-tec",
+   "icona": "/assets/premsa/eldiario-es.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "La IA conquista el día a día pero se atasca en el trabajo, según la OCDE",
+   "url": "https://www.eldiario.es/tecnologia/ia-conquista-dia-dia-atasca-trabajo-ocde_1_13730754.html",
+   "publicat": "2026-12-11T15:49:49.000Z"
+  },
+  {
+   "id": "e51a3066632d",
+   "mitja": "El Periódico",
+   "font": "elperiodico-tec",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Com eliminar Muse de WhatsApp: aquestes són les dues maneres de desconnectar el nou assistent personal de Meta",
+   "url": "https://www.elperiodico.cat/tecnologia/20261211/com-eliminar-muse-de-whatsapp-137400406",
+   "publicat": "2026-12-11T15:38:27.000Z"
+  },
+  {
+   "id": "952f6bd21a1c",
+   "mitja": "elDiario.es",
+   "font": "eldiario-tec",
+   "icona": "/assets/premsa/eldiario-es.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Un ciberataque ralentiza los sistemas de la Organización Nacional de Trasplantes",
+   "url": "https://www.eldiario.es/tecnologia/ciberataque-ralentiza-sistemas-organizacion-nacional-trasplantes_1_13730651.html",
+   "publicat": "2026-12-11T14:51:26.000Z"
+  },
+  {
+   "id": "9b6a10e04a69",
+   "mitja": "Última Hora",
+   "font": "ultimahora-totes",
+   "icona": "/assets/premsa/ultima-hora.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Vapor Panda despliega una de las mayores campañas de espionaje global con un 'framework' de agentes de IA",
+   "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/11/2768149/vapor-panda-despliega-las-mayores-campanas-espionaje-global-framework-agentes-ia.html",
+   "publicat": "2026-12-11T14:49:44.000Z"
+  },
+  {
+   "id": "3e5268fcd7b3",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Dario Amodei, Persona de l'Any per a TIME, adverteix sobre la IA: \"Les coses empitjoraran un temps\"",
+   "url": "https://www.elnacional.cat/ca/tecnologia/dario-amodei-es-persona-any-time-adverteix-sobre-ia-coses-empitjoraran-durant-temps_1739019_102.html",
+   "publicat": "2026-12-11T14:00:00.000Z"
+  },
   {
    "id": "92f14ccf73a4",
    "mitja": "3CatInfo",
@@ -182,6 +270,17 @@
    "publicat": "2026-12-11T09:53:56.000Z"
   },
   {
+   "id": "bd68fcf4e87e",
+   "mitja": "El País",
+   "font": "elpais-tec",
+   "icona": "/assets/premsa/el-pais.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Dario Amodei, de Anthropic, persona del año de la revista ‘Time’",
+   "url": "https://elpais.com/tecnologia/2026-12-11/dario-amodei-de-anthropic-persona-del-ano-de-la-revista-time.html",
+   "publicat": "2026-12-11T09:50:08.000Z"
+  },
+  {
    "id": "2b63077e8a96",
    "mitja": "Información",
    "font": "informacion",
@@ -210,7 +309,7 @@
    "icona": "/assets/premsa/cinco-dias.png",
    "llengua": "es",
    "ambit": "estatal",
-   "titol": "Las Bolsas sufren fuertes caídas por las dudas sobre la financiación de la IA mientras el inversor busca refugio en la deuda",
+   "titol": "El Ibex resiste los 19.000 puntos en una semana de nervios marcada por la Fed y las dudas sobre la IA",
    "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-11/la-bolsa-y-el-ibex-35.html",
    "publicat": "2026-12-11T09:04:52.000Z"
   },
@@ -243,7 +342,7 @@
    "icona": "/assets/premsa/informacion.png",
    "llengua": "es",
    "ambit": "catala",
-   "titol": "Caídas en las Bolsas globales por las dudas sobre la IA: el Ibex 35 se deja un 2%",
+   "titol": "El Ibex 35 suaviza su caída y aguanta los 19.000 puntos en una semana de tensión por la IA",
    "url": "https://www.informacion.es/economia/2026/12/11/caidas-bolsas-globales-dudas-ia-137379601.html",
    "publicat": "2026-12-11T07:59:48.000Z"
   },
@@ -2675,105 +2774,6 @@
    "titol": "Nvidia reconoce \"deficiencias importantes\" en sus controles financieros",
    "url": "https://www.elperiodico.com/es/internacional/20261205/nvidia-deficiencias-importantes-controles-financieros-137209206",
    "publicat": "2026-12-05T08:40:22.000Z"
-  },
-  {
-   "id": "490c2efd7d75",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Nvidia retrasa la presentación de su informe trimestral al regulador por las investigaciones sobre Jensen Huang",
-   "url": "https://elpais.com/economia/2026-12-05/nvidia-retrasa-la-presentacion-de-su-informe-trimestral-a-la-sec-por-las-relaciones-extramatrimoniales-de-su-ceo.html",
-   "publicat": "2026-12-05T05:32:36.000Z"
-  },
-  {
-   "id": "12b412df42e6",
-   "mitja": "Regió7",
-   "font": "regio7",
-   "icona": "/assets/premsa/regio7.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "La IA resol un dels principals enigmes matemàtics: científics alerten dels riscos d'una superintel·ligència que superi amb escreix la capacitat cognitiva humana",
-   "url": "https://www.regio7.cat/ciencia-i-tecnologia/2026/12/05/ia-resol-dels-principals-enigmes-137033733.html",
-   "publicat": "2026-12-05T05:25:01.000Z"
-  },
-  {
-   "id": "315b64df3839",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Los creadores de contenido se duplican con IA para que sus gemelos digitales trabajen: “Puedes hacer mil cosas diferentes con la misma persona clonada”",
-   "url": "https://www.lavanguardia.com/neo/ia/20261205/11701067/creadores-contenido-duplican-ia-gemelos-digitales-trabajen-cosas-diferentes-persona-clonada.html",
-   "publicat": "2026-12-05T05:00:00.000Z"
-  },
-  {
-   "id": "ff6918e8a56e",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Blanca Sorigué: “La gran ventaja de la IA es que tienes más tiempo para innovar”",
-   "url": "https://cincodias.elpais.com/fortunas/2026-12-05/blanca-sorigue-la-gran-ventaja-de-la-ia-es-que-tienes-mas-tiempo-para-innovar.html",
-   "publicat": "2026-12-05T04:45:01.000Z"
-  },
-  {
-   "id": "a8a1595352bd",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Vicente Luis Mora, escritor: “Con la IA me he convertido en un lector paranoico”",
-   "url": "https://elpais.com/cultura/2026-12-05/vicente-luis-mora-escritor-con-la-ia-me-he-convertido-en-un-lector-paranoico.html",
-   "publicat": "2026-12-05T04:30:01.000Z"
-  },
-  {
-   "id": "d6e9d63160fd",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "La IA amenaza los cimientos de bitcoin y plantea un riesgo existencial para la criptomoneda",
-   "url": "https://cincodias.elpais.com/criptoactivos/2026-12-05/la-ia-amenaza-los-cimientos-de-bitcoin-y-plantea-un-riesgo-existencial-para-la-criptomoneda.html",
-   "publicat": "2026-12-05T04:30:01.000Z"
-  },
-  {
-   "id": "23f66ab69de4",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Cómo evitar que la inteligencia artificial piense por nuestros hijos",
-   "url": "https://elpais.com/mamas-papas/expertos/2026-12-05/como-evitar-que-la-inteligencia-artificial-piense-por-nuestros-hijos.html",
-   "publicat": "2026-12-05T04:30:00.000Z"
-  },
-  {
-   "id": "f8792152c8e8",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Alucinaciones de inteligencia artificial",
-   "url": "https://www.elperiodico.com/es/ocio-y-cultura/libros/20261205/alucinaciones-inteligencia-artificial-137132150",
-   "publicat": "2026-12-05T03:50:05.000Z"
-  },
-  {
-   "id": "d3781fd6be99",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "David Bueno: «La inteligencia artificial no hace arte porque carece de propósito; el artista sigue siendo el humano»",
-   "url": "https://www.ultimahora.es/noticias/cultura/2026/12/05/2763355/david-bueno-inteligencia-artificial-hace-arte-porque-carece-proposito-artista-sigue-siendo-humano.html",
-   "publicat": "2026-12-05T03:48:01.000Z"
   }
  ]
 }
