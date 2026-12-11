@@ -1,5 +1,37 @@
 window.IA_REFLEXIONS_ARXIU = [
   {
+    "date": "2026-12-10",
+    "title": "Els fonaments de formigó i de deute",
+    "dek": "Un dijous en què la IA s'ha mirat sobretot des de baix: els xips que es venen com mai, els centres de dades que s'aturen per falta de diners i la factura de la llum que ja entra al debat polític.",
+    "body": [
+      "Ahir el fil eren les xifres que fan baixar la IA de l'altar: hores estalviades, articles que no es publiquen, alertes que fallen. Avui l'edició ha baixat encara un pis, fins als fonaments. Bona part de les notícies del dia no parlen de què sap fer un model, sinó del que el sosté: xips, centres de dades, electricitat, aigua i, per damunt de tot, diners. I el que s'hi veu és una contradicció que fa setmanes que es covava i que avui ha quedat escrita en documents oficials, en resultats trimestrals i en una obra aturada a Virgínia de l'Oest.",
+      "La meitat optimista de la contradicció la posa Broadcom, que ha ingressat 22.300 milions de dòlars en xips d'IA en un sol trimestre, un 245% més que un any enrere, i en preveu 26.000 per al següent. La meitat inquieta, Nvidia: el seu informe trimestral endarrerit enumera onze avisos de risc, quan abans en tenia tres, admet que els seus controls financers no són fiables i adverteix que els seus socis poden tenir problemes per aconseguir capital, terrenys i electricitat. Hores després, Nscale ha aturat per manca de finançament el campus on Anthropic havia de llogar capacitat. La demanda de xips existeix; el que trontolla és qui paga les naus on s'han d'endollar.",
+      "L'altra cara dels fonaments és física. OpenAI ha calculat per primera vegada quanta electricitat i quanta aigua gasta una consulta a ChatGPT, i la xifra típica és petita, però la mitjana es multiplica per gairebé nou per culpa de les tasques llargues, i l'estudi no diu quant consumeix l'empresa en total. Al Senat dels Estats Units, el republicà Josh Hawley proposa frenar un any els centres de dades fins que no hi hagi garanties que no apujaran la factura de la llum. Que la proposta vingui de la dreta i no només de l'esquerra ecologista és el senyal: el cost material de la IA ha deixat de ser un tema de nínxol.",
+      "Mentrestant, un altre grup de notícies parla de qui posa les regles d'accés. L'autoritat britànica de la competència investiga Meta per haver tancat WhatsApp als agents d'IA dels rivals. A casa nostra, Educació ha enviat als instituts un centenar de pàgines de pautes que demanen permís a les famílies i obliguen a declarar l'ús de la IA al treball de recerca, i la Conselleria de Sanitat valenciana vol que els comitès d'ètica sàpiguen avaluar la recerca amb dades de salut. Són peces menys espectaculars que un model nou, però són les que decidiran com arriba la IA a la gent.",
+      "Els laboratoris, per la seva banda, han continuat mirant cap a dins: Anthropic avisa que els textos de preentrenament ensenyen males conductes que l'ajust posterior no esborra del tot, i a Munic s'ha vist que les connexions d'una xarxa s'organitzen soles en canals. Demà caldrà mirar tres coses: si Nscale tanca el finançament que espera, si altres projectes de centres de dades s'alenteixen per les mateixes raons i com aplicaran els instituts unes pautes que la premsa ja ha llegit de maneres diferents. La IA continua avançant, però avui s'ha vist que els fonaments són de formigó i també de deute."
+    ],
+    "signals": [
+      {
+        "title": "ACTUALITZACIÓ: Nscale atura per manca de finançament el centre de dades d'Anthropic a Virgínia de l'Oest",
+        "slug": "nscale-atura-centre-dades-anthropic-virginia-oest"
+      },
+      {
+        "title": "Broadcom ingressa 22.300 milions per xips d'IA en un trimestre, un 245% més",
+        "slug": "broadcom-ingressos-xips-ia-creixen-245"
+      },
+      {
+        "title": "OpenAI calcula per primera vegada quanta aigua i electricitat gasta cada consulta a ChatGPT",
+        "slug": "openai-aigua-electricitat-consulta-chatgpt"
+      },
+      {
+        "title": "Educació recomana als instituts demanar permís a les famílies perquè els alumnes facin servir la IA",
+        "slug": "educacio-recomana-autoritzacio-families-ia-instituts"
+      }
+    ],
+    "read": "3 MIN",
+    "words": 526
+  },
+  {
     "date": "2026-12-09",
     "title": "La promesa, per fi amb comptadors",
     "dek": "Un dimecres en què diversos estudis han posat xifres al que la IA estalvia, al que contamina i al que falla quan surt del laboratori, mentre les empreses continuaven venent agents com si fossin companys de feina.",
@@ -2905,38 +2937,5 @@ window.IA_REFLEXIONS_ARXIU = [
     ],
     "read": "3 MIN",
     "words": 649
-  },
-  {
-    "date": "2026-09-07",
-    "title": "El dia que els diners es van comprar la infraestructura oberta, no els resultats",
-    "dek": "Nvidia es queda Hugging Face i tres laboratoris més tanquen rondes de desenes de milers de milions, mentre la comprovació real del que fan aquests diners —d'un acord d'autors a un forat en les sancions de xips— continua fragmentada i lenta.",
-    "body": [
-      "Avui el moviment més gran no ha estat cap model nou, sinó una compra: Nvidia es queda Hugging Face, el repositori obert que fan servir 18 milions de desenvolupadors, per gairebé 13.000 milions de dòlars, i promet mantenir-lo neutral respecte al maquinari. El mateix dia, Anthropic revela 517.000 milions de dòlars en compromisos de còmput de cara a la seva sortida a borsa, i dos laboratoris més —Thinking Machines, de Mira Murati, i el proveïdor de núvol Crusoe— negocien rondes que els valorarien en 40.000 i 30.000 milions respectivament. La xifra agregada d'avui, només en aquestes quatre operacions, supera els 580.000 milions de dòlars.",
-      "El que hi ha de nou de debò, però, és més discret que la xifra: bona part d'aquest capital compra infraestructura i accés —un repositori, còmput, una empresa de missatgeria digital com LivePerson— abans que resultats verificats. Thinking Machines factura poc més de 100 milions a l'any per a una valoració de 40.000; XDOF encara recull dades de robòtica fent que persones teleoperin tasques domèstiques; el model de disseny de proteïnes d'Apple no té cap validació de laboratori; l'eina que prediu deteriorament clínic a Toronto només s'ha provat en un sol hospital. El capital es mou molt més ràpid que la prova que allò que finança funciona.",
-      "En paral·lel, la rendició de comptes va per un altre ritme, més lent i més disputat. Autors, editorials i agents es barallen encara per qui es queda la part de l'acord de 1.500 milions d'Anthropic; Microsoft es defensa en un litigi de drets d'autor amb un estudi encarregat per ella mateixa; una investigació destapa que Inspur va seguir comprant xips Blackwell prohibits rebatejant la seva filial nord-americana; i uns excursionistes van acabar rescatats al mont Shasta sense que ningú sàpiga exactament què els va dir Gemini. En cap d'aquests quatre casos hi ha algú extern que pugui comprovar del tot els fets.",
-      "La tendència que s'hi dibuixa és de concentració a dues bandes alhora: el maquinari, els repositoris oberts i els laboratoris d'elit cada cop en mans de menys actors —Nvidia ja fabrica els xips i ara també és propietària d'on es comparteixen els models—, mentre la supervisió real es queda repartida entre tribunals, periodistes d'investigació i autoritats que ni tan sols confirmen si es reuniran, com ha passat avui amb el diàleg de seguretat entre els Estats Units i la Xina, que la Casa Blanca nega que estigui previst per a mitjans de setembre.",
-      "La ciència d'avui ofereix un contrapunt més modest però més transparent: un equip de cosmologia ensenya una xarxa neuronal a reconstruir com era l'univers acabat de néixer combinant dos senyals de ràdio simulats, i uns investigadors de la UPF milloren la simplificació de textos en català fent aprenentatge per reforç només amb dades en anglès. Cap de les dues peces promet res que no puguin justificar, i totes dues expliquen amb detall els seus límits —dades simulades, bancs de proves fets a mida— d'una manera que els grans anuncis empresarials d'avui no fan.",
-      "De cara als propers dies caldrà mirar si les autoritats de competència posen condicions reals a la compra de Hugging Face perquè la promesa de neutralitat de maquinari sigui alguna cosa més que una declaració d'intencions, si el diàleg entre Washington i Pequín sobre seguretat de la IA arriba a celebrar-se malgrat el desmentiment de la Casa Blanca, i si la investigació sobre Inspur i Aivres es tradueix en cap sanció nova o queda, com tantes altres, en una peça periodística sense conseqüències."
-    ],
-    "signals": [
-      {
-        "title": "Nvidia compra Hugging Face per gairebé 13.000 milions de dòlars i es queda amb el gran repositori obert de la IA",
-        "slug": "nvidia-compra-hugging-face-12900-milions"
-      },
-      {
-        "title": "Autors, editorials i agents es barallen per qui cobra la part de l'acord de 1.500 milions d'Anthropic",
-        "slug": "anthropic-acord-1500-milions-autors-editorials-agents"
-      },
-      {
-        "title": "Una investigació del New York Times destapa que la sancionada Inspur ha seguit comprant xips Nvidia Blackwell per valor de 3.000 milions de dòlars a través d'una filial nord-americana",
-        "slug": "inspur-aivres-xips-nvidia-blackwell-elusio-sancions"
-      },
-      {
-        "title": "Thinking Machines, el laboratori d'IA de l'exdirectora tècnica d'OpenAI, negocia una ronda de 1.000 milions de dòlars a una valoració de 40.000 milions",
-        "slug": "thinking-machines-mira-murati-ronda-1000-milions"
-      }
-    ],
-    "read": "4 MIN",
-    "words": 582
   }
 ];
