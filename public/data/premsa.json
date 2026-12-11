@@ -1,8 +1,96 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-10T20:19:54.435Z",
+ "actualitzat": "2026-12-11T05:14:52.948Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "7941d43b87fb",
+   "mitja": "Regió7",
+   "font": "regio7",
+   "icona": "/assets/premsa/regio7.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Rodalies, connectar el nord i el sud i la IA, els pròxims reptes",
+   "url": "https://www.regio7.cat/societat/2026/12/11/rodalies-connectar-nord-sud-ia-137378108.html",
+   "publicat": "2026-12-11T05:01:43.000Z"
+  },
+  {
+   "id": "a4efc6b82fd0",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Tensor impulsa desde Barcelona una nueva generación de vehículos autónomos con inteligencia artificial",
+   "url": "https://www.elperiodico.com/es/consorci-zona-franca/20261211/tensor-impulsa-barcelona-nueva-generacion-vehiculos-autonomos-inteligencia-artificial-bc-137092001",
+   "publicat": "2026-12-11T04:30:15.000Z"
+  },
+  {
+   "id": "d3c0bd03427d",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "De la intel·ligència artificial a les noves energies: 12 professions que marcaran el futur laboral",
+   "url": "https://www.elnacional.cat/ca/societat/intelligencia-artificial-noves-energies-12-professions-marcaran-futur-laboral_1738401_102.html",
+   "publicat": "2026-12-11T04:30:00.000Z"
+  },
+  {
+   "id": "7ade50e71729",
+   "mitja": "Diari d'Andorra",
+   "font": "diariandorra",
+   "icona": "/assets/premsa/diari-d-andorra.ico",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Una empresa referent a Europa en oncologia i IA aterrarà al país",
+   "url": "https://www.diariandorra.ad/nacional/261211/empresa-referent-europa-oncologia-i-ia-aterrara-pais_210790.html",
+   "publicat": "2026-12-11T04:29:44.000Z"
+  },
+  {
+   "id": "84aa08fee028",
+   "mitja": "Última Hora",
+   "font": "ultimahora-totes",
+   "icona": "/assets/premsa/ultima-hora.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "La IA: catastrofismes, visionaris, blufs",
+   "url": "https://www.ultimahora.es/opinion/tribuna/2026/12/11/2767527/catastrofismes-visionaris-blufs.html",
+   "publicat": "2026-12-11T03:48:01.000Z"
+  },
+  {
+   "id": "87fdf482ab54",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Reblandecidos por la IA",
+   "url": "https://www.lavanguardia.com/opinion/20261211/11705149/reblandecidos-ia.html",
+   "publicat": "2026-12-10T23:30:00.000Z"
+  },
+  {
+   "id": "4d56ead6bcfa",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La banca española reivindica su fortaleza ante el aumento de la competencia y el impacto de la IA",
+   "url": "https://www.elperiodico.com/es/economia/20261210/banca-espanola-reivindica-fortaleza-aumento-137373346",
+   "publicat": "2026-12-10T21:37:23.000Z"
+  },
+  {
+   "id": "d65b3d9fedd8",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "El jefe de Nvidia promete cambios para impedir que empresas chinas utilicen sus chips",
+   "url": "https://www.elperiodico.com/es/internacional/20261210/jefe-nvidia-promete-cambios-impedir-uso-por-parte-de-china-137372197",
+   "publicat": "2026-12-10T20:28:59.000Z"
+  },
   {
    "id": "e77e0b2b65cc",
    "mitja": "3CatInfo",
@@ -78,7 +166,9 @@
    "ambit": "catala",
    "titol": "Andorra finançarà amb 800.000 euros una empresa d’intel·ligència artificial contra el càncer",
    "url": "https://www.diariandorra.ad/nacional/261210/andorra-financara-amb-800-000-euros-empresa-d-intel-ligencia-artificial-cancer_210765.html",
-   "publicat": "2026-12-10T16:35:19.000Z"
+   "publicat": "2026-12-10T16:35:19.000Z",
+   "noticia": "andorra-800000-euros-vayiria-ia-cancer",
+   "noticiaTitol": "Andorra dona 800.000 euros a una empresa que analitzarà dades de càncer amb IA"
   },
   {
    "id": "ec1e9759f8b3",
@@ -2684,94 +2774,6 @@
    "titol": "Bitcoin s’enfonsa per l’amenaça de la IA sobre la seva seguretat",
    "url": "https://www.ara.cat/economia/tecnologia/bitcoin-s-enfonsa-l-amenaca-ia-seva-seguretat_1_5932996.html",
    "publicat": "2026-12-04T10:43:27.000Z"
-  },
-  {
-   "id": "13eb6970995a",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Amazon retira juguetes con IA que daban consejos inadecuados a menores y exige controles de seguridad antes de venderlos: “Son peligrosos para los niños”",
-   "url": "https://www.lavanguardia.com/neo/ia/20261204/11700758/amazon-retira-juguetes-ia-consejos-inadecuados-menores-controles-seguridad-venderlos-peligrosos-ninos.html",
-   "publicat": "2026-12-04T09:52:52.000Z"
-  },
-  {
-   "id": "f7794284b567",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La china Alibaba abre a científicos de todo el mundo su sistema de IA para investigación",
-   "url": "https://www.ultimahora.es/noticias/internacional/2026/12/04/2763663/china-alibaba-abre-cientificos-todo-mundo-sistema-para-investigacion.html",
-   "publicat": "2026-12-04T09:48:00.000Z"
-  },
-  {
-   "id": "95ea9458e4ab",
-   "mitja": "Diario de Mallorca",
-   "font": "diariodemallorca-totes",
-   "icona": "/assets/premsa/diario-de-mallorca.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "De los intereses ciudadanos a la IA: cómo se construye y transforma la conversación pública en España",
-   "url": "https://www.diariodemallorca.es/economia/2026/12/04/ia-tendencias-informativas-2027-prensa-iberica-137174692.html",
-   "publicat": "2026-12-04T09:40:28.000Z"
-  },
-  {
-   "id": "de5568a81ccf",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Qualcomm presentará en MWC un coprocesador para móviles específico para ejecutar la IA agéntica en local",
-   "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/04/2763661/qualcomm-presentara-mwc-coprocesador-para-moviles-especifico-para-ejecutar-agentica-local.html",
-   "publicat": "2026-12-04T09:40:00.000Z"
-  },
-  {
-   "id": "e0f80101d9fc",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Palma acogerá en abril el I Congreso Nacional de IA en Odontología",
-   "url": "https://www.ultimahora.es/noticias/local/2026/12/04/2763633/palma-acogera-abril-congreso-nacional-odontologia.html",
-   "publicat": "2026-12-04T09:25:00.000Z"
-  },
-  {
-   "id": "356a4368ad67",
-   "mitja": "Información",
-   "font": "informacion-totes",
-   "icona": "/assets/premsa/informacion.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "L’eMove Internacional Festival premia un curtmetratge de ficció amb IA realitzat per alumnat de l’IES Bahía de Babel",
-   "url": "https://www.informacion.es/sociedad/2026/12/04/l-emove-internacional-festival-premia-137172633.html",
-   "publicat": "2026-12-04T09:07:16.000Z"
-  },
-  {
-   "id": "2a820e1a4478",
-   "mitja": "El Nacional",
-   "font": "elnacional-oneconomia",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "L'Ibex-35 obre a remolc de Wall Street i les amenaces de seguretat en el desenvolupament de la IA",
-   "url": "https://www.elnacional.cat/oneconomia/ca/mercats/ibex-35-obre-remolc-wall-street-amenaces-seguretat-en-desenvolupament-ia_1735746_102.html",
-   "publicat": "2026-12-04T08:45:13.000Z"
-  },
-  {
-   "id": "bb94a3a18e65",
-   "mitja": "Información",
-   "font": "informacion",
-   "icona": "/assets/premsa/informacion.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Bioordenadores con 200.000 neuronas humanas: ya se alquilan y entrenan como alternativa a la IA",
-   "url": "https://www.informacion.es/tendencias21/2026/12/04/bioordenadores-200-000-neuronas-humanas-137171674.html",
-   "publicat": "2026-12-04T08:40:42.000Z"
   }
  ]
 }
