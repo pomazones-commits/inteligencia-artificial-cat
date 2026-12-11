@@ -64,7 +64,7 @@ window.IA_TRIBUNA_ARXIU = [
     "role": "Directora del Barcelona Cybersecurity Congress (Fira de Barcelona)",
     "org": "Fira de Barcelona",
     "orgUrl": "https://www.firabarcelona.com/",
-    "serie": "veus-de-l-administracio",
+    "serie": "converses",
     "eix": "riscos-seguretat-i-drets",
     "title": "Flavia Santoro (Barcelona Cybersecurity Congress): «La resiliència ja no es pot construir individualment»",
     "excerpt": "La IA ha fet més convincents els fraus i més ràpids els atacs, però també dona als equips de defensa eines per veure abans el que passa. Flavia Santoro, directora del Barcelona Cybersecurity Congress, repassa què n'ha après el sector i què poden fer les pimes, els ajuntaments i els ciutadans.",
