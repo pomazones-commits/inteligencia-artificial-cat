@@ -147,6 +147,15 @@ function seccions_a_la_portada(array $totes): array
             break;
         }
     }
+    // 11.12.2026: si el dia més recent hi ha dues converses (excepció del 24.12), la banda
+    // de Converses les mostra totes dues (CONVERSES_MAX_DIA d'app.js): cap no es repeteix aquí.
+    $converses = array_values(array_filter($totes, static fn(array $p): bool => $p['tipus'] === 'tribuna' && $serie($p) === 'converses'));
+    if ($converses && seccions_dies($converses[0]) <= SECCIONS_DIES_BANDA) {
+        $dia = substr((string) $converses[0]['dataIso'], 0, 10);
+        foreach (array_slice($converses, 1, 1) as $p) {
+            if (substr((string) $p['dataIso'], 0, 10) === $dia) { $marca($p); }
+        }
+    }
     return $vistes;
 }
 
@@ -165,10 +174,14 @@ function seccions_dates_sortida(array $totes): array
         'columna' => [static fn(array $p): bool => $signada($p) && $serie($p) === 'veus-de-civicai' && $esSanroma($p), false],
         'civicai' => [static fn(array $p): bool => $signada($p) && $serie($p) === 'veus-de-civicai' && !$esSanroma($p), true],
         'admin' => [static fn(array $p): bool => $signada($p) && $serie($p) === 'veus-de-l-administracio', true],
-        'converses' => [static fn(array $p): bool => $signada($p) && $serie($p) === 'converses', true],
+        'converses' => [static fn(array $p): bool => $signada($p) && $serie($p) === 'converses', true, true],
     ];
     $sortida = [];
-    foreach ($bandes as [$filtre, $caduca]) {
+    foreach ($bandes as $banda) {
+        [$filtre, $caduca] = $banda;
+        // Converses: dues del mateix dia surten juntes a la banda (11.12.2026), i cap no
+        // en «surt» fins que arriba una conversa d'un dia posterior.
+        $estricte = $banda[2] ?? false;
         $llista = array_values(array_filter($totes, $filtre));
         usort($llista, static fn(array $a, array $b): int => strcmp((string) $a['dataIso'], (string) $b['dataIso']));
         foreach ($llista as $i => $p) {
@@ -177,7 +190,7 @@ function seccions_dates_sortida(array $totes): array
             $fi = null;
             for ($j = $i + 1; $j < count($llista); $j++) {
                 $seg = substr((string) $llista[$j]['dataIso'], 0, 10);
-                if ($seg >= $dia) { $fi = $seg; break; }
+                if ($estricte ? $seg > $dia : $seg >= $dia) { $fi = $seg; break; }
             }
             if ($caduca) {
                 $limit = (new DateTimeImmutable($dia, new DateTimeZone('Europe/Madrid')))

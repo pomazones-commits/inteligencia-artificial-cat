@@ -15,7 +15,7 @@
   // fitxer vell amb el segell de l'hora en curs (12.10.2026: la tribuna nova no
   // sortia a la portada fins a l'hora següent). Puja aquesta versió (i el ?v=
   // d'app.js a index.html) cada vegada que publiquis una tribuna o un estudi.
-  const VERSIO_MANUAL = '2026121122';
+  const VERSIO_MANUAL = '2026121123';
   const MANUALS = ['./tribuna.js', './tribuna-arxiu.js', './estudis.js', './estudis-arxiu.js', './series.js', './empresa.js'];
   const loadScript = src => new Promise(resolve => {
     const script = document.createElement('script');
@@ -693,29 +693,25 @@
     // Mateix esquema que la tribuna (retrat a l'esquerra), en clar (converses.css).
     // seccions-portada.php reprodueix aquesta regla per no repetir-la a «Les seccions».
     const CONVERSES_DIES_MAX = 30;
-    Promise.all([loadScript('./tribuna-arxiu.js'), loadScript('./peces.js')]).then(() => {
-      const llista = [window.IA_TRIBUNA].concat(window.IA_TRIBUNA_ARXIU || []);
-      const clauData = (d) => String(d || '').split('.').reverse().join('');
-      const peca = llista
-        .filter((t) => t && t.title && esConversa(t))
-        .sort((a, b) => clauData(b.date).localeCompare(clauData(a.date)))[0];
-      const banda = document.querySelector('#converses');
-      if (!peca || !banda) return;
-      const [dd, mm, aa] = String(peca.date || '').split('.').map(Number);
-      if (!dd || !mm || !aa || (Date.now() - new Date(aa, mm - 1, dd).getTime()) / 864e5 > CONVERSES_DIES_MAX) return;
+    // 11.12.2026 (decisió d'en Rafael): si el dia més recent n'hi ha dues (excepció del
+    // 24.12, Bastos i Jensana), surten totes dues, una sota l'altra: es clona la banda.
+    // seccions-portada.php fa el mateix per no repetir-les a «Les seccions».
+    const CONVERSES_MAX_DIA = 2;
+    const pintaConversa = (banda, peca, llista, sufix) => {
+      const el = (id) => banda.querySelector(`#${id}${sufix}`);
       const cami = (window.IAPeces && window.IAPeces.cami('tribuna', peca, llista)) || './converses';
-      const titol = banda.querySelector('#converses-titol');
+      const titol = el('converses-titol');
       const enllacTitol = document.createElement('a');
       enllacTitol.href = cami;
       enllacTitol.textContent = peca.title;
       titol.textContent = '';
       titol.appendChild(enllacTitol);
-      const cita = banda.querySelector('#converses-cita');
+      const cita = el('converses-cita');
       const frase = String(peca.quote || '').trim().replace(/^[«"“]+|[»"”]+$/g, '');
       if (frase) cita.textContent = `«${frase}»`;
       else cita.textContent = peca.excerpt || '';
       cita.classList.toggle('conv-q--entradeta', !frase);
-      const qui = banda.querySelector('#converses-byline');
+      const qui = el('converses-byline');
       qui.textContent = peca.author || '';
       if (peca.role) {
         if (peca.author) qui.appendChild(document.createTextNode(' · '));
@@ -724,18 +720,45 @@
         else rol.textContent = peca.role;
         qui.appendChild(rol);
       }
-      banda.querySelector('#converses-link').href = cami;
-      const eyebrow = banda.querySelector('#converses-eyebrow');
+      el('converses-link').href = cami;
+      const eyebrow = el('converses-eyebrow');
       eyebrow.textContent = ['Converses', peca.read ? peca.read.toLowerCase() : ''].filter(Boolean).join(' · ');
       if (peca.photo) {
-        const img = banda.querySelector('#converses-img');
+        const img = el('converses-img');
         img.src = peca.photo;
         img.alt = peca.photoAlt || `Retrat de ${peca.author || ''}`.trim();
-        banda.querySelector('#converses-photo').hidden = false;
+        el('converses-photo').hidden = false;
       } else {
         banda.querySelector('.conv-layout').classList.add('conv-layout--solo');
       }
       banda.hidden = false;
+    };
+    Promise.all([loadScript('./tribuna-arxiu.js'), loadScript('./peces.js')]).then(() => {
+      const llista = [window.IA_TRIBUNA].concat(window.IA_TRIBUNA_ARXIU || []);
+      const clauData = (d) => String(d || '').split('.').reverse().join('');
+      const converses = llista
+        .filter((t) => t && t.title && esConversa(t))
+        .sort((a, b) => clauData(b.date).localeCompare(clauData(a.date)));
+      const peca = converses[0];
+      const banda = document.querySelector('#converses');
+      if (!peca || !banda) return;
+      const [dd, mm, aa] = String(peca.date || '').split('.').map(Number);
+      if (!dd || !mm || !aa || (Date.now() - new Date(aa, mm - 1, dd).getTime()) / 864e5 > CONVERSES_DIES_MAX) return;
+      const delDia = converses.filter((t) => t.date === peca.date).slice(0, CONVERSES_MAX_DIA);
+      const plantilla = banda.cloneNode(true);
+      pintaConversa(banda, delDia[0], llista, '');
+      let anterior = banda;
+      delDia.slice(1).forEach((altra, i) => {
+        const sufix = `-${i + 2}`;
+        const nova = plantilla.cloneNode(true);
+        nova.id = `converses${sufix}`;
+        nova.setAttribute('aria-labelledby', `converses-titol${sufix}`);
+        nova.querySelectorAll('[id]').forEach((n) => { n.id = `${n.id}${sufix}`; });
+        nova.classList.add('conv-band--segona');
+        anterior.after(nova);
+        pintaConversa(nova, altra, llista, sufix);
+        anterior = nova;
+      });
     });
 
     // ——— Veus de l'administració (22.10.2026, decisió d'en Rafael) ———
