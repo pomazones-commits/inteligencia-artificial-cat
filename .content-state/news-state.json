@@ -1,9 +1,69 @@
 {
   "editionDate": "2026-12-11",
-  "updatedAt": "2026-12-11T05:13:57.647Z",
-  "batches": 1,
+  "updatedAt": "2026-12-11T09:12:08.358Z",
+  "batches": 2,
   "target": 20,
   "items": [
+    {
+      "category": "SEGURETAT",
+      "read": "4 MIN",
+      "slug": "enginyer-google-plega-ritme-temerari-ia",
+      "title": "Un enginyer de Google plega i denuncia el ritme «temerari» de la IA",
+      "excerpt": "Jeff Klingner, que treballava a l'equip de Google Translate, retreu a l'empresa que hagi trencat la promesa de no fer IA per a armes autònomes i que participi en la cursa per crear sistemes que es milloren sols.",
+      "sourceName": "Jeff Klingner (carta de comiat)",
+      "sourceUrl": "https://whyileftgoogle.ai",
+      "sourceDate": "10 de desembre de 2026",
+      "body": "Aquest any, diversos investigadors dels grans laboratoris d'IA han deixat la feina i ho han explicat en públic per motius de seguretat. Ho van fer, entre d'altres, Jacob Coxon, que va sortir d'Anthropic al setembre avisant que les empreses «s'estan jugant les nostres vides», i Alex Turner. L'informàtic Yoshua Bengio, un dels pares de l'aprenentatge profund, havia demanat als treballadors preocupats per la seguretat que plantessin aquestes empreses.\n\nDijous, 10 de desembre, s'hi va sumar Jeff Klingner, enginyer sènior de programari a l'equip de Google Translate durant 14 anys. En una carta publicada en un web propi, Klingner diu que el motiu principal és que Google «ha trencat la promesa de no desenvolupar IA per a armes autònomes»: el 2018 l'empresa s'hi havia compromès, el 2025 va treure aquesta prohibició dels seus principis d'IA i aquest any ha signat un contracte amb el Pentagon. També s'alarma pel ritme de Google i dels altres laboratoris capdavanters, sobretot per la millora recursiva, és a dir, fer servir la IA per millorar la mateixa IA: «Quan la IA es fa servir per millorar la IA, les coses van més de pressa del que podem gestionar.»\n\nKlingner explica que es va apuntar a la comunitat interna de seguretat de la IA de Google per intentar desviar la recerca cap a sistemes més segurs, però que «res d'això no va semblar que fes cap diferència important». Diu que plega per desconfiança cap a l'empresa i perquè la seva veu no servia per canviar-la, i anima altres treballadors a fer el mateix o, si es queden, a fer servir la influència que tinguin per fer la IA més segura. Segons TechCrunch, Google va invertir molts recursos en la programació amb agents i va reservar els millors models als seus equips de recerca de Gemini.\n\nCal posar la dimissió en proporció: Klingner mateix admet que ja no treballava a prop de la recerca en IA de Google, de manera que la seva carta és una opinió i no aporta proves noves sobre què fa l'empresa. TechCrunch va demanar la versió de Google, que en el moment de publicar no havia respost. El gest té valor sobretot com a senyal: s'afegeix a una llista creixent de sortides que, fins ara, no han canviat el rumb de cap laboratori.",
+      "image": "./assets/enginyer-google-plega-ritme-temerari-ia-20261211.jpg"
+    },
+    {
+      "category": "POLÍTICA",
+      "read": "4 MIN",
+      "slug": "nvidia-propietat-servidors-desviaments-xina",
+      "title": "ACTUALITZACIÓ: Nvidia vol conservar la propietat dels seus servidors perquè no acabin a la Xina",
+      "excerpt": "Jensen Huang ha explicat al comitè d'intel·ligència de la Cambra de Representants que Nvidia vendrà sistemes sencers, en mantindrà la propietat, els inspeccionarà i obligarà els proveïdors de núvol a dir-li qui els fa servir.",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "sourceDate": "10 de desembre de 2026",
+      "body": "Aquest desembre, Jensen Huang, el cap de Nvidia, ha hagut de donar explicacions al Congrés dels Estats Units sobre els xips avançats de l'empresa que han acabat a la Xina malgrat la prohibició d'exportar-los-hi. El govern sospita de Megaspeed, una empresa de Singapur que lloga capacitat de càlcul al núvol i on era directiva Alice Huang, amb qui el cap de Nvidia ha admès una relació personal. Bloomberg va trobar xips Blackwell, vetats per a la Xina, en un centre de dades de Xangai vinculat a ella. Al Senat, fa uns dies, Huang va reconèixer que hi havia xips desviats, però va respondre moltes preguntes amb un «no ho recordo».\n\nLa novetat és un pla concret per evitar-ho. En la declaració inicial d'una sessió a porta tancada amb el comitè d'intel·ligència de la Cambra de Representants, la tercera compareixença del mes, Huang va anunciar un model de negoci de «compliment de principi a fi». Nvidia vendrà als proveïdors de núvol sistemes sencers en comptes de components solts, en conservarà la propietat durant tota la vida útil, els inspeccionarà en persona i exigirà que el client li comuniqui tots els usuaris finals i, quan calgui, que demani llicència al Departament de Comerç. A més, tots els clients de fora dels Estats Units hauran de fer servir el programari de seguiment Fleet Intelligence, que l'empresa ja havia anunciat.\n\nSegons Huang, això donarà a Nvidia «visibilitat de on és cada sistema i de qui l'està fent servir», i hauria permès aturar el cas de Megaspeed: «Un proveïdor de núvol no pot revendre sistemes que no són seus.» És un canvi de fons per a una empresa que fins ara venia xips i perdia el control del que se'n feia. Huang també va qualificar la relació amb Alice Huang de «greu error personal» i va admetre que no havia protegit prou els seus dispositius en els viatges a la Xina, tot i que diu que no té proves que fossin espiats.\n\nEl pla és una promesa feta en una sessió tancada, i no se'n coneixen ni el calendari ni el cost per als clients. No resol tampoc els dubtes dels legisladors sobre què sabia Huang dels desviaments: el senador demòcrata Mark Warner vol tornar-lo a citar al gener. A borsa, segons TechCrunch, l'acció de Nvidia ja ha perdut tota la pujada que havia tingut pel retorn de Huang a l'empresa.",
+      "image": "./assets/nvidia-propietat-servidors-desviaments-xina-20261211.jpg"
+    },
+    {
+      "category": "CIÈNCIA",
+      "read": "4 MIN",
+      "slug": "robot-mit-localitza-sense-gps-foto-aeria",
+      "title": "Un robot del MIT s'orienta sense GPS amb l'ajuda d'una foto aèria",
+      "excerpt": "El sistema Meridian, publicat a «IEEE Robotics and Automation Letters», situa un vehicle amb un marge d'uns dos metres en parcs i boscos, també quan la imatge aèria és d'una altra estació de l'any.",
+      "sourceName": "IEEE Robotics and Automation Letters",
+      "sourceUrl": "https://doi.org/10.1109/lra.2026.3754364",
+      "sourceDate": "10 de desembre de 2026",
+      "body": "Un robot que es mou a l'aire lliure necessita saber on és, i normalment ho fa amb el GPS. Però el senyal falla sota els arbres, entre edificis o en zones on s'interfereix, i en altres planetes no n'hi ha. Una alternativa és comparar el que veu la càmera del robot amb una imatge presa des de dalt, com una foto de satèl·lit o de dron. Fins ara, la majoria d'aquests mètodes s'havien pensat per a ciutats, on carrers i edificis fan de referència clara.\n\nUn equip del MIT, amb investigadors de la Universitat de Pennsilvània i del laboratori de recerca de l'exèrcit dels Estats Units, presenta Meridian a la revista «IEEE Robotics and Automation Letters». El sistema no necessita cap entrenament previ: converteix la foto aèria en un mapa simplificat de línies (vores de camps, camins) i punts (arbres, bancs), fa el mateix amb el que veu el robot des de terra i busca on encaixen tots dos, tenint en compte quant ha avançat i com ha girat el vehicle. Si el robot ha fet vint metres, la posició bona ha de ser vint metres més enllà al mapa aeri.\n\nEn proves amb un vehicle de quatre rodes en un parc, un campament i zones boscoses a prop de Boston, a més d'un recorregut pel campus del MIT, el robot es va situar amb un marge d'uns dos metres en tots els entorns. Va funcionar fins i tot amb fotos aèries d'una altra estació, amb els arbres plens de fulles a la imatge i despullats a terra. Els autors pensen en la navegació en llocs remots o sense GPS i, més endavant, en l'exploració de Mart amb les imatges de satèl·lit que ja existeixen.\n\nEl treball té límits clars. Les proves s'han fet amb un sol vehicle i en pocs entorns, i la nota del MIT no detalla quantes vegades s'ha provat ni quan falla el sistema. Necessita, a més, que hi hagi una imatge aèria de la zona, i a Mart la resolució de les fotos disponibles serà menor. És un pas en un problema conegut de la robòtica, no una substitució del GPS.",
+      "image": "./assets/robot-mit-localitza-sense-gps-foto-aeria-20261211.jpg"
+    },
+    {
+      "category": "EMPRESES",
+      "read": "3 MIN",
+      "slug": "exa-cercador-agents-ia-val-7000-milions",
+      "title": "Exa, el cercador per a agents d'IA, ja val 7.000 milions de dòlars",
+      "excerpt": "L'empresa ha captat 500 milions de dòlars en una ronda liderada per Menlo Ventures i ha triplicat el seu valor en set mesos. Diu que la fan servir un milió de desenvolupadors i 8.000 empreses.",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+      "sourceDate": "9 de desembre de 2026",
+      "body": "Els agents d'IA, els programes que fan tasques sols per a l'usuari, necessiten buscar informació a internet, però els cercadors tradicionals estan fets per a persones que miren una pàgina de resultats. Exa, fundada a San Francisco per Will Bryk i Jeff Wang, dos amics que es van conèixer a Harvard, va néixer un any abans que ChatGPT amb la idea de fer un cercador pensat per a les màquines: rastreja i ordena el web perquè els agents hi trobin el que necessiten.\n\nAquest dimecres, l'empresa ha anunciat una ronda de 500 milions de dòlars liderada pel fons Menlo Ventures, que la valora en 7.000 milions. Fa només set mesos n'havia captat 250 milions amb una valoració de 2.200 milions, de manera que ha triplicat el seu valor. Exa diu que la fan servir un milió de desenvolupadors i 8.000 empreses, entre les quals les eines de programació Cursor i Cognition, Lovable i Legora, i alguns laboratoris d'IA que no identifica.\n\nSegons Menlo, Exa ha multiplicat per més de deu la facturació cada un dels tres últims anys i ja supera els 100 milions de dòlars d'ingressos anuals recurrents. L'empresa també amplia el que ofereix: a més del web, dona als agents accés a dades com l'estat dels vols, documents financers, horaris de transport o directoris d'empreses. L'operació mostra que els inversors veuen en la cerca per a agents una peça bàsica de la propera etapa de la IA.\n\nLes xifres de creixement les dona l'inversor, que té interès a presentar-les bé, i no són auditades. Exa competeix amb rivals com Parallel o Tavily i amb els grans laboratoris, que podrien fer els seus propis cercadors. A més, el negoci depèn de poder rastrejar webs, un punt cada vegada més discutit per mitjans i editors que no volen que la IA aprofiti els seus continguts sense pagar.",
+      "image": "./assets/exa-cercador-agents-ia-val-7000-milions-20261211.jpg"
+    },
+    {
+      "category": "PRODUCTES",
+      "read": "3 MIN",
+      "slug": "gemini-chrome-aplica-sol-habilitats-usuari",
+      "title": "Gemini a Chrome ja fa servir sol les «habilitats» que li ha ensenyat l'usuari",
+      "excerpt": "Google permet que l'assistent del navegador apliqui per iniciativa pròpia les instruccions desades quan encaixen amb la pàgina, crear-les conversant i afegir-hi documents de referència.",
+      "sourceName": "Google",
+      "sourceUrl": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+      "sourceDate": "10 de desembre de 2026",
+      "body": "Gemini, l'assistent d'IA de Google, és integrat al navegador Chrome i permet desar «habilitats» (en anglès, *skills*): instruccions que l'usuari escriu una vegada perquè l'assistent faci sempre igual una tasca concreta, com resumir un article amb un format determinat. Fins ara, s'havien de cridar a mà cada vegada.\n\nAquest dijous, Google ha anunciat tres canvis. El més important és que Gemini pot aplicar pel seu compte una habilitat desada quan considera que encaixa amb la pàgina oberta i amb el que fa l'usuari. També es poden crear habilitats conversant (l'usuari explica què vol i l'assistent li fa preguntes per afinar-ho) i adjuntar-hi documents de referència, com uns textos propis perquè els correus surtin amb el mateix estil o una guia d'estil per revisar esborranys. Abans de desar-les, el servei VirusTotal comprova que no portin instruccions amagades ni enllaços a webs maliciosos.\n\nEl canvi fa un pas més per convertir l'assistent del navegador en un ajudant que actua sense que se li demani. Google posa exemples quotidians: una habilitat amb les restriccions alimentàries de la família pot avisar que una recepta no serveix mentre es planifica el sopar. Les novetats arriben a Chrome per a ordinador en tots els països i llengües on hi ha Gemini a Chrome; l'automatisme es pot activar o desactivar per a cada habilitat i l'assistent demana confirmació abans d'accions delicades, com enviar un correu o afegir una cita al calendari.\n\nL'anunci no explica com decideix Gemini quan una habilitat «encaixa», i que l'assistent actuï sol vol dir també que pot fer-ho quan no toca. Que actuï segons el contingut de les pàgines obertes té un risc conegut: un web pot amagar instruccions per enganyar-lo, i Google no detalla com ho evita més enllà de la comprovació en desar l'habilitat.",
+      "image": "./assets/gemini-chrome-aplica-sol-habilitats-usuari-20261211.jpg"
+    },
     {
       "category": "EMPRESES",
       "read": "4 MIN",
