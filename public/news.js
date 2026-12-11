@@ -1,5 +1,68 @@
 window.IA_NEWS = [
   {
+    "category": "MERCATS",
+    "read": "4 MIN",
+    "slug": "nvidia-perd-tot-guany-borsa-retorn-huang",
+    "title": "Nvidia perd a la borsa tot el que havia guanyat amb el retorn de Jensen Huang",
+    "excerpt": "L'acció va caure un 5,5% dijous i va tancar a 125,57 dòlars, només quatre cèntims per sobre del preu d'abans que Huang tornés a dirigir l'empresa, el 23 de novembre.",
+    "sourceName": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+    "sourceDate": "10 de desembre de 2026",
+    "body": "Jensen Huang va tornar a ser conseller delegat de Nvidia el 23 de novembre, amb l'impuls públic del president Donald Trump, que després es va atribuir el mèrit de la pujada a la borsa. En poc menys de tres setmanes, aquella pujada havia afegit gairebé un bilió de dòlars al valor de mercat de l'empresa, el principal fabricant dels xips amb què s'entrenen i fan funcionar els models d'IA.\n\nDijous l'acció va caure un 5,5% i va tancar a 125,57 dòlars, quatre cèntims per sobre del preu que tenia abans del retorn de Huang. Segons TechCrunch, s'hi sumen diversos factors: l'informe que l'empresa va presentar dimecres amb nous riscos, entre els quals possibles multes pel control d'exportacions que podrien ser importants, i les dificultats de les anomenades «neonúvols», les empreses que lloguen capacitat de càlcul per a IA, per aconseguir finançament. Una d'elles, Nscale, ha aturat aquesta setmana les obres d'un gran centre de dades a Virgínia de l'Oest mentre no resol com pagar-lo.\n\nLa caiguda no és només de Nvidia. Aquest divendres les borses europees i asiàtiques també han obert amb pèrdues, i la premsa econòmica, com Cinco Días i La Vanguardia, ho atribueix als dubtes sobre com es finançarà l'enorme inversió en IA, a més de les pujades de tipus d'interès. Com que Nvidia ven els xips a gairebé tots els grans laboratoris, el seu valor funciona com un termòmetre de la confiança dels inversors en tot el sector.\n\nUn moviment de borsa de pocs dies no permet treure conclusions sobre el futur de la tecnologia ni de l'empresa, que continua tenint uns ingressos molt alts. TechCrunch apunta que una correcció ja era probable perquè els inversors estaven nerviosos amb la IA, i que el Congrés dels Estats Units tot just comença a examinar l'empresa pels xips desviats a la Xina. Caldrà veure si les dificultats de finançament dels centres de dades s'estenen a altres projectes.",
+    "image": "./assets/nvidia-perd-tot-guany-borsa-retorn-huang-20261211-foto.jpg",
+    "imageCredit": "總統府 / Wikimedia Commons",
+    "imageLicense": "CC BY 2.0",
+    "imageSourceUrl": "https://commons.wikimedia.org/w/index.php?curid=148923909"
+  },
+  {
+    "category": "CIÈNCIA",
+    "read": "5 MIN",
+    "slug": "alphafold-kinome-deepmind-cinases-senyals-cellula",
+    "title": "Un nou AlphaFold endevina quins enzims encenen i apaguen les proteïnes de la cèl·lula",
+    "excerpt": "Google DeepMind presenta AlphaFold Kinome, que prediu quina cinasa modifica cada punt d'una proteïna. Hi ha més de 150 milions de prediccions obertes per a la recerca, però el treball encara no s'ha revisat per parells.",
+    "sourceName": "Google DeepMind",
+    "sourceUrl": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "sourceDate": "10 de desembre de 2026",
+    "body": "Dins de cada cèl·lula, uns enzims anomenats cinases enganxen un grup químic, el fosfat, en punts concrets d'altres proteïnes. Aquesta marca les encén o les apaga i fa passar els senyals d'una molècula a una altra: així la cèl·lula decideix quan ha de créixer o dividir-se. Quan aquest circuit s'espatlla, per exemple per una mutació que el deixa sempre encès, pot aparèixer un càncer. Se'n coneixen centenars de milers de punts de fosforilació, però, segons DeepMind, en més del 95% no se sap quina cinasa és la responsable.\n\nGoogle DeepMind ha presentat AlphaFold Kinome, un model construït sobre AlphaFold 3 que estudia en tres dimensions la cinasa, la proteïna sencera que ha de modificar i els cofactors necessaris, i ordena quines cinases tenen més probabilitats d'actuar en cada punt. Cobreix les 372 cinases actives de serina i treonina humanes, que posen més del 90% d'aquestes marques. En les proves, la cinasa correcta sol quedar entre les dotze primeres de la llista, davant de les 33 dels assajos de laboratori amb pèptids. En llevat, una espècie que el model no havia vist mai durant l'entrenament, la cinasa bona queda de mitjana en la quarta posició.\n\nEl laboratori de Paul Nurse al Francis Crick Institute ho va comprovar en cèl·lules vives: en desactivar Ark1, una cinasa imprescindible per a la divisió cel·lular del llevat, les proteïnes que el model havia assenyalat com a noves dianes van perdre la marca en pocs minuts. Les prediccions, més de 150 milions, ja són a la base de dades d'AlphaFold de l'EMBL-EBI per als humans i cinc organismes model, amb accés gratuït per a la recerca no comercial. La revista «Nature» hi veu una peça possible d'una futura «cèl·lula virtual» que ajudi a trobar fàrmacs.\n\nEl treball és una prepublicació penjada al web de DeepMind i encara no s'ha revisat per parells. Les prediccions diuen si una cinasa pot modificar una proteïna, però no si totes dues coincideixen en el mateix teixit, al mateix lloc de la cèl·lula i al mateix moment, i cada relació s'ha de confirmar al laboratori. No tots els punts es poden predir igual de bé: el model en marca alguns de confiança molt baixa i en aquests casos no s'hi pronuncia.",
+    "image": "./assets/alphafold-kinome-deepmind-cinases-senyals-cellula-20261211.jpg"
+  },
+  {
+    "category": "MODELS",
+    "read": "4 MIN",
+    "slug": "google-gemini-transcribe-1-models-transcripcio",
+    "title": "Google presenta dos models de Gemini per transcriure àudio, també trucades en directe",
+    "excerpt": "Gemini Transcribe Live 1 transcriu en temps real, fins i tot en trucades telefòniques, i Gemini Transcribe 1 treballa amb enregistraments de fins a vuit hores. Ja funcionen a l'aplicació de Gemini i als subtítols automàtics de YouTube.",
+    "sourceName": "Google",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "sourceDate": "10 de desembre de 2026",
+    "body": "Passar la veu a text és una de les feines de la IA que més es fan servir sense que se'n parli gaire: subtítols, actes de reunions, centres d'atenció telefònica i, cada cop més, els assistents de veu que han d'entendre què diu l'usuari abans de respondre. Google ja tenia models de transcripció dins de la família Gemini, i ara n'estrena dues versions noves amb un nom nou.\n\nGemini Transcribe Live 1 està pensat per transcriure en directe, també en trucades telefòniques de baixa qualitat, amb soroll de fons, respostes curtes i codis com ara números de compte; reconeix 88 llengües. Gemini Transcribe 1 treballa amb enregistraments, accepta àudios de fins a vuit hores amb la marca de temps de cada paraula, separa fins a vuit persones que parlen en gravacions de menys d'un quart d'hora i reconeix 93 llengües. Tots dos detecten sols l'idioma i admeten una llista de fins a 1.000 termes propis perquè els escriguin bé. Segons Google, el model en diferit és un 30% més ràpid que l'anterior.\n\nGoogle diu que el model en directe és el primer del rànquing de Voice Arena en transcripció en temps real i que la taxa d'errors per paraula baixa al 2,2% en diferit, segons Artificial Analysis. Els models ja són a l'API de Gemini, a Google AI Studio, a l'aplicació de Gemini i als subtítols automàtics de YouTube, i arriben a Chrome. Diverses plataformes de veu, com LiveKit i Agora, l'integraran en els seus agents.\n\nLes xifres de rendiment les dona la mateixa empresa i fan referència sobretot a llengües grans: la nota de Google no diu si el català és entre les llengües admeses ni amb quina precisió. Tampoc no hi consten els preus. Com passa amb tota eina de transcripció, la qualitat pot baixar amb accents poc representats o converses amb moltes interrupcions, i el text resultant s'ha de revisar quan té conseqüències.",
+    "image": "./assets/google-gemini-transcribe-1-models-transcripcio-20261211.jpg"
+  },
+  {
+    "category": "CIÈNCIA",
+    "read": "5 MIN",
+    "slug": "nature-vint-anys-cotxe-autonom-seguretat-escala",
+    "title": "Vint anys de cotxes autònoms mostren que encara costa ser segur i créixer alhora",
+    "excerpt": "Una revisió publicada a «Nature» repassa la conducció autònoma des del 2004 i conclou que Waymo, Tesla i Baidu encara no han resolt la tensió entre garantir la seguretat i desplegar-se a gran escala.",
+    "sourceName": "Nature",
+    "sourceUrl": "https://www.nature.com/articles/s41586-026-11374-x",
+    "sourceDate": "9 de desembre de 2026",
+    "body": "El 2004, l'agència de recerca militar dels Estats Units, DARPA, va convocar la primera gran cursa de vehicles sense conductor pel desert, i cap no va arribar a la meta. Vint anys després hi ha robotaxis que fan servei comercial a ciutats dels Estats Units i de la Xina. La conducció autònoma s'ha convertit així en el cas més llarg i documentat d'una IA que ha de prendre decisions al món físic, amb persones al voltant.\n\nUn equip de la Universitat de Michigan, la Universitat de Hong Kong i la Universitat Tsinghua, amb investigadors de Nvidia i d'Ambarella, publica a «Nature» una revisió d'aquests vint anys. La divideixen en tres etapes: la dels vehicles programats a mà de l'època DARPA, la de l'aprenentatge profund alimentat amb moltes dades i l'actual, la dels models fundacionals que fan de conductor complet. Els autors expliquen què s'ha provat, què ha funcionat i què ha fallat una vegada i una altra.\n\nLa conclusió és que els serveis comercials actuals, com els robotaxis de Waymo i de Baidu o el sistema Full Self-Driving (Supervised) de Tesla, ja circulen amb poca supervisió, però només dins de zones limitades. Continuen tenint problemes de fiabilitat, de situacions rares que no apareixen a les dades d'entrenament i d'encaix amb la resta del trànsit i de la societat. Segons els autors, hi ha una tensió no resolta entre garantir la seguretat i poder créixer, i les lliçons valen també per als robots i altres sistemes d'IA física que hauran de funcionar entre la gent.\n\nÉs un article de revisió, no un experiment nou: ordena el que ja se sap i hi aporta la interpretació dels autors, alguns dels quals treballen en empreses del sector. Les dades de seguretat dels robotaxis són sovint de les mateixes empreses, i comparar-les amb les dels conductors humans no és senzill. La revisió no fa cap predicció sobre quan es podran fer servir aquests vehicles fora de les zones on ara funcionen.",
+    "image": "./assets/nature-vint-anys-cotxe-autonom-seguretat-escala-20261211.jpg"
+  },
+  {
+    "category": "PRODUCTES",
+    "read": "3 MIN",
+    "slug": "apple-homeview-chatgpt-claude-gemini",
+    "title": "La pantalla domèstica d'Apple ja deixa parlar amb ChatGPT, Claude i Gemini",
+    "excerpt": "L'actualització 27.3 de HomeView afegeix les aplicacions de xat d'IA de l'iPhone. De moment només ofereixen un xat de veu bàsic, i la Siri amb IA, l'assistent central de l'aparell, continua sense estar disponible a Europa.",
+    "sourceName": "El Nacional",
+    "sourceUrl": "https://www.elnacional.cat/ca/tecnologia/siri-ja-no-esta-sola-homeview-apple-obre-porta-chatgpt-claude-gemini_1738764_102.html",
+    "sourceDate": "11 de desembre de 2026",
+    "body": "HomeView és la pantalla intel·ligent d'Apple per a la llar, una mena de tauleta fixa que es controla sobretot amb la veu i té Siri com a assistent central. A diferència de l'iPhone, no té botiga d'aplicacions pròpia: hi apareixen soles les aplicacions compatibles de l'iPhone de l'usuari, seguint les mateixes categories que fa servir CarPlay, el sistema d'Apple per als cotxes.\n\nLa versió 27.3 del programari de HomeView, que ha arribat abans que la de l'iPhone, hi afegeix les aplicacions d'IA conversacional, com ChatGPT, Gemini i Claude. Fins ara només s'hi afegien automàticament les aplicacions d'àudio i de vídeo. L'actualització també amplia el nombre de llengües admeses. Diversos mitjans especialitzats ja havien trobat rastres d'aquesta funció en les versions de prova del sistema.\n\nEl canvi és rellevant perquè Apple deixa entrar assistents d'altres empreses en un aparell on fins ara manava Siri. És la mateixa línia que ja havia seguit en permetre triar Claude o Gemini, a més de ChatGPT, dins d'Apple Intelligence. Per als usuaris vol dir poder fer servir a la cuina o al menjador l'assistent que ja tenen al mòbil.\n\nDe moment, aquestes aplicacions només ofereixen un xat de veu bàsic, i abans de fer-les servir a HomeView cal obrir-les una primera vegada. Seran els desenvolupadors els que decidiran si n'amplien les funcions. A més, Siri amb IA continua sense estar disponible a Europa, segons El Nacional, per les normes europees, i Apple no ha detallat quines aplicacions concretes s'hi poden afegir.",
+    "image": "./assets/apple-homeview-chatgpt-claude-gemini-20261211.jpg"
+  },
+  {
     "category": "SEGURETAT",
     "read": "4 MIN",
     "slug": "enginyer-google-plega-ritme-temerari-ia",
