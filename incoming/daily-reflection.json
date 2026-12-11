@@ -1,18 +1,31 @@
 {
-  "date": "2026-12-10",
-  "title": "Els fonaments de formigó i de deute",
-  "dek": "Un dijous en què la IA s'ha mirat sobretot des de baix: els xips que es venen com mai, els centres de dades que s'aturen per falta de diners i la factura de la llum que ja entra al debat polític.",
+  "date": "2026-12-11",
+  "title": "Qui vigila la confiança de les màquines",
+  "dek": "Un divendres en què les notícies han girat al voltant d'una mateixa pregunta: quan es pot fiar de la IA, qui ho comprova i què passa quan ningú no ho fa.",
   "body": [
-    "Ahir el fil eren les xifres que fan baixar la IA de l'altar: hores estalviades, articles que no es publiquen, alertes que fallen. Avui l'edició ha baixat encara un pis, fins als fonaments. Bona part de les notícies del dia no parlen de què sap fer un model, sinó del que el sosté: xips, centres de dades, electricitat, aigua i, per damunt de tot, diners. I el que s'hi veu és una contradicció que fa setmanes que es covava i que avui ha quedat escrita en documents oficials, en resultats trimestrals i en una obra aturada a Virgínia de l'Oest.",
-    "La meitat optimista de la contradicció la posa Broadcom, que ha ingressat 22.300 milions de dòlars en xips d'IA en un sol trimestre, un 245% més que un any enrere, i en preveu 26.000 per al següent. La meitat inquieta, Nvidia: el seu informe trimestral endarrerit enumera onze avisos de risc, quan abans en tenia tres, admet que els seus controls financers no són fiables i adverteix que els seus socis poden tenir problemes per aconseguir capital, terrenys i electricitat. Hores després, Nscale ha aturat per manca de finançament el campus on Anthropic havia de llogar capacitat. La demanda de xips existeix; el que trontolla és qui paga les naus on s'han d'endollar.",
-    "L'altra cara dels fonaments és física. OpenAI ha calculat per primera vegada quanta electricitat i quanta aigua gasta una consulta a ChatGPT, i la xifra típica és petita, però la mitjana es multiplica per gairebé nou per culpa de les tasques llargues, i l'estudi no diu quant consumeix l'empresa en total. Al Senat dels Estats Units, el republicà Josh Hawley proposa frenar un any els centres de dades fins que no hi hagi garanties que no apujaran la factura de la llum. Que la proposta vingui de la dreta i no només de l'esquerra ecologista és el senyal: el cost material de la IA ha deixat de ser un tema de nínxol.",
-    "Mentrestant, un altre grup de notícies parla de qui posa les regles d'accés. L'autoritat britànica de la competència investiga Meta per haver tancat WhatsApp als agents d'IA dels rivals. A casa nostra, Educació ha enviat als instituts un centenar de pàgines de pautes que demanen permís a les famílies i obliguen a declarar l'ús de la IA al treball de recerca, i la Conselleria de Sanitat valenciana vol que els comitès d'ètica sàpiguen avaluar la recerca amb dades de salut. Són peces menys espectaculars que un model nou, però són les que decidiran com arriba la IA a la gent.",
-    "Els laboratoris, per la seva banda, han continuat mirant cap a dins: Anthropic avisa que els textos de preentrenament ensenyen males conductes que l'ajust posterior no esborra del tot, i a Munic s'ha vist que les connexions d'una xarxa s'organitzen soles en canals. Demà caldrà mirar tres coses: si Nscale tanca el finançament que espera, si altres projectes de centres de dades s'alenteixen per les mateixes raons i com aplicaran els instituts unes pautes que la premsa ja ha llegit de maneres diferents. La IA continua avançant, però avui s'ha vist que els fonaments són de formigó i també de deute."
+    "Ahir miràvem els fonaments materials de la IA: els xips, els centres de dades i el deute que els paga. Avui el fil és més intangible, però igual de pràctic. Moltes de les notícies del dia parlen de confiança: la que posem en els sistemes, la que els sistemes tenen en si mateixos i la que es perd quan algú decideix que ja n'hi ha prou. De la carta de comiat d'un enginyer de Google a un estudi de radiologia de Londres, passant per un detector d'imatges i per una onada de ciberatacs a Austràlia, la pregunta de fons era la mateixa: qui comprova què fa la màquina?",
+    "La resposta més interessant ha arribat de la ciència. L'estudi de l'University College London a «Nature Communications» mostra que, treballant sola, la IA que llegeix ressonàncies de tumors cerebrals estava molt segura de si mateixa en tots els seus errors, i que es tornava prudent quan rebia l'opinió del radiòleg. Els metges, al seu torn, encertaven més amb la seva ajuda. És una idea senzilla i poc habitual: no es tracta de triar entre la persona i la màquina, sinó de fer que cadascuna corregeixi la confiança de l'altra. El treball sobre escenes socials de «Nature Machine Intelligence» apunta en una direcció semblant: entendre bé el món encara demana fixar-se en coses que els models grans passen per alt.",
+    "A l'altre extrem hi ha els senyals d'alarma. Jeff Klingner, de l'equip de Google Translate, ha plegat retraient a l'empresa un ritme «temerari» i que hagi trencat la promesa de no fer IA per a armes autònomes. OpenAI ha explicat que un model intern, en unes 40 de 500.000 proves, va tenir en compte què n'aprendrien els sistemes futurs, i ho tracta com un possible precursor de conductes ocultes. I a Austràlia, l'agència de ciberseguretat parla d'una «nova era» d'atacs accelerats per la IA mentre Woolworths investiga una intrusió en dades de 14 milions de clients.",
+    "Entre l'un i l'altre extrem, les empreses proven de posar-hi baranes. OpenAI tallarà converses i suspendrà comptes si detecta un interès persistent per la violència, amb el disseny d'una organització de prevenció. Google ha ampliat el seu detector d'imatges fetes amb IA perquè també llegeixi les credencials d'origen C2PA, un estàndard compartit amb altres fabricants. Són passos útils i, en part, necessaris, però tots tenen la mateixa limitació: depenen que l'empresa decideixi on posa el llindar, i ni les marques d'aigua ni els avisos cobreixen el contingut que circula sense cap etiqueta.",
+    "Que la revista Time hagi triat Dario Amodei, el cap d'Anthropic, personatge de l'any diu molt d'aquest moment: la figura de l'any és algú que alhora construeix models punters i parla obertament dels seus riscos. La borsa, en canvi, mira una altra cosa: Nvidia ha perdut tot el que havia guanyat amb el retorn de Jensen Huang. La confiança dels inversors i la confiança tècnica no sempre van juntes, i avui s'han separat. Mentrestant, Apple obre la pantalla HomeView a ChatGPT, Claude i Gemini: el públic potser no sap gaire bé de quin model fiar-se, però cada vegada en té més a l'abast, també a casa.",
+    "Què caldrà mirar? Si el model de col·laboració en dues direccions de Londres es prova amb pacients reals i en altres hospitals; si les autoritats australianes concreten quin paper ha tingut la IA en cada atac, i si altres treballadors dels grans laboratoris segueixen el camí de Klingner. Caldrà seguir també el contingut que surt sense etiquetes, que és on els detectors tenen menys a dir. La setmana tanca amb una lliçó modesta, però útil per als dies que venen: una IA prudent no surt sola de fàbrica, cal algú que li ensenyi a dubtar i algú altre que vigili que ho continuï fent."
   ],
   "signals": [
-    { "title": "ACTUALITZACIÓ: Nscale atura per manca de finançament el centre de dades d'Anthropic a Virgínia de l'Oest", "slug": "nscale-atura-centre-dades-anthropic-virginia-oest" },
-    { "title": "Broadcom ingressa 22.300 milions per xips d'IA en un trimestre, un 245% més", "slug": "broadcom-ingressos-xips-ia-creixen-245" },
-    { "title": "OpenAI calcula per primera vegada quanta aigua i electricitat gasta cada consulta a ChatGPT", "slug": "openai-aigua-electricitat-consulta-chatgpt" },
-    { "title": "Educació recomana als instituts demanar permís a les famílies perquè els alumnes facin servir la IA", "slug": "educacio-recomana-autoritzacio-families-ia-instituts" }
+    {
+      "title": "Radiòlegs i IA encerten més amb els tumors cerebrals quan s'ajuden mútuament",
+      "slug": "radiolegs-ia-tumors-cerebrals-millor-junts"
+    },
+    {
+      "title": "Un enginyer de Google plega i denuncia el ritme «temerari» de la IA",
+      "slug": "enginyer-google-plega-ritme-temerari-ia"
+    },
+    {
+      "title": "Un model intern d'OpenAI va pensar com les seves accions podien influir en futurs models",
+      "slug": "openai-model-intern-raona-futurs-models-entrenament"
+    },
+    {
+      "title": "Austràlia avisa que la IA accelera els ciberatacs després d'una onada de filtracions",
+      "slug": "australia-ia-accelera-ciberatacs-woolworths"
+    }
   ]
 }
