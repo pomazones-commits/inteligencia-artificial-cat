@@ -12,7 +12,7 @@ window.IA_TRIBUNA = {
   "orgUrl": "https://www.ua.es/",
   "eix": "societat-cultura-i-educacio",
   "title": "VIVES: quan la intel·ligència artificial aprén a parlar valencià",
-  "excerpt": "Manuel Palomar explica el projecte VIVES, amb què el CENID de la Universitat d’Alacant ha ensenyat el català a les màquines a partir de més de mil milions d’unitats de text i 380 hores de veu: d’allà han sortit els models AITANA i eines com IncLENIA i CLARET. Defensa que la diversitat lingüística és una font d’innovació i una qüestió de sobirania tecnològica.",
+  "excerpt": "Manuel Palomar explica el projecte VIVES, amb què el CENID de la Universitat d’Alacant ha ensenyat el valencià a les màquines a partir de més de mil milions d’unitats de text i 380 hores de veu: d’allà han sortit els models AITANA i eines com IncLENIA i CLARET. Defensa que la diversitat lingüística és una font d’innovació i una qüestió de sobirania tecnològica.",
   "quote": "La diversitat lingüística no s’ha d’interpretar com una dificultat per al progrés tecnològic, sinó com una font de coneixement, creativitat i innovació.",
   "photo": "./assets/tribuna-manuel-palomar-20270110.jpg",
   "photoAlt": "Retrat de Manuel Palomar Sanz, catedràtic de la Universitat d’Alacant i director del Centre d’Intel·ligència Digital (CENID)",
