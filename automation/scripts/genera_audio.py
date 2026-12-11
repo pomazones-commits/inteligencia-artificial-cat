@@ -318,18 +318,32 @@ class TransportSSH:
         self._scp = ["scp", *opcions, "-P", port]
         self._existents = set()
 
+    # 11.12.2026: el 10 i l'11.12 el port SSH de Hostinger
+    # donava «Connection timed out» a estones (4 passades perdudes l'11.12).
+    # Abans de donar la passada per perduda es torna a provar amb pauses.
+    SSH_PAUSES = (30, 90)
+
     def prepara(self) -> bool:
         """Crea el directori remot si cal i llegeix la llista de MP3 existents."""
         ordre = f"mkdir -p '{self._destdir}' && ls -1 '{self._destdir}'"
-        try:
-            r = subprocess.run(self._ssh + [ordre], capture_output=True, text=True, timeout=90)
-        except subprocess.TimeoutExpired:
-            print("SSH no disponible: temps esgotat obrint la connexio.")
-            return False
-        if r.returncode != 0:
+        r = None
+        for intent in range(len(self.SSH_PAUSES) + 1):
+            if intent:
+                pausa = self.SSH_PAUSES[intent - 1]
+                print(f"SSH: es torna a provar d'aquí a {pausa} s (intent {intent + 1}/{len(self.SSH_PAUSES) + 1}).")
+                time.sleep(pausa)
+            try:
+                r = subprocess.run(self._ssh + [ordre], capture_output=True, text=True, timeout=90)
+            except subprocess.TimeoutExpired:
+                print("SSH no disponible: temps esgotat obrint la connexio.")
+                r = None
+                continue
+            if r.returncode == 0:
+                break
             print(f"SSH no disponible (codi {r.returncode}):")
             for linia in (r.stderr or "").strip().splitlines()[-4:]:
                 print(f"  ssh: {linia}")
+        if r is None or r.returncode != 0:
             return False
         self._existents = {linia.strip() for linia in r.stdout.splitlines() if linia.strip()}
         print(f"SSH a punt: {len(self._existents)} MP3 ja al servidor.")
