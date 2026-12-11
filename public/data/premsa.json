@@ -1,8 +1,19 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-11T13:13:00.773Z",
+ "actualitzat": "2026-12-11T13:27:29.421Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "92f14ccf73a4",
+   "mitja": "3CatInfo",
+   "font": "3catinfo",
+   "icona": "/assets/premsa/3catinfo.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Com és el \"neuralese\", l'idioma que parlen les IA i els humans no poden entendre",
+   "url": "https://www.3cat.cat/3catinfo/com-es-el-neuralese-lidioma-que-parlen-les-ia-i-els-humans-no-poden-entendre/noticia/3444707",
+   "publicat": "2026-12-11T13:02:44.000Z"
+  },
   {
    "id": "4220864ac773",
    "mitja": "Regió7",
@@ -65,7 +76,7 @@
    "icona": "/assets/premsa/la-vanguardia.webp",
    "llengua": "es",
    "ambit": "catala",
-   "titol": "Bill Gates advierte de que en 2027 habrá ciberataques cada semana por el avance de la IA",
+   "titol": "Bill Gates prevé que en 2027 habrá ciberataques cada semana por el avance de la IA",
    "url": "https://www.lavanguardia.com/vida/20261211/11706061/bill-gates-advierte-2027-habra-ciberataques-semana-avance-ia.html",
    "publicat": "2026-12-11T11:52:33.000Z"
   },
@@ -2763,17 +2774,6 @@
    "titol": "David Bueno: «La inteligencia artificial no hace arte porque carece de propósito; el artista sigue siendo el humano»",
    "url": "https://www.ultimahora.es/noticias/cultura/2026/12/05/2763355/david-bueno-inteligencia-artificial-hace-arte-porque-carece-proposito-artista-sigue-siendo-humano.html",
    "publicat": "2026-12-05T03:48:01.000Z"
-  },
-  {
-   "id": "e723f4baaf5a",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "¿Y si la IA pudiera elegir el Gordo? Estos son los tres números que señala para la Lotería de Navidad 2026",
-   "url": "https://www.ultimahora.es/xaloc/dudas-respuestas/2026/12/05/2752765/pudiera-elegir-gordo-estos-son-tres-numeros-senala-para-loteria-navidad-2026.html",
-   "publicat": "2026-12-05T02:59:01.000Z"
   }
  ]
 }
