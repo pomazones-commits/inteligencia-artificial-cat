@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Barcelona",
+    "category": "IA I SOCIETAT",
+    "date": "11.12.2026",
+    "title": "Barcelona provarà una IA que detecta les barreres d'accessibilitat dels edificis d'habitatges",
+    "summary": "És un dels sis projectes pilot de La Ciutat Proactiva, que reben 500.000 euros. Un altre farà servir la IA per trobar terrats on fer espais comunitaris amb hivernacle.",
+    "detail": "L'Ajuntament de Barcelona fa anys que fa servir el programa La Ciutat Proactiva, de la Fundació Barcelona Innova, per provar solucions noves als carrers i edificis de la ciutat abans de decidir si les adopta. La setena edició s'ha dedicat a l'habitatge i a fer els edificis més sostenibles, eficients i accessibles.\n\nDe 47 propostes presentades, se n'han triat sis, que es repartiran 500.000 euros (fins a 80.000 euros cadascuna i com a màxim el 80% del cost). Una d'elles, Acceshome IA, combinarà la IA i la visió per computador amb la participació dels veïns per fer diagnòstics automàtics de les barreres arquitectòniques, comunicatives i cognitives dels edificis. N'han de sortir plans d'intervenció amb el cost estimat i una base de dades dels problemes d'accessibilitat dels habitatges de la ciutat. L'impulsen Francesc Sol de la Vega, Enrique Rovira-Beleta Cuyás i l'Associació l'Oliva. Un altre projecte, Coberta Social, de l'Institut d'Arquitectura Avançada de Catalunya (IAAC) i TectumGarden, convertirà el terrat d'un edifici amb serveis per a gent gran en un espai compartit amb hivernacle i farà servir una eina d'IA per localitzar altres terrats de Barcelona on es podria fer el mateix.\n\nEn una ciutat amb un parc d'edificis vell, saber on són les barreres és el primer pas per decidir on cal invertir. El tinent d'alcaldia d'Economia i Habitatge, Jordi Valls, va defensar que la innovació a Barcelona també ha de mirar l'habitatge des de la construcció.\n\nSón proves pilot: cada projecte té dotze mesos per desenvolupar-se i sis més perquè se n'avaluï l'impacte. La informació publicada no explica amb quines dades s'entrenarà la IA ni com es revisaran els diagnòstics automàtics, i els altres quatre projectes seleccionats no hi fan servir la IA.",
+    "source": "Metrópoli Abierta",
+    "url": "https://www.metropoliabierta.cat/informacio-municipal/20261211/barcelona-posa-marxa-sis-projectes-transformar-habitatges-rehabilitacio-mes-rapida-edificis-eficients-noves-cobertes-verdes/1003742819569_0.html",
+    "image": "./assets/barcelona-ia-barreres-accessibilitat-habitatges-20261211.jpg",
+    "slug": "barcelona-ia-barreres-accessibilitat-habitatges"
+  },
+  {
     "place": "Andorra",
     "category": "IA I SOCIETAT",
     "date": "11.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.catalannews.com/tech-science/item/salesforce-adds-catalan-to-its-cloud-applications-for-businesses-and-the-public-sector",
     "image": "./assets/salesforce-catala-aplicacions-nuvol-illa-nova-york-20261209.jpg",
     "slug": "salesforce-catala-aplicacions-nuvol-illa-nova-york"
-  },
-  {
-    "place": "Tarragona",
-    "category": "EDUCACIÓ",
-    "date": "08.12.2026",
-    "title": "La URV obre deu expedients a estudiants per fer trampes amb la IA",
-    "summary": "La universitat de Tarragona, que la dècada passada en tramitava un o dos per any, detecta més auriculars i ulleres intel·ligents a les aules i ja pot demanar als alumnes que defensin de viva veu els treballs.",
-    "detail": "Les universitats catalanes busquen com adaptar l'avaluació a uns estudiants que tenen la intel·ligència artificial a l'abast del mòbil, de les ulleres o d'uns auriculars petits. La Universitat Rovira i Virgili (URV), amb seu a Tarragona i Reus, ha fet públiques ara les primeres xifres de l'impacte que això té en els seus processos disciplinaris.\n\nSegons ha explicat la universitat a l'Agència Catalana de Notícies (ACN), recollida pel Diari de Tarragona, aquest 2026 la URV ha obert deu expedients disciplinaris per l'ús indegut d'aparells electrònics i d'IA en exàmens i treballs, quan la dècada passada en tramitava de mitjana un o dos l'any. El professorat ha detectat més dispositius a les aules, com ara ulleres intel·ligents i auriculars. Si es confirma una irregularitat, l'estudiant pot suspendre l'assignatura i, en els casos molt greus, ser expulsat de la universitat de dos mesos a tres anys o perdre part de la matrícula. La vicerectora de Docència i Estudiantat, Montse Pinent, diu que l'objectiu és «educar», perquè el mal ús pot ser un frau acadèmic, i demana formació en IA per als alumnes.\n\nLa URV ha canviat les normes aquest curs. Les guies docents de cada assignatura diuen ara explícitament quins usos de la IA s'hi permeten, la universitat ha preparat una guia de bon ús per al professorat i, quan sospiten un ús inadequat, els docents poden demanar a l'estudiant que demostri de viva veu que el treball és seu. Pinent remarca que no és un examen paral·lel, sinó una conversa per comprovar l'autoria. Les defenses orals dels treballs de final de grau i de màster, on el tribunal pregunta sobre les fonts citades, també serveixen per detectar-ho.\n\nDeu expedients continuen sent pocs en el conjunt de la universitat, i la xifra només recull els casos detectats. El mateix professorat admet la dificultat: Ricardo Flores, professor del Departament d'Economia, explica que és difícil saber quina part del treball és de l'alumne i quina de la IA, i que detectar-ho és cada vegada més complicat a mesura que les eines milloren.",
-    "source": "Diari de Tarragona (ACN)",
-    "url": "https://www.diaridetarragona.com/educacion/277685/ia-dispara-trampas-examenes-urv-centro-abre-10-expedientes-tarragona.html",
-    "image": "./assets/urv-expedients-trampes-examens-ia-20261208.jpg",
-    "slug": "urv-expedients-trampes-examens-ia"
   }
 ];

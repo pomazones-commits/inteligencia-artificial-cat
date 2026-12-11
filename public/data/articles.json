@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-11T13:26:27.605Z",
+  "updatedAt": "2026-12-11T17:12:31.593Z",
   "items": [
+    {
+      "category": "SEGURETAT",
+      "read": "4 MIN",
+      "slug": "australia-ia-accelera-ciberatacs-woolworths",
+      "title": "Austràlia avisa que la IA accelera els ciberatacs després d'una onada de filtracions",
+      "excerpt": "La cap de l'agència d'intel·ligència de senyals parla d'una «nova era» d'amenaces. Woolworths ha patit una intrusió en una base de dades de 14 milions de clients.",
+      "sourceName": "AFP (via Tech Xplore)",
+      "sourceUrl": "https://techxplore.com/news/2026-12-australia-cyber-threats-ai-major.html",
+      "sourceDate": "11 de desembre de 2026",
+      "body": "Austràlia viu des de fa setmanes una cadena d'atacs informàtics contra grans empreses i organismes públics. Aquest dijous, les autoritats del país han lligat directament aquesta onada amb la difusió de models d'intel·ligència artificial cada cop més capaços i més fàcils d'aconseguir.\n\nAbigail Bradshaw, directora general de l'Australian Signals Directorate, l'agència d'intel·ligència de senyals i ciberseguretat, va dir a Sydney que el país és «en una nova era d'amenaces accelerades» i que molts atacs s'han potenciat amb IA. Va demanar a les empreses que desconnectin els aparells que no necessiten internet i que declarin tots els incidents. El ministre de l'Interior, Tony Burke, va precisar que el risc no és la IA actuant pel seu compte, sinó en mans de bandes criminals. La cadena de supermercats Woolworths va admetre la setmana passada que uns intrusos havien entrat en una base de dades amb 14 milions de registres de clients, i dimarts en va detectar més activitat i va tancar la botiga en línia. També n'han informat Bunnings, Australia Post i el National Australia Bank, i el Departament del Fiscal General investiga un accés no autoritzat a dades personals.\n\nEl primer ministre, Anthony Albanese, va parlar d'un «augment global brusc dels ciberatacs» i va anunciar que es reunirà els pròxims dies als Estats Units amb els caps de les grans empreses d'IA, entre els quals Sam Altman, d'OpenAI. És un dels avisos més directes d'un govern sobre el paper de la IA en la delinqüència informàtica, la mateixa setmana que les agències de seguretat nord-americanes han demanat accelerar el canvi dels sistemes de xifratge.\n\nLes autoritats no han detallat com s'ha fet servir la IA en cada atac ni han atribuït públicament cap de les intrusions a un grup concret. Que un atac sigui més ràpid o més massiu gràcies a la IA no vol dir que totes les filtracions recents en depenguin: algunes poden respondre a febleses de seguretat de sempre. Caldrà veure què en diuen les investigacions oficials.",
+      "image": "./assets/australia-ia-accelera-ciberatacs-woolworths-20261211.jpg"
+    },
+    {
+      "category": "EINES",
+      "read": "3 MIN",
+      "slug": "google-synthid-detector-credencials-contingut-c2pa",
+      "title": "El detector d'imatges fetes amb IA de Google també llegeix les credencials d'origen",
+      "excerpt": "SynthID Detector ara comprova, a més de la marca d'aigua de Google, les etiquetes C2PA d'imatges, vídeos i àudios. Les empreses ja poden fer servir l'API de verificació d'imatges.",
+      "sourceName": "Google",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "sourceDate": "10 de desembre de 2026",
+      "body": "Distingir una imatge real d'una de feta amb IA és cada vegada més difícil a ull. Google fa servir des de fa temps SynthID, una marca d'aigua invisible que s'insereix en el contingut que generen els seus models, i el seu detector permet comprovar si un fitxer la porta.\n\nGoogle ha anunciat que SynthID Detector ara també revisa les credencials de contingut C2PA, un estàndard obert que diversos fabricants i plataformes fan servir per deixar constància, dins del fitxer, de qui l'ha creat i com s'ha modificat. L'eina analitza imatges, vídeos i àudios i mostra totes dues comprovacions alhora. Segons l'empresa, les marques d'aigua SynthID ja les fan servir, a més de Google, OpenAI, NVIDIA, Kakao, Apple i, com a soci nou, HeyGen. A més, Google Cloud obre a tothom l'API Verify AI, que de moment només treballa amb imatges i combina la lectura de les credencials C2PA amb una detecció més general d'imatges generades amb IA.\n\nLa novetat apunta cap a una verificació que no depengui d'una sola empresa: una imatge feta amb un model d'un altre fabricant que porti credencials C2PA també es podrà reconèixer. Per a mitjans de comunicació, verificadors i plataformes, una API comercial pot automatitzar comprovacions que fins ara es feien a mà.\n\nL'anunci no dona xifres d'encerts ni explica què passa amb les imatges que no porten cap marca ni cap credencial, que són la majoria de les que circulen. Les metadades C2PA es poden perdre si algú fa una captura de pantalla o torna a desar el fitxer, i l'absència de marca no demostra que una imatge sigui autèntica.",
+      "image": "./assets/google-synthid-detector-credencials-contingut-c2pa-20261211.jpg"
+    },
+    {
+      "category": "SALUT",
+      "read": "4 MIN",
+      "slug": "radiolegs-ia-tumors-cerebrals-millor-junts",
+      "title": "Radiòlegs i IA encerten més amb els tumors cerebrals quan s'ajuden mútuament",
+      "excerpt": "Un estudi de la UCL a «Nature Communications» amb 564 ressonàncies i onze radiòlegs mostra que la col·laboració fa més precisos els metges i més prudent la màquina.",
+      "sourceName": "Nature Communications",
+      "sourceUrl": "https://doi.org/10.1038/s41467-026-79653-9",
+      "sourceDate": "10 de desembre de 2026",
+      "body": "Moltes proves sobre IA en radiologia comparen la màquina amb el metge, com si fos una competició. Un equip de l'University College London (UCL) s'ha preguntat una altra cosa: què passa quan treballen junts, i en quina direcció ha d'anar l'ajuda.\n\nL'estudi, publicat a «Nature Communications» i dirigit per James Ruffle i Parashkev Nachev, de l'Institut de Neurologia de Queen Square, ha fet servir 564 ressonàncies magnètiques de tumors cerebrals de deu col·leccions del Regne Unit, els Estats Units, els Països Baixos i Nigèria. La tasca era predir, només amb una ressonància estàndard, si el tumor captaria el contrast, cosa que podria estalviar a alguns pacients la injecció. Onze radiòlegs consultors de sis hospitals de Londres van llegir les imatges sols o amb la interpretació de la IA superposada, i la IA va decidir sola o després de rebre la resposta del radiòleg i el seu grau de confiança. Amb l'ajuda de la IA, vuit dels onze radiòlegs van encertar més i van tardar un terç menys per cas; la IA també va millorar amb l'aportació humana.\n\nEl resultat més cridaner és sobre la confiança: treballant sola, la IA estava molt segura de si mateixa en tots els seus errors, però amb l'opinió del radiòleg es tornava més prudent quan tocava. Els radiòlegs amb una confiança ben calibrada van passar de dos a vuit amb el suport de la IA. Per als autors, és un argument per dissenyar sistemes en què l'ajuda vagi en les dues direccions.\n\nÉs un estudi de lectura amb imatges ja existents, no un assaig amb pacients reals, i se centra en una sola pregunta clínica. La validació de l'eina d'IA per si mateixa es va publicar en un altre article, i caldrà veure si els resultats es mantenen en altres hospitals i amb altres tipus de tumor.",
+      "image": "./assets/radiolegs-ia-tumors-cerebrals-millor-junts-20261211.jpg"
+    },
+    {
+      "category": "CIÈNCIA",
+      "read": "4 MIN",
+      "slug": "mice-model-ia-comportament-social-ratolins",
+      "title": "Una IA aprèn a llegir el comportament social dels ratolins gairebé sense exemples etiquetats",
+      "excerpt": "El model MICE, presentat a NeurIPS 2026 per un equip de Georgia Tech, interpreta grups d'un a quatre ratolins a partir de la postura del cos i és set vegades més petit que el rival més gran.",
+      "sourceName": "NeurIPS 2026",
+      "sourceUrl": "https://neurips.cc/virtual/2026/poster/150591",
+      "sourceDate": "11 de desembre de 2026",
+      "body": "La neurociència fa servir milers d'hores de vídeo de ratolins per estudiar com es relacionen, però classificar cada gest a mà (si s'ensumen, si es persegueixen, si s'ataquen) és lent i costós. Per això fa anys que es busquen models que aprenguin aquests comportaments sols.\n\nUn equip de l'Institut de Tecnologia de Geòrgia (Georgia Tech), format per Yen-Shuo Su, Weihan Li i la professora Anqi Wu, ha presentat a NeurIPS 2026, un dels grans congressos d'IA amb revisió, el model MICE. Aprèn sense etiquetes a partir de la posició de punts del cos (el cap, les potes, la cua) i té una part que analitza cada ratolí i una altra que analitza les relacions entre ells, de manera que un sol model serveix per a grups d'un a quatre animals. Entrenat amb sis col·leccions de dades de ratolins, iguala o supera els mètodes anteriors basats en la postura en quatre maneres d'avaluar-lo, amb uns 583.000 paràmetres, unes set vegades menys que el model més gran amb què es compara. En una prova de referència, va arribar al nivell d'un model establert fent servir només l'1% dels exemples etiquetats a mà.\n\nLes proves internes mostren que tenir en compte les interaccions socials ajuda a distingir millor els comportaments que no pas mirar cada animal per separat. Un model petit i que necessita poques etiquetes pot fer més assequible aquesta anàlisi per a laboratoris amb pocs recursos, i l'equip n'ha fet públics el codi i les dades.\n\nDe moment només s'ha provat amb ratolins i amb grups de quatre com a màxim. Relacionar aquestes representacions amb l'activitat del cervell, que és l'objectiu final, encara és una feina pendent. A més, un treball posterior d'un altre grup ha posat en dubte que aquests codificadors superin sempre mètodes molt més simples, un debat que caldrà seguir.",
+      "image": "./assets/mice-model-ia-comportament-social-ratolins-20261211.jpg"
+    },
+    {
+      "category": "CATALUNYA",
+      "read": "3 MIN",
+      "slug": "barcelona-ia-barreres-accessibilitat-habitatges",
+      "title": "Barcelona provarà una IA que detecta les barreres d'accessibilitat dels edificis d'habitatges",
+      "excerpt": "És un dels sis projectes pilot de La Ciutat Proactiva, que reben 500.000 euros. Un altre farà servir la IA per trobar terrats on fer espais comunitaris amb hivernacle.",
+      "sourceName": "Metrópoli Abierta",
+      "sourceUrl": "https://www.metropoliabierta.cat/informacio-municipal/20261211/barcelona-posa-marxa-sis-projectes-transformar-habitatges-rehabilitacio-mes-rapida-edificis-eficients-noves-cobertes-verdes/1003742819569_0.html",
+      "sourceDate": "11 de desembre de 2026",
+      "body": "L'Ajuntament de Barcelona fa anys que fa servir el programa La Ciutat Proactiva, de la Fundació Barcelona Innova, per provar solucions noves als carrers i edificis de la ciutat abans de decidir si les adopta. La setena edició s'ha dedicat a l'habitatge i a fer els edificis més sostenibles, eficients i accessibles.\n\nDe 47 propostes presentades, se n'han triat sis, que es repartiran 500.000 euros (fins a 80.000 euros cadascuna i com a màxim el 80% del cost). Una d'elles, Acceshome IA, combinarà la IA i la visió per computador amb la participació dels veïns per fer diagnòstics automàtics de les barreres arquitectòniques, comunicatives i cognitives dels edificis. N'han de sortir plans d'intervenció amb el cost estimat i una base de dades dels problemes d'accessibilitat dels habitatges de la ciutat. L'impulsen Francesc Sol de la Vega, Enrique Rovira-Beleta Cuyás i l'Associació l'Oliva. Un altre projecte, Coberta Social, de l'Institut d'Arquitectura Avançada de Catalunya (IAAC) i TectumGarden, convertirà el terrat d'un edifici amb serveis per a gent gran en un espai compartit amb hivernacle i farà servir una eina d'IA per localitzar altres terrats de Barcelona on es podria fer el mateix.\n\nEn una ciutat amb un parc d'edificis vell, saber on són les barreres és el primer pas per decidir on cal invertir. El tinent d'alcaldia d'Economia i Habitatge, Jordi Valls, va defensar que la innovació a Barcelona també ha de mirar l'habitatge des de la construcció.\n\nSón proves pilot: cada projecte té dotze mesos per desenvolupar-se i sis més perquè se n'avaluï l'impacte. La informació publicada no explica amb quines dades s'entrenarà la IA ni com es revisaran els diagnòstics automàtics, i els altres quatre projectes seleccionats no hi fan servir la IA.",
+      "image": "./assets/barcelona-ia-barreres-accessibilitat-habitatges-20261211.jpg"
+    },
     {
       "category": "MERCATS",
       "read": "4 MIN",
