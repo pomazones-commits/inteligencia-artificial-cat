@@ -1,18 +1,106 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-11T05:14:52.948Z",
+ "actualitzat": "2026-12-11T09:13:07.518Z",
  "fonts": 44,
  "articles": [
   {
-   "id": "7941d43b87fb",
-   "mitja": "Regió7",
-   "font": "regio7",
-   "icona": "/assets/premsa/regio7.png",
+   "id": "d9d9fab35eec",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Las Bolsas sufren fuertes caídas por las dudas sobre la financiación de la IA mientras el inversor busca refugio en la deuda",
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-11/la-bolsa-y-el-ibex-35.html",
+   "publicat": "2026-12-11T09:04:52.000Z"
+  },
+  {
+   "id": "405112edbf29",
+   "mitja": "El Mundo",
+   "font": "elmundo-tec",
+   "icona": "/assets/premsa/el-mundo.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Una universidad australiana crea una tipografía especial para impedir que la IA copie textos",
+   "url": "https://www.elmundo.es/tecnologia/innovacion/2026/12/11/6b1bb206fdddffe94d8b45a9.html",
+   "publicat": "2026-12-11T08:19:22.000Z"
+  },
+  {
+   "id": "c380cf00b635",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Las dudas con la IA y las subidas de tipos castigan otra vez a las bolsas",
+   "url": "https://www.lavanguardia.com/economia/20261211/11705761/riesgos-ia-subidas-tipos-castigan-bolsas.html",
+   "publicat": "2026-12-11T08:19:03.000Z"
+  },
+  {
+   "id": "de235e992203",
+   "mitja": "Información",
+   "font": "informacion-totes",
+   "icona": "/assets/premsa/informacion.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Caídas en las Bolsas globales por las dudas sobre la IA",
+   "url": "https://www.informacion.es/economia/2026/12/11/caidas-bolsas-globales-dudas-ia-137379601.html",
+   "publicat": "2026-12-11T07:59:48.000Z"
+  },
+  {
+   "id": "5c705a3bff22",
+   "mitja": "El Nacional",
+   "font": "elnacional-oneconomia",
+   "icona": "/assets/premsa/el-nacional.webp",
    "llengua": "ca",
    "ambit": "catala",
-   "titol": "Rodalies, connectar el nord i el sud i la IA, els pròxims reptes",
-   "url": "https://www.regio7.cat/societat/2026/12/11/rodalies-connectar-nord-sud-ia-137378108.html",
-   "publicat": "2026-12-11T05:01:43.000Z"
+   "titol": "Huang anuncia nous controls perquè els xips de Nvidia evitin el contraban a la Xina",
+   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/huang-nous-controls-perque-xips-nvidia-evitin-contraban-xina_1738608_102.html",
+   "publicat": "2026-12-11T07:39:47.000Z"
+  },
+  {
+   "id": "a55ebdd3ce16",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "¿Quién vigilará ahora a la IA en los juzgados?",
+   "url": "https://cincodias.elpais.com/legal/2026-12-11/quien-vigilara-ahora-a-la-ia-en-los-juzgados.html",
+   "publicat": "2026-12-11T07:30:00.000Z"
+  },
+  {
+   "id": "ba698ecc17f2",
+   "mitja": "Diari de Girona",
+   "font": "diaridegirona",
+   "icona": "/assets/premsa/diari-de-girona.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "L'advertiment del Trueta als boletaires que utilitzen la intel·ligència artificial",
+   "url": "https://www.diaridegirona.cat/comarques/2026/12/11/ladvertiment-trueta-als-boletaires-utilitzen-137365959.html",
+   "publicat": "2026-12-11T05:30:18.000Z"
+  },
+  {
+   "id": "176aa5124ca4",
+   "mitja": "Diari d'Andorra",
+   "font": "diariandorra",
+   "icona": "/assets/premsa/diari-d-andorra.ico",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Magistrats, batlles i fiscals es formaran en l’ús de la IA",
+   "url": "https://www.diariandorra.ad/nacional/261211/magistrats-batlles-i-fiscals-formaran-l-us-ia_210805.html",
+   "publicat": "2026-12-11T05:18:33.000Z"
+  },
+  {
+   "id": "b979619416ab",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "\"La IA y el triunfo de una sociedad impaciente\"",
+   "url": "https://www.elperiodico.com/es/entre-todos/participacion/ia-triunfo-sociedad-impaciente-carta-tomas-peralta-137250828",
+   "publicat": "2026-12-11T05:15:30.000Z"
   },
   {
    "id": "a4efc6b82fd0",
@@ -46,6 +134,17 @@
    "titol": "Una empresa referent a Europa en oncologia i IA aterrarà al país",
    "url": "https://www.diariandorra.ad/nacional/261211/empresa-referent-europa-oncologia-i-ia-aterrara-pais_210790.html",
    "publicat": "2026-12-11T04:29:44.000Z"
+  },
+  {
+   "id": "3a963ea32f83",
+   "mitja": "El Periódico",
+   "font": "elperiodico",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Rodalies, connectar el nord i el sud i la IA, els pròxims reptes",
+   "url": "https://www.elperiodico.cat/societat/20261211/rodalies-connectar-nord-sud-ia-137375918",
+   "publicat": "2026-12-11T04:01:43.000Z"
   },
   {
    "id": "84aa08fee028",
@@ -601,7 +700,7 @@
    "icona": "/assets/premsa/la-vanguardia.webp",
    "llengua": "es",
    "ambit": "catala",
-   "titol": "Siete IA’s distintas te dan el mismo consejo",
+   "titol": "Siete IA distintas te dan el mismo consejo",
    "url": "https://www.lavanguardia.com/economia/20261210/11703750/consejos-empresas-ia-pablo-foncillas-pf-video-seo-lv.html",
    "publicat": "2026-12-10T05:00:00.000Z"
   },
@@ -2675,105 +2774,6 @@
    "titol": "La IA amenaça part del xifratge d’internet",
    "url": "https://www.ara.cat/media/ia-amenaca-part-xifratge-d-internet_1_5933288.html",
    "publicat": "2026-12-04T12:56:53.000Z"
-  },
-  {
-   "id": "48f050de287b",
-   "mitja": "Diario de Mallorca",
-   "font": "diariodemallorca-totes",
-   "icona": "/assets/premsa/diario-de-mallorca.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La UIB plantea revisar los métodos de evaluación ante el mal uso de la inteligencia artificial en las aulas",
-   "url": "https://www.diariodemallorca.es/mallorca/2026/12/04/uib-plantea-revisar-metodos-evaluacion-137184610.html",
-   "publicat": "2026-12-04T12:52:59.000Z"
-  },
-  {
-   "id": "da601f046041",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Las valoraciones orales a los alumnos aparecen en la UIB como recurso docente ante el uso de la IA",
-   "url": "https://www.ultimahora.es/noticias/local/2026/12/04/2763863/valoraciones-orales-aparecen-uib-como-formula-docente-ante-uso-por-alumnos.html",
-   "publicat": "2026-12-04T12:40:00.000Z"
-  },
-  {
-   "id": "5fbdc3f4bfdd",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Amazon endurece el control sobre los juguetes con IA tras detectarse que reproducen contenidos sexuales y violentos",
-   "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/04/2763827/amazon-endurece-control-sobre-juguetes-tras-detectarse-reproducen-contenidos-sexuales-violentos.html",
-   "publicat": "2026-12-04T11:45:00.000Z"
-  },
-  {
-   "id": "4eaa3596cc28",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Quién es Anas Andaloussi, el colaborador de 'El Hormiguero' y joven emprendedor de IA salpicado por una investigación de narcotráfico",
-   "url": "https://www.lavanguardia.com/gente/20261204/11700870/anas-andaloussi-colaborador-hormiguero-joven-emprendedor-ia-salpicado-investigacion-narcotrafico.html",
-   "publicat": "2026-12-04T11:43:39.000Z"
-  },
-  {
-   "id": "fd86a14f0b54",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Felipe VI conoce los proyectos de IndesIA, la inteligencia artificial de la industria",
-   "url": "https://www.ultimahora.es/noticias/nacional/2026/12/04/2763803/felipe-conoce-proyectos-indesia-inteligencia-artificial-industria.html",
-   "publicat": "2026-12-04T11:33:00.000Z"
-  },
-  {
-   "id": "7516080e3887",
-   "mitja": "El País",
-   "font": "elpais-tec",
-   "icona": "/assets/premsa/el-pais.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "El Gobierno de EE UU pide a las grandes empresas de IA que pausen su investigación en criptografía",
-   "url": "https://elpais.com/tecnologia/2026-12-04/el-gobierno-de-ee-uu-pide-a-las-grandes-empresas-de-ia-que-pausen-su-investigacion-en-criptografia.html",
-   "publicat": "2026-12-04T11:26:57.000Z"
-  },
-  {
-   "id": "2f06b9375ba1",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "El estancamiento de OpenAI provoca una caída global de las acciones de la IA",
-   "url": "https://www.elperiodico.com/es/tecnologia/20261204/estancamiento-openai-beneficios-provoca-caida-global-acciones-ia-bolsa-anthropic-137176487",
-   "publicat": "2026-12-04T10:56:13.000Z"
-  },
-  {
-   "id": "3b319db4921d",
-   "mitja": "Diari de Girona",
-   "font": "diaridegirona",
-   "icona": "/assets/premsa/diari-de-girona.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Els empresaris catalans debaten com retenir el talent en l’era de la IA",
-   "url": "https://www.diaridegirona.cat/economia/2026/12/04/els-empresaris-catalans-debaten-com-137167490.html",
-   "publicat": "2026-12-04T10:44:10.000Z"
-  },
-  {
-   "id": "d3d3d6b35260",
-   "mitja": "Ara",
-   "font": "ara",
-   "icona": "/assets/premsa/ara.svg",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Bitcoin s’enfonsa per l’amenaça de la IA sobre la seva seguretat",
-   "url": "https://www.ara.cat/economia/tecnologia/bitcoin-s-enfonsa-l-amenaca-ia-seva-seguretat_1_5932996.html",
-   "publicat": "2026-12-04T10:43:27.000Z"
   }
  ]
 }
