@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Andorra",
+    "category": "IA I SOCIETAT",
+    "date": "11.12.2026",
+    "title": "Andorra dona 800.000 euros a una empresa que analitzarà dades de càncer amb IA",
+    "summary": "Vayiria Biomedical Intelligence, filial del grup Pangaea Oncology, és l'única de 21 candidates que ha obtingut l'ajut d'Andorra Business per atreure empreses estrangeres. Preveu invertir-hi 10 milions en cinc anys.",
+    "detail": "Andorra fa anys que intenta diversificar una economia molt dependent del turisme i del comerç, i una de les eines és Andorra Business, l'agència pública de promoció econòmica, que aquest any ha obert una convocatòria d'ajuts d'un milió d'euros per atreure empreses estrangeres d'alt valor afegit. S'hi van presentar 21 sol·licituds, i només una ha rebut diners.\n\nSegons ha explicat la ministra d'Economia i presidenta d'Andorra Business, Conxita Marsol, amb la directora de l'agència, Judit Hidalgo, l'empresa és Vayiria Biomedical Intelligence, filial del grup espanyol Pangaea Oncology, que rebrà una subvenció de 800.000 euros. Desenvoluparà una plataforma que farà servir la IA per analitzar un gran dipòsit de dades clíniques, genòmiques i moleculars de pacients amb càncer, buscar-hi patrons entre pacients semblants i ajudar els professionals a triar el tractament més adequat per a cada tumor. Els clients previstos són hospitals, farmacèutiques i investigadors, i també podria servir per trobar pacients per a assajos clínics. L'empresa ja té oficines al país, preveu invertir-hi 10 milions d'euros en cinc anys, crear més d'una dotzena de llocs de feina qualificats i començar a treballar el gener del 2027.\n\nÉs un projecte poc habitual per a Andorra, que no té indústria biomèdica pròpia. Hidalgo va remarcar que funcionarà com un «laboratori sec»: no hi haurà laboratori ni centre assistencial al país, només el tractament de la informació. Les dades es recolliran fora, s'anonimitzaran i s'agregaran abans d'arribar a la plataforma andorrana, i el model de negoci, segons l'agència, no es basarà a vendre dades de pacients sinó el coneixement que se n'extregui. Els criteris d'avaluació van ser l'impacte en la diversificació econòmica, la capacitat d'inversió, la viabilitat del projecte i el retorn per al país.\n\nEls diners no es pagaran de cop: es lliuraran a mesura que l'empresa executi el projecte a Andorra. Queden preguntes obertes, com d'on sortiran exactament les dades, amb quins hospitals es treballarà i com es garantirà en la pràctica el consentiment dels pacients. Hidalgo assegura que el procés complirà els requisits europeus i les normes internacionals de protecció de dades i que es demanarà l'autorització dels pacients, però caldrà veure-ho quan la plataforma estigui en marxa.",
+    "source": "Diari d'Andorra",
+    "url": "https://www.diariandorra.ad/nacional/261210/andorra-financara-amb-800-000-euros-empresa-d-intel-ligencia-artificial-cancer_210765.html",
+    "image": "./assets/andorra-800000-euros-vayiria-ia-cancer-20261211.jpg",
+    "slug": "andorra-800000-euros-vayiria-ia-cancer"
+  },
+  {
     "place": "Catalunya",
     "category": "EDUCACIÓ",
     "date": "10.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.diaridetarragona.com/educacion/277685/ia-dispara-trampas-examenes-urv-centro-abre-10-expedientes-tarragona.html",
     "image": "./assets/urv-expedients-trampes-examens-ia-20261208.jpg",
     "slug": "urv-expedients-trampes-examens-ia"
-  },
-  {
-    "place": "València",
-    "category": "IA I SOCIETAT",
-    "date": "08.12.2026",
-    "title": "La UPV estudia on fallen les IA que busquen missatges masclistes en les cançons",
-    "summary": "Amb l'Institut Politècnic Nacional de Mèxic, la Universitat Politècnica de València ha creat un banc de 2.303 cançons en castellà per posar a prova els sistemes que detecten la misogínia a les lletres.",
-    "detail": "Detectar el masclisme en un text és una de les tasques en què la intel·ligència artificial encara ensopega, sobretot quan és implícit, i les lletres de les cançons en són un bon exemple: hi ha metàfores, argot i rimes que confonen els models. El projecte MiSonGyny, de la Universitat Politècnica de València (UPV) i l'Institut Politècnic Nacional (IPN) de Mèxic, vol posar xifres a aquestes fallades.\n\nL'equip, amb la investigadora de l'IPN Tania Alcántara com a primera autora i els investigadors de la UPV Paolo Rosso, membre de ValgrAI, i Elías Urios, ha reunit 2.303 cançons en castellà d'Espanya i de l'Amèrica Llatina. Quatre anotadors dels dos països van revisar cada lletra, van marcar els versos misògins i els van classificar en sexualització, violència o odi cap a les dones; la decisió final es prenia per majoria. Segons la UPV, 1.009 de les cançons, el 43,8%, es van classificar com a misògines. El conjunt també serveix per identificar estereotips de gènere.\n\nAquestes dades són la base d'una competició internacional, MiSonGyny, dins del fòrum de recerca IberLEF, on equips de diversos països hi proven els seus sistemes. A l'edició del 2026, celebrada al setembre a Lleó, hi van participar onze equips en la tasca principal, segons un dels articles presentats. L'objectiu, diuen els autors, és saber on s'equivoquen els sistemes actuals perquè es puguin millorar i, més endavant, fer-los servir en campanyes de prevenció i sensibilització.\n\nEls mateixos investigadors adverteixen que la mostra no és representativa de la música en castellà en general: es va fer amb una cerca expressa de lletres misògines, de manera que el 43,8% no es pot extrapolar a les cançons que sonen a la ràdio. La nota tampoc no detalla quins sistemes d'IA es van avaluar ni amb quins resultats, i les aplicacions pràctiques encara són una possibilitat, no un fet.",
-    "source": "Europa Press / Última Hora",
-    "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/07/2765311/equipo-upv-del-ipn-mexico-evalua-como-detecta-mensajes-misoginos-canciones-espanol.html",
-    "image": "./assets/upv-ia-missatges-masclistes-cancons-20261208.jpg",
-    "slug": "upv-ia-missatges-masclistes-cancons"
   }
 ];
