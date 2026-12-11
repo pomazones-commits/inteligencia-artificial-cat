@@ -1,8 +1,129 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-11T10:39:54.067Z",
+ "actualitzat": "2026-12-11T13:13:00.773Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "4220864ac773",
+   "mitja": "Regió7",
+   "font": "regio7",
+   "icona": "/assets/premsa/regio7.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Deixaries que la intel·ligència artificial comprés per tu? Un de cada tres espanyols ho faria",
+   "url": "https://www.regio7.cat/societat/2026/12/11/deixaries-intelligencia-artificial-compres-per-137394347.html",
+   "publicat": "2026-12-11T13:00:15.000Z"
+  },
+  {
+   "id": "cc35c74ae417",
+   "mitja": "Diario de Mallorca",
+   "font": "diariodemallorca-totes",
+   "icona": "/assets/premsa/diario-de-mallorca.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "¿Dejarías que la inteligencia artificial comprase por ti? Uno de cada tres españoles lo haría",
+   "url": "https://www.diariodemallorca.es/sociedad/2026/12/11/dejarias-inteligencia-artificial-comprase-tres-bc-137393779.html",
+   "publicat": "2026-12-11T12:52:50.000Z"
+  },
+  {
+   "id": "2752058b1bc4",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "La IA se queda rezagada en el trabajo: solo un 6% de empleados la usan a diario su entorno laboral",
+   "url": "https://elpais.com/economia/2026-12-11/la-ia-se-queda-rezagada-en-el-trabajo-solo-un-6-de-empleados-la-usan-a-diario-su-entorno-laboral.html",
+   "publicat": "2026-12-11T12:49:07.000Z"
+  },
+  {
+   "id": "9f12938a8a94",
+   "mitja": "elDiario.es",
+   "font": "eldiario-tec",
+   "icona": "/assets/premsa/eldiario-es.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Millones de pasaportes, incluidos los de Macron, Bill Gates o Angelina Jolie, a la vista en Internet por un fallo de seguridad",
+   "url": "https://www.eldiario.es/tecnologia/millones-pasaportes-incluidos-macron-bill-gates-angelina-jolie-vista-internet-fallo-seguridad_1_13729782.html",
+   "publicat": "2026-12-11T12:15:19.000Z"
+  },
+  {
+   "id": "4e6a00ce40b6",
+   "mitja": "Diario de Mallorca",
+   "font": "diariodemallorca-totes",
+   "icona": "/assets/premsa/diario-de-mallorca.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "España, a la cola de la OCDE en el uso con fines profesionales de la IA, pese a que el 72% de los adultos la utiliza",
+   "url": "https://www.diariodemallorca.es/economia/2026/12/11/espana-cola-ocde-fines-profesionales-137390747.html",
+   "publicat": "2026-12-11T12:07:24.000Z"
+  },
+  {
+   "id": "344348ac84e9",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Bill Gates advierte de que en 2027 habrá ciberataques cada semana por el avance de la IA",
+   "url": "https://www.lavanguardia.com/vida/20261211/11706061/bill-gates-advierte-2027-habra-ciberataques-semana-avance-ia.html",
+   "publicat": "2026-12-11T11:52:33.000Z"
+  },
+  {
+   "id": "2781561fae84",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Un ingeniero de Google dimite por el descontrolado avance de la inteligencia artificial: “Incumplió su promesa de no desarrollar IA para armas autónomas”",
+   "url": "https://www.lavanguardia.com/neo/sociedad-neo/20261211/11706005/ingeniero-google-dimite-descontrolado-avance-inteligencia-artificial-desarrollar-ia-armas-autonomas.html",
+   "publicat": "2026-12-11T11:51:06.000Z"
+  },
+  {
+   "id": "7e9b490d1c40",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Dario Amodei, el hombre que nos asoma al cielo y al abismo",
+   "url": "https://www.lavanguardia.com/vida/20261211/11706022/dario-amodei-hombre-asoma-cielo-abismo.html",
+   "publicat": "2026-12-11T11:36:08.000Z"
+  },
+  {
+   "id": "f111e210d152",
+   "mitja": "El Nacional",
+   "font": "elnacional-oneconomia",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Iberdrola llança Energy AI Marketplace, una plataforma d'IA per al sector elèctric",
+   "url": "https://www.elnacional.cat/oneconomia/ca/empreses/iberdrola-llanca-energy-ai-marketplace-plataforma-ia-sector-electric_1738893_102.html",
+   "publicat": "2026-12-11T11:32:54.000Z"
+  },
+  {
+   "id": "75a49f187d80",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "ERC aprueba un protocolo interno sobre la IA para garantizar un buen uso entre sus miembros",
+   "url": "https://www.elperiodico.com/es/politica/20261211/inteligencia-artificial-ia-protocolo-buen-uso-erc-oriol-junqueras-137320516",
+   "publicat": "2026-12-11T11:10:34.000Z"
+  },
+  {
+   "id": "39cdcb19eddd",
+   "mitja": "El Periódico",
+   "font": "elperiodico",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Espanya, a la cua de l’OCDE en l’ús de la IA amb finalitats professionals, tot i que el 72% dels adults la utilitzen",
+   "url": "https://www.elperiodico.cat/economia/20261211/espanya-cua-ocde-fins-professionals-137388456",
+   "publicat": "2026-12-11T10:30:04.000Z"
+  },
   {
    "id": "7de7f355feea",
    "mitja": "El Nacional",
@@ -12,7 +133,9 @@
    "ambit": "catala",
    "titol": "Siri ja no està sola: el HomeView d'Apple obre la porta a ChatGPT, Claude i Gemini",
    "url": "https://www.elnacional.cat/ca/tecnologia/siri-ja-no-esta-sola-homeview-apple-obre-porta-chatgpt-claude-gemini_1738764_102.html",
-   "publicat": "2026-12-11T10:30:00.000Z"
+   "publicat": "2026-12-11T10:30:00.000Z",
+   "noticia": "apple-homeview-chatgpt-claude-gemini",
+   "noticiaTitol": "La pantalla domèstica d'Apple ja deixa parlar amb ChatGPT, Claude i Gemini"
   },
   {
    "id": "5cb41e458972",
@@ -21,7 +144,7 @@
    "icona": "/assets/premsa/informacion.png",
    "llengua": "es",
    "ambit": "catala",
-   "titol": "Este es el número del Gordo de Navidad 2026 que elige ChatGPT: solo se vende en dos puntos de España, uno \"cerca\" de Alicante, y no está disponible online",
+   "titol": "Este es el número del Gordo de la Lotería de Navidad 2026 que elige ChatGPT: solo se vende en dos puntos de España, uno \"cerca\" de Alicante, y no está disponible online",
    "url": "https://www.informacion.es/sociedad/2026/12/11/numero-gordo-navidad-2026-chatgpt-estadisticas-02695-alicante-137383424.html",
    "publicat": "2026-12-11T10:22:27.000Z"
   },
@@ -57,6 +180,17 @@
    "titol": "El Ayuntamiento de Elda y Fobesa desarrollan un chatbot de WhatsApp para solicitar citas para la recogida gratuita de enseres de una manera más rápida y sencilla las 24 horas del día",
    "url": "https://www.informacion.es/la-cronica-de-elda/2026/12/11/ayuntamiento-elda-fobesa-desarrollan-chatbot-137382799.html",
    "publicat": "2026-12-11T09:39:27.000Z"
+  },
+  {
+   "id": "279364550a9b",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La advertencia de un hospital de Girona a los buscadores de setas que utilizan la inteligencia artificial para identificar especies: \"No siempre acierta\"",
+   "url": "https://www.elperiodico.com/es/sociedad/20261211/advertencia-hospital-girona-buscadores-setas-137382432",
+   "publicat": "2026-12-11T09:27:09.000Z"
   },
   {
    "id": "d9d9fab35eec",
@@ -98,7 +232,7 @@
    "icona": "/assets/premsa/informacion.png",
    "llengua": "es",
    "ambit": "catala",
-   "titol": "Caídas en las Bolsas globales por las dudas sobre la IA",
+   "titol": "Caídas en las Bolsas globales por las dudas sobre la IA: el Ibex 35 se deja un 2%",
    "url": "https://www.informacion.es/economia/2026/12/11/caidas-bolsas-globales-dudas-ia-137379601.html",
    "publicat": "2026-12-11T07:59:48.000Z"
   },
@@ -2387,6 +2521,17 @@
    "publicat": "2026-12-06T00:51:59.000Z"
   },
   {
+   "id": "5ce117451e3e",
+   "mitja": "Información",
+   "font": "informacion-totes",
+   "icona": "/assets/premsa/informacion.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "¿Y si un videojuego pudiera ser el guardián de tu mente y tu memoria? IA con propósito para cuidar tu bienestar",
+   "url": "https://www.informacion.es/economia/2026/12/06/videojuego-pudiera-guardian-mente-memoria-bc-137187735.html",
+   "publicat": "2026-12-05T23:59:00.000Z"
+  },
+  {
    "id": "2eeff0c1589c",
    "mitja": "El Periódico",
    "font": "elperiodico",
@@ -2629,151 +2774,6 @@
    "titol": "¿Y si la IA pudiera elegir el Gordo? Estos son los tres números que señala para la Lotería de Navidad 2026",
    "url": "https://www.ultimahora.es/xaloc/dudas-respuestas/2026/12/05/2752765/pudiera-elegir-gordo-estos-son-tres-numeros-senala-para-loteria-navidad-2026.html",
    "publicat": "2026-12-05T02:59:01.000Z"
-  },
-  {
-   "id": "8f5de62cf516",
-   "mitja": "Regió7",
-   "font": "regio7",
-   "icona": "/assets/premsa/regio7.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Dels interessos ciutadans a la IA",
-   "url": "https://www.regio7.cat/arreu-catalunya-espanya-mon/2026/12/05/dels-interessos-ciutadans-ia-137206749.html",
-   "publicat": "2026-12-05T01:39:01.000Z"
-  },
-  {
-   "id": "820247ce6320",
-   "mitja": "El Periódico",
-   "font": "elperiodico",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Dels interessos ciutadans a la IA",
-   "url": "https://www.elperiodico.cat/politica/20261205/dels-interessos-ciutadans-ia-137206266",
-   "publicat": "2026-12-05T00:39:01.000Z"
-  },
-  {
-   "id": "56baba4d69b1",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Trump presiona para evitar que Huang pierda el mando en Nvidia",
-   "url": "https://www.lavanguardia.com/economia/20261204/11701397/trump-presiona-evitar-huang-pierda-mando-nvidia.html",
-   "publicat": "2026-12-04T21:44:53.000Z"
-  },
-  {
-   "id": "baa5605dd3f4",
-   "mitja": "elDiario.es",
-   "font": "eldiario-tec",
-   "icona": "/assets/premsa/eldiario-es.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "El descalabro del jefe de Nvidia desnuda a la tecnoligarquía de EEUU: “Has vendido a tu país”",
-   "url": "https://www.eldiario.es/tecnologia/descalabro-jefe-nvidia-desnuda-tecnoligarquia-eeuu-has-vendido-pais_1_13716369.html",
-   "publicat": "2026-12-04T21:14:53.000Z"
-  },
-  {
-   "id": "fc56159e0722",
-   "mitja": "Información",
-   "font": "informacion-totes",
-   "icona": "/assets/premsa/informacion.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Sobre la burbuja de la IA",
-   "url": "https://www.informacion.es/opinion/2026/12/04/burbuja-ia-137193044.html",
-   "publicat": "2026-12-04T21:00:29.000Z"
-  },
-  {
-   "id": "0d5257d8470e",
-   "mitja": "El Nacional",
-   "font": "elnacional-totes",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "El rei Carles III i les grans de la IA signen uns principis per al desenvolupament d'aquesta tecnologia",
-   "url": "https://www.elnacional.cat/ca/tecnologia/rei-carles-iii-grans-ia-signen-principis-desenvolupament-aquesta-tecnologia_1736175_102.html",
-   "publicat": "2026-12-04T21:00:00.000Z"
-  },
-  {
-   "id": "55dc491d7a04",
-   "mitja": "VilaWeb",
-   "font": "vilaweb",
-   "icona": "/assets/premsa/vilaweb.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Alerta per la vulnerabilitat d’OpenAI i Anthropic amb el ciberespionatge de la Xina",
-   "url": "https://www.vilaweb.cat/noticies/alerta-vulnerabilitat-openai-anthropic-ciberespionatge-xina",
-   "publicat": "2026-12-04T20:15:39.000Z",
-   "noticia": "openai-anthropic-vulnerables-espionatge-estats",
-   "noticiaTitol": "Unes avaluacions internes veuen OpenAI i Anthropic poc protegides contra l'espionatge d'estats"
-  },
-  {
-   "id": "4b8fd6687aa3",
-   "mitja": "El Nacional",
-   "font": "elnacional-oneconomia",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "L'Ibex-35 perd el 0,63% pels dubtes sobre la IA i la caiguda a Wall Street",
-   "url": "https://www.elnacional.cat/oneconomia/ca/mercats/ibex-35-perd-dubtes-ia-caiguda-wall-street_1736136_102.html",
-   "publicat": "2026-12-04T18:15:15.000Z"
-  },
-  {
-   "id": "f20f5e9fa0d5",
-   "mitja": "El Nacional",
-   "font": "elnacional-totes",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Les ulleres amb Gemini de Google i Samsung es posen a la venda el 10 de desembre, i de moment no a Europa",
-   "url": "https://www.elnacional.cat/ca/tecnologia/ulleres-gemini-google-samsung-es-posen-venda-10-desembre-moment-no-europa_1736115_102.html",
-   "publicat": "2026-12-04T18:00:00.000Z"
-  },
-  {
-   "id": "e8aee65db1df",
-   "mitja": "Levante-EMV",
-   "font": "levante-totes",
-   "icona": "/assets/premsa/levante-emv.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La IA obliga a las empresas a reinventar la gestión del talento",
-   "url": "https://www.levante-emv.com/economia/2026/12/04/la-ia-obliga-a-las-empresas-a-reiventar-la-gestion-de-talento-137153784.html",
-   "publicat": "2026-12-04T17:26:04.000Z"
-  },
-  {
-   "id": "ba1659bbfd5c",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "OpenAI incumple sus objetivos de ingresos y reabre las dudas sobre su financiación y salida a Bolsa",
-   "url": "https://elpais.com/economia/2026-12-04/openai-incumple-sus-objetivos-de-ingresos-y-reabre-las-dudas-sobre-su-financiacion-y-salida-a-bolsa.html",
-   "publicat": "2026-12-04T17:13:54.000Z"
-  },
-  {
-   "id": "7d5def5534c9",
-   "mitja": "Levante-EMV",
-   "font": "levante-totes",
-   "icona": "/assets/premsa/levante-emv.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Adela Cortina: \"Todo el mundo habla de la IA, pero no hay inteligencia que no sea humana\"",
-   "url": "https://www.levante-emv.com/costera/2026/12/04/adela-cortina-mundo-habla-ia-137194376.html",
-   "publicat": "2026-12-04T17:13:26.000Z"
-  },
-  {
-   "id": "3d135bd1d059",
-   "mitja": "Alicante Plaza",
-   "font": "alicanteplaza",
-   "icona": "/assets/premsa/alicante-plaza.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Alcoy - El Comtat | El Campus UPV Alcoy distingue a los mejores TFG y TFM del pasado curso: de la IA a la economía circular y la robótica",
-   "url": "https://alicanteplaza.es/alicanteplaza/alcoy-el-comtat/el-campus-upv-alcoy-distingue-a-los-mejores-tfg-y-tfm-del-pasado-curso-de-la-ia-a-la-economia-circular-y-la-robotica",
-   "publicat": "2026-12-04T16:48:00.000Z"
   }
  ]
 }
