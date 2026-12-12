@@ -1,8 +1,41 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-12T17:15:40.246Z",
+ "actualitzat": "2026-12-12T20:13:02.064Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "502d0a502df8",
+   "mitja": "Diari de Girona",
+   "font": "diaridegirona",
+   "icona": "/assets/premsa/diari-de-girona.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "La IA, la globalització i Jevons",
+   "url": "https://www.diaridegirona.cat/opinio/2026/12/12/ia-globalitzacio-jevons-137410962.html",
+   "publicat": "2026-12-12T19:57:04.000Z"
+  },
+  {
+   "id": "42e3ef2ee046",
+   "mitja": "Segre",
+   "font": "segre",
+   "icona": "/assets/premsa/segre.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Muse de WhatsApp: com desconnectar el nou agent d’IA i esborrar-li les teues dades",
+   "url": "https://www.segre.com/ca/societat/261212/muse-whatsapp-com-desconnectar-nou-agent-d-ia-i-esborrar-li-les-teues-dades_1427714.html",
+   "publicat": "2026-12-12T18:58:58.000Z"
+  },
+  {
+   "id": "f25f732edd6e",
+   "mitja": "Ara",
+   "font": "ara",
+   "icona": "/assets/premsa/ara.svg",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "La IA accelera les noves ciberamenaces: “Qui esperi un atac, arriba tard”",
+   "url": "https://empreses.ara.cat/innovacio/ia-accelera-noves-ciberamenaces-esperi-atac-tard_1_5938877.html",
+   "publicat": "2026-12-12T18:00:10.000Z"
+  },
   {
    "id": "2f66671b9b1e",
    "mitja": "Levante-EMV",
@@ -2741,39 +2774,6 @@
    "titol": "¿Alarma IA?",
    "url": "https://www.diaridetarragona.com/opinion/itaca/277508/alarma-ia.html",
    "publicat": "2026-12-06T04:00:00.000Z"
-  },
-  {
-   "id": "c011a313a7cb",
-   "mitja": "Diari de Tarragona",
-   "font": "diaridetarragona",
-   "icona": "/assets/premsa/diari-de-tarragona.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Xavier Marcet: \"Europa será la que protagonizará el Renacimiento de la era de la IA\"",
-   "url": "https://www.diaridetarragona.com/economia/277449/xavier-marcet-europa-sera-protagonizara-renacimiento-ia.html",
-   "publicat": "2026-12-06T04:00:00.000Z"
-  },
-  {
-   "id": "e934aac5c1ee",
-   "mitja": "Diari de Tarragona",
-   "font": "diaridetarragona",
-   "icona": "/assets/premsa/diari-de-tarragona.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Trump y el caso Nvidia: ¿otro Watergate?",
-   "url": "https://www.diaridetarragona.com/opinion/la-mirada/277514/trump-caso-nvidia-watergate.html",
-   "publicat": "2026-12-06T04:00:00.000Z"
-  },
-  {
-   "id": "da608f81793f",
-   "mitja": "Regió7",
-   "font": "regio7",
-   "icona": "/assets/premsa/regio7.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "La IA fa negoci amb la soledat",
-   "url": "https://www.regio7.cat/societat/2026/12/06/ia-fa-negoci-amb-soledat-137228929.html",
-   "publicat": "2026-12-06T00:51:59.000Z"
   }
  ]
 }
