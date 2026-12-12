@@ -1,8 +1,19 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-12T09:13:30.547Z",
+ "actualitzat": "2026-12-12T13:13:36.865Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "80ccda89e205",
+   "mitja": "Valencia Plaza",
+   "font": "valenciaplaza",
+   "icona": "/assets/premsa/valencia-plaza.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Comunitat Valenciana | Sanidad ofrece a los profesionales cursos formativos para reforzar sus competencias digitales y uso la IA",
+   "url": "https://valenciaplaza.com/valenciaplaza/comunitat-valenciana1/sanidad-ofrece-a-los-profesionales-cursos-formativos-para-reforzar-sus-competencias-digitales-y-uso-la-ia",
+   "publicat": "2026-12-12T11:21:21.000Z"
+  },
   {
    "id": "38a2a9a1f579",
    "mitja": "La Vanguardia",
@@ -2763,17 +2774,6 @@
    "titol": "La IA fa negoci amb la soledat",
    "url": "https://www.elperiodico.cat/societat/20261206/ia-fa-negoci-amb-soledat-137228407",
    "publicat": "2026-12-05T23:51:59.000Z"
-  },
-  {
-   "id": "b6b7de511304",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Anthropic y la volatilidad de la IA en bolsa",
-   "url": "https://www.lavanguardia.com/dinero/20261206/11701151/anthropic-volatilidad-ia-bolsa.html",
-   "publicat": "2026-12-05T23:05:00.000Z"
   }
  ]
 }
