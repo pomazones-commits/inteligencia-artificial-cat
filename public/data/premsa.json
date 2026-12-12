@@ -1,8 +1,19 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-12T03:47:04.005Z",
+ "actualitzat": "2026-12-12T05:15:44.075Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "9c45c3253fbe",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "¿Bastan la IA o la experiencia para saber si una seta es comestible?",
+   "url": "https://www.lavanguardia.com/vida/salud/20261212/11706336/bastan-ia-experiencia-seta-comestible.html",
+   "publicat": "2026-12-12T05:00:00.000Z"
+  },
   {
    "id": "c48ce7db5b33",
    "mitja": "Ara",
@@ -12,7 +23,9 @@
    "ambit": "catala",
    "titol": "L’APDCAT estrena al Festival de la Infància un ‘escape room’ contra les ‘deepfakes’",
    "url": "https://www.ara.cat/especials/l-apdcat-estrena-festival-infancia-escape-room-deepfakes_1_5937652.html",
-   "publicat": "2026-12-11T22:59:54.000Z"
+   "publicat": "2026-12-11T22:59:54.000Z",
+   "noticia": "apdcat-escape-room-deepfakes-festival-infancia",
+   "noticiaTitol": "L'APDCAT porta al Festival de la Infància un joc d'escapada per detectar vídeos falsos"
   },
   {
    "id": "d61981a0f544",
@@ -2763,17 +2776,6 @@
    "titol": "Mil anys de monestir a Montserrat en 65 segons: l’espectacular creació amb recerca històrica i IA",
    "url": "https://www.regio7.cat/bages/2026/12/05/mil-anys-monestir-montserrat-65-137185270.html",
    "publicat": "2026-12-05T13:00:58.000Z"
-  },
-  {
-   "id": "3bacf6741f72",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Los novios de IA triunfan en plena epidemia de soledad: así es cómo los chatbots hacen negocio con el aislamiento de los jóvenes",
-   "url": "https://www.elperiodico.com/es/sociedad/20261205/novios-ia-chatbots-soledad-jovenes-negocio-137058767",
-   "publicat": "2026-12-05T11:00:32.000Z"
   }
  ]
 }
