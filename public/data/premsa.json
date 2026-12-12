@@ -1,8 +1,30 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-12T05:15:44.075Z",
+ "actualitzat": "2026-12-12T05:30:11.172Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "638663f6ba0d",
+   "mitja": "Regió7",
+   "font": "regio7",
+   "icona": "/assets/premsa/regio7.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Francesc Comas, historiador de Manresa: \"Tinc cert temor a la IA, no sempre diu la veritat\"",
+   "url": "https://www.regio7.cat/manresa/2026/12/12/francesc-comas-historiador-manresa-tinc-137335862.html",
+   "publicat": "2026-12-12T05:25:33.000Z"
+  },
+  {
+   "id": "cb35cb5a6887",
+   "mitja": "Regió7",
+   "font": "regio7",
+   "icona": "/assets/premsa/regio7.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Quina visió té la IA de l'historiador Francesc Comas?",
+   "url": "https://www.regio7.cat/manresa/2026/12/12/quina-visio-ia-lhistoriador-francesc-137335976.html",
+   "publicat": "2026-12-12T05:25:33.000Z"
+  },
   {
    "id": "9c45c3253fbe",
    "mitja": "La Vanguardia",
@@ -1927,7 +1949,7 @@
   {
    "id": "25b1b2f8671f",
    "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
+   "font": "lavanguardia",
    "icona": "/assets/premsa/la-vanguardia.webp",
    "llengua": "es",
    "ambit": "catala",
@@ -2752,30 +2774,6 @@
    "titol": "Putin accelera el desenvolupament de la seva IA “russa i sobirana”",
    "url": "https://www.ara.cat/internacional/russia/putin-accelera-desenvolupament-seva-ia-russa-sobirana_1_5933029.html",
    "publicat": "2026-12-05T16:02:49.000Z"
-  },
-  {
-   "id": "15864a03551a",
-   "mitja": "dBalears",
-   "font": "dbalears",
-   "icona": "/assets/premsa/dbalears.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "La UIB aprova una estratègia institucional per afrontar els reptes de la intel·ligència artificial en l’àmbit universitari",
-   "url": "https://www.dbalears.cat/balears/balears/2026/12/05/424661/uib-aprova-estrategia-institucional-per-afrontar-els-reptes-intel-ligencia-artificial-ambit-universitari.html",
-   "publicat": "2026-12-05T15:08:35.000Z",
-   "noticia": "uib-estrategia-intelligencia-artificial-2026-2030",
-   "noticiaTitol": "La Universitat de les Illes Balears aprova com farà servir la IA fins al 2030"
-  },
-  {
-   "id": "b4a9065e4640",
-   "mitja": "Regió7",
-   "font": "regio7",
-   "icona": "/assets/premsa/regio7.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Mil anys de monestir a Montserrat en 65 segons: l’espectacular creació amb recerca històrica i IA",
-   "url": "https://www.regio7.cat/bages/2026/12/05/mil-anys-monestir-montserrat-65-137185270.html",
-   "publicat": "2026-12-05T13:00:58.000Z"
   }
  ]
 }
