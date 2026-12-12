@@ -1,8 +1,41 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-12T13:13:36.865Z",
+ "actualitzat": "2026-12-12T17:15:40.246Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "2f66671b9b1e",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La inteligencia artificial conquista a los adolescentes: más dependencia emocional y menos espíritu crítico",
+   "url": "https://www.levante-emv.com/comunitat-valenciana/2026/12/12/inteligencia-artificial-adolescentes-chatbots-confidentes-asistentes-companeros-virtuales-estudio-137351164.html",
+   "publicat": "2026-12-12T17:00:34.000Z"
+  },
+  {
+   "id": "7b90e3d1649e",
+   "mitja": "Ara Balears",
+   "font": "arabalears",
+   "icona": "/assets/premsa/ara-balears.svg",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "El negoci ‘rodó’ dels cursos de formació docent: “En deu minuts en pot fer un de 50 hores amb la IA”",
+   "url": "https://www.arabalears.cat/educacio/negoci-rodo-dels-cursos-formacio-docent-deu-minuts-pot-50-hores-ia_1_5938423.html",
+   "publicat": "2026-12-12T16:33:24.000Z"
+  },
+  {
+   "id": "e3603a9bca75",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La IA centrará el debate del G20 entre demandas de regulación y el impulso a la inversión",
+   "url": "https://www.lavanguardia.com/internacional/20261212/11706876/ia-centrara-debate-g20-demandas-regulacion-impulso-inversion.html",
+   "publicat": "2026-12-12T15:47:22.000Z"
+  },
   {
    "id": "80ccda89e205",
    "mitja": "Valencia Plaza",
@@ -2741,39 +2774,6 @@
    "titol": "La IA fa negoci amb la soledat",
    "url": "https://www.regio7.cat/societat/2026/12/06/ia-fa-negoci-amb-soledat-137228929.html",
    "publicat": "2026-12-06T00:51:59.000Z"
-  },
-  {
-   "id": "dc40369e616f",
-   "mitja": "Diari de Girona",
-   "font": "diaridegirona",
-   "icona": "/assets/premsa/diari-de-girona.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "La IA fa negoci amb la soledat",
-   "url": "https://www.diaridegirona.cat/societat/2026/12/06/ia-fa-negoci-amb-soledat-137228932.html",
-   "publicat": "2026-12-06T00:51:59.000Z"
-  },
-  {
-   "id": "5ce117451e3e",
-   "mitja": "Información",
-   "font": "informacion-totes",
-   "icona": "/assets/premsa/informacion.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "¿Y si un videojuego pudiera ser el guardián de tu mente y tu memoria? IA con propósito para cuidar tu bienestar",
-   "url": "https://www.informacion.es/economia/2026/12/06/videojuego-pudiera-guardian-mente-memoria-bc-137187735.html",
-   "publicat": "2026-12-05T23:59:00.000Z"
-  },
-  {
-   "id": "2eeff0c1589c",
-   "mitja": "El Periódico",
-   "font": "elperiodico",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "La IA fa negoci amb la soledat",
-   "url": "https://www.elperiodico.cat/societat/20261206/ia-fa-negoci-amb-soledat-137228407",
-   "publicat": "2026-12-05T23:51:59.000Z"
   }
  ]
 }
