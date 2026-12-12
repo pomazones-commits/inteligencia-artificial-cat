@@ -1,8 +1,19 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-12T05:30:11.172Z",
+ "actualitzat": "2026-12-12T09:13:30.547Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "38a2a9a1f579",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Hikvision se instala en DFactory Barcelona para impulsar la inteligencia artificial y el IoT industrial",
+   "url": "https://www.lavanguardia.com/elllobregat/sociedad/20261212/11706695/hikvision-instala-dfactory-barcelona-impulsar-inteligencia-artificial-iot-industrial.html",
+   "publicat": "2026-12-12T08:00:00.000Z"
+  },
   {
    "id": "638663f6ba0d",
    "mitja": "Regió7",
@@ -35,6 +46,17 @@
    "titol": "¿Bastan la IA o la experiencia para saber si una seta es comestible?",
    "url": "https://www.lavanguardia.com/vida/salud/20261212/11706336/bastan-ia-experiencia-seta-comestible.html",
    "publicat": "2026-12-12T05:00:00.000Z"
+  },
+  {
+   "id": "f612093ccc97",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Cuando la inteligencia artificial responde antes de que aprendamos a preguntar",
+   "url": "https://www.lavanguardia.com/participacion/red-lectores/20261212/11704934/inteligencia-artificial-responde-aprendamos-preguntar.html",
+   "publicat": "2026-12-12T04:30:00.000Z"
   },
   {
    "id": "c48ce7db5b33",
@@ -2752,28 +2774,6 @@
    "titol": "Anthropic y la volatilidad de la IA en bolsa",
    "url": "https://www.lavanguardia.com/dinero/20261206/11701151/anthropic-volatilidad-ia-bolsa.html",
    "publicat": "2026-12-05T23:05:00.000Z"
-  },
-  {
-   "id": "1c1316fdcfb4",
-   "mitja": "Diari de Girona",
-   "font": "diaridegirona",
-   "icona": "/assets/premsa/diari-de-girona.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "¿I si un videojoc pogués ser el guardià de la teva ment i la teva memòria? IA amb propòsit per cuidar el teu benestar",
-   "url": "https://www.diaridegirona.cat/economia/2026/12/05/videojoc-pogues-guardia-teva-ment-137195908.html",
-   "publicat": "2026-12-05T22:59:18.000Z"
-  },
-  {
-   "id": "e72be70b26b0",
-   "mitja": "Ara",
-   "font": "ara",
-   "icona": "/assets/premsa/ara.svg",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Putin accelera el desenvolupament de la seva IA “russa i sobirana”",
-   "url": "https://www.ara.cat/internacional/russia/putin-accelera-desenvolupament-seva-ia-russa-sobirana_1_5933029.html",
-   "publicat": "2026-12-05T16:02:49.000Z"
   }
  ]
 }
