@@ -1,11 +1,95 @@
 {
  "nota": "GENERAT per automation/scripts/recull-videos.mjs (workflow videos.yml). No l'editis a mà: per treure un vídeo, posa'n l'identificador a \"exclou\" d'automation/video-channels.json.",
- "actualitzat": "2026-12-11T20:08:15.738Z",
+ "actualitzat": "2026-12-12T05:15:39.711Z",
  "canals": 19,
  "videos": [
   {
+   "id": "BFF6z6n0skU",
+   "titol": "Expert panel on preventing AI misuse | AI Safety Can't Wait",
+   "canal": "Microsoft",
+   "canalId": "UCFtEEv80fQVKkD4h1PF-Xqw",
+   "grup": "empreses",
+   "categoria": "societat",
+   "idioma": "en",
+   "publicat": "2026-12-11T23:29:36.000Z",
+   "descripcio": "After Brad Smith's remarks at Microsoft's AI Safety Can't Wait event in Washington, D.C., Semafor's Ashley Gold moderated a panel with David Cohen, former Deputy Director of the CIA; Christina Skinner, Wharton professor; and Chris Meserole, Executive Director of the Frontier Model Forum. They discus",
+   "miniatura": "/assets/videos/BFF6z6n0skU.jpg"
+  },
+  {
+   "id": "6sewricHfnE",
+   "titol": "Why AI safety needs to happen now | Microsoft Vice Chair and President Brad Smith",
+   "canal": "Microsoft",
+   "canalId": "UCFtEEv80fQVKkD4h1PF-Xqw",
+   "grup": "empreses",
+   "categoria": "societat",
+   "idioma": "en",
+   "publicat": "2026-12-11T23:29:11.000Z",
+   "descripcio": "At Microsoft's AI Safety Can't Wait event in Washington, D.C., on December 8, 2026, Microsoft Vice Chair and President Brad Smith explain why AI safety needs urgent attention. As misuse and cyberattacks grow, he sets out five steps that industry and government can take together. He draws on how the ",
+   "miniatura": "/assets/videos/6sewricHfnE.jpg"
+  },
+  {
+   "id": "jgPRijtENYI",
+   "titol": "GPT-6.3 Astra at work",
+   "canal": "OpenAI",
+   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
+   "grup": "empreses",
+   "categoria": "models",
+   "idioma": "en",
+   "publicat": "2026-12-11T22:21:53.000Z",
+   "descripcio": "Meet GPT-6.3 Astra, our most powerful model yet. From turning 3D models into technical drawings to building interactive dashboards that track global shipments, Astra helps teams take on more ambitious work. On Terminal-Bench 4.1, Astra outperforms competing models while costing up to 91% less per ta",
+   "miniatura": "/assets/videos/jgPRijtENYI.jpg"
+  },
+  {
+   "id": "w8gtRpm40QA",
+   "titol": "GPT-6.3 Astra: First Impressions with Anton Biryukov at Ramp",
+   "canal": "OpenAI",
+   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
+   "grup": "empreses",
+   "categoria": "models",
+   "idioma": "en",
+   "publicat": "2026-12-11T21:26:27.000Z",
+   "descripcio": "“I have not seen a model do that before.” Anton Biryukov at Ramp used GPT-6.3 Astra to build a physics puzzle game for testing how AI models solve problems and learn from mistakes. When he asked Astra to explain part of the game, he expected a text answer. Astra created a detailed video walkthrough ",
+   "miniatura": "/assets/videos/w8gtRpm40QA.jpg"
+  },
+  {
+   "id": "DGDYHz6j2-8",
+   "titol": "Audio and Video Understanding in GPT-6.3 Astra",
+   "canal": "OpenAI",
+   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
+   "grup": "empreses",
+   "categoria": "models",
+   "idioma": "en",
+   "publicat": "2026-12-11T21:07:55.000Z",
+   "descripcio": "What will you build now that your projects can see and hear? GPT-6.3 Astra brings audio and video understanding to Codex, the Responses API, and the Agents API. Astra can understand how speech, sound, and motion fit together over time. https://openai.com/index/introducing-gpt-6-3-astra/",
+   "miniatura": "/assets/videos/DGDYHz6j2-8.jpg"
+  },
+  {
+   "id": "UbFxwXOqi9Y",
+   "titol": "Powering SI Factories: Unlocking Grid Capacity, Innovation, and Energy Independence",
+   "canal": "NVIDIA",
+   "canalId": "UCHuiy8bXnmK5nisYHUd1J5g",
+   "grup": "empreses",
+   "categoria": "maquinari",
+   "idioma": "en",
+   "publicat": "2026-12-11T20:30:17.000Z",
+   "descripcio": "How can AI factories deliver more computing while making better use of the power grid? Explore how NVIDIA DSX, advances in power and cooling, and collaboration across the energy and technology industries can support more flexible, efficient AI factories. Watch more GTC Washington, D.C. talks: https:",
+   "miniatura": "/assets/videos/UbFxwXOqi9Y.jpg"
+  },
+  {
+   "id": "E02Hngge0zI",
+   "titol": "Make fast multimodal decisions with the Gemini Decisions API",
+   "canal": "Google for Developers",
+   "canalId": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+   "grup": "empreses",
+   "categoria": "programacio",
+   "idioma": "en",
+   "publicat": "2026-12-11T20:00:05.000Z",
+   "descripcio": "Thor Schaeff and Jack Wotherspoon from Google DeepMind introduced the Gemini Decisions API, a dedicated endpoint for fast, calibrated decisions across text, images, audio, video, and PDFs. Their conversation covers: *The three question types: yes/no, choice, and score *Calibrated confidence scores f",
+   "miniatura": "/assets/videos/E02Hngge0zI.jpg"
+  },
+  {
    "id": "i-dwTuumiPA",
-   "titol": "This video was made by GPT-6.3 Astra",
+   "titol": "GPT-6.3 Astra made this entire video",
    "canal": "OpenAI",
    "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
    "grup": "empreses",
@@ -37,7 +121,10 @@
    "idioma": "en",
    "publicat": "2026-12-11T18:59:32.000Z",
    "descripcio": "GPT-6.3 Astra is building things end to end no model could complete before. Including this video. It advances the frontier across coding, visual design, and professional work—and is a better collaborator along the way. Rolling out today, with 3x more usage for Plus, Pro, and Business vs GPT-6.2 Astr",
-   "miniatura": "/assets/videos/DqJv5m-Tr6s.jpg"
+   "miniatura": "/assets/videos/DqJv5m-Tr6s.jpg",
+   "noticia": "openai-gpt-6-3-astra-so-moviment-video",
+   "noticiaTitol": "OpenAI presenta GPT-6.3 Astra, que ja entén el so i el moviment dels vídeos",
+   "resum": "Vídeo de presentació de GPT-6.3 Astra que OpenAI va publicar el dia de l'estrena. Segons l'empresa, el va fer el mateix model, i hi repassa què pot fer en programació, disseny visual i feina professional."
   },
   {
    "id": "U-h2B8L5haQ",
@@ -1171,18 +1258,6 @@
    "publicat": "2026-11-23T15:21:09.000Z",
    "descripcio": "“Just delivering data is not enough.” Franklin Templeton’s Katrina Dudley explains how OpenAI is helping the firm connect information from compliance, risk and trading, then turn it into insights for portfolio managers. That gives analysts more time in the field, talking to private companies and dev",
    "miniatura": "/assets/videos/PXKvR8ta22Q.jpg"
-  },
-  {
-   "id": "mX7wHNnsghs",
-   "titol": "How to claim your business in ChatGPT with Shopify",
-   "canal": "OpenAI",
-   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
-   "grup": "empreses",
-   "categoria": "empreses",
-   "idioma": "en",
-   "publicat": "2026-11-20T20:48:27.000Z",
-   "descripcio": "Claim your business in ChatGPT by connecting your Shopify store. This demo shows how to start in Business Hub or the Shopify App Store, then connect your store directly to ChatGPT. After that, you can manage your business information to shape how you show up in ChatGPT. Claim your business in Busine",
-   "miniatura": "/assets/videos/mX7wHNnsghs.jpg"
   },
   {
    "id": "06uhmzB7mAE",
