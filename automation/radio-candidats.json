@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-10T08:29:25.722Z",
+  "generat": "2026-12-12T05:15:37.689Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -24,7 +24,7 @@
       "programa": "El matí de Catalunya Ràdio",
       "estat": "ok",
       "audios": 60,
-      "sobre_ia": 2
+      "sobre_ia": 0
     },
     {
       "font": "3cat",
@@ -96,7 +96,7 @@
       "programa": "El pla B",
       "estat": "ok",
       "audios": 60,
-      "sobre_ia": 3
+      "sobre_ia": 2
     },
     {
       "font": "omny",
@@ -126,7 +126,7 @@
       "font": "apunt",
       "emissora": "À Punt Ràdio",
       "programa": "",
-      "resultats": 4,
+      "resultats": 3,
       "estat": "ok",
       "audios": 0,
       "sobre_ia": 0
@@ -145,7 +145,7 @@
       "programa": "Actualitat",
       "nom_web": "Ràdio Sant Andreu",
       "estat": "ok",
-      "audios": 2,
+      "audios": 3,
       "sobre_ia": 0
     },
     {
@@ -155,7 +155,7 @@
       "nom_web": "Ràdio Capital. La ràdio de l'Empordà",
       "icona_web": "https://i0.wp.com/www.radiocapital.cat/wp-content/uploads/2014/09/cropped-logo_tune_in.png?fit=512%2C512&ssl=1",
       "estat": "ok",
-      "audios": 20,
+      "audios": 24,
       "sobre_ia": 2
     },
     {
@@ -165,7 +165,7 @@
       "nom_web": "Tarragona Ràdio - Notícies, programes i podcasts de Tarragona",
       "icona_web": "https://www.tarragonaradio.cat/wp-content/uploads/2021/02/cropped-cropped-logo-tarragona-radio-1.png",
       "estat": "ok",
-      "audios": 10,
+      "audios": 7,
       "sobre_ia": 0
     },
     {
@@ -177,5 +177,23 @@
       "sobre_ia": 3
     }
   ],
-  "candidats": []
+  "candidats": [
+    {
+      "id": "rtve-17354438",
+      "emissora": "Ràdio 4",
+      "programa": "La tarda de Ràdio 4",
+      "programa_url": "https://www.rtve.es/play/audios/la-tarda-de-radio-4/",
+      "data": "2026-12-11",
+      "durada": "25 min",
+      "titol_original": "Novetats tecnològiques amb Arnau Font: Un robot fet de galeta i una IA que et revisa els seguidors",
+      "descripcio_original": "Avui, amb Arnau Font, el nostre expert en tecnologia, repassem cinc novetats que ens acosten al futur: Dario Amodei, escollit persona de l'any per TIME; Muse, l'assistent de Meta que pot comparar els teus seguidors d'Instagram; un embús de taxis autònoms de Waymo a Miami; un mòbil que et bloqueja les xarxes socials i et recompensa si aconsegueixes saltar-te les restriccions, i un robot fet de galeta i gelatina que es mou sol. Sí, heu sentit bé: un robot que et pots acabar menjant.",
+      "descripcio_curta": false,
+      "ia_al_titol": true,
+      "url": "https://www.rtve.es/play/audios/la-tarda-de-radio-4/tarda-radio-4-novetats-tecnologiques-amb-arnau-font-robot-fet-galeta-ia-et-revisa-els-seguidors/17354438/",
+      "reproductor": {
+        "tipus": "rtve",
+        "id": "17354438"
+      }
+    }
+  ]
 }
