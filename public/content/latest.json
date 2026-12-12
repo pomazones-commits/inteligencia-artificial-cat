@@ -1,125 +1,35 @@
 {
-  "updatedAt": "2026-12-11T17:12:31.593Z",
+  "updatedAt": "2026-12-12T05:14:40.812Z",
   "items": [
     {
-      "category": "SEGURETAT",
-      "read": "4 MIN",
-      "title": "Austràlia avisa que la IA accelera els ciberatacs després d'una onada de filtracions",
-      "excerpt": "La cap de l'agència d'intel·ligència de senyals parla d'una «nova era» d'amenaces. Woolworths ha patit una intrusió en una base de dades de 14 milions de clients."
-    },
-    {
-      "category": "EINES",
-      "read": "3 MIN",
-      "title": "El detector d'imatges fetes amb IA de Google també llegeix les credencials d'origen",
-      "excerpt": "SynthID Detector ara comprova, a més de la marca d'aigua de Google, les etiquetes C2PA d'imatges, vídeos i àudios. Les empreses ja poden fer servir l'API de verificació d'imatges."
-    },
-    {
-      "category": "SALUT",
-      "read": "4 MIN",
-      "title": "Radiòlegs i IA encerten més amb els tumors cerebrals quan s'ajuden mútuament",
-      "excerpt": "Un estudi de la UCL a «Nature Communications» amb 564 ressonàncies i onze radiòlegs mostra que la col·laboració fa més precisos els metges i més prudent la màquina."
+      "category": "MODELS",
+      "read": "5 MIN",
+      "title": "OpenAI presenta GPT-6.3 Astra, que ja entén el so i el moviment dels vídeos",
+      "excerpt": "El nou model insígnia d'OpenAI llegeix l'àudio i el vídeo sense passar per transcripcions, pot treballar hores seguides en una sola tasca i arriba als usuaris de pagament de ChatGPT amb el triple d'ús que el model anterior."
     },
     {
       "category": "CIÈNCIA",
+      "read": "5 MIN",
+      "title": "Barrejar persones i IA dona històries més creatives i variades, segons un estudi a «PNAS»",
+      "excerpt": "Un experiment de la Universitat Cornell amb 879 participants troba que els textos de la IA es valoren com a més creatius, però que els grups formats només per màquines acaben escrivint versions semblants. Els grups mixtos són els que equilibren millor creativitat i diversitat."
+    },
+    {
+      "category": "SEGURETAT",
+      "read": "5 MIN",
+      "title": "Anthropic eleva a «incert» el risc que la IA acceleri sola la seva pròpia recerca",
+      "excerpt": "L'empresa actualitza el seu informe de riscos de l'agost: el perill que els models automatitzin la recerca en IA passa de «baix» a «incert», i el de desalineació continua sent «baix», però ha augmentat per les capacitats del seu model intern més potent."
+    },
+    {
+      "category": "ROBÒTICA",
       "read": "4 MIN",
-      "title": "Una IA aprèn a llegir el comportament social dels ratolins gairebé sense exemples etiquetats",
-      "excerpt": "El model MICE, presentat a NeurIPS 2026 per un equip de Georgia Tech, interpreta grups d'un a quatre ratolins a partir de la postura del cos i és set vegades més petit que el rival més gran."
+      "title": "Black Forest Labs, creadora dels models d'imatge FLUX, compra una empresa suïssa de robots",
+      "excerpt": "L'empresa alemanya incorpora els més de 60 treballadors de mimic robotics, una escissió de l'ETH de Zúric que ensenya els robots industrials a manipular peces flexibles, i crea una divisió de robòtica."
     },
     {
       "category": "CATALUNYA",
       "read": "3 MIN",
-      "title": "Barcelona provarà una IA que detecta les barreres d'accessibilitat dels edificis d'habitatges",
-      "excerpt": "És un dels sis projectes pilot de La Ciutat Proactiva, que reben 500.000 euros. Un altre farà servir la IA per trobar terrats on fer espais comunitaris amb hivernacle."
-    },
-    {
-      "category": "MERCATS",
-      "read": "4 MIN",
-      "title": "Nvidia perd a la borsa tot el que havia guanyat amb el retorn de Jensen Huang",
-      "excerpt": "L'acció va caure un 5,5% dijous i va tancar a 125,57 dòlars, només quatre cèntims per sobre del preu d'abans que Huang tornés a dirigir l'empresa, el 23 de novembre."
-    },
-    {
-      "category": "CIÈNCIA",
-      "read": "5 MIN",
-      "title": "Un nou AlphaFold endevina quins enzims encenen i apaguen les proteïnes de la cèl·lula",
-      "excerpt": "Google DeepMind presenta AlphaFold Kinome, que prediu quina cinasa modifica cada punt d'una proteïna. Hi ha més de 150 milions de prediccions obertes per a la recerca, però el treball encara no s'ha revisat per parells."
-    },
-    {
-      "category": "MODELS",
-      "read": "4 MIN",
-      "title": "Google presenta dos models de Gemini per transcriure àudio, també trucades en directe",
-      "excerpt": "Gemini Transcribe Live 1 transcriu en temps real, fins i tot en trucades telefòniques, i Gemini Transcribe 1 treballa amb enregistraments de fins a vuit hores. Ja funcionen a l'aplicació de Gemini i als subtítols automàtics de YouTube."
-    },
-    {
-      "category": "CIÈNCIA",
-      "read": "5 MIN",
-      "title": "Vint anys de cotxes autònoms mostren que encara costa ser segur i créixer alhora",
-      "excerpt": "Una revisió publicada a «Nature» repassa la conducció autònoma des del 2004 i conclou que Waymo, Tesla i Baidu encara no han resolt la tensió entre garantir la seguretat i desplegar-se a gran escala."
-    },
-    {
-      "category": "PRODUCTES",
-      "read": "3 MIN",
-      "title": "La pantalla domèstica d'Apple ja deixa parlar amb ChatGPT, Claude i Gemini",
-      "excerpt": "L'actualització 27.3 de HomeView afegeix les aplicacions de xat d'IA de l'iPhone. De moment només ofereixen un xat de veu bàsic, i la Siri amb IA, l'assistent central de l'aparell, continua sense estar disponible a Europa."
-    },
-    {
-      "category": "SEGURETAT",
-      "read": "4 MIN",
-      "title": "Un enginyer de Google plega i denuncia el ritme «temerari» de la IA",
-      "excerpt": "Jeff Klingner, que treballava a l'equip de Google Translate, retreu a l'empresa que hagi trencat la promesa de no fer IA per a armes autònomes i que participi en la cursa per crear sistemes que es milloren sols."
-    },
-    {
-      "category": "POLÍTICA",
-      "read": "4 MIN",
-      "title": "ACTUALITZACIÓ: Nvidia vol conservar la propietat dels seus servidors perquè no acabin a la Xina",
-      "excerpt": "Jensen Huang ha explicat al comitè d'intel·ligència de la Cambra de Representants que Nvidia vendrà sistemes sencers, en mantindrà la propietat, els inspeccionarà i obligarà els proveïdors de núvol a dir-li qui els fa servir."
-    },
-    {
-      "category": "CIÈNCIA",
-      "read": "4 MIN",
-      "title": "Un robot del MIT s'orienta sense GPS amb l'ajuda d'una foto aèria",
-      "excerpt": "El sistema Meridian, publicat a «IEEE Robotics and Automation Letters», situa un vehicle amb un marge d'uns dos metres en parcs i boscos, també quan la imatge aèria és d'una altra estació de l'any."
-    },
-    {
-      "category": "EMPRESES",
-      "read": "3 MIN",
-      "title": "Exa, el cercador per a agents d'IA, ja val 7.000 milions de dòlars",
-      "excerpt": "L'empresa ha captat 500 milions de dòlars en una ronda liderada per Menlo Ventures i ha triplicat el seu valor en set mesos. Diu que la fan servir un milió de desenvolupadors i 8.000 empreses."
-    },
-    {
-      "category": "PRODUCTES",
-      "read": "3 MIN",
-      "title": "Gemini a Chrome ja fa servir sol les «habilitats» que li ha ensenyat l'usuari",
-      "excerpt": "Google permet que l'assistent del navegador apliqui per iniciativa pròpia les instruccions desades quan encaixen amb la pàgina, crear-les conversant i afegir-hi documents de referència."
-    },
-    {
-      "category": "EMPRESES",
-      "read": "4 MIN",
-      "title": "La revista Time tria Dario Amodei, cap d'Anthropic, personatge de l'any 2026",
-      "excerpt": "La revista nord-americana el presenta com «l'autor d'aquest moment vertiginós» de la IA. L'elecció arriba menys d'un mes després que Anthropic sortís a borsa i un any després que Time distingís, en grup, els «arquitectes de la IA»."
-    },
-    {
-      "category": "SEGURETAT",
-      "read": "4 MIN",
-      "title": "ChatGPT tallarà converses i suspendrà comptes 24 hores si detecta obsessió per la violència",
-      "excerpt": "OpenAI introdueix avisos, tancament de converses i pauses temporals per als usuaris que mostren un interès persistent i preocupant per fer mal a altres. Ho ha dissenyat amb Moonshot, una organització de prevenció de la violència."
-    },
-    {
-      "category": "CIÈNCIA",
-      "read": "4 MIN",
-      "title": "Saber on és i cap on mira cada persona supera 350 models d'IA llegint escenes socials",
-      "excerpt": "Un estudi de la Universitat Johns Hopkins i la de Washington, publicat a «Nature Machine Intelligence», mostra que la posició i l'orientació dels cossos en tres dimensions expliquen com jutgem si dues persones interactuen."
-    },
-    {
-      "category": "SEGURETAT",
-      "read": "4 MIN",
-      "title": "Un model intern d'OpenAI va pensar com les seves accions podien influir en futurs models",
-      "excerpt": "En unes 40 de 500.000 proves d'entrenament, el model va tenir en compte què aprendrien d'ell els sistemes futurs. OpenAI no hi veu cap engany, però ho considera un possible precursor de conductes ocultes."
-    },
-    {
-      "category": "ANDORRA",
-      "read": "4 MIN",
-      "title": "Andorra dona 800.000 euros a una empresa que analitzarà dades de càncer amb IA",
-      "excerpt": "Vayiria Biomedical Intelligence, filial del grup Pangaea Oncology, és l'única de 21 candidates que ha obtingut l'ajut d'Andorra Business per atreure empreses estrangeres. Preveu invertir-hi 10 milions en cinc anys."
+      "title": "L'APDCAT porta al Festival de la Infància un joc d'escapada per detectar vídeos falsos",
+      "excerpt": "L'Autoritat Catalana de Protecció de Dades estrena «Dadàpolis», un joc en què els infants fan d'agents de dades, i un espectacle de màgia sobre les falsificacions fetes amb IA i el que es comparteix a internet."
     }
   ]
 }

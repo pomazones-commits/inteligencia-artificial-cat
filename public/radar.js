@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Catalunya",
+    "category": "IA I SOCIETAT",
+    "date": "12.12.2026",
+    "title": "L'APDCAT porta al Festival de la Infància un joc d'escapada per detectar vídeos falsos",
+    "summary": "L'Autoritat Catalana de Protecció de Dades estrena «Dadàpolis», un joc en què els infants fan d'agents de dades, i un espectacle de màgia sobre les falsificacions fetes amb IA i el que es comparteix a internet.",
+    "detail": "Els vídeos, les fotos i els àudios falsos fets amb intel·ligència artificial —les ultrafalsificacions, sovint conegudes amb el mot anglès *deepfakes*— ja arriben als mòbils dels infants i adolescents, que sovint no tenen eines per distingir-los ni per saber què passa amb les dades que comparteixen. L'Autoritat Catalana de Protecció de Dades (APDCAT) vol que ho aprenguin jugant.\n\nSegons informa l'Ara, l'APDCAT estrena dues activitats al Festival de la Infància 2026. La primera és «Dadàpolis», un joc d'escapada (*escape room*) en què els infants fan d'agents de dades en una ciutat que els necessita per estar segura. El protagonista és en Totuvol, un personatge que recull dades amb uns ulls que són càmeres de vídeo i una panxa transparent, i que es posa malalt quan s'empassa dades que revelen massa coses de les persones. Al llarg de tres proves —el Mòdul de Proves, el Laboratori d'Imatges i la Càpsula de la Veritat—, els participants aprenen a distingir les dades que identifiquen algú de les dades sensibles, a pixelar la informació personal d'una imatge abans de compartir-la i a diferenciar vídeos, fotos i notes de veu. Qui ho supera rep el títol d'agent de dades.\n\nLa segona activitat és un espectacle de màgia, «MàgIA: creus el que veus?», que fa servir trucs per explicar a infants i famílies com es reconeix una ultrafalsificació, per què cal amagar la informació sensible, quin valor tenen les dades personals, per què cal anar amb compte amb el que es diu a una IA i què passa quan es perd el control del que es publica. Les funcions seran el diumenge 27 de desembre a les 11.00, el dimarts 29 a les 11.00, el dimecres 30 a les 17.00 i el dijous 31 a les 10.30.\n\nLa notícia no concreta l'edat recomanada de les activitats ni els horaris del joc d'escapada, i són propostes de sensibilització, no una formació reglada. Arriben en un moment en què les escoles catalanes també es plantegen com han de tractar la IA a l'aula: aquesta mateixa setmana, el Departament d'Educació ha recomanat als instituts que demanin permís a les famílies perquè els alumnes facin servir aquestes eines.",
+    "source": "Ara",
+    "url": "https://www.ara.cat/especials/l-apdcat-estrena-festival-infancia-escape-room-deepfakes_1_5937652.html",
+    "image": "./assets/apdcat-escape-room-deepfakes-festival-infancia-20261212.jpg",
+    "slug": "apdcat-escape-room-deepfakes-festival-infancia"
+  },
+  {
     "place": "Barcelona",
     "category": "IA I SOCIETAT",
     "date": "11.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.viaempresa.cat/empresa/aima-beyond-ai-fi-soledat-no-desitjada_2244712_102.html",
     "image": "./assets/aima-beyond-ai-tauleta-soledat-residencies-20261210.jpg",
     "slug": "aima-beyond-ai-tauleta-soledat-residencies"
-  },
-  {
-    "place": "Barcelona",
-    "category": "IA I SOCIETAT",
-    "date": "09.12.2026",
-    "title": "Salesforce incorpora el català a les seves aplicacions al núvol per a empreses i administracions",
-    "summary": "L'empresa nord-americana, que ven programari de gestió de clients i agents d'IA, ho ha anunciat durant la visita del president Salvador Illa a la seva seu de Nova York. Fins ara el català només hi arribava amb adaptacions de tercers.",
-    "detail": "Que les eines digitals que fan servir cada dia empreses i administracions funcionin en català és una de les condicions perquè la llengua no quedi arraconada a la feina. Les grans plataformes de programari al núvol, que cada vegada porten més funcions d'IA, sovint no l'inclouen o només ho fan a través d'adaptacions d'altres empreses.\n\nSalesforce, l'empresa de San Francisco coneguda pel seu programari d'atenció al client i de màrqueting, ha incorporat el català de manera nativa a dos dels seus serveis al núvol: un per a empreses privades i un altre per a administracions públiques. Fins ara, el català només hi era disponible amb adaptacions de tercers. La resta d'aplicacions de l'empresa l'aniran afegint a la seva interfície en els propers mesos. L'anunci s'ha fet aquest dimecres durant la visita del president de la Generalitat, Salvador Illa, a la seu de l'empresa a Nova York. Illa ho ha qualificat de «pas de gegant» perquè es pugui viure en català en l'àmbit digital i ha dit que espera que tingui un «efecte catalitzador». Natalia Escobedo, vicepresidenta i directora general de Salesforce a la península Ibèrica, ha explicat que han prioritzat el català perquè Catalunya és un client «molt important».\n\nSalesforce és present a Barcelona des del 2023 i té clients catalans com CaixaBank, Aigües de Barcelona, Fluidra o Ferrer, a més de diversos departaments de la Generalitat, el Servei Català de la Salut i Barcelona de Serveis Municipals. L'any passat l'empresa ja va anunciar que la seva eina per desplegar agents d'IA dins de les organitzacions estaria disponible en català. Que un fabricant d'aquesta mida situï el català per davant d'altres llengües pot servir d'argument perquè altres proveïdors facin el mateix.\n\nL'anunci no concreta quines aplicacions concretes tindran el català ni quan, més enllà dels «propers mesos», ni si les funcions d'IA generativa i els agents respondran en català amb la mateixa qualitat que en anglès. Tampoc no hi ha xifres d'usuaris afectats ni de cap inversió vinculada.",
-    "source": "Catalan News",
-    "url": "https://www.catalannews.com/tech-science/item/salesforce-adds-catalan-to-its-cloud-applications-for-businesses-and-the-public-sector",
-    "image": "./assets/salesforce-catala-aplicacions-nuvol-illa-nova-york-20261209.jpg",
-    "slug": "salesforce-catala-aplicacions-nuvol-illa-nova-york"
   }
 ];
