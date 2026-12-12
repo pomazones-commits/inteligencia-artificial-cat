@@ -1,9 +1,69 @@
 {
   "editionDate": "2026-12-12",
-  "updatedAt": "2026-12-12T09:27:06.383Z",
-  "batches": 4,
+  "updatedAt": "2026-12-12T13:12:42.875Z",
+  "batches": 5,
   "target": 20,
   "items": [
+    {
+      "category": "EMPRESES",
+      "read": "4 MIN",
+      "slug": "deepseek-sortida-borsa-xangai-250000-milions",
+      "title": "DeepSeek vol sortir a la borsa de Xangai valorada en 250.000 milions de dòlars",
+      "excerpt": "El laboratori xinès vol presentar la sol·licitud abans del 6 de febrer i debutar a mitjan 2027 al mercat tecnològic STAR, segons Reuters. Seria gairebé el triple del que valia a l'octubre.",
+      "sourceName": "Reuters (via Zawya)",
+      "sourceUrl": "https://www.zawya.com/en/capital-markets/technology-telecom/deepseek-weighs-250bln-ipo-valuation-filing-by-early-february-people-say-2907800",
+      "sourceDate": "10 de desembre de 2026",
+      "body": "DeepSeek, el laboratori d'intel·ligència artificial de Hangzhou que va sacsejar el sector a principis del 2025 amb models oberts molt barats d'entrenar, fa el pas cap a la borsa. Fins ara s'havia finançat amb la seva matriu i, des del juny del 2025, amb rondes externes en què ha participat un fons estatal xinès d'IA.\n\nSegons dues fonts que coneixen l'operació citades per Reuters, l'empresa vol sortir a borsa amb una valoració d'uns 250.000 milions de dòlars al STAR Market de Xangai, el mercat tecnològic xinès. La intenció és presentar la sol·licitud abans del 6 de febrer, quan comença l'any nou lunar, i debutar cap a mitjan 2027 si el regulador accelera la revisió. A l'octubre, una ronda de més de 100.000 milions de iuans la va valorar en més de 600.000 milions de iuans (uns 90.000 milions de dòlars). Els diners anirien a recerca, infraestructura i contractació.\n\nSeria una de les sortides a borsa més grans de la Xina i una prova de si els inversors estan disposats a pagar per les empreses d'IA xineses una prima semblant a la de les nord-americanes. Reuters recorda que Anthropic va captar 81.000 milions de dòlars en la seva sortida a borsa del novembre, amb una valoració d'1,5 bilions. A DeepSeek, segons The Information, els ingressos anuals rondaven els 1.000 milions de dòlars al setembre, i l'empresa confia a créixer apujant preus i guanyant clients institucionals.\n\nLa xifra i el calendari no són definitius i poden canviar segons com vagin els mercats. DeepSeek no ha respost a Reuters i els seus comptes no són públics, de manera que no se sap com justificaria triplicar la valoració en pocs mesos. A més, les noves restriccions dels Estats Units a l'exportació de xips i la persecució de la destil·lació de models estrangers pesen sobre tot el sector xinès.",
+      "image": "./assets/deepseek-sortida-borsa-xangai-250000-milions-20261212.jpg"
+    },
+    {
+      "category": "CIBERSEGURETAT",
+      "read": "4 MIN",
+      "slug": "mozilla-gpt-6-cyber-146-errors-firefox",
+      "title": "ACTUALITZACIÓ: Mozilla troba 146 errors a Firefox en tres setmanes amb el model de ciberseguretat d'OpenAI",
+      "excerpt": "Disset són greus. Mozilla diu que el 2026 ha trobat i corregit unes vuit vegades més errors que el 2025 gràcies a un sistema d'agents basat en GPT-6 Cyber, sempre amb revisió dels seus enginyers.",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "sourceDate": "11 de desembre de 2026",
+      "body": "Al novembre, quan OpenAI va presentar GPT-6 Cyber, el seu model per a especialistes en seguretat, ja va explicar que havia trobat desenes d'errors greus a Firefox. Ara OpenAI ha publicat, amb declaracions de Mozilla, com s'ha integrat aquest model en la feina diària de l'equip que protegeix el navegador.\n\nMozilla ha muntat un sistema d'agents que revisa el codi de Firefox, prova les possibles vulnerabilitats amb les seves eines de proves automàtiques i en prepara un cas reproduïble i una proposta de correcció. En unes tres setmanes de proves sobre el codi actual, va trobar 146 errors, 17 dels quals d'alta gravetat. Cada troballa ha de passar una comprovació objectiva, com ara provocar l'error de manera repetible, i un segon agent en revisa la validesa i la gravetat. Els enginyers del navegador escriuen la correcció final, que passa una revisió abans d'entrar al codi. En una altra prova, a partir de 198 errors greus corregits el 2023, el sistema en va trobar 14 de semblants que encara hi eren.\n\nSegons Mozilla, el 2026 ha trobat i corregit unes vuit vegades més errors que el 2025. «Entre aquests dos filtres, tenim un índex de falsos positius extremadament baix», diu Brian Grinstead, enginyer de Mozilla. És un exemple de com la IA ja canvia la feina de defensa del programari, en un moment en què els mateixos models també serveixen per atacar.\n\nEl text l'ha publicat OpenAI com a cas d'èxit d'un client, i no hi ha cap auditoria independent de les xifres. Tampoc no detalla quants dels 146 errors haurien acabat detectant les eines habituals de Mozilla. L'empresa insisteix que cap correcció entra sense que l'hagin revisat persones.",
+      "image": "./assets/mozilla-gpt-6-cyber-146-errors-firefox-20261212.jpg"
+    },
+    {
+      "category": "SALUT",
+      "read": "4 MIN",
+      "slug": "google-ia-retinopatia-diabetica-milio-cribratges",
+      "title": "La IA de Google contra la ceguesa dels diabètics ja ha fet un milió de cribratges",
+      "excerpt": "Hospitals de l'Índia, Tailàndia i Austràlia fan servir el model per detectar la retinopatia diabètica. Un article a «Nature Medicine» explica què han après en deu anys: la precisió no n'hi ha prou.",
+      "sourceName": "Google Research",
+      "sourceUrl": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+      "sourceDate": "11 de desembre de 2026",
+      "body": "La retinopatia diabètica és una de les principals causes de ceguesa evitable: la diabetis malmet els vasos de la retina i, si no es detecta a temps, la visió es perd. Fa deu anys, un estudi publicat a «JAMA» va mostrar que una xarxa neuronal, entrenada amb més de 128.000 imatges del fons d'ull classificades per 54 oftalmòlegs, detectava els casos que calia derivar amb una precisió comparable a la dels especialistes.\n\nGoogle Research explica ara que els seus socis ja han fet més d'un milió de cribratges amb aquest model en centenars de centres de l'Índia, Tailàndia i Austràlia, gratuïts per als pacients. La xarxa de l'hospital Aravind, a l'Índia, en fa uns mil al dia en més de cent hospitals i centres rurals, i el programa nacional de Tailàndia l'ha integrat en més de 140 hospitals. L'objectiu és arribar a sis milions de cribratges en deu anys. L'experiència es resumeix en un article a «Nature Medicine» sobre com es porta una IA clínica d'un hospital a més d'un milió de pacients.\n\nLa conclusió principal és que una gran precisió en condicions controlades només és el punt de partida: la utilitat real depèn de les aliances amb els sistemes de salut, de com s'encaixa l'eina en la feina de les infermeres i els metges i de la confiança que s'hi genera. Durant les avaluacions, especialistes van revisar totes les derivacions i un 10% a l'atzar dels casos no derivats. A Tailàndia, una infermera podia cribrar unes vint persones en mitja hora.\n\nLa informació prové de Google, que és part interessada, i el blog no detalla els resultats clínics del darrer article més enllà de les lliçons d'implantació. Les xifres d'encert de l'estudi del 2016 i dels estudis prospectius posteriors a l'Índia i Tailàndia no es poden extrapolar automàticament a altres poblacions o càmeres. A Catalunya, Salut ja prova una eina semblant en centres d'atenció primària.",
+      "image": "./assets/google-ia-retinopatia-diabetica-milio-cribratges-20261212.jpg"
+    },
+    {
+      "category": "CIÈNCIA",
+      "read": "4 MIN",
+      "slug": "physdock-ia-encaix-farmacs-proteines",
+      "title": "Una IA xinesa encerta millor com s'encaixen els fàrmacs a les proteïnes, segons «Nature Communications»",
+      "excerpt": "PhysDock, de la Universitat ShanghaiTech, combina un model de difusió amb lleis físiques i supera en un 15% els millors models en la prova més difícil d'acoblament molecular.",
+      "sourceName": "Nature Communications",
+      "sourceUrl": "https://www.nature.com/articles/s41467-026-80211-6",
+      "sourceDate": "10 de desembre de 2026",
+      "body": "Per dissenyar un medicament cal saber com s'encaixa una molècula petita, el futur fàrmac, a la proteïna on ha d'actuar. Predir aquesta unió és un dels problemes centrals de la biologia estructural. Els mètodes clàssics són lents i sovint s'encallen en solucions dolentes, i els d'aprenentatge profund costen de reproduir la flexibilitat de les molècules i, de vegades, proposen estructures físicament impossibles.\n\nUn equip de la Universitat ShanghaiTech i el Laboratori Lingang, a Xangai, presenta a «Nature Communications» PhysDock, un model de difusió, la mateixa família de tècniques que fan servir els generadors d'imatges, que treballa àtom per àtom. Té en compte que tant la molècula com la proteïna es poden deformar una mica i hi afegeix coneixement físic en dues fases del procés perquè el resultat sigui versemblant. Segons els autors, iguala els millors sistemes quan s'ha de tornar a col·locar una molècula a la seva proteïna original i els supera en un 15% en l'acoblament creuat, la prova més exigent, en què la proteïna prové d'una estructura diferent.\n\nL'equip ho ha provat en casos reals. El model explica per què unes molècules prefereixen un receptor de cannabinoides i no un altre, d'acord amb les observacions experimentals, i en una cerca virtual de candidats contra la cinasa TrkC distingeix la majoria de compostos prometedors dels que s'hi uneixen feblement. És una eina que pot fer més ràpida la primera fase de la recerca de fàrmacs.\n\nEls resultats provenen de proves de referència i d'uns quants casos d'estudi; que el model faci bones prediccions no vol dir que els candidats que proposa acabin funcionant al laboratori o en pacients. Entre els autors hi ha una empresa privada, Cellverse. El camp avança molt de pressa i caldrà veure com es compara PhysDock amb els models que surtin en els propers mesos.",
+      "image": "./assets/physdock-ia-encaix-farmacs-proteines-20261212.jpg"
+    },
+    {
+      "category": "EMPRESES",
+      "read": "3 MIN",
+      "slug": "openai-100-milions-prestecs-habitatge-san-francisco",
+      "title": "OpenAI prestarà fins a 100 milions de dòlars per desencallar habitatges a San Francisco",
+      "excerpt": "Els préstecs, més barats que els del mercat, aniran a projectes aprovats però aturats pel cost de la construcció. El primer, 30 milions per a pisos assequibles per a gent gran a Treasure Island.",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/investing-in-san-francisco-housing",
+      "sourceDate": "10 de desembre de 2026",
+      "body": "San Francisco, on tenen la seu OpenAI, Anthropic i bona part de les empreses d'IA, té un dels habitatges més cars dels Estats Units, i l'onada de contractacions i de sous alts del sector hi ha afegit pressió. Molts projectes de pisos tenen tots els permisos però no arrenquen perquè els tipus d'interès i el cost de la construcció els fan inviables.\n\nOpenAI ha anunciat que prestarà fins a 100 milions de dòlars, amb un finançament més barat que el del mercat, a projectes d'aquest tipus. Ho farà a través del SF Housing Catalyst Fund, una iniciativa que lidera el Housing Accelerator Fund amb el suport de l'Ajuntament. La primera inversió prevista són 30 milions de dòlars per a Mercy Housing California, per a habitatge assequible per a gent gran a Treasure Island. La llista de projectes inclou pisos assequibles, mixtos i a preu de mercat al sud-est i a l'oest de la ciutat i a l'entorn de Market Street.\n\nÉs un dels primers compromisos d'una gran empresa d'IA amb un problema local que el mateix sector contribueix a agreujar. «Les taxes d'interès altes impedeixen que comencin projectes ja aprovats», diu Rebecca Foster, directora del Housing Accelerator Fund. Sarah Friar, directora financera d'OpenAI, assegura que l'empresa s'estima la ciutat i vol augmentar l'oferta d'habitatge.\n\nL'anunci no diu quants pisos se'n faran ni quan s'acabaran, i es tracta de préstecs que s'hauran de retornar, no de donacions. Per a una empresa amb una valoració de més d'un bilió de dòlars, 100 milions és una xifra modesta. OpenAI recorda, a més, que al novembre va donar suport a dues propostes electorals sobre habitatge, cosa que també forma part de la seva estratègia per guanyar-se la ciutat.",
+      "image": "./assets/openai-100-milions-prestecs-habitatge-san-francisco-20261212.jpg"
+    },
     {
       "category": "CIBERSEGURETAT",
       "read": "4 MIN",

@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Barcelona",
+    "category": "IA I SOCIETAT",
+    "date": "12.12.2026",
+    "title": "Hikvision s'instal·la a DFactory Barcelona per buscar projectes d'IA industrial",
+    "summary": "La multinacional xinesa de càmeres i sensors s'incorpora al centre d'indústria 4.0 del Consorci de la Zona Franca per col·laborar amb altres empreses en IA i internet de les coses.",
+    "detail": "DFactory Barcelona és el centre d'indústria 4.0 que el Consorci de la Zona Franca de Barcelona té a la Zona Franca, on conviuen empreses de robòtica, sensors, ciberseguretat i intel·ligència artificial per fer projectes conjunts.\n\nHikvision, la multinacional xinesa de vídeo i seguretat fundada el 2001, s'hi ha incorporat aquest divendres. La directora general del Consorci, Blanca Sorigué, s'hi va reunir amb el president de Hikvision Iberia i altres responsables de la companyia. L'empresa vol fer servir DFactory com a punt de trobada amb altres tecnològiques per portar a la indústria el que anomena AIoT, la combinació d'IA i internet de les coses: vídeo intel·ligent per analitzar processos, càmeres tèrmiques que detecten canvis de temperatura, control d'accessos i detecció de situacions de perill a les plantes.\n\nPer al Consorci, és una altra multinacional que s'afegeix a l'ecosistema de DFactory. Hikvision diu que és present en més de 180 països i que té més de 59.000 treballadors, la meitat dedicats a recerca, i una família pròpia de grans models d'IA, Guanlan.\n\nL'anunci no concreta cap inversió, cap lloc de treball ni cap projecte amb data. Hikvision és una empresa controlada per l'estat xinès que els Estats Units tenen a la llista negra comercial des del 2019 per l'ús de les seves càmeres en la vigilància de la població uigur, i que el Regne Unit va retirar el 2022 dels edificis governamentals sensibles.",
+    "source": "La Vanguardia",
+    "url": "https://www.lavanguardia.com/elllobregat/sociedad/20261212/11706695/hikvision-instala-dfactory-barcelona-impulsar-inteligencia-artificial-iot-industrial.html",
+    "image": "./assets/hikvision-dfactory-barcelona-ia-industrial-20261212.jpg",
+    "slug": "hikvision-dfactory-barcelona-ia-industrial"
+  },
+  {
     "place": "Catalunya",
     "category": "IA I SOCIETAT",
     "date": "12.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://valenciaplaza.com/valenciaplaza/comunitat-valenciana1/sanidad-prepara-una-red-de-comites-de-etica-para-evaluar-la-investigacion-con-ia-y-datos-de-salud",
     "image": "./assets/sanitat-gva-xarxa-comites-etica-recerca-ia-dades-salut-20261210.jpg",
     "slug": "sanitat-gva-xarxa-comites-etica-recerca-ia-dades-salut"
-  },
-  {
-    "place": "Barcelona",
-    "category": "IA I SOCIETAT",
-    "date": "10.12.2026",
-    "title": "Una empresa barcelonina prova en gairebé 40 residències una tauleta amb IA contra la soledat",
-    "summary": "AiMA Beyond AI, nascuda el 2023 amb el suport de Barcelona Activa, vol treure al mercat l'estiu del 2027 una «humana digital» que conversa amb la gent gran i avisa els cuidadors.",
-    "detail": "Segons l'Idescat, a Catalunya més de 350.000 persones de 65 anys o més viuen soles, i s'estima que la meitat pateixen soledat no desitjada. Les projeccions indiquen que cap al 2060 gairebé un terç de la població tindrà més de 65 anys, mentre que el sector de les cures ja té dificultats per trobar personal. «La falta de mans per a les cures és demencial i encara anirà a pitjor», resumeix Alex Izquierdo, fundador i conseller delegat d'AiMA Beyond AI, una empresa emergent de Barcelona creada el 2023 amb el suport de Barcelona Activa.\n\nL'empresa ha desenvolupat un sistema d'atenció a casa basat en una tauleta amb «una humana digital», un personatge virtual mogut per IA que manté converses, s'adapta a l'estat emocional i cognitiu de l'usuari i li estimula la memòria i l'atenció. També recorda quan cal prendre la medicació, segueix les rutines diàries i envia avisos preventius als cuidadors o als professionals sanitaris. Funciona sobretot amb la veu i la visió per computador, i l'empresa diu que processa les dades al mateix aparell, sense necessitat d'una connexió permanent a internet, per protegir la privacitat i facilitar-ne l'ús a gent amb poca experiència digital.\n\nAra mateix l'utilitzen unes 40 persones a casa seva i gairebé 40 residències, sobretot a Catalunya; a les residències fa companyia als usuaris, ajuda el personal i recull informació sobre el benestar de cada resident. L'equip és d'onze persones i ha mobilitzat més de 2 milions d'euros, uns 800.000 dels quals de recursos propis. Izquierdo afirma que ja han signat acords per desplegar el sistema a Corea del Sud i al Japó, i preveu que arribi al mercat l'estiu del 2027.\n\nLes dades són les que dona l'empresa en una entrevista en una secció de VIA Empresa feta amb l'Ajuntament de Barcelona, i encara no hi ha resultats clínics publicats: el sistema és en fase de validació legal i d'assajos amb usuaris. Tampoc no s'ha verificat de manera independent com protegeix les dades personals. La gran pregunta d'aquestes eines, que una companyia artificial pugui reduir la soledat sense substituir el contacte humà, encara no té resposta.",
-    "source": "VIA Empresa",
-    "url": "https://www.viaempresa.cat/empresa/aima-beyond-ai-fi-soledat-no-desitjada_2244712_102.html",
-    "image": "./assets/aima-beyond-ai-tauleta-soledat-residencies-20261210.jpg",
-    "slug": "aima-beyond-ai-tauleta-soledat-residencies"
   }
 ];
