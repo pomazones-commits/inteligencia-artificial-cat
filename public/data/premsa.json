@@ -1,8 +1,63 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-11T17:13:25.986Z",
+ "actualitzat": "2026-12-12T03:47:04.005Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "c48ce7db5b33",
+   "mitja": "Ara",
+   "font": "ara",
+   "icona": "/assets/premsa/ara.svg",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "L’APDCAT estrena al Festival de la Infància un ‘escape room’ contra les ‘deepfakes’",
+   "url": "https://www.ara.cat/especials/l-apdcat-estrena-festival-infancia-escape-room-deepfakes_1_5937652.html",
+   "publicat": "2026-12-11T22:59:54.000Z"
+  },
+  {
+   "id": "d61981a0f544",
+   "mitja": "Diari de Girona",
+   "font": "diaridegirona",
+   "icona": "/assets/premsa/diari-de-girona.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Espanya, a la cua de l'OCDE en l'ús de la IA amb finalitats professionals",
+   "url": "https://www.diaridegirona.cat/economia/2026/12/11/espanya-cua-locde-lus-ia-137388961.html",
+   "publicat": "2026-12-11T19:27:31.000Z"
+  },
+  {
+   "id": "11ea8030d6c4",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "WebMCP llega a Opera: IA para reservar mesa o realizar compras desde el navegador",
+   "url": "https://cincodias.elpais.com/smartlife/lifestyle/2026-12-11/webmcp-llega-navegador-opera.html",
+   "publicat": "2026-12-11T19:00:00.000Z"
+  },
+  {
+   "id": "d555ff011f06",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Grok Bot arriba a l'Apple Watch: la intel·ligència artificial d'Elon Musk s'instal·la al teu canell",
+   "url": "https://www.elnacional.cat/ca/tecnologia/grok-bot-arriba-apple-watch-intelligencia-artificial-elon-musk-installa-teu-canell_1739136_102.html",
+   "publicat": "2026-12-11T18:00:00.000Z"
+  },
+  {
+   "id": "93497ef75c8a",
+   "mitja": "Segre",
+   "font": "segre",
+   "icona": "/assets/premsa/segre.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Educació supedita utilitzar la IA als centres de Secundària al fet que les famílies ho avalin",
+   "url": "https://www.segre.com/ca/lleida/261211/educacio-supedita-utilitzar-ia-als-centres-secundaria-fet-les-families-ho-avalin_1427175.html",
+   "publicat": "2026-12-11T17:44:55.000Z"
+  },
   {
    "id": "931f82a403ac",
    "mitja": "El Periódico",
@@ -2719,61 +2774,6 @@
    "titol": "Los novios de IA triunfan en plena epidemia de soledad: así es cómo los chatbots hacen negocio con el aislamiento de los jóvenes",
    "url": "https://www.elperiodico.com/es/sociedad/20261205/novios-ia-chatbots-soledad-jovenes-negocio-137058767",
    "publicat": "2026-12-05T11:00:32.000Z"
-  },
-  {
-   "id": "5e382e1d99a8",
-   "mitja": "Nació Digital",
-   "font": "naciodigital-totes",
-   "icona": "/assets/premsa/nacio-digital.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "L'alerta d'un expert sobre les estafes amb intel·ligència artificial: «Accedeixen al teu compte sense robar-te la contrasenya»",
-   "url": "https://naciodigital.cat/viure-be/vida-digital/el-consell-dun-expert-estafes-amb-intelligencia-artificial-i-com-protegir-els-teus-diners.html",
-   "publicat": "2026-12-05T10:01:07.000Z"
-  },
-  {
-   "id": "32ed60037d78",
-   "mitja": "El Periódico",
-   "font": "elperiodico",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "«Ets meva i faràs el que jo et digui»: el fenomen dels nòvios’ «gelosos i dominants» creats amb IA",
-   "url": "https://www.elperiodico.cat/societat/20261205/novios-ia-virtuals-fenomen-apps-gelos-dominant-adolescents-perills-137195320",
-   "publicat": "2026-12-05T10:00:33.000Z"
-  },
-  {
-   "id": "5202b6d6f3eb",
-   "mitja": "Segre",
-   "font": "segre",
-   "icona": "/assets/premsa/segre.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "L’hostaleria de Lleida treballa amb IA aplicada al sector",
-   "url": "https://www.segre.com/ca/lleida/261205/l-hostaleria-lleida-treballa-amb-ia-aplicada-sector_1421846.html",
-   "publicat": "2026-12-05T09:49:06.000Z"
-  },
-  {
-   "id": "e924e6445b90",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Cómo crear widgets en los teléfonos Pixel gracias a la IA de Google",
-   "url": "https://cincodias.elpais.com/smartlife/smartphones/2026-12-05/pixel-crear-widget-inteligencia-artificial-google.html",
-   "publicat": "2026-12-05T09:30:00.000Z"
-  },
-  {
-   "id": "8c659cb1db27",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Nvidia reconoce \"deficiencias importantes\" en sus controles financieros",
-   "url": "https://www.elperiodico.com/es/internacional/20261205/nvidia-deficiencias-importantes-controles-financieros-137209206",
-   "publicat": "2026-12-05T08:40:22.000Z"
   }
  ]
 }
