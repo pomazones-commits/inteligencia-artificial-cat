@@ -50,6 +50,7 @@ Cada dia canvia com a mínim **dos** d'aquests eixos respecte del dia anterior:
 
 - La persona, la comunitat o la decisió humana han de ser el centre; la tecnologia queda en segon pla o directament fora de camp.
 - Estètica documental, realista, contemporània i adequada per a un mitjà seriós.
+- 🧔 **Oficis d'exercici majoritàriament masculí: només homes (decisió d'en Rafael del 13.12.2026).** Si l'escena mostra un ofici que exerceixen sobretot homes (mecànic, bomber, pescador, mariner, paleta, obrer de la construcció, camioner, electricista, lampista, soldador, miner, mosso de magatzem, estibador, operari de fàbrica o de taller, pagès que treballa el camp, etc.), **totes les persones que hi treballen han de ser homes**. Escriu-ho explícitament al prompt («un home», «tres homes», «male mechanics»…), perquè el generador no hi posi dones pel seu compte, i posa el `subjecte` en masculí («mecànic», «bombers», «pescadors»). En cas de dubte sobre si un ofici és d'exercici majoritàriament masculí, tria homes.
 - No generis text, logotips ni marques dins de la fotografia.
 - Format vertical 4:5, amb espai visual a la part inferior per al peu editorial.
 - Desa la imatge com `public/assets/daily-reflection-AAAA-MM-DD.jpg` (JPEG de debò, ≤1200 px de costat, <350 KB) i **no reutilitzis mai la fotografia d'un altre dia**.
