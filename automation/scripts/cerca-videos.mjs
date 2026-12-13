@@ -152,7 +152,7 @@ export async function principal(argv = process.argv.slice(2), ara = new Date()) 
     const a = argv[i];
     if (!a.startsWith('--')) continue;
     const k = a.slice(2);
-    if (['dry-run', 'llista'].includes(k)) o[k] = true; else { o[k] = argv[i + 1]; i += 1; }
+    if (['dry-run', 'llista', 'auto-peces'].includes(k)) o[k] = true; else { o[k] = argv[i + 1]; i += 1; }
   }
   const arrel = process.cwd();
   const rutaSortida = resolve(arrel, o.sortida || '.content-state/videos-cerca.json');
@@ -164,6 +164,18 @@ export async function principal(argv = process.argv.slice(2), ara = new Date()) 
   if (o.llista) return llista(arrel, fetes, o, ara);
 
   const demanades = normalitzaCerques(await llegeixJson(resolve(arrel, o.cerques || 'incoming/videos-cerques.json'), []));
+  // 13.12.2026: les peces que publica publica-programades.yml surten després del
+  // lot de les 06.05 i la sessió no les veu fins al lot següent. Amb --auto-peces,
+  // les peces dels últims 2 dies sense vídeo ni cap cerca es cerquen soles (autor
+  // + entitat, i el títol), perquè al lot següent ja hi hagi candidats per triar.
+  if (o['auto-peces']) {
+    const ambCerca = new Set([...fetes.map(c => c.objectiu), ...demanades.map(d => d.objectiu)]);
+    for (const p of await pecesRecents(resolve(arrel, o['public-dir'] || 'public'), ara, 2)) {
+      if (p.video || ambCerca.has(p.objectiu)) continue;
+      const consultes = consultesAutomatiques(p);
+      if (consultes.length) { demanades.push({ objectiu: p.objectiu, consultes }); console.log(`Cerca automàtica per a ${p.objectiu}: ${consultes.join(' | ')}`); }
+    }
+  }
   const jaFetes = new Set(fetes.map(c => clau(c.objectiu, c.consulta)));
   let fets = 0;
   let errors = 0;
@@ -229,10 +241,25 @@ export async function totesPeces(publicDir) {
     const ids = w.IAPeces ? w.IAPeces.ids(tipus, llista) : [];
     llista.forEach((item, i) => {
       if (!item || !item.title || !ids[i] || out.has(`${tipus}:${ids[i]}`)) return;
-      out.set(`${tipus}:${ids[i]}`, { title: item.title, author: item.author || '', date: item.date || '', video: item.video && ID_RE.test(item.video.id || '') ? item.video.id : '' });
+      out.set(`${tipus}:${ids[i]}`, { title: item.title, author: item.author || '', org: item.org || '', date: item.date || '', video: item.video && ID_RE.test(item.video.id || '') ? item.video.id : '' });
     });
   }
   return out;
+}
+
+/** Consultes per defecte d'una peça: l'autor (amb l'entitat, si n'hi ha) i el títol escurçat. */
+export function consultesAutomatiques(p) {
+  const net = t => String(t || '').replace(/[«»"“”().:;!?¿¡]/g, ' ').replace(/\s+/g, ' ').trim();
+  const autors = net(p.autor).split(/\s+(?:i|y|and)\s+|,/).map(a => a.trim()).filter(Boolean);
+  const org = net(p.org);
+  // «Nom (Entitat): «frase»» → només la frase.
+  const cru = String(p.titol || '');
+  const m = cru.match(/^[^:«]{3,90}:\s*(.+)$/);
+  const titol = net(m && /«|^\s*\p{Lu}/u.test(m[1]) ? m[1] : cru).split(' ').slice(0, 9).join(' ');
+  const out = [];
+  if (autors[0]) out.push(org && !autors[0].includes(org) ? `${autors[0]} ${org}` : autors[0]);
+  if (titol && titol.split(' ').length >= 3) out.push(titol);
+  return out.slice(0, 3);
 }
 
 export async function pecesRecents(publicDir, ara, dies) {
@@ -243,7 +270,7 @@ export async function pecesRecents(publicDir, ara, dies) {
   for (const [objectiu, p] of await totesPeces(publicDir)) {
     const t = dataPeca(p.date);
     if (!(t >= limit) || t > ara.getTime() + DIA) continue;
-    out.push({ objectiu, titol: p.title, autor: p.author, data: p.date, video: !!p.video || ambVideo.has(objectiu.replace(':', '/')) });
+    out.push({ objectiu, titol: p.title, autor: p.author, org: p.org, data: p.date, video: !!p.video || ambVideo.has(objectiu.replace(':', '/')) });
   }
   return out;
 }

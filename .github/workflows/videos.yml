@@ -23,7 +23,9 @@ name: Vídeos — recollida dels canals oficials
 
 on:
   workflow_run:
-    workflows: ["Content Hub — completar l'edició"]
+    # 13.12.2026: també després de la publicació programada (les peces d'avui
+    # surten cap a les 06.30, després del lot), perquè --auto-peces les cerqui.
+    workflows: ["Content Hub — completar l'edició", "Publicació programada de les col·laboracions"]
     types: [completed]
   schedule:
     - cron: '47 3,7,11,15 * * *'
@@ -64,7 +66,7 @@ jobs:
       # a incoming/videos-cerques.json (vídeos relacionats de qualsevol canal per
       # a notícies i peces dels col·laboradors). Candidats a .content-state/videos-cerca.json.
       - name: Cercar vídeos relacionats
-        run: node automation/scripts/cerca-videos.mjs --cerques incoming/videos-cerques.json --sortida .content-state/videos-cerca.json
+        run: node automation/scripts/cerca-videos.mjs --cerques incoming/videos-cerques.json --sortida .content-state/videos-cerca.json --auto-peces
 
       - name: Llegir els canals i desar els vídeos
         run: >-

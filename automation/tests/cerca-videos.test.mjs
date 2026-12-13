@@ -78,3 +78,9 @@ test('les assignacions antigues per slug continuen funcionant', () => {
   const { aplicades } = aplicaAssignacions(videos, [{ slug: 'n1', video: 'IZeI8o8rc_4' }], new Map([['n1', { title: 'N1' }]]));
   assert.deepEqual(aplicades, ['IZeI8o8rc_4 → n1']);
 });
+
+test('consultes automàtiques d\'una peça nova', async () => {
+  const { consultesAutomatiques } = await import('../scripts/cerca-videos.mjs');
+  assert.deepEqual(consultesAutomatiques({ autor: 'Josep Ramon Ferrer Escoda', org: 'GRAUSTIC', titol: 'Josep Ramon Ferrer (GRAUSTIC): «La humanitat no pot córrer darrere la tecnologia»' }),
+    ['Josep Ramon Ferrer Escoda GRAUSTIC', 'La humanitat no pot córrer darrere la tecnologia']);
+});
