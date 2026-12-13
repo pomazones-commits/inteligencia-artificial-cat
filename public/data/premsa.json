@@ -1,8 +1,30 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-13T05:15:40.150Z",
+ "actualitzat": "2026-12-13T08:55:00.754Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "db0270b71001",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La Crónica analiza el poder de los algoritmos y los nuevos agentes de inteligencia artificial",
+   "url": "https://www.levante-emv.com/videos/levante-tv/2026/12/13/cronica-analiza-algoritmos-nuevos-agentes-137382280.html",
+   "publicat": "2026-12-13T07:00:17.000Z"
+  },
+  {
+   "id": "fe226b79aabb",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Crónica desde Pekín, la capital de los microdramas realizados con IA",
+   "url": "https://www.elperiodico.com/es/internacional/20261213/cronica-pekin-capital-microdramas-realizados-ia-inteligencia-artificial-137435142",
+   "publicat": "2026-12-13T07:00:15.000Z"
+  },
   {
    "id": "7c9991ecde5e",
    "mitja": "Información",
@@ -2741,39 +2763,6 @@
    "titol": "Idoia Salazar, experta en uso ético de la inteligencia artificial: \"Vamos a necesitar un carnet por puntos para manejar la IA\"",
    "url": "https://www.elperiodico.com/es/sociedad/20261206/idoia-salazar-experta-etica-inteligencia-artificial-137157168",
    "publicat": "2026-12-06T09:00:14.000Z"
-  },
-  {
-   "id": "02a8e1cbdbae",
-   "mitja": "El Periódico",
-   "font": "elperiodico",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Comerços i gimnasos cancel·len llicències de la SGAE i substitueixen la música humana per la sintètica: la factura de la IA",
-   "url": "https://www.elperiodico.cat/oci-i-cultura/20261206/ia-passa-factura-musica-cancons-137190589",
-   "publicat": "2026-12-06T07:00:46.000Z"
-  },
-  {
-   "id": "24c1ee3b0a1e",
-   "mitja": "3CatInfo",
-   "font": "3catinfo",
-   "icona": "/assets/premsa/3catinfo.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "La intel·ligència artificial és intel·ligent de debò? 70 anys d'investigació no ho han aclarit",
-   "url": "https://www.3cat.cat/3catinfo/la-intelligencia-artificial-es-intelligent-de-debo-70-anys-dinvestigacio-no-ho-han-aclarit/noticia/3438282",
-   "publicat": "2026-12-06T06:01:33.000Z"
-  },
-  {
-   "id": "3ca5e3af5067",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "“Hemos usado la IA para que un software que cuesta miles de euros esté disponible por menos de 250”",
-   "url": "https://www.lavanguardia.com/empresas-de-vanguardia/historias-de-exito/20261206/11701789/hemos-usado-ia-software-cuesta-miles-euros-este-disponible-250.html",
-   "publicat": "2026-12-06T06:00:00.000Z"
   }
  ]
 }
