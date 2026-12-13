@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "València",
+    "category": "IA I SOCIETAT",
+    "date": "13.12.2026",
+    "title": "Més de 500 alumnes d'FP d'un institut de València practiquen amb simuladors d'IA",
+    "summary": "El centre Ausiàs March ha organitzat una jornada amb quinze activitats en què la IA fa de pacient amb un infart, de client d'una farmàcia o de banc que negocia un préstec.",
+    "detail": "La formació professional és de les etapes educatives on més pes té la pràctica, i on més costa reproduir a l'aula les situacions reals de la feina: atendre un pacient en una urgència o un client al taulell. El centre de formació professional Ausiàs March de València ha començat a fer servir la IA per acostar-s'hi, amb un projecte que À Punt presenta com a pioner a la Comunitat Valenciana.\n\nEn una sola jornada, més de 500 alumnes van passar per quinze activitats interactives pensades per posar a prova el que aprenen a classe. Els de Farmàcia atenen una consulta: un micròfon recull la conversa i la IA n'analitza el contingut i avalua com han dispensat els medicaments. Els de Laboratori Clínic atenen un pacient virtual que acaba de patir un infart, l'han de calmar i explicar-li que l'ambulància ja és en camí. En una altra activitat, els estudiants negocien les condicions d'un préstec amb una IA que intenta aconseguir el millor tracte per a l'entitat financera.\n\nFrancisco Cuesta, professor d'Informàtica del centre, compara la IA amb un entrenador personal que obliga l'alumne a practicar les tècniques de negociació o els protocols sanitaris, i insisteix que no es tracta de fer la feina per ells, sinó d'exigir-los que apliquin més el que saben. El centre vol incorporar aquestes eines a les classes de manera progressiva per preparar els futurs professionals per a les situacions reals de cada sector.\n\nLa informació publicada no diu quin programari fan servir els simuladors, qui els ha desenvolupat ni si el projecte té el suport de la Conselleria d'Educació. Tampoc no hi ha cap avaluació de si els alumnes aprenen més amb aquests simuladors que amb les pràctiques habituals: de moment és una experiència d'un sol centre.",
+    "source": "À Punt",
+    "url": "https://www.apuntmedia.es/noticies/societat/500-alumnes-d-fp-l-ausias-march-valencia-s-entrenen-simuladors-d-intel-ligencia-artificial_1_1915466.html",
+    "image": "./assets/ausias-march-valencia-fp-simuladors-ia-20261213.jpg",
+    "slug": "ausias-march-valencia-fp-simuladors-ia"
+  },
+  {
     "place": "Barcelona",
     "category": "IA I SOCIETAT",
     "date": "13.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.diariandorra.ad/nacional/261210/onada-d-estafes-cursos-d-ia_210692.html",
     "image": "./assets/andorra-consum-expedient-estafes-cursos-ia-20261210.jpg",
     "slug": "andorra-consum-expedient-estafes-cursos-ia"
-  },
-  {
-    "place": "Barcelona",
-    "category": "IA I SOCIETAT",
-    "date": "10.12.2026",
-    "title": "Factorial compra dues empreses i obre un laboratori d'IA a Barcelona",
-    "summary": "La tecnològica barcelonina de recursos humans adquireix l'alemanya Kenjo i la startup d'agents d'IA Agyn, els fundadors de la qual dirigiran el nou Factorial AI Lab.",
-    "detail": "Factorial, l'empresa barcelonina nascuda com a programari de gestió de recursos humans i que ara es presenta com a proveïdora d'eines d'intel·ligència artificial per a empreses, continua creixent a base de compres. Aquest estiu va aixecar una ronda de 150 milions de dòlars, uns 130 milions d'euros, pensada precisament per adquirir altres companyies, i ja havia comprat l'alemanya Empion.\n\nAra n'ha anunciat dues més. La primera és Kenjo, amb seu a Berlín i fundada pels espanyols David Padilla i Gonzalo Abruna, que en gairebé una dècada ha desenvolupat eines per automatitzar tràmits de personal en empreses on la plantilla treballa en línies de producció, magatzems o a la carretera i gairebé mai davant d'un ordinador. Té 40 treballadors entre Berlín i Madrid, i els dos fundadors s'incorporen a l'equip de producte de Factorial. La segona és Agyn, una eina per controlar agents d'IA a les empreses: la marca desapareixerà i els seus fundadors, Nikita Benkovich i Vitalii Valkov, es traslladen a Barcelona des del Regne Unit i els Estats Units per dirigir el Factorial AI Lab, el nou laboratori de recerca en IA de l'empresa. No s'han fet públics els imports de les operacions.\n\nEl laboratori combinarà recerca i desenvolupament de producte i portarà els resultats a les eines de Factorial, que segons l'empresa fan servir més d'un milió de persones. «L'empresa vol fer servir agents d'IA, però no pot arriscar-se a perdre el control de les seves dades o sistemes», expliquen els fundadors d'Agyn, que defensen que el pas següent és que els agents facin tasques reals i llargues, no només que donin millors respostes. L'operació reforça també la presència de Factorial a Alemanya, on la fan servir unes 2.000 empreses i on els ingressos, segons la companyia, es dupliquen cada any.\n\nLes dades sobre usuaris i creixement les dona la mateixa empresa, i la notícia no detalla quants investigadors tindrà el laboratori ni quin pressupost. Que una empresa catalana atregui emprenedors de fora per fer recerca en agents d'IA a Barcelona és, de tota manera, un senyal de la capacitat de la ciutat per retenir aquest tipus de feina, en un moment en què bona part de la recerca en IA es concentra als Estats Units.",
-    "source": "El Periódico",
-    "url": "https://www.elperiodico.com/es/economia/20261210/factorial-compra-nuevas-empresas-abre-laboratorio-ia-barcelona-137323209",
-    "image": "./assets/factorial-compra-kenjo-agyn-laboratori-ia-barcelona-20261210.jpg",
-    "slug": "factorial-compra-kenjo-agyn-laboratori-ia-barcelona"
   }
 ];
