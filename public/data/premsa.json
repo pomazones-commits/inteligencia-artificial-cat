@@ -1,8 +1,30 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-13T08:55:00.754Z",
+ "actualitzat": "2026-12-13T09:16:34.250Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "b75c5f9432c3",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La Fiscalía ya elabora con IA las acusaciones por conducir bajo efectos de drogas y alcohol: \"Los hechos nunca los valorará un robot\"",
+   "url": "https://www.elperiodico.com/es/politica/20261213/fiscalia-elabora-ia-acusaciones-conducir-137386399",
+   "publicat": "2026-12-13T09:00:09.000Z"
+  },
+  {
+   "id": "7fbcff659ecf",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "El cap d'IA de Microsoft: la riquesa de la IA no arribarà gota a gota, serà 'un diluvi demencial'",
+   "url": "https://www.elnacional.cat/ca/tecnologia/cap-ia-microsoft-riquesa-ia-no-arribara-gota-gota-sera-diluvi-demencial_1739295_102.html",
+   "publicat": "2026-12-13T09:00:00.000Z"
+  },
   {
    "id": "db0270b71001",
    "mitja": "Levante-EMV",
@@ -2752,17 +2774,6 @@
    "titol": "Un modelo de IA predice el riesgo de enfermedad usando únicamente la forma del cuerpo",
    "url": "https://www.elperiodico.com/es/sociedad/20261206/modelo-ia-predice-riesgo-enfermedad-137233420",
    "publicat": "2026-12-06T10:29:34.000Z"
-  },
-  {
-   "id": "06512036a5ae",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Idoia Salazar, experta en uso ético de la inteligencia artificial: \"Vamos a necesitar un carnet por puntos para manejar la IA\"",
-   "url": "https://www.elperiodico.com/es/sociedad/20261206/idoia-salazar-experta-etica-inteligencia-artificial-137157168",
-   "publicat": "2026-12-06T09:00:14.000Z"
   }
  ]
 }
