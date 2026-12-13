@@ -299,8 +299,11 @@ async function llista(arrel, fetes, o, ara) {
   const lligades = new Set((videos.videos || []).filter(v => v.noticia).map(v => v.noticia));
   const limitN = ara.getTime() - diesN * DIA;
   const avui = await llegeixJson(join(publicDir, 'data', 'articles.json'), {});
+  // 13.12.2026: també les notícies només del radar català (data/radar-arxiu.json),
+  // que no són a l'hemeroteca i fins ara no sortien a la llista.
+  const radarArxiu = await llegeixJson(join(publicDir, 'data', 'radar-arxiu.json'), []);
   const vistes = new Set();
-  const noticies = [...(Array.isArray(avui?.items) ? avui.items.map(n => ({ ...n, editionDate: n.editionDate || ara.toISOString() })) : []), ...(Array.isArray(arxiu) ? arxiu : [])]
+  const noticies = [...(Array.isArray(avui?.items) ? avui.items.map(n => ({ ...n, editionDate: n.editionDate || ara.toISOString() })) : []), ...(Array.isArray(arxiu) ? arxiu : []), ...(Array.isArray(radarArxiu) ? radarArxiu : [])]
     .filter(n => n?.slug && !vistes.has(n.slug) && vistes.add(n.slug) && Date.parse(n.editionDate || n.date || '') >= limitN);
   console.log(`== Notícies dels últims ${diesN} dies sense vídeo ==`);
   for (const n of noticies) {
