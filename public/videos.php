@@ -57,14 +57,20 @@ function videos_targeta(array $v, array $idiomes): void
     $mini = (string) ($v['miniatura'] ?? '');
     if (!preg_match('#^/assets/videos/[A-Za-z0-9_-]{11}\.jpg$#', $mini) || !is_file(__DIR__ . $mini)) { $mini = ''; }
     $canalId = (string) ($v['canalId'] ?? '');
-    $canalUrl = preg_match('/^UC[A-Za-z0-9_-]{22}$/', $canalId) ? 'https://www.youtube.com/channel/' . $canalId : '';
+    $canalUrl = preg_match('#^https://(www\.)?youtube\.com/#', (string) ($v['canalUrl'] ?? '')) ? (string) $v['canalUrl']
+        : (preg_match('/^UC[A-Za-z0-9_-]{22}$/', $canalId) ? 'https://www.youtube.com/channel/' . $canalId : '');
     $noticia = preg_replace('/[^a-z0-9-]/', '', strtolower((string) ($v['noticia'] ?? '')));
+    // 13.12.2026: vídeo lligat a una peça signada («<tipus>/<id>»).
+    $pecaVideo = preg_match('#^(tribuna|estudis|empresa)/[a-z0-9-]+$#', (string) ($v['peca'] ?? '')) ? (string) $v['peca'] : '';
     $data = iacat_data_llarga(gmdate('Y-m-d', (int) $v['_t']), false);
     ?>
         <li class="vid">
           <div class="iac-video__frame"><button type="button" class="iac-video__play" data-video-id="<?= iacat_e($id) ?>" data-video-lang="<?= iacat_e($idioma) ?>" data-video-title="<?= iacat_e($titol) ?>" aria-label="Reprodueix el vídeo: <?= iacat_e($titol) ?>"><?php if ($mini !== ''): ?><img src="<?= iacat_e($mini) ?>" alt="" loading="lazy" decoding="async" width="320" height="180"><?php endif; ?><span class="iac-video__icon" aria-hidden="true"></span></button></div>
           <p class="vid__meta"><?php if ($canalUrl !== ''): ?><a href="<?= iacat_e($canalUrl) ?>" target="_blank" rel="noopener noreferrer"><?= iacat_e((string) ($v['canal'] ?? '')) ?></a><?php else: ?><?= iacat_e((string) ($v['canal'] ?? '')) ?><?php endif; ?> · <?= iacat_e($data) ?><?php if ($idioma !== 'ca'): ?> · <span class="vid__llengua">en <?= iacat_e($idiomes[$idioma] ?? 'una altra llengua') ?></span><?php endif; ?></p>
           <h3 class="vid__titol"><?= iacat_e($titol) ?></h3>
+<?php if ($noticia === '' && $pecaVideo !== ''): ?>
+          <p class="vid__noticia"><span>L'article</span> <a href="/<?= iacat_e($pecaVideo) ?>"><?= iacat_e(trim((string) ($v['pecaTitol'] ?? '')) ?: 'Llegeix-lo a IA.cat') ?></a></p>
+<?php endif; ?>
 <?php if ($noticia !== ''): ?>
           <p class="vid__noticia"><span>La notícia</span> <a href="/article.php?slug=<?= iacat_e($noticia) ?>"><?= iacat_e(trim((string) ($v['noticiaTitol'] ?? '')) ?: 'Llegeix-la a IA.cat') ?></a></p>
 <?php endif; ?>

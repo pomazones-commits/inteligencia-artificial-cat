@@ -24,6 +24,7 @@
     .article-body-clean p.tribuna-origen { margin-top: 34px; padding-top: 16px; border-top: 1px solid #e3e7ef; color: #5d6472; font-size: 14px; }
     .article-body-clean p.tribuna-origen a { word-break: break-word; }
   </style>
+  <link rel="stylesheet" href="./video.css?v=2026100601a">
   <script defer src="./shared.js?v=2026120601"></script>
   <link rel="stylesheet" href="./agora-crida.css?v=2026101402">
   <script defer src="./agora-crida.js?v=2026101402"></script>
@@ -65,6 +66,7 @@
   <script src="./empresa.js?v=2026121206p"></script>
   <script src="./peces.js?v=2026112401b"></script>
   <script src="./lector.js?v=2026102201b"></script>
+  <script src="./video.js?v=2026121301a"></script>
   <script>
     (function () {
       // «Veus d'empresa» (15.10.2026): una sola llista (empresa.js), de la més recent a
@@ -184,6 +186,8 @@
         ambEnllacos(origen, String(t.origin));
         cos.appendChild(origen);
       }
+      // Vídeo relacionat (13.12.2026): camp «video» de la peça o assignat per videos.yml (peca.php l'injecta).
+      if (window.IAVideo) window.IAVideo.pinta(document.getElementById('cos'), t.video);
       // Compartir: sempre l'adreça fixa de la peça (/empresa/<id>), que no canvia
       // quan se n'arxiva una de nova. També passa a ser la canònica.
       var pagina = (window.IAPeces && window.IAPeces.url('empresa', t, llista)) ||

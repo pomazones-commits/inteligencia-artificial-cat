@@ -46,6 +46,29 @@ $html = is_file($fitxer) ? (string) file_get_contents($fitxer) : '';
 if ($html === '') { http_response_code(500); exit; }
 
 $item = $peca['item'];
+// Vídeo relacionat (13.12.2026): si la peça no porta camp «video», el que la sessió
+// editorial li ha lligat a data/videos.json (workflow videos.yml, camp "peca" = "<tipus>/<id>").
+if (empty($item['video']) && is_file(__DIR__ . '/data/videos.json')) {
+    $videosRecollits = json_decode((string) file_get_contents(__DIR__ . '/data/videos.json'), true);
+    foreach ((array) ($videosRecollits['videos'] ?? []) as $recollit) {
+        if (!is_array($recollit) || ($recollit['peca'] ?? '') !== $tipus . '/' . $peca['id']) { continue; }
+        $vid = (string) ($recollit['id'] ?? '');
+        if (!preg_match('/^[A-Za-z0-9_-]{11}$/', $vid)) { continue; }
+        $canalId = (string) ($recollit['canalId'] ?? '');
+        $canalUrl = (string) ($recollit['canalUrl'] ?? '');
+        $item['video'] = [
+            'id' => $vid,
+            'titol' => (string) ($recollit['titol'] ?? ''),
+            'canal' => (string) ($recollit['canal'] ?? ''),
+            'canalUrl' => preg_match('#^https://(www\.)?youtube\.com/#', $canalUrl) ? $canalUrl
+                : (preg_match('/^UC[A-Za-z0-9_-]{22}$/', $canalId) ? 'https://www.youtube.com/channel/' . $canalId : ''),
+            'idioma' => (string) ($recollit['idioma'] ?? 'en'),
+            'resum' => (string) ($recollit['resum'] ?? ''),
+            'miniatura' => is_file(__DIR__ . '/assets/videos/' . $vid . '.jpg') ? '/assets/videos/' . $vid . '.jpg' : '',
+        ];
+        break;
+    }
+}
 $titolPagina = $peca['titol'] . ' · intel·ligència artificial.cat';
 $descripcio = trim(preg_replace('/\s+/', ' ', (string) preg_replace('/\*{1,2}(?=\S)([^*\n]*?\S)\*{1,2}/u', '$1', (string) $peca['resum'])) ?? ''); // sense asteriscs de cursiva (22.11.2026)
 if ($descripcio === '') { $descripcio = $seccio['nom'] . ' a intel·ligènciaartificial.cat.'; }

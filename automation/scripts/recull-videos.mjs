@@ -26,6 +26,14 @@
 //      la secció no demani res a servidors de Google abans que el lector faci
 //      clic (avís legal: el web no envia l'adreça IP dels lectors a tercers).
 //
+//   6. (13.12.2026) Accepta també vídeos de FORA de la llista tancada que la
+//      sessió editorial hagi triat entre els candidats de cerca-videos.mjs (o
+//      que en Rafael hagi demanat): es comproven amb l'oEmbed de YouTube (títol
+//      i canal reals) i s'hi afegeixen amb "grup": "relacionat". I es poden
+//      lligar a peces dels col·laboradors amb "objectiu": "tribuna:<id>",
+//      "estudis:<id>" o "empresa:<id>" (camp "peca" = "<tipus>/<id>"; peca.php
+//      el mostra sota el text). Sense sostre: un vídeo per notícia o peça.
+//
 // Només reescriu videos.json si la llista ha canviat (no hi ha commits buits).
 // MAI no atura res: si un canal no respon, se'n conserven els vídeos que ja hi
 // havia i acaba amb codi 0.
@@ -202,7 +210,8 @@ export function fusiona(existents, nous, { ara = new Date(), dies = DIES_FINESTR
   for (const v of Array.isArray(existents) ? existents : []) {
     if (!videoValid(v) || exclou.has(v.id)) continue;
     const t = Date.parse(v.publicat);
-    if (t < (v.noticia ? limitEnllacats : limitSolts)) continue;
+    // Els vídeos relacionats (de qualsevol canal) només hi són perquè estan lligats: no caduquen per data.
+    if (v.grup !== 'relacionat' && t < ((v.noticia || v.peca) ? limitEnllacats : limitSolts)) continue;
     perId.set(v.id, { ...v });
   }
   for (const v of nous) {
@@ -214,12 +223,12 @@ export function fusiona(existents, nous, { ara = new Date(), dies = DIES_FINESTR
     perId.set(v.id, {
       ...v,
       ...(anterior.noticia ? { idioma: anterior.idioma } : {}),
-      ...pick(anterior, ['noticia', 'noticiaTitol', 'resum', 'miniatura'])
+      ...pick(anterior, ['noticia', 'noticiaTitol', 'peca', 'pecaTitol', 'resum', 'miniatura'])
     });
   }
   const tots = [...perId.values()].sort(ordre);
-  const solts = tots.filter(v => !v.noticia).slice(0, MAX_SOLTS);
-  const enllacats = tots.filter(v => v.noticia).slice(0, MAX_ENLLACATS);
+  const solts = tots.filter(v => !v.noticia && !v.peca).slice(0, MAX_SOLTS);
+  const enllacats = tots.filter(v => v.noticia || v.peca).slice(0, MAX_ENLLACATS);
   return [...solts, ...enllacats].sort(ordre);
 }
 
@@ -272,24 +281,115 @@ function deslligaAltres(videos, slug, idQueEsQueda) {
  * noticies: Map slug → { title, video? } (les notícies publicades).
  * Retorna { aplicades, rebutjades } i modifica `videos` al seu lloc.
  */
-export function aplicaAssignacions(videos, assignacions, noticies) {
+export function aplicaAssignacions(videos, assignacions, noticies, peces = new Map()) {
   const perId = new Map(videos.map(v => [v.id, v]));
   const aplicades = [];
   const rebutjades = [];
   for (const a of Array.isArray(assignacions) ? assignacions : []) {
     if (!a || typeof a !== 'object') continue;
     const id = youtubeId(String(a.video ?? a.id ?? a.url ?? ''));
-    const slug = String(a.slug || '').trim();
-    if (!id || !perId.has(id)) { rebutjades.push(`${id || a.video || '?'} → no és a la llista de vídeos recollits`); continue; }
+    const objectiu = objectiuDe(a);
+    if (objectiu && !objectiu.startsWith('noticia:')) {
+      // Peça d'un col·laborador (13.12.2026).
+      const clau = objectiu.replace(':', '/');
+      if (!id || !perId.has(id)) { rebutjades.push(`${id || a.video || '?'} → no s'ha pogut comprovar a YouTube`); continue; }
+      if (!peces.has(objectiu)) { rebutjades.push(`${id} → «${objectiu}» no és cap peça publicada`); continue; }
+      const v = perId.get(id);
+      if ((v.noticia) || (v.peca && v.peca !== clau)) { rebutjades.push(`${id} → ja està lligat a «${v.noticia || v.peca}»`); continue; }
+      if (peces.get(objectiu).video && peces.get(objectiu).video !== id) { rebutjades.push(`${id} → «${objectiu}» ja porta un altre vídeo`); continue; }
+      for (const altre of videos) if (altre.peca === clau && altre.id !== id) { delete altre.peca; delete altre.pecaTitol; delete altre.resum; }
+      v.peca = clau;
+      v.pecaTitol = String(peces.get(objectiu).title || '').slice(0, 220);
+      if (a.resum) v.resum = String(a.resum).replace(/\s+/g, ' ').trim().slice(0, 600);
+      const idioma = String(a.idioma || '').toLowerCase();
+      if (/^[a-z]{2}$/.test(idioma)) v.idioma = idioma;
+      aplicades.push(`${id} → ${clau}`);
+      continue;
+    }
+    const slug = objectiu ? objectiu.slice('noticia:'.length) : String(a.slug || '').trim();
+    if (!id || !perId.has(id)) { rebutjades.push(`${id || a.video || '?'} → no és a la llista ni s'ha pogut comprovar a YouTube`); continue; }
     if (!noticies.has(slug)) { rebutjades.push(`${id} → «${slug}» no és cap notícia publicada`); continue; }
     const v = perId.get(id);
-    if (v.noticia && v.noticia !== slug) { rebutjades.push(`${id} → ja està lligat a «${v.noticia}»`); continue; }
+    if ((v.noticia && v.noticia !== slug) || v.peca) { rebutjades.push(`${id} → ja està lligat a «${v.noticia || v.peca}»`); continue; }
     if (noticies.get(slug).video && noticies.get(slug).video !== id) { rebutjades.push(`${id} → «${slug}» ja porta un altre vídeo`); continue; }
     deslligaAltres(videos, slug, id);
     lliga(v, slug, noticies.get(slug).title, a.resum, String(a.idioma || '').toLowerCase());
     aplicades.push(`${id} → ${slug}`);
   }
   return { aplicades, rebutjades };
+}
+
+const OBJECTIU_RE = /^(noticia|tribuna|estudis|empresa):[a-z0-9][a-z0-9-]{0,200}$/;
+export function objectiuDe(a) {
+  const o = String(a?.objectiu || '').trim();
+  return OBJECTIU_RE.test(o) ? o : '';
+}
+
+/** «hace 3 días», «3 days ago», «fa 2 setmanes» → data aproximada (ISO); si no s'entén, ara. */
+export function dataAproximada(text, ara = new Date()) {
+  const t = String(text || '').toLowerCase();
+  const m = t.match(/(\d+)\s*(segon|second|segundo|minut|minuto|hora|hour|dia|día|day|setman|semana|week|mes|month|any|año|year)/);
+  if (!m) return ara.toISOString();
+  const n = Number(m[1]);
+  const u = m[2];
+  const dies = /segon|second|segundo|minut|minuto|hora|hour/.test(u) ? 0
+    : /dia|día|day/.test(u) ? n : /setman|semana|week/.test(u) ? 7 * n
+    : /mes|month/.test(u) ? 30 * n : 365 * n;
+  return new Date(ara.getTime() - dies * DIA).toISOString();
+}
+
+/**
+ * Vídeos assignats que no són a la llista tancada (13.12.2026): es comproven
+ * amb l'oEmbed de YouTube (si no hi és o no deixa incrustar-lo, no entra) i
+ * s'afegeixen a `videos` amb "grup": "relacionat". `candidats`: Map id → dades
+ * de la cerca (canal, canalUrl, canalId, publicat, descripcio), si n'hi ha.
+ */
+export async function incorporaRelacionats(videos, assignacions, { candidats = new Map(), exclou = new Set(), oembed = oembedYoutube, ara = new Date() } = {}) {
+  const perId = new Map(videos.map(v => [v.id, v]));
+  const afegits = [];
+  for (const a of Array.isArray(assignacions) ? assignacions : []) {
+    const id = youtubeId(String(a?.video ?? a?.id ?? a?.url ?? ''));
+    if (!id || perId.has(id) || exclou.has(id)) continue;
+    let dades;
+    try { dades = await oembed(id); } catch (error) {
+      console.warn(`::warning::Vídeo ${id}: l'oEmbed de YouTube no respon o no deixa incrustar-lo (${error.message}).`);
+      continue;
+    }
+    if (!dades || !dades.title) continue;
+    const c = candidats.get(id) || {};
+    const canalUrl = /^https:\/\/(www\.)?youtube\.com\//.test(String(dades.author_url || '')) ? dades.author_url : (c.canalUrl || '');
+    const idioma = String(a.idioma || '').toLowerCase();
+    const v = {
+      id,
+      titol: String(dades.title).slice(0, 220),
+      canal: String(dades.author_name || c.canal || '').slice(0, 120),
+      ...(/^UC[\w-]{22}$/.test(c.canalId || '') ? { canalId: c.canalId } : {}),
+      ...(canalUrl ? { canalUrl } : {}),
+      grup: 'relacionat',
+      idioma: /^[a-z]{2}$/.test(idioma) ? idioma : detectaIdioma(dades.title),
+      publicat: dataAproximada(c.publicat, ara),
+      ...(c.descripcio ? { descripcio: String(c.descripcio).slice(0, 300) } : {})
+    };
+    v.categoria = categoritza(v.titol, v.descripcio);
+    videos.push(v);
+    perId.set(id, v);
+    afegits.push(`${id} (${v.canal}: ${v.titol})`);
+  }
+  return afegits;
+}
+
+async function oembedYoutube(id) {
+  const text = await baixa(`https://www.youtube.com/oembed?url=${encodeURIComponent(`https://www.youtube.com/watch?v=${id}`)}&format=json`, { timeout: 10000 });
+  return JSON.parse(text);
+}
+
+/** Candidats de la cerca (.content-state/videos-cerca.json) → Map id → dades. */
+export function candidatsDeCerca(cerca) {
+  const out = new Map();
+  for (const c of Array.isArray(cerca?.cerques) ? cerca.cerques : []) {
+    for (const r of Array.isArray(c?.resultats) ? c.resultats : []) if (ID_RE.test(r?.id || '') && !out.has(r.id)) out.set(r.id, r);
+  }
+  return out;
 }
 
 /** Les notícies que ja porten `video` (camí del lot) queden lligades a la secció. */
@@ -406,7 +506,7 @@ function args(argv) {
   return out;
 }
 
-const CAMPS = ['id', 'titol', 'canal', 'canalId', 'grup', 'categoria', 'idioma', 'publicat', 'descripcio', 'miniatura', 'noticia', 'noticiaTitol', 'resum'];
+const CAMPS = ['id', 'titol', 'canal', 'canalId', 'canalUrl', 'grup', 'categoria', 'idioma', 'publicat', 'descripcio', 'miniatura', 'noticia', 'noticiaTitol', 'peca', 'pecaTitol', 'resum'];
 
 // Sempre els mateixos camps i en el mateix ordre: el fitxer només canvia quan
 // canvia el contingut.
@@ -473,7 +573,20 @@ export async function principal(argv = process.argv.slice(2), ara = new Date()) 
   const noticies = await carregaNoticies(resolve(arrel, o['public-dir'] || 'public'));
   const lligats = lligaVideosDeNoticies(videos, noticies);
   const assignacions = await llegeixJson(resolve(arrel, o.assignacions || 'incoming/videos-assignats.json'), []);
-  const { aplicades, rebutjades } = aplicaAssignacions(videos, assignacions, noticies);
+  // 13.12.2026: vídeos de qualsevol canal (candidats de la cerca) i peces dels col·laboradors.
+  const cerca = await llegeixJson(resolve(arrel, o.cerca || '.content-state/videos-cerca.json'), {});
+  const afegits = o.fixtures ? [] : await incorporaRelacionats(videos, assignacions, { candidats: candidatsDeCerca(cerca), exclou, ara });
+  for (const a of afegits) console.log(`Vídeo relacionat comprovat a YouTube: ${a}`);
+  const peces = new Map();
+  try {
+    const { totesPeces } = await import('./cerca-videos.mjs');
+    for (const [k, p] of await totesPeces(resolve(arrel, o['public-dir'] || 'public'))) peces.set(k, p);
+  } catch (error) { console.warn(`::warning::No s'han pogut llegir les peces dels col·laboradors (${error.message}).`); }
+  const { aplicades, rebutjades } = aplicaAssignacions(videos, assignacions, noticies, peces);
+  // Un vídeo relacionat que no ha quedat lligat a res no es queda a la secció /videos.
+  for (let i = videos.length - 1; i >= 0; i -= 1) {
+    if (videos[i].grup === 'relacionat' && !videos[i].noticia && !videos[i].peca) videos.splice(i, 1);
+  }
   for (const a of aplicades) console.log(`Lligat (assignació de la sessió editorial): ${a}`);
   for (const r of rebutjades) console.warn(`::warning::Assignació rebutjada: ${r}`);
   if (lligats) console.log(`Lligats ${lligats} vídeos que ja portava una notícia publicada.`);
@@ -489,7 +602,7 @@ export async function principal(argv = process.argv.slice(2), ara = new Date()) 
     }
   }
 
-  console.log(`Canals llegits: ${ok}/${canals.length}. Vídeos a la llista: ${videos.length} (${videos.filter(v => v.noticia).length} lligats a una notícia).`);
+  console.log(`Canals llegits: ${ok}/${canals.length}. Vídeos a la llista: ${videos.length} (${videos.filter(v => v.noticia).length} lligats a una notícia, ${videos.filter(v => v.peca).length} a una peça).`);
   if (mateixaLlista(existents, videos)) { console.log('Cap canvi: no es reescriu videos.json.'); return 0; }
   if (o['dry-run']) { console.log('--dry-run: no s\'escriu res.'); return 0; }
   const sortida = {

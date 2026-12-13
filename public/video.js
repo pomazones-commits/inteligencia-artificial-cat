@@ -103,6 +103,54 @@
     }).catch(() => plainIframe(frame, id, title));
   }
 
+  // Vídeo relacionat a una peça signada (13.12.2026): tribuna.html, estudi.html i
+  // empresa.html el pinten sota el text amb el mateix format que article.php.
+  // Tot amb el DOM, mai amb innerHTML. v = { id, titol, canal, canalUrl, idioma, resum, miniatura }.
+  const IDIOMES = { ca: 'català', en: 'anglès', es: 'castellà', fr: 'francès', de: 'alemany', it: 'italià', pt: 'portuguès' };
+  function pinta(contenidor, v, opcions = {}) {
+    if (!contenidor || !v || !/^[A-Za-z0-9_-]{11}$/.test(String(v.id || ''))) return null;
+    const titol = String(v.titol || '').trim();
+    const idioma = String(v.idioma || 'en').toLowerCase();
+    const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; return n; };
+    const enllac = (href, text) => { const a = el('a', '', text); a.href = href; a.target = '_blank'; a.rel = 'noopener noreferrer'; return a; };
+    const sec = el('section', 'iac-video');
+    sec.setAttribute('aria-labelledby', 'video-title');
+    const h = el('h2', '', opcions.encapcalament || 'Vídeo relacionat');
+    h.id = 'video-title';
+    sec.appendChild(h);
+    const frame = el('div', 'iac-video__frame');
+    const boto = el('button', 'iac-video__play');
+    boto.type = 'button';
+    boto.dataset.videoId = v.id;
+    boto.dataset.videoLang = idioma;
+    boto.dataset.videoTitle = titol || 'Vídeo de YouTube';
+    boto.setAttribute('aria-label', 'Reprodueix el vídeo' + (titol ? ': ' + titol : ''));
+    const img = document.createElement('img');
+    img.src = /^\/assets\/videos\/[A-Za-z0-9_-]{11}\.jpg$/.test(String(v.miniatura || '')) ? v.miniatura : `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`;
+    img.alt = ''; img.loading = 'lazy'; img.width = 480; img.height = 360;
+    const icona = el('span', 'iac-video__icon');
+    icona.setAttribute('aria-hidden', 'true');
+    boto.append(img, icona);
+    frame.appendChild(boto);
+    sec.appendChild(frame);
+    const meta = el('p', 'iac-video__meta');
+    if (titol) { meta.appendChild(el('strong', '', titol)); meta.appendChild(document.createTextNode(' · ')); }
+    if (v.canal) {
+      meta.appendChild(/^https:\/\/(www\.)?youtube\.com\//.test(String(v.canalUrl || '')) ? enllac(v.canalUrl, v.canal) : document.createTextNode(v.canal));
+      meta.appendChild(document.createTextNode(' · '));
+    }
+    meta.appendChild(enllac(`https://www.youtube.com/watch?v=${v.id}`, 'YouTube ↗'));
+    sec.appendChild(meta);
+    if (v.resum) sec.appendChild(el('p', 'iac-video__resum', String(v.resum)));
+    sec.appendChild(el('p', 'iac-video__nota', (idioma !== 'ca'
+      ? (IDIOMES[idioma] ? `Vídeo en ${IDIOMES[idioma]}.` : 'Vídeo en una altra llengua.') +
+        ' Els subtítols en català són la traducció automàtica de YouTube i poden trigar uns segons a sortir; si no hi surten: ⚙ Configuració › Subtítols › Traducció automàtica › Català. '
+      : '') + 'El reproductor de YouTube només es carrega quan hi fas clic.'));
+    contenidor.appendChild(sec);
+    return sec;
+  }
+  window.IAVideo = { pinta };
+
   document.addEventListener('click', event => {
     const button = event.target.closest('.iac-video__play');
     if (!button) return;

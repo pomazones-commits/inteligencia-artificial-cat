@@ -138,54 +138,65 @@ Cada imatge que es genera i es llença es paga igual que la que es publica. A l'
 
 **Al missatge del commit del lot**, afegeix una línia amb el recompte: `Imatges: N generades per M notícies` (si és el lot de les 06.05, compta-hi també la fotografia del dia). Serveix per vigilar la despesa de Gemini.
 
-## Camp opcional `video` (prova pilot del 06.10 al 20.10.2026)
+## Vídeos relacionats — notícies I peces dels col·laboradors (des del 13.12.2026, decisió d'en Rafael)
 
-Una notícia pot portar un vídeo de YouTube que expliqui **el mateix fet**. La pàgina de l'article el mostra sota el text, amb una miniatura que només carrega el reproductor quan el lector hi fa clic. Els vídeos que no s'hagin lligat a cap notícia surten igualment a la secció **/videos**.
+Una notícia, o una peça d'un col·laborador (tribuna, conversa, estudi, Veus d'empresa, Veus de CIVICAi, Veus de l'administració…), pot portar **un vídeo de YouTube que tingui una relació estreta amb el que diu**. La pàgina el mostra sota el text, amb una miniatura que només carrega el reproductor quan el lector hi fa clic.
 
-**Fins a 6 vídeos per edició sencera (els quatre lots), i com a màxim 2 per lot** (ampliat de 3 a 6 el 06.10.2026, a petició d'en Rafael). Abans de posar-ne cap, compta a `public/news.js` quants n'han sortit avui (notícies amb camp `video`).
+**Criteris (en Rafael, 13.12.2026):**
 
-🛑 **És un sostre, no una quota.** Si un dia només n'hi ha un de bo, se'n posa un; si no n'hi ha cap, cap. Més val cap vídeo que un vídeo dubtós.
+- 🎯 **Relació estreta, no tema general.** Notícia: el vídeo tracta **el mateix fet** (la presentació d'aquell model, la peça de 3Cat sobre aquell projecte, el vídeo explicatiu d'aquell estudi). Peça d'un col·laborador: el vídeo explica **el mateix que defensa o explica la peça** (cas modèlic: «Neuralès», de Manel Sanromà, amb un vídeo divulgatiu sobre IA que es comuniquen en una llengua que no entenem), o hi surt l'autor, el seu projecte o la seva entitat parlant-ne. Un vídeo genèric «sobre IA» no hi va mai.
+- ✅ **Qualsevol canal seriós**, no només la llista tancada: mitjans, televisions, universitats, centres de recerca, institucions, empreses (sobre el seu projecte), congressos i **divulgadors amb trajectòria** (canal amb nom i identitat clars, vídeos ben fets). Preferència: primer en **català**, després castellà o anglès.
+- ⛔ **Mai:** Shorts o talls de menys d'un minut; títols esquer («NO CREURÀS…», promeses exagerades, por) quan el contingut no es pugui jutjar seriós per la descripció i el canal; canals anònims de rumors, conspiració o vídeos fets en sèrie amb veu sintètica; propaganda política; publicitat d'un producte que no és el de la peça; contingut que contradigui la peça o la font; vídeos de fa anys per a una notícia d'actualitat (per a una peça de fons, un vídeo antic però vigent sí que s'hi val). 🛑 **Més val cap vídeo que un vídeo dubtós.**
+- 🔢 **Sense sostre**: no hi ha màxim per lot ni per edició. **Un vídeo per notícia o per peça**, i només si encaixa.
+- 🛑 **Tu no has vist el vídeo**: el `resum` s'escriu a partir del títol, la descripció, el canal i la peça, sense inventar què s'hi diu ni què s'hi ensenya.
 
-### D'on surten els vídeos: NOMÉS de `public/data/videos.json` (des del 09.10.2026)
+### Com es troben: dues fonts
 
-🛑 **No cerquis vídeos a la web.** La cerca amb `site:youtube.com` no funciona (l'eina ignora el filtre i no torna cap enllaç de YouTube: del 06 al 09.10.2026, zero vídeos en 60 notícies) i el teu sandbox no arriba a YouTube. En lloc d'això, el workflow `videos.yml` llegeix diverses vegades al dia el RSS dels canals oficials de la llista tancada `automation/video-channels.json` —3Cat, 3CatInfo, betevé, À Punt, IB3, el Govern, OpenAI, Anthropic, Google, Google DeepMind, AI at Meta, NVIDIA, Microsoft, BSC, UPC, *Nature*, *Science*, la Comissió Europea— i en desa els vídeos sobre IA dels últims 21 dies a `public/data/videos.json`. Com que la llista és tancada, **la fiabilitat del canal ja està garantida**: no cal comprovar-la.
+1. **La llista tancada de canals oficials** (`public/data/videos.json`, workflow `videos.yml`, RSS de 3Cat, betevé, À Punt, IB3, el Govern, OpenAI, Anthropic, Google, DeepMind, NVIDIA, BSC, *Nature*, *Science*…): `node automation/scripts/recull-videos.mjs --candidats --dies 4`.
+2. **La cerca a YouTube (nova)**: ni la teva cerca web ni el teu sandbox no arriben a YouTube, però GitHub Actions sí. Va en dues passes:
+   - **Demanes les cerques.** Escriu **`incoming/videos-cerques.json`** (sobreescriu-lo cada lot; `[]` si no cal cap cerca):
+     ```json
+     [
+       { "objectiu": "noticia:<slug>", "consultes": ["GPT-6.3 Astra presentación", "OpenAI GPT-6.3 Astra"] },
+       { "objectiu": "tribuna:<id>", "consultes": ["neuralese inteligencia artificial"] }
+     ]
+     ```
+     `objectiu`: `noticia:<slug>` o, per a les peces, `tribuna:<id>`, `estudis:<id>` o `empresa:<id>` (l'`<id>` de la seva adreça fixa; les converses i les Veus de CIVICAi i de l'administració són `tribuna:` o `estudis:` segons el fitxer on viuen). Com a molt 4 consultes per objectiu i unes 40 en total per lot. Consultes **curtes i concretes** (2-6 paraules: el nom del projecte, de l'autor, de l'entitat, el concepte central), en la llengua on és més probable que hi hagi vídeo (català per a coses d'aquí, castellà o anglès per a temes globals). El workflow `videos.yml` les fa després del lot i en desa els candidats a `.content-state/videos-cerca.json` (10 dies).
+   - **Tries al lot següent.** Executa **`node automation/scripts/cerca-videos.mjs --llista`**: surten les notícies dels últims 3 dies i les peces dels col·laboradors dels últims 10 dies **sense vídeo**, i sota cadascuna els candidats trobats (identificador, canal, ✔ si el canal és verificat, durada, antiguitat, visualitzacions, títol i l'inici de la descripció). Si en un objectiu no hi ha encara cap cerca, demana-la en aquest lot.
 
-Per veure'ls, executa:
+**A cada lot, doncs:** (a) per a les 5 notícies del lot, mira primer la llista tancada (si hi ha un vídeo del mateix fet, posa'l directament al camp `video` de la notícia, format de sota) i, si no n'hi ha, demana'n la cerca; (b) per a les **peces dels col·laboradors publicades avui** (o que no tinguin cap cerca encara), demana'n la cerca; (c) amb la sortida de `--llista`, lliga els vídeos bons que hi hagi.
 
-```
-node automation/scripts/recull-videos.mjs --candidats --dies 4
-```
+### Com es lliguen: `incoming/videos-assignats.json`
 
-Surt una línia per vídeo: data, identificador, llengua, canal i títol (i «ja lligat a …» si ja té notícia). Si vols el detall, cada vídeo de `videos.json` porta també l'inici de la descripció (`descripcio`).
-
-Per a cada una de les 5 notícies del lot, mira si algun d'aquests vídeos tracta **exactament el mateix fet** (no el tema en general: una notícia sobre el model nou d'OpenAI → el vídeo de presentació d'aquest model, no un altre vídeo d'OpenAI). On n'hi sol haver: **llançaments i presentacions**, **notícies catalanes** (peça de 3Cat, betevé, À Punt o IB3; si el mateix fet té vídeo en català, tria aquest) i **ciència** (vídeo explicatiu del centre o de la revista). Les notícies d'economia i d'inversions rarament en tenen cap.
-
-### Vídeos que arriben tard → `incoming/videos-assignats.json`
-
-Les peces de les televisions, els vídeos explicatius i les gravacions de congressos solen arribar **hores o dies després** de la notícia escrita. Per això, a cada lot, repassa també les notícies **ja publicades dels últims 3 dies** que no porten vídeo (`public/news.js` i `public/data/archive.json`): si a la llista hi ha un vídeo nou que tracta exactament aquell fet, lliga'ls escrivint `incoming/videos-assignats.json` (sobreescriu-lo cada lot; `[]` si no n'hi ha cap):
+Sobreescriu-lo cada lot (`[]` si no n'hi ha cap):
 
 ```json
 [
-  { "slug": "slug-de-la-noticia-ja-publicada", "video": "XXXXXXXXXXX", "idioma": "ca", "resum": "Dues o tres frases en català." }
+  { "objectiu": "noticia:<slug-de-la-noticia-ja-publicada>", "video": "XXXXXXXXXXX", "idioma": "ca", "resum": "Dues o tres frases en català." },
+  { "objectiu": "tribuna:<id-de-la-peca>", "video": "XXXXXXXXXXX", "idioma": "es", "resum": "Dues o tres frases en català." }
 ]
 ```
 
-Com a màxim **3 per lot**, i compten dins del sostre de 6 per edició. El workflow `videos.yml` només n'accepta els vídeos que siguin a la llista i les notícies que existeixin; la pàgina de l'article els mostra sense haver de tocar la notícia.
+(La forma antiga `{"slug": "<slug>", …}` per a notícies continua valent.) El workflow `videos.yml` comprova cada vídeo amb l'oEmbed de YouTube (si no existeix o no deixa incrustar-lo, queda fora), hi posa el títol i el canal reals i el desa a `public/data/videos.json`; `article.php` (notícies) i `peca.php` (peces) el mostren sense tocar la notícia ni la peça. Un vídeo assignat a una notícia o peça que no existeix no es publica enlloc. Per treure un vídeo que no hauria d'haver sortit, posa'n l'identificador a `"exclou"` d'`automation/video-channels.json`.
 
-Format (dins de la notícia, al costat dels altres camps):
+### Format del camp `video` dins d'una notícia del lot
+
+Només per a vídeos que ja tens identificats en aquest lot (llista tancada o candidats de la cerca):
 
 ```json
 "video": {
   "url": "https://www.youtube.com/watch?v=XXXXXXXXXXX",
   "idioma": "en",
-  "resum": "Dues o tres frases en català que expliquin què s'hi veu i què s'hi diu."
+  "resum": "Dues o tres frases en català que expliquin què és el vídeo i què hi trobarà el lector."
 }
 ```
 
-- `url`: `https://www.youtube.com/watch?v=` + l'identificador del vídeo de la llista.
-- `idioma`: codi de dues lletres de la llengua en què es parla (`ca`, `es`, `en`, `fr`…). Si és en una altra llengua que no és el català, la pàgina ja avisa el lector i intenta posar-li els subtítols en català.
-- `resum`: **obligatori si el vídeo no és en català**. Dues o tres frases (màxim 60 paraules) que diguin què és el vídeo i què hi trobarà el lector, perquè qui no entén la llengua sàpiga si li interessa. 🛑 **Tu no has vist el vídeo**: escriu-lo a partir del títol, de la descripció i del fet de la notícia («Presentació oficial de GPT-6 que OpenAI va emetre en directe el 7 d'octubre…»), i **no t'inventis què s'hi diu ni què s'hi ensenya**. Amb les mateixes regles de llengua que la resta de la notícia.
-- **No hi posis títol, canal ni `verificat`**: els omple sols el workflow `content-hub.yml`, que comprova a YouTube que el vídeo existeix i es pot inserir, i que llegeix el títol i el canal reals. Si el vídeo no passa la comprovació, la notícia es publica igualment, sense vídeo.
+- `url`: `https://www.youtube.com/watch?v=` + l'identificador del vídeo.
+- `idioma`: codi de dues lletres de la llengua en què es parla (`ca`, `es`, `en`, `fr`…). Si no és el català, la pàgina ja avisa el lector i intenta posar-li els subtítols en català.
+- `resum`: **obligatori si el vídeo no és en català**. Dues o tres frases (màxim 60 paraules) que diguin què és el vídeo i què hi trobarà el lector. 🛑 Escrit a partir del títol, la descripció i la peça, sense inventar què s'hi diu. Amb les mateixes regles de llengua que la resta de la notícia.
+- **No hi posis títol, canal ni `verificat`**: els omple sol el workflow `content-hub.yml` (oEmbed). Si el vídeo no passa la comprovació, la notícia es publica igualment, sense vídeo.
+
+Una peça d'un col·laborador que es publica a mà o des de la cua també pot portar el camp `video` directament, amb `id`, `titol`, `canal`, `canalUrl`, `idioma` i `resum` (títol i canal reals de l'oEmbed).
 
 ## Camp opcional `seccio` (encaminament de seccions)
 
