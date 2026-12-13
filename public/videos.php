@@ -118,6 +118,6 @@ iacat_capcalera([
     <p class="seccio-nota">Encara no hi ha cap vídeo recollit. La llista s’omple sola des dels canals oficials diverses vegades al dia: torna-hi d’aquí a una estona.</p>
 <?php endif; ?>
     <p class="seccio-nota">Els subtítols en català són la traducció automàtica de YouTube i poden trigar uns segons a sortir. Si no surten: ⚙ Configuració › Subtítols › Traducció automàtica › Català. Hi trobes a faltar algun canal oficial o algun vídeo no hi hauria de ser? <a href="mailto:pomazona@gmail.com?subject=V%C3%ADdeos%20IA.cat">Escriu-nos</a>.</p>
-  <script defer src="/video.js?v=2026100601a"></script>
+  <script defer src="/video.js?v=2026121302a"></script>
 <?php
 iacat_peu();

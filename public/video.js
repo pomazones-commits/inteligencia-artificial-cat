@@ -35,25 +35,57 @@
     return apiPromise;
   }
 
+  // Demana els subtítols en català i diu si ara mateix ho són (pista pròpia en
+  // català o traducció automàtica de YouTube al català).
   function catalanCaptions(player) {
     try {
+      try { player.loadModule('captions'); } catch { /* ja carregat */ }
       const tracks = player.getOption('captions', 'tracklist') || [];
       if (!tracks.length) return false;
+      if (esCatala(player)) return true;
       const own = tracks.find(track => (track.languageCode || '').toLowerCase().startsWith('ca'));
       if (own) {
         player.setOption('captions', 'track', { languageCode: own.languageCode });
       } else {
-        // Traducció automàtica de YouTube a partir de la primera pista.
+        // Traducció automàtica de YouTube a partir de la pista original (millor
+        // la feta per persones que l'automàtica).
         const base = tracks.find(track => track.kind !== 'asr') || tracks[0];
         player.setOption('captions', 'track', {
           languageCode: base.languageCode,
           translationLanguage: { languageCode: 'ca', languageName: 'Català' }
         });
       }
-      return true;
+      return esCatala(player);
     } catch {
       return false;
     }
+  }
+
+  function esCatala(player) {
+    try {
+      const actual = player.getOption('captions', 'track') || {};
+      const tl = actual.translationLanguage && actual.translationLanguage.languageCode;
+      return String(tl || actual.languageCode || '').toLowerCase().startsWith('ca');
+    } catch {
+      return false;
+    }
+  }
+
+  // 13.12.2026 (vídeo d'OpenAI que sortia en anglès): YouTube carrega la seva
+  // pista per defecte uns segons després d'arrencar i trepitjava la nostra tria.
+  // Ara s'insisteix cada segon durant els primers 20 segons de reproducció i,
+  // un cop en català, encara es vigila 8 segons més per si YouTube la canvia.
+  // Després es deixa estar: si el lector tria una altra llengua, mana ell.
+  function vigilaCatala(player) {
+    if (player.__vigilaCatala) return;
+    player.__vigilaCatala = true;
+    let intents = 0;
+    let confirmats = 0;
+    const t = setInterval(() => {
+      intents += 1;
+      if (catalanCaptions(player)) confirmats += 1;
+      if (confirmats >= 8 || intents >= 28) clearInterval(t);
+    }, 1000);
   }
 
   function plainIframe(frame, id, title) {
@@ -79,7 +111,6 @@
     loadApi().then(YT => {
       const target = document.createElement('div');
       frame.replaceChildren(target);
-      let done = false;
       const player = new YT.Player(target, {
         host: 'https://www.youtube-nocookie.com',
         videoId: id,
@@ -94,10 +125,8 @@
             try { event.target.playVideo(); } catch { /* el navegador pot demanar un segon toc */ }
           },
           // El mòdul de subtítols es carrega quan comença el vídeo.
-          onApiChange: () => { if (!done) done = catalanCaptions(player); },
-          onStateChange: event => {
-            if (!done && event.data === 1) setTimeout(() => { if (!done) done = catalanCaptions(player); }, 800);
-          }
+          onApiChange: () => { catalanCaptions(player); },
+          onStateChange: event => { if (event.data === 1) vigilaCatala(player); }
         }
       });
     }).catch(() => plainIframe(frame, id, title));
