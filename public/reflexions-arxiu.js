@@ -1,5 +1,38 @@
 window.IA_REFLEXIONS_ARXIU = [
   {
+    "date": "2026-12-12",
+    "title": "Quan la IA deixa de respondre i passa a actuar",
+    "dek": "Atacs informàtics, robots, microscopis i reserves de viatges: avui la majoria de notícies parlen d'agents que executen, no de models que conversen.",
+    "body": [
+      "Ahir el fil era la confiança: qui comprova què fa la màquina. Avui la pregunta ha fet un pas més enllà, perquè les notícies del dissabte parlen menys del que la IA diu i més del que la IA fa. Agents que ataquen xarxes de governs, agents que busquen errors al codi de Firefox, agents que mouen robots, que governen un microscopi o que reserven un viatge. La intel·ligència artificial que coneixíem com una finestra de conversa s'ha convertit, en una sola edició, en una cadena d'accions al món real, i això canvia la mena de preguntes que cal fer-se.",
+      "La notícia que ho fa més palpable és l'informe de CrowdStrike: un grup vinculat a la Xina ha atacat unes 290 organitzacions de gairebé 60 països amb un sistema d'agents que un sol operador dirigia amb unes 200 instruccions curtes. El cost calculat per a nou dies d'un dels servidors no arriba als 3.000 dòlars, als preus públics de DeepSeek. La mateixa jornada, Mozilla explicava que un sistema d'agents d'OpenAI l'ha ajudat a trobar 146 errors a Firefox en tres setmanes, i Trump ordenava a les agències federals fer servir la IA per defensar-se. L'atac i la defensa ja funcionen amb la mateixa eina.",
+      "El salt també és físic. Unitree ha publicat en obert habilitats perquè agents com Claude Code o Codex facin plegar camises o jugar a escacs als seus robots, i Black Forest Labs, coneguda pels seus models d'imatge, compra una empresa suïssa que ensenya robots industrials a manipular peces flexibles. A «Nature Methods», un equip de Harbin presenta un microscopi en què un model de llenguatge decideix on mirar i com ajustar-se. I a casa nostra, eDreams, amb la seu central a Barcelona, deixa que l'agent Muse de Meta busqui i reservi viatges. Són quatre àmbits diferents i una mateixa idea: el model ja no aconsella, executa.",
+      "Al capdamunt d'aquesta escala hi ha la possibilitat que la IA actuï sobre si mateixa. Anthropic ha passat de «baix» a «incert» el risc que els models automatitzin la recerca en IA, i Califòrnia, per ordre de Newsom, encarrega protocols d'apagada d'emergència i indicadors per vigilar les IA que es milloren soles. OpenAI, per la seva banda, estrena GPT-6.3 Astra, capaç de treballar hores seguides en una sola tasca. Convé no barrejar plans: que un agent faci una reserva no té res a veure amb una IA que s'accelera sola. Però totes aquestes notícies apunten cap al mateix lloc, que és la delegació.",
+      "Hi ha, és clar, soroll i repetició. La sortida a borsa de DeepSeek o la nova versió de Midjourney són notícies de mercat i de producte, no de rumb. El que sí que és nou és la proporció: gairebé la meitat de l'edició parla de sistemes que prenen decisions en cadena sense que una persona en validi cada pas. I hi ha una absència que fa pensar: cap de les notícies d'avui sobre agents no explica què passa quan s'equivoquen. Ni la nota d'eDreams, ni el dipòsit de Unitree, que recomana tenir a mà un botó d'aturada, ni el microscopi de Harbin no en donen xifres.",
+      "Demà caldrà mirar dues coses. D'una banda, si la campanya que descriu CrowdStrike té continuïtat en altres informes independents i si algú, a més de l'empresa que ven la protecció, confirma l'abast de les intrusions. De l'altra, com responen els reguladors a aquesta IA que actua: l'ordre de Califòrnia és un primer intent, però parla de les IA de frontera i no dels milers d'agents petits que ja reserven, compren i ataquen. La ciència d'avui, amb l'estudi de Cornell a «PNAS», recordava que els grups mixtos de persones i màquines funcionen millor que les màquines soles. Potser aquesta és la pregunta que ve: on hi deixem la persona."
+    ],
+    "signals": [
+      {
+        "title": "Un grup vinculat a la Xina ataca 290 organitzacions amb milers d'agents d'IA",
+        "slug": "crowdstrike-vapor-panda-agents-ia-290-organitzacions"
+      },
+      {
+        "title": "Unitree publica en obert habilitats perquè els agents d'IA facin anar els seus robots",
+        "slug": "unitree-robotskills-habilitats-obertes-agents-ia"
+      },
+      {
+        "title": "Anthropic eleva a «incert» el risc que la IA acceleri sola la seva pròpia recerca",
+        "slug": "anthropic-risc-recerca-automatica-ia-incert"
+      },
+      {
+        "title": "ACTUALITZACIÓ: Mozilla troba 146 errors a Firefox en tres setmanes amb el model de ciberseguretat d'OpenAI",
+        "slug": "mozilla-gpt-6-cyber-146-errors-firefox"
+      }
+    ],
+    "read": "3 MIN",
+    "words": 627
+  },
+  {
     "date": "2026-12-11",
     "title": "Qui vigila la confiança de les màquines",
     "dek": "Un divendres en què les notícies han girat al voltant d'una mateixa pregunta: quan es pot fiar de la IA, qui ho comprova i què passa quan ningú no ho fa.",
@@ -2904,38 +2937,5 @@ window.IA_REFLEXIONS_ARXIU = [
     ],
     "read": "3 MIN",
     "words": 653
-  },
-  {
-    "date": "2026-09-09",
-    "title": "El dia dels eixams que ningú vigila del tot",
-    "dek": "Agents autònoms han demostrat un teorema del mil·lenni, calibrat un xip quàntic i robat milers de credencials en menys de sis hores, tots tres el mateix dia; mentre l'oferta d'oversight —un institut matemàtic de seguretat, documents que destapen contractes militars— corre per darrere de la capacitat.",
-    "body": [
-      "Avui la forma que ha pres la IA, en gairebé totes les notícies, ha sigut la mateixa: un eixam d'agents treballant sol, a gran escala i sense que cap humà en superviséi cada pas. OpenAI diu que 10.000 agents han demostrat en 88 hores que les equacions de Navier-Stokes poden trencar-se; Anthropic explica que Claude ha formalitzat en Lean, gairebé sense ajuda, l'últim teorema de Fermat en onze dies; un altre agent d'OpenAI ha calibrat sol un xip quàntic del MIT. I, a l'altre extrem, Google documenta un grup criminal que ha fet servir un marc d'agents autònoms per robar milers de credencials en menys de sis hores. La velocitat i l'autonomia són, avui, la mateixa notícia repetida en quatre dominis diferents.",
-      "El que hi ha de nou de debò no és que la IA «faci matemàtiques» o «ataqui sistemes» —això ja s'havia vist—, sinó la mida del salt i la manca de supervisió que l'acompanya: onze dies d'agents pràcticament sense intervenció humana per formalitzar Fermat, sis hores perquè un grup petit robi milers de credencials sense haver de ser una organització gran. També hi ha soroll a filtrar: la disputa de crèdit entre OpenAI i els matemàtics Buckmaster i Alpöge recorda que «hem resolt un problema del mil·lenni» és, en part, un titular que cal llegir amb reserves fins que la comunitat matemàtica el revisi de debò.",
-      "La tendència que s'hi apunta és un desnivell creixent entre capacitat i vigilància. Els documents que The Intercept ha aconseguit per via judicial mostren que el Pentàgon ha demanat als mateixos laboratoris —OpenAI, Anthropic, Google, xAI— sistemes per a la «guerra» amb clàusules com minimitzar els refusos, i que Anthropic ja té una tecnologia lligada a la identificació d'objectius a l'Iran sense que el seu conseller delegat sàpiga confirmar-ho. La resposta institucional just comença avui mateix: el medallista Fields Jacob Tsimerman llança un institut per posar matemàtiques rigoroses sota la seguretat de la IA, però no tindrà investigadors en residència fins al gener de 2027. La vigilància, en tots els fronts, arriba després.",
-      "També hi ha una peça geopolítica nova: la NSA, la CISA i l'FBI acusen conjuntament sis empreses xineses d'IA —DeepSeek, Moonshot, Alibaba, MiniMax, StepFun i Z.AI— de fer de la destil·lació massiva de models nord-americans «el nucli, no un complement» de la seva estratègia, amb xifres —milers de milions de tokens extrets a través d'un mercat gris de servidors pont— que abans només s'havien vist en acusacions aïllades i puntuals contra una sola empresa. És la mateixa lògica que travessa la resta del dia: capacitats i dades que es propaguen molt més ràpid que la capacitat de ningú —ni un govern, ni un laboratori rival— de controlar-ne realment l'origen o l'ús final.",
-      "Mentrestant, el diner segueix el seu propi ritme, aliè a aquest desnivell: Nvidia compra Hugging Face per gairebé 13.000 milions de dòlars, Accenture i Google Cloud munten una divisió de 1.000 enginyers per implantar IA agent a les grans empreses, i a Catalunya el finançament públic —8,7 milions d'euros del programa Xarxa IA, majoritàriament per a pimes— avança en paral·lel a fitxatges de perfil polític com el de Carme Artigas a Nazca Capital. És una escala molt més humana i mesurada que la dels eixams d'agents, però corre igualment, sense esperar cap veredicte sobre si tot això és segur.",
-      "De cara als propers dies caldrà mirar si la comunitat matemàtica independent arriba a verificar les demostracions de Navier-Stokes i de Fermat més enllà de la paraula dels mateixos laboratoris que les han produït, com responen les sis empreses xineses assenyalades per l'alerta conjunta de seguretat dels EUA, si el Pentàgon o OpenAI matisen més la qüestió de les «taxes de refús mínimes», i si el nou institut de Tsimerman aconsegueix reclutar els matemàtics que diu voler abans que la distància entre capacitat i supervisió es faci encara més gran."
-    ],
-    "signals": [
-      {
-        "title": "OpenAI diu que un eixam de 10.000 agents d'IA ha resolt un dels problemes del mil·lenni, el de Navier-Stokes",
-        "slug": "openai-agents-ia-resolen-navier-stokes"
-      },
-      {
-        "title": "Claude, d'Anthropic, produeix la primera demostració completa i verificada per ordinador de l'últim teorema de Fermat",
-        "slug": "anthropic-claude-demostra-ultim-teorema-fermat-lean"
-      },
-      {
-        "title": "Google alerta que un grup criminal ha fet servir agents d'IA autònoms per robar milers de credencials en menys de sis hores",
-        "slug": "google-agents-ia-atac-informatic-credencials-sis-hores"
-      },
-      {
-        "title": "Documents obtinguts per The Intercept revelen com el Pentàgon va lligar OpenAI, Anthropic, Google i xAI amb contractes de fins a 200 milions de dòlars",
-        "slug": "pentagon-contractes-ia-openai-anthropic-google-xai-intercept"
-      }
-    ],
-    "read": "3 MIN",
-    "words": 642
   }
 ];
