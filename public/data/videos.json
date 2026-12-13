@@ -1,6 +1,6 @@
 {
  "nota": "GENERAT per automation/scripts/recull-videos.mjs (workflow videos.yml). No l'editis a mà: per treure un vídeo, posa'n l'identificador a \"exclou\" d'automation/video-channels.json.",
- "actualitzat": "2026-12-13T09:18:11.362Z",
+ "actualitzat": "2026-12-13T13:16:36.956Z",
  "canals": 19,
  "videos": [
   {
@@ -1828,6 +1828,54 @@
    "resum": "Peça de Reuters en castellà de fa uns mesos sobre els preparatius de DeepSeek per sortir a borsa a la Xina, el pas que ara concreta a Xangai."
   },
   {
+   "id": "RTm-U53tJ4w",
+   "titol": "Mississippi homeowners decry noisy data center plant: \"I feel like I'm being tortured\"",
+   "canal": "CBS News",
+   "canalId": "UC8p1vwvWtl6T73JiExfWs1g",
+   "canalUrl": "https://www.youtube.com/@CBSNews",
+   "grup": "relacionat",
+   "categoria": "maquinari",
+   "idioma": "en",
+   "publicat": "2026-08-15T09:18:11.362Z",
+   "descripcio": "Residents of Southaven, Mississippi, are sounding off about a data center plant powering Elon Musk's xAI data centers in the area ...",
+   "miniatura": "/assets/videos/RTm-U53tJ4w.jpg",
+   "noticia": "spacex-mur-19-metres-central-colossus-soroll",
+   "noticiaTitol": "SpaceX aixecarà un mur de 19 metres contra el soroll de la central de Colossus",
+   "resum": "Reportatge breu de CBS News, en anglès, amb veïns de Mississipí que es queixen del soroll de la central de gas que alimenta el centre de dades de l'empresa d'IA d'Elon Musk, el mateix problema que ara SpaceX vol tapar amb un mur."
+  },
+  {
+   "id": "R8AkZyYtor8",
+   "titol": "Mesa 2: \"Uso de la IA en la gestión algorítmica del trabajo\" y Conclusiones",
+   "canal": "Ministerio Trabajo y Economía Social",
+   "canalId": "UCUharbH_KVLUpHl6MUsKhyw",
+   "canalUrl": "https://www.youtube.com/@Empleogob",
+   "grup": "relacionat",
+   "categoria": "altres",
+   "idioma": "es",
+   "publicat": "2026-07-16T09:18:11.362Z",
+   "descripcio": "VI CONFERENCIA IBEROAMERICANA MINISTERIAL DE TRABAJO Centro Niemeyer, Avilés, España 2 de julio de 2026.",
+   "miniatura": "/assets/videos/R8AkZyYtor8.jpg",
+   "peca": "tribuna/reyes-solaz-ugt-de-catalunya-la-tecnologia-pot-ajudar-a-decidir-millor-pero-no",
+   "pecaTitol": "Reyes Solaz (UGT de Catalunya): «La tecnologia pot ajudar a decidir millor, però no pot diluir la responsabilitat humana»",
+   "resum": "Taula rodona d'unes jornades del Ministeri de Treball i Economia Social, en castellà, dedicada a l'ús de la IA en la gestió algorítmica de la feina, el tema central de l'entrevista amb la UGT de Catalunya."
+  },
+  {
+   "id": "Aw7iQjKAX2k",
+   "titol": "GraphRAG vs. Traditional RAG: Higher Accuracy & Insight with LLM",
+   "canal": "IBM Technology",
+   "canalId": "UCKWaEZ-_VweaEx1j62do_vQ",
+   "canalUrl": "https://www.youtube.com/@IBMTechnology",
+   "grup": "relacionat",
+   "categoria": "altres",
+   "idioma": "en",
+   "publicat": "2025-12-13T09:18:11.362Z",
+   "descripcio": "Want to learn more about Want to learn more about Generative AI + Machine Learning? Read the ebook here ...",
+   "miniatura": "/assets/videos/Aw7iQjKAX2k.jpg",
+   "peca": "empresa/la-informacio-bona-es-la-d-avui",
+   "pecaTitol": "La informació bona és la d’avui",
+   "resum": "Explicació d'IBM Technology, en anglès, sobre la diferència entre la recuperació de documents habitual (RAG) i la que es basa en un graf de coneixement (GraphRAG), el contrast entre una pila de text i un coneixement estructurat que planteja aquest article."
+  },
+  {
    "id": "W6iNv3YHNac",
    "titol": "AI Leaders Debate Progress, Safety, and Global Impact at TIME100 Summit",
    "canal": "TIME",
@@ -1905,54 +1953,6 @@
    "peca": "tribuna/andres-pedreno-universitat-d-alacant-la-cursa-de-la-ia-ja-es-cosa-de-dos-i",
    "pecaTitol": "Andrés Pedreño (Universitat d’Alacant): «La cursa de la IA ja és cosa de dos, i Europa la comenta des de la grada»",
    "resum": "Presentació a la Fundación LAB Mediterráneo del llibre d'Andrés Pedreño i Luis Moreno «Europa frente a EEUU y China», sobre l'aposta per la IA que Europa havia de fer per no quedar enrere davant dels Estats Units i la Xina."
-  },
-  {
-   "id": "RTm-U53tJ4w",
-   "titol": "Mississippi homeowners decry noisy data center plant: \"I feel like I'm being tortured\"",
-   "canal": "CBS News",
-   "canalId": "UC8p1vwvWtl6T73JiExfWs1g",
-   "canalUrl": "https://www.youtube.com/@CBSNews",
-   "grup": "relacionat",
-   "categoria": "maquinari",
-   "idioma": "en",
-   "publicat": "2026-08-15T09:18:11.362Z",
-   "descripcio": "Residents of Southaven, Mississippi, are sounding off about a data center plant powering Elon Musk's xAI data centers in the area ...",
-   "miniatura": "/assets/videos/RTm-U53tJ4w.jpg",
-   "noticia": "spacex-mur-19-metres-central-colossus-soroll",
-   "noticiaTitol": "SpaceX aixecarà un mur de 19 metres contra el soroll de la central de Colossus",
-   "resum": "Reportatge breu de CBS News, en anglès, amb veïns de Mississipí que es queixen del soroll de la central de gas que alimenta el centre de dades de l'empresa d'IA d'Elon Musk, el mateix problema que ara SpaceX vol tapar amb un mur."
-  },
-  {
-   "id": "Aw7iQjKAX2k",
-   "titol": "GraphRAG vs. Traditional RAG: Higher Accuracy & Insight with LLM",
-   "canal": "IBM Technology",
-   "canalId": "UCKWaEZ-_VweaEx1j62do_vQ",
-   "canalUrl": "https://www.youtube.com/@IBMTechnology",
-   "grup": "relacionat",
-   "categoria": "altres",
-   "idioma": "en",
-   "publicat": "2025-12-13T09:18:11.362Z",
-   "descripcio": "Want to learn more about Want to learn more about Generative AI + Machine Learning? Read the ebook here ...",
-   "miniatura": "/assets/videos/Aw7iQjKAX2k.jpg",
-   "peca": "empresa/la-informacio-bona-es-la-d-avui",
-   "pecaTitol": "La informació bona és la d’avui",
-   "resum": "Explicació d'IBM Technology, en anglès, sobre la diferència entre la recuperació de documents habitual (RAG) i la que es basa en un graf de coneixement (GraphRAG), el contrast entre una pila de text i un coneixement estructurat que planteja aquest article."
-  },
-  {
-   "id": "R8AkZyYtor8",
-   "titol": "Mesa 2: \"Uso de la IA en la gestión algorítmica del trabajo\" y Conclusiones",
-   "canal": "Ministerio Trabajo y Economía Social",
-   "canalId": "UCUharbH_KVLUpHl6MUsKhyw",
-   "canalUrl": "https://www.youtube.com/@Empleogob",
-   "grup": "relacionat",
-   "categoria": "altres",
-   "idioma": "es",
-   "publicat": "2026-07-16T09:18:11.362Z",
-   "descripcio": "VI CONFERENCIA IBEROAMERICANA MINISTERIAL DE TRABAJO Centro Niemeyer, Avilés, España 2 de julio de 2026.",
-   "miniatura": "/assets/videos/R8AkZyYtor8.jpg",
-   "peca": "tribuna/reyes-solaz-ugt-de-catalunya-la-tecnologia-pot-ajudar-a-decidir-millor-pero-no",
-   "pecaTitol": "Reyes Solaz (UGT de Catalunya): «La tecnologia pot ajudar a decidir millor, però no pot diluir la responsabilitat humana»",
-   "resum": "Taula rodona d'unes jornades del Ministeri de Treball i Economia Social, en castellà, dedicada a l'ús de la IA en la gestió algorítmica de la feina, el tema central de l'entrevista amb la UGT de Catalunya."
   }
  ]
 }
