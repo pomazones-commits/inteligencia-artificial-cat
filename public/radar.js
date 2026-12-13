@@ -2,6 +2,18 @@ window.IA_RADAR = [
   {
     "place": "Barcelona",
     "category": "IA I SOCIETAT",
+    "date": "13.12.2026",
+    "title": "La xinesa Hikvision s'instal·la a DFactory Barcelona per buscar projectes d'IA industrial",
+    "summary": "El fabricant de càmeres i sistemes de vigilància s'incorpora a l'espai d'indústria 4.0 del Consorci de la Zona Franca. Vol col·laborar amb empreses d'IA, sensors i robòtica per portar les seves solucions a les fàbriques.",
+    "detail": "DFactory Barcelona és l'espai que el Consorci de la Zona Franca de Barcelona (CZFB) va crear per reunir empreses de la indústria 4.0: intel·ligència artificial, robòtica, impressió 3D, sensors i ciberseguretat. Hi té ara un nou inquilí: Hikvision, una multinacional xinesa fundada el 2001 que va començar fabricant càmeres de vídeo i seguretat.\n\nLa directora general del CZFB, Blanca Sorigué, es va reunir divendres amb el president de Hikvision Iberia per formalitzar-ne l'entrada. Segons La Vanguardia, l'empresa vol fer servir DFactory per trobar-se amb altres tecnològiques, compartir coneixement i estudiar projectes conjunts en IA, internet de les coses i robòtica que després es puguin aplicar en entorns industrials. Hikvision combina càmeres, sensors i models d'IA propis, la família Guanlan, per analitzar processos amb vídeo, detectar canvis de temperatura amb càmeres tèrmiques, controlar accessos o identificar situacions de risc a les fàbriques.\n\nPer a DFactory és una incorporació de pes: Hikvision diu que té presència en més de 180 països i més de 59.000 treballadors, la meitat dedicats a la recerca. L'espai de la Zona Franca, que és ple, té previst passar dels 17.000 als 60.000 metres quadrats amb quatre edificis nous.\n\nLa notícia no concreta cap inversió, ni llocs de treball ni projectes signats. A més, Hikvision és una empresa controvertida: des del 2019 és a la llista negra comercial dels Estats Units per la seva relació amb la vigilància de la població uigur a Xinjiang, i diversos països limiten l'ús de les seves càmeres en edificis públics.",
+    "source": "La Vanguardia",
+    "url": "https://www.lavanguardia.com/elllobregat/sociedad/20261212/11706695/hikvision-instala-dfactory-barcelona-impulsar-inteligencia-artificial-iot-industrial.html",
+    "image": "./assets/hikvision-dfactory-barcelona-ia-industrial-20261213.jpg",
+    "slug": "hikvision-dfactory-barcelona-ia-industrial"
+  },
+  {
+    "place": "Barcelona",
+    "category": "IA I SOCIETAT",
     "date": "12.12.2026",
     "title": "eDreams deixa que l'agent d'IA de Meta busqui i reservi viatges als usuaris d'Espanya",
     "summary": "L'agència de viatges en línia, amb la seu central a Barcelona, és una de les primeres empreses connectades a Muse. L'agent compara i reserva, però demana permís a l'usuari abans de pagar.",
@@ -10,18 +22,6 @@ window.IA_RADAR = [
     "url": "https://www.edreamsodigeo.com/press-releases/2026/12/edreams-odigeo-travellers-in-spain-can-now-let-muse-metas-personal-ai-agent-organise-their-trips/",
     "image": "./assets/edreams-muse-meta-agent-reserva-viatges-20261212.jpg",
     "slug": "edreams-muse-meta-agent-reserva-viatges"
-  },
-  {
-    "place": "Barcelona",
-    "category": "IA I SOCIETAT",
-    "date": "12.12.2026",
-    "title": "Hikvision s'instal·la a DFactory Barcelona per buscar projectes d'IA industrial",
-    "summary": "La multinacional xinesa de càmeres i sensors s'incorpora al centre d'indústria 4.0 del Consorci de la Zona Franca per col·laborar amb altres empreses en IA i internet de les coses.",
-    "detail": "DFactory Barcelona és el centre d'indústria 4.0 que el Consorci de la Zona Franca de Barcelona té a la Zona Franca, on conviuen empreses de robòtica, sensors, ciberseguretat i intel·ligència artificial per fer projectes conjunts.\n\nHikvision, la multinacional xinesa de vídeo i seguretat fundada el 2001, s'hi ha incorporat aquest divendres. La directora general del Consorci, Blanca Sorigué, s'hi va reunir amb el president de Hikvision Iberia i altres responsables de la companyia. L'empresa vol fer servir DFactory com a punt de trobada amb altres tecnològiques per portar a la indústria el que anomena AIoT, la combinació d'IA i internet de les coses: vídeo intel·ligent per analitzar processos, càmeres tèrmiques que detecten canvis de temperatura, control d'accessos i detecció de situacions de perill a les plantes.\n\nPer al Consorci, és una altra multinacional que s'afegeix a l'ecosistema de DFactory. Hikvision diu que és present en més de 180 països i que té més de 59.000 treballadors, la meitat dedicats a recerca, i una família pròpia de grans models d'IA, Guanlan.\n\nL'anunci no concreta cap inversió, cap lloc de treball ni cap projecte amb data. Hikvision és una empresa controlada per l'estat xinès que els Estats Units tenen a la llista negra comercial des del 2019 per l'ús de les seves càmeres en la vigilància de la població uigur, i que el Regne Unit va retirar el 2022 dels edificis governamentals sensibles.",
-    "source": "La Vanguardia",
-    "url": "https://www.lavanguardia.com/elllobregat/sociedad/20261212/11706695/hikvision-instala-dfactory-barcelona-impulsar-inteligencia-artificial-iot-industrial.html",
-    "image": "./assets/hikvision-dfactory-barcelona-ia-industrial-20261212.jpg",
-    "slug": "hikvision-dfactory-barcelona-ia-industrial"
   },
   {
     "place": "Catalunya",
