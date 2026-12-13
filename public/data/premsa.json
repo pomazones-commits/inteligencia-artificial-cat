@@ -1,8 +1,118 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-12T20:13:02.064Z",
+ "actualitzat": "2026-12-13T05:15:40.150Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "7c9991ecde5e",
+   "mitja": "Información",
+   "font": "informacion",
+   "icona": "/assets/premsa/informacion.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La estética de la inteligencia artificial gana terreno en las calles de Alicante",
+   "url": "https://www.informacion.es/videos/alicante/2026/12/13/estetica-inteligencia-artificial-gana-terreno-137379206.html",
+   "publicat": "2026-12-13T05:01:32.000Z"
+  },
+  {
+   "id": "003889f6759f",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La IA valenciana que detecta si pagas de más por la luz",
+   "url": "https://www.levante-emv.com/economia/2026/12/13/ia-valenciana-detecta-pagas-luz-137407098.html",
+   "publicat": "2026-12-13T05:00:51.000Z"
+  },
+  {
+   "id": "4bbc01f79380",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "¿Acabará la IA con tu trabajo? Entramos en la reunión privada de expertos que estudian ese y otros escenarios",
+   "url": "https://www.elperiodico.com/es/tecnologia/20261213/ia-economia-trabajo-137303035",
+   "publicat": "2026-12-13T05:00:47.000Z"
+  },
+  {
+   "id": "d0d235d7fce3",
+   "mitja": "Información",
+   "font": "informacion-totes",
+   "icona": "/assets/premsa/informacion.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La estética de la inteligencia artificial invade Alicante: por qué todos los carteles empiezan a parecerse",
+   "url": "https://www.informacion.es/alicante/2026/12/13/estetica-inteligencia-artificial-invade-alicante-137376833.html",
+   "publicat": "2026-12-13T05:00:36.000Z"
+  },
+  {
+   "id": "3e672171b041",
+   "mitja": "El Nacional",
+   "font": "elnacional-oneconomia",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "OpenAI contrataca GPT 6.3 i Nano Banana 3",
+   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/claude-app-store-nano-banana-3-gemini-minis_1738977_102.html",
+   "publicat": "2026-12-13T04:30:00.000Z"
+  },
+  {
+   "id": "f95b60b99980",
+   "mitja": "El Nacional",
+   "font": "elnacional-oneconomia",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Enrique Oriol: \"No som conscients del moment històric que vivim amb la IA\"",
+   "url": "https://www.elnacional.cat/oneconomia/ca/entrevista/enrique-oriol-no-som-conscients-moment-historic-vivim-ia_1736859_102.html",
+   "publicat": "2026-12-13T04:30:00.000Z"
+  },
+  {
+   "id": "b2d61d0e89c4",
+   "mitja": "Segre",
+   "font": "segre",
+   "icona": "/assets/premsa/segre.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Els reptes de la IA per al català",
+   "url": "https://www.segre.com/ca/societat/261213/els-reptes-ia-per-catala_1427793.html",
+   "publicat": "2026-12-13T04:18:05.000Z"
+  },
+  {
+   "id": "e8d7d3648a32",
+   "mitja": "Diari de Tarragona",
+   "font": "diaridetarragona",
+   "icona": "/assets/premsa/diari-de-tarragona.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "El sector IA depende de una empresa neerlandesa, la única que hace las máquinas que fabrican chips",
+   "url": "https://www.diaridetarragona.com/economia/278085/sector-ia-depende-empresa-neerlandesa-unica-maquinas-fabricar-chips.html",
+   "publicat": "2026-12-13T04:00:00.000Z"
+  },
+  {
+   "id": "5a4cc195ca11",
+   "mitja": "El Punt Avui",
+   "font": "elpuntavui-societat",
+   "icona": "/assets/premsa/el-punt-avui.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "El profeta de la IA",
+   "url": "https://www.elpuntavui.cat/societat/article/15-ciencia/2697181-el-profeta-de-la-ia.html",
+   "publicat": "2026-12-13T01:00:00.000Z"
+  },
+  {
+   "id": "a8a1c55699cd",
+   "mitja": "El Punt Avui",
+   "font": "elpuntavui-societat",
+   "icona": "/assets/premsa/el-punt-avui.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Microsoft demana frens per a la IA",
+   "url": "https://www.elpuntavui.cat/societat/article/15-ciencia/2697176-microsoft-demana-frens-per-a-la-ia.html",
+   "publicat": "2026-12-13T01:00:00.000Z"
+  },
   {
    "id": "502d0a502df8",
    "mitja": "Diari de Girona",
@@ -2664,116 +2774,6 @@
    "titol": "“Hemos usado la IA para que un software que cuesta miles de euros esté disponible por menos de 250”",
    "url": "https://www.lavanguardia.com/empresas-de-vanguardia/historias-de-exito/20261206/11701789/hemos-usado-ia-software-cuesta-miles-euros-este-disponible-250.html",
    "publicat": "2026-12-06T06:00:00.000Z"
-  },
-  {
-   "id": "39ba3644b2ef",
-   "mitja": "3CatInfo",
-   "font": "3catinfo",
-   "icona": "/assets/premsa/3catinfo.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Crear un agent d'IA per tractar amb el banc i gestionar les finances, un futur que planteja dubtes",
-   "url": "https://www.3cat.cat/3catinfo/crear-un-agent-dia-per-tractar-amb-el-banc-i-gestionar-les-finances-un-futur-que-planteja-dubtes/noticia/3443884",
-   "publicat": "2026-12-06T05:57:47.000Z"
-  },
-  {
-   "id": "646319ab234e",
-   "mitja": "Diario de Mallorca",
-   "font": "diariodemallorca-totes",
-   "icona": "/assets/premsa/diario-de-mallorca.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Luis Segade, jefe de Ciberdelincuencia de la Guardia Civil de Baleares: «La IA ha hecho los ciberdelitos más accesibles a los profanos»",
-   "url": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/06/luis-segade-jefe-ciberdelincuencia-guardia-137226648.html",
-   "publicat": "2026-12-06T05:01:44.000Z"
-  },
-  {
-   "id": "bdfd16bb3fbd",
-   "mitja": "Diario de Mallorca",
-   "font": "diariodemallorca-totes",
-   "icona": "/assets/premsa/diario-de-mallorca.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "«La IA ha hecho los ciberdelitos más accesibles a los profanos»",
-   "url": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/06/ia-hecho-ciberdelitos-accesibles-profanos-137226537.html",
-   "publicat": "2026-12-06T05:01:44.000Z"
-  },
-  {
-   "id": "204cde9c7b45",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La inteligencia artificial que dice adivinar las emociones para desenmascarar al delincuente",
-   "url": "https://www.lavanguardia.com/vida/20261206/11701776/inteligencia-artificial-dice-adivinar-emociones-desenmascarar-delincuente.html",
-   "publicat": "2026-12-06T05:00:00.000Z"
-  },
-  {
-   "id": "8eb56b41abeb",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Ariane Gorin, la CEO de Expedia que quiere salvar las agencias de viaje de la IA",
-   "url": "https://cincodias.elpais.com/opinion/2026-12-06/ariane-gorin-la-ceo-de-expedia-que-quiere-salvar-las-agencias-de-viaje-de-la-ia.html",
-   "publicat": "2026-12-06T04:40:00.000Z"
-  },
-  {
-   "id": "ecc40179e4c9",
-   "mitja": "El País",
-   "font": "elpais-tec",
-   "icona": "/assets/premsa/el-pais.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "El precio oculto de delegar en la máquina: ¿está la IA arruinando lo que sabemos hacer?",
-   "url": "https://elpais.com/ciencia/2026-12-06/el-precio-oculto-de-delegar-en-la-maquina-esta-la-ia-arruinando-lo-que-sabemos-hacer.html",
-   "publicat": "2026-12-06T04:30:01.000Z"
-  },
-  {
-   "id": "4563319eb4a7",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Ibrahim Kanan (BlackRock): “El mercado infravalora el potencial de las compañías que utilizan la IA para mejorar sus negocios”",
-   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-06/ibrahim-kanan-blackrock-el-mercado-infravalora-el-potencial-de-las-companias-que-utilizan-la-ia-para-mejorar-sus-negocios.html",
-   "publicat": "2026-12-06T04:30:00.000Z"
-  },
-  {
-   "id": "c049496f83bf",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Cómo separar el grano de la paja en la IA: chips y eléctricas son las apuestas favoritas de los gestores",
-   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-06/como-separar-paja-y-grano-en-la-ia-chips-y-electricas-son-las-apuestas-favoritas-de-los-gestores.html",
-   "publicat": "2026-12-06T04:30:00.000Z"
-  },
-  {
-   "id": "dca78fbae205",
-   "mitja": "El Nacional",
-   "font": "elnacional-oneconomia",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Amazon torna, competició a l''Open Weights' i Nvidia",
-   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/amazon-torna-competicio-open-weights-nvidia_1736034_102.html",
-   "publicat": "2026-12-06T04:30:00.000Z"
-  },
-  {
-   "id": "8643f5b3a718",
-   "mitja": "Diari de Tarragona",
-   "font": "diaridetarragona",
-   "icona": "/assets/premsa/diari-de-tarragona.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "¿Alarma IA?",
-   "url": "https://www.diaridetarragona.com/opinion/itaca/277508/alarma-ia.html",
-   "publicat": "2026-12-06T04:00:00.000Z"
   }
  ]
 }
