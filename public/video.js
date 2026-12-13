@@ -1,9 +1,9 @@
 /* Vídeos associats a les notícies (prova pilot des del 06.10.2026).
  *
- * La pàgina de l'article només mostra una miniatura amb un botó. El reproductor
- * de YouTube (pesat, i amb galetes de Google) no es carrega fins que el lector
- * hi fa clic: així no alenteix la pàgina al Quest ni a l'iPad i no hi ha cap
- * galeta abans que el lector decideixi mirar el vídeo. Es fa servir el domini
+ * La pàgina de l'article mostra una miniatura amb un botó. El reproductor de
+ * YouTube (pesat) no es carrega fins que el vídeo és a la pantalla (des del
+ * 13.12.2026; abans, en fer-hi clic, i calia tocar-lo dues vegades): així no
+ * alenteix la pàgina al Quest ni a l'iPad. Es fa servir el domini
  * youtube-nocookie.com.
  *
  * Subtítols: el reproductor s'obre amb la interfície en català i els subtítols
@@ -88,48 +88,123 @@
     }, 1000);
   }
 
-  function plainIframe(frame, id, title) {
+  // 13.12.2026 (en Rafael: «s'ha d'apretar el reproductor 2 vegades»). Abans el
+  // reproductor de YouTube es creava en fer clic a la miniatura, i com que l'API
+  // es carrega de manera asíncrona, quan el vídeo era a punt el navegador ja no
+  // ho comptava com a gest del lector (l'iPad i l'iPhone no deixen mai que un
+  // iframe de YouTube arrenqui amb so sense un toc a dins): calia un segon toc al
+  // botó de YouTube. Ara el reproductor es prepara, sense arrencar, quan el vídeo
+  // entra a la pantalla, i queda amagat sota la miniatura fins que és a punt; el
+  // primer toc del lector ja cau al botó de YouTube. Si el lector fa clic abans
+  // que sigui a punt (o el navegador no té IntersectionObserver), es fa com
+  // abans: es crea amb autoplay i es demana playVideo().
+  const ALLOW = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+
+  function plainIframe(frame, id, title, autoplay) {
     const iframe = document.createElement('iframe');
-    iframe.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?${PARAMS}`;
+    const params = autoplay ? PARAMS : PARAMS.replace('autoplay=1&', '');
+    iframe.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?${params}`;
     iframe.title = title;
-    iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    iframe.allow = ALLOW;
     iframe.allowFullscreen = true;
     iframe.referrerPolicy = 'strict-origin-when-cross-origin';
-    frame.replaceChildren(iframe);
+    return iframe;
   }
 
-  function play(button) {
+  // Treu la miniatura i deixa el reproductor al davant.
+  function mostra(frame) {
+    frame.classList.remove('is-loading');
+    const boto = frame.querySelector('.iac-video__play');
+    if (boto) boto.remove();
+  }
+
+  function prepara(button, autoplay) {
     const frame = button.closest('.iac-video__frame');
     const id = button.dataset.videoId;
     const lang = button.dataset.videoLang || '';
     const title = button.dataset.videoTitle || 'Vídeo de YouTube';
     if (!frame || !/^[A-Za-z0-9_-]{11}$/.test(id || '')) return;
-    frame.classList.add('is-loading');
+    if (frame.__iacVideo) return;
+    const estat = frame.__iacVideo = { volReproduir: !!autoplay, player: null, aPunt: false };
+
+    const senseApi = () => {
+      if (estat.aPunt) return;
+      frame.querySelectorAll(':scope > iframe, :scope > div:not(.iac-video__play)').forEach(n => n.remove());
+      const iframe = plainIframe(frame, id, title, estat.volReproduir);
+      frame.prepend(iframe);
+      iframe.addEventListener('load', () => { estat.aPunt = true; mostra(frame); }, { once: true });
+    };
     // Vídeo ja en català: no cal tocar els subtítols.
-    if (lang === 'ca') { plainIframe(frame, id, title); return; }
+    if (lang === 'ca') { senseApi(); return; }
 
     loadApi().then(YT => {
       const target = document.createElement('div');
-      frame.replaceChildren(target);
-      const player = new YT.Player(target, {
+      frame.prepend(target);
+      const player = estat.player = new YT.Player(target, {
         host: 'https://www.youtube-nocookie.com',
         videoId: id,
         playerVars: {
-          autoplay: 1, rel: 0, playsinline: 1, hl: 'ca', cc_lang_pref: 'ca', cc_load_policy: 1,
+          autoplay: estat.volReproduir ? 1 : 0, rel: 0, playsinline: 1, hl: 'ca', cc_lang_pref: 'ca', cc_load_policy: 1,
           origin: window.location.origin
         },
         events: {
           onReady: event => {
             const iframe = event.target.getIframe();
             iframe.title = title;
-            try { event.target.playVideo(); } catch { /* el navegador pot demanar un segon toc */ }
+            iframe.allow = ALLOW;
+            estat.aPunt = true;
+            mostra(frame);
+            if (estat.volReproduir) {
+              try { event.target.playVideo(); } catch { /* el navegador pot demanar un toc */ }
+            }
           },
           // El mòdul de subtítols es carrega quan comença el vídeo.
           onApiChange: () => { catalanCaptions(player); },
           onStateChange: event => { if (event.data === 1) vigilaCatala(player); }
         }
       });
-    }).catch(() => plainIframe(frame, id, title));
+    }).catch(senseApi);
+  }
+
+  function play(button) {
+    const frame = button.closest('.iac-video__frame');
+    if (!frame) return;
+    frame.classList.add('is-loading');
+    const estat = frame.__iacVideo;
+    if (!estat) { prepara(button, true); return; }
+    estat.volReproduir = true;
+    if (estat.aPunt) {
+      mostra(frame);
+      try { estat.player && estat.player.playVideo(); } catch { /* cal el toc al botó de YouTube */ }
+    }
+  }
+
+  // Prepara el reproductor quan el vídeo entra a la pantalla. Només si hi és
+  // mig segon: si el lector passa de llarg fent córrer la pàgina (a /videos n'hi
+  // ha molts), no se'n carrega cap.
+  const vigilats = new WeakSet();
+  const observador = 'IntersectionObserver' in window ? new IntersectionObserver(entrades => {
+    entrades.forEach(entrada => {
+      const frame = entrada.target;
+      if (entrada.isIntersecting) {
+        frame.__iacEspera = setTimeout(() => {
+          observador.unobserve(frame);
+          const boto = frame.querySelector('.iac-video__play');
+          if (boto) prepara(boto, false);
+        }, 500);
+      } else {
+        clearTimeout(frame.__iacEspera);
+      }
+    });
+  }, { rootMargin: '100px 0px' }) : null;
+
+  function vigila(arrel) {
+    if (!observador) return;
+    (arrel || document).querySelectorAll('.iac-video__frame').forEach(frame => {
+      if (vigilats.has(frame) || !frame.querySelector('.iac-video__play')) return;
+      vigilats.add(frame);
+      observador.observe(frame);
+    });
   }
 
   // Vídeo relacionat a una peça signada (13.12.2026): tribuna.html, estudi.html i
@@ -174,8 +249,9 @@
     sec.appendChild(el('p', 'iac-video__nota', (idioma !== 'ca'
       ? (IDIOMES[idioma] ? `Vídeo en ${IDIOMES[idioma]}.` : 'Vídeo en una altra llengua.') +
         ' Per veure els subtítols en català: ⚙ Configuració › Subtítols › Traducció automàtica › Català (YouTube no deixa que el web els hi posi sol). '
-      : '') + 'El reproductor de YouTube només es carrega quan hi fas clic.'));
+      : '') + 'El reproductor de YouTube (youtube-nocookie.com) es carrega quan el vídeo apareix a la pantalla.'));
     contenidor.appendChild(sec);
+    vigila(sec);
     return sec;
   }
   window.IAVideo = { pinta };
@@ -186,4 +262,6 @@
     event.preventDefault();
     play(button);
   });
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', () => vigila());
+  else vigila();
 })();
