@@ -57,8 +57,25 @@ const REQUIRED_NEWS_FIELDS = [
 const IMATGES_HISTORIAL_FILE = 'daily-images.json';
 const IMATGES_HISTORIAL_MAX = 120;
 const IMATGES_VETO_TEMA_DIES = 12;
-const IMATGES_VETO_ESCENA_DIES = 30;
-const IMATGES_VETO_SUBJECTE_DIES = 21;
+// 13.12.2026 (en Rafael: «estàs repetint temes que fa poc ja havien sortit:
+// mecànics, recicladors, pescadors»): amb 30 i 21 dies i la comparació de la
+// frase sencera, la llotja de peix i els bombers tornaven al cap de 31 dies i
+// «mecànica de bicicletes» no xocava amb «mecànica i conductor d'autobús».
+// Ara les finestres són de 90 i 60 dies i, a més, es vetan les PARAULES CLAU
+// (oficis i llocs) dels últims 90 dies, encara que la frase sigui diferent.
+const IMATGES_VETO_ESCENA_DIES = 90;
+const IMATGES_VETO_SUBJECTE_DIES = 60;
+const IMATGES_VETO_PARAULES_DIES = 90;
+const IMATGES_LLISTA_DIES = 30;
+// Paraules massa generals per vetar res: no diuen ni l'ofici ni el lloc.
+const IMATGES_PARAULES_BUIDES_TEXT = `
+  amb dels les els una uns unes per que sala centre equip grup tecnic tecnica client clients clienta pacient
+  pacients vei veina veins infant infants alumne alumnes alumnat estudiant aprenent aprenenta jove joves gran
+  home dona gent familia familiars municipal barri poble local public hospital comarcal casa nit torn
+  treballador treballadores persona cap supervisor responsable oficina despatx aula pis pisos bloc nou nova
+  vell petit professional practiques actes antic diferents edats donen terra base parella xarxa feina ofici
+  control servei coberta adults adolescents criatura recerca suport reunions descans amateurs veterans
+  ballant juvenil pare embarassada suplent auxiliar delegada voluntaria voluntaris`;
 
 // Roda temàtica tancada. Amb 16 temes i un veto de 12 dies sempre en queden com
 // a mínim quatre de lliures, i cap finestra de 13 dies no pot repetir-ne cap.
@@ -196,6 +213,36 @@ function claveu(value) {
 }
 
 // Dies de diferència entre dues dates AAAA-MM-DD (positiu si la segona és anterior).
+// Arrels de les paraules clau d'un escenari o subjecte: «mecànica», «mecànics»
+// i «mecànic» donen «mecanic»; «triadores» dona «triador». Es descarten les
+// paraules curtes i les massa generals (IMATGES_PARAULES_BUIDES).
+const arrelDe = paraula => paraula.replace(/(es|s)$/, '').replace(/[ae]$/, '');
+const IMATGES_PARAULES_BUIDES = new Set(IMATGES_PARAULES_BUIDES_TEXT.trim().split(/\s+/).map(arrelDe));
+function arrelsClau(value) {
+  return [...new Set(claveu(value).split('-')
+    .filter(paraula => paraula.length >= 4)
+    .map(arrelDe)
+    .filter(arrel => arrel.length >= 3 && !IMATGES_PARAULES_BUIDES.has(arrel)))];
+}
+
+// Paraules clau gastades: arrel → { forma, dates } dels últims `dies` dies.
+function paraulesGastades(items, avui, dies) {
+  const mapa = new Map();
+  for (const item of items) {
+    if (diesEnrere(avui, item.date) > dies || diesEnrere(avui, item.date) < 0) continue;
+    for (const text of [item.escenari, item.subjecte]) {
+      for (const paraula of claveu(text).split('-')) {
+        const [arrel] = arrelsClau(paraula);
+        if (!arrel) continue;
+        const entrada = mapa.get(arrel) || { forma: paraula, dates: [] };
+        if (!entrada.dates.includes(item.date)) entrada.dates.push(item.date);
+        mapa.set(arrel, entrada);
+      }
+    }
+  }
+  return mapa;
+}
+
 function diesEnrere(referencia, data) {
   const a = Date.parse(`${referencia}T00:00:00Z`);
   const b = Date.parse(`${data}T00:00:00Z`);
@@ -1068,6 +1115,17 @@ async function ingestDailyImage(options) {
     if (!(await exists(localImage))) throw new Error(`daily-image: no existeix l’arxiu ${payload.image}.`);
   }
   const output = join(publicDir, ASSIGNMENTS.dailyImage.file);
+  const anteriors = await readJson(join(stateDir, IMATGES_HISTORIAL_FILE), { items: [] });
+  const gastades = paraulesGastades(
+    (Array.isArray(anteriors.items) ? anteriors.items : []).filter(item => item?.date && item.date !== payload.date),
+    payload.date, IMATGES_VETO_PARAULES_DIES
+  );
+  const repetides = [...new Set([...arrelsClau(payload.escenari), ...arrelsClau(payload.subjecte)])]
+    .filter(arrel => gastades.has(arrel))
+    .map(arrel => `«${gastades.get(arrel).forma}» (${gastades.get(arrel).dates.join(', ')})`);
+  if (repetides.length) {
+    process.stderr.write(`daily-image: AVÍS — repeteix ofici o lloc dels últims ${IMATGES_VETO_PARAULES_DIES} dies: ${repetides.join('; ')}.\n`);
+  }
   await backupFile(output, join(stateDir, 'backups'), payload.date);
   await atomicWrite(output, serializeAssignment(ASSIGNMENTS.dailyImage.variable, payload));
   await apuntaImatge(stateDir, payload);
@@ -1103,7 +1161,7 @@ async function imatgesRecents(options) {
   const stateDir = resolve(options['state-dir'] || '.content-state');
   const avui = normalizeText(options.date) || editionDate();
   if (!/^\d{4}-\d{2}-\d{2}$/.test(avui)) throw new Error('--date ha de tenir el format AAAA-MM-DD.');
-  const finestra = Number(options.dies || IMATGES_VETO_ESCENA_DIES);
+  const finestra = Number(options.dies || IMATGES_LLISTA_DIES);
   if (!Number.isInteger(finestra) || finestra < 1 || finestra > IMATGES_HISTORIAL_MAX) {
     throw new Error(`--dies ha de ser entre 1 i ${IMATGES_HISTORIAL_MAX}.`);
   }
@@ -1121,10 +1179,17 @@ async function imatgesRecents(options) {
   )].sort();
   const temesVetats = recull('tema', IMATGES_VETO_TEMA_DIES);
   const temesLliures = TEMES_IMATGE.filter(tema => !temesVetats.includes(tema));
+  const gastades = paraulesGastades(tots, avui, IMATGES_VETO_PARAULES_DIES);
+  const paraulesVetades = [...gastades.values()].map(entrada => entrada.forma).sort();
+  // Què s'ha fet ja dins de cada tema lliure (les 4 últimes), perquè el tema
+  // «camp-i-mar» no acabi sempre en pescadors.
+  const jaFetPerTema = Object.fromEntries(temesLliures.map(tema => [tema,
+    tots.filter(item => claveu(item.tema) === tema).slice(0, 4)
+      .map(item => `${item.date}: ${item.escenari} · ${item.subjecte}`)]));
 
   if (options.json) {
     process.stdout.write(`${JSON.stringify({
-      date: avui, finestra, items, temesVetats, temesLliures,
+      date: avui, finestra, items, temesVetats, temesLliures, paraulesVetades, jaFetPerTema,
       escenarisVetats: recull('escenari', IMATGES_VETO_ESCENA_DIES),
       subjectesVetats: recull('subjecte', IMATGES_VETO_SUBJECTE_DIES)
     }, null, 2)}\n`);
@@ -1143,6 +1208,14 @@ async function imatgesRecents(options) {
   linies.push(`TEMES LLIURES (tria'n un d'aquests): ${temesLliures.join(', ')}`);
   linies.push(`ESCENARIS que no es poden repetir (${IMATGES_VETO_ESCENA_DIES} dies): ${recull('escenari', IMATGES_VETO_ESCENA_DIES).join(', ') || 'cap'}`);
   linies.push(`SUBJECTES que no es poden repetir (${IMATGES_VETO_SUBJECTE_DIES} dies): ${recull('subjecte', IMATGES_VETO_SUBJECTE_DIES).join(', ') || 'cap'}`);
+  linies.push('');
+  linies.push(`OFICIS I LLOCS GASTATS (${IMATGES_VETO_PARAULES_DIES} dies; cap d'aquestes paraules, ni cap forma o sinònim seu, no pot tornar a sortir a l'escenari ni al subjecte, tampoc com a persona secundària):`);
+  linies.push(`  ${paraulesVetades.join(', ') || 'cap'}`);
+  linies.push('');
+  linies.push('JA FET DINS DE CADA TEMA LLIURE (tria una altra cara del tema, no una variant d\'aquestes):');
+  for (const tema of temesLliures) {
+    linies.push(`  ${tema}: ${jaFetPerTema[tema].join(' | ') || '—'}`);
+  }
   process.stdout.write(`${linies.join('\n')}\n`);
 }
 

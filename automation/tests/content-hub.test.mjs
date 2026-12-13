@@ -830,15 +830,32 @@ test('imatges-recents veta els temes dels últims 12 dies i deixa lliure la rest
   assert.equal(dades.temesVetats.length + dades.temesLliures.length, 16, 'la roda temàtica és tancada');
 });
 
-test('imatges-recents aplica finestres diferents a l’escenari (30 dies) i al subjecte (21)', async () => {
+test('imatges-recents aplica finestres diferents a l’escenari (90 dies) i al subjecte (60)', async () => {
   const root = await mkdtemp(join(tmpdir(), 'ia-content-hub-'));
   const state = join(root, 'state');
-  const input = await fotografia(root, '2026-07-20', { tema: 'camp-i-mar', escenari: 'Cuina de casa', subjecte: 'Dona Gran' });
+  const input = await fotografia(root, '2026-06-01', { tema: 'camp-i-mar', escenari: 'Cuina de casa', subjecte: 'Dona Gran' });
   assert.equal(run(['ingest-daily-image', '--input', input, '--public-dir', root, '--state-dir', state], root).status, 0);
 
   const { dades } = recents(['--state-dir', state, '--date', '2026-08-14'], root);
-  assert.deepEqual(dades.escenarisVetats, ['cuina-de-casa'], 'fa 25 dies: encara veta l’escenari');
-  assert.deepEqual(dades.subjectesVetats, [], 'fa 25 dies: el subjecte ja torna a ser lliure');
+  assert.deepEqual(dades.escenarisVetats, ['cuina-de-casa'], 'fa 74 dies: encara veta l’escenari');
+  assert.deepEqual(dades.subjectesVetats, [], 'fa 74 dies: el subjecte ja torna a ser lliure');
+});
+
+test('imatges-recents veta l’ofici i el lloc encara que la frase sigui diferent', async () => {
+  const root = await mkdtemp(join(tmpdir(), 'ia-content-hub-'));
+  const state = join(root, 'state');
+  const input = await fotografia(root, '2026-11-18', { tema: 'ciutat', escenari: 'cotxeres d’autobusos', subjecte: 'mecànica i conductor d’autobús' });
+  assert.equal(run(['ingest-daily-image', '--input', input, '--public-dir', root, '--state-dir', state], root).status, 0);
+
+  const { dades } = recents(['--state-dir', state, '--date', '2026-12-08'], root);
+  assert.ok(dades.paraulesVetades.includes('mecanica'), JSON.stringify(dades.paraulesVetades));
+  assert.ok(dades.paraulesVetades.includes('cotxeres'));
+  assert.ok(!dades.paraulesVetades.includes('i'), 'les paraules buides no vetan res');
+
+  const segona = await fotografia(root, '2026-12-08', { tema: 'ciutat', escenari: 'taller de bicicletes', subjecte: 'mecànics de bicicletes' });
+  const result = run(['ingest-daily-image', '--input', segona, '--public-dir', root, '--state-dir', state], root);
+  assert.equal(result.status, 0, 'avisa però publica igualment');
+  assert.match(result.stderr, /repeteix ofici o lloc.*mecanica/);
 });
 
 test('imatges-recents compara sense accents ni majúscules', async () => {

@@ -17,10 +17,13 @@ Et dirà, llegit de l'historial real: què s'ha publicat els últims 30 dies, **
 ## 1. Les tres regles d'antirepetició
 
 1. **Tema**: tria'n un dels **TEMES LLIURES** que t'ha donat la comanda. Cap tema no es pot repetir dins de **12 dies**. La roda és tancada: `camp-i-mar`, `ciencia`, `ciutat`, `cultura`, `economia-domestica`, `educacio`, `esport`, `gent-gran-i-cures`, `industria`, `infancia-i-adolescencia`, `justicia-i-drets`, `llengua`, `medi-ambient`, `salut`, `seguretat-i-emergencies`, `treball`.
-2. **Escenari** (el lloc): no pot coincidir amb cap dels **últims 30 dies**.
-3. **Subjecte** (qui hi surt): no pot coincidir amb cap dels **últims 21 dies**.
+2. **Escenari** (el lloc): no pot coincidir amb cap dels **últims 90 dies**.
+3. **Subjecte** (qui hi surt): no pot coincidir amb cap dels **últims 60 dies**.
+4. **Oficis i llocs gastats (des del 13.12.2026)**: cap de les paraules de la llista «OFICIS I LLOCS GASTATS» (90 dies) no pot tornar a sortir, **ni amb una altra frase, ni en una altra forma, ni amb un sinònim, ni com a persona secundària**. Si fa poc hi ha hagut una mecànica d'autobusos, avui no hi pot haver un mecànic de bicicletes; si hi ha hagut triadores de residus, no hi pot haver recicladors; si hi ha hagut una llotja i un pescador, no hi pot haver una barca, un port pesquer ni un mariner.
 
-S'han de complir totes tres. Si la idea que tens en falla una, canvia d'idea, no de justificació.
+S'han de complir totes quatre. En Rafael es va queixar el 13.12.2026 que es repetien mecànics, recicladors i pescadors: **cada fotografia ha de mostrar un ofici i un lloc que el lector no hagi vist en tres mesos**.
+
+**Dins del tema, una cara nova.** La comanda llista també què s'ha fet ja dins de cada tema lliure. No en facis una variant: si `camp-i-mar` ja ha tingut llotja, musclos i piscifactoria, avui va de vinya, de bestiar, d'una cooperativa de fruita, d'un forn de pa de poble o d'una salina, no d'un altre ofici del peix. Pensa primer en un ofici concret poc vist (afinador de pianos, apicultor, sabater, controlador aeri, operari de depuradora, guarda de museu, enquadernadora, conductor de tren, cuiner d'escola, tècnic d'ascensors, vigilant de platja…) i després comprova que no és a la llista. Si la idea que tens en falla una, canvia d'idea, no de justificació.
 
 El tema del dia surt de la roda, **no de la notícia més gran del matí**. Si el tema lliure que tries lliga amb l'actualitat, millor; si no, la fotografia va igualment del tema que toca. La portada ja té cinc notícies per explicar el dia.
 
@@ -77,7 +80,7 @@ Retorna exclusivament aquest JSON a `incoming/daily-image.json`:
 }
 ```
 
-⚠️ **`tema`, `escenari` i `subjecte` són el que alimenta la memòria del sistema.** Sense aquests camps la fotografia es publica igualment, però l'endemà l'antirepetició treballa a cegues. Escriu-los sempre, i escriu-los honestament: si l'escena és una cuina de casa, posa-hi «cuina de casa», no un sinònim per esquivar el veto.
+⚠️ **`tema`, `escenari` i `subjecte` són el que alimenta la memòria del sistema** (en publicar, l'script avisa al log si repeteixes un ofici o un lloc dels últims 90 dies). Sense aquests camps la fotografia es publica igualment, però l'endemà l'antirepetició treballa a cegues. Escriu-los sempre, i escriu-los honestament: si l'escena és una cuina de casa, posa-hi «cuina de casa», no un sinònim per esquivar el veto.
 
 ## 6. El text associat (`body`)
 
