@@ -25,6 +25,9 @@
     .article-body-clean p.tribuna-origen { margin-top: 34px; padding-top: 16px; border-top: 1px solid #e3e7ef; color: #5d6472; font-size: 14px; }
     .article-body-clean p.tribuna-origen a { word-break: break-word; }
   </style>
+  <!-- 13.12.2026: una tribuna pot portar el camp opcional "video" (YouTube), com les notícies. -->
+  <link rel="stylesheet" href="./video.css?v=2026100601a">
+  <script defer src="./video.js?v=2026100601a"></script>
   <script defer src="./shared.js?v=2026120601"></script>
   <link rel="stylesheet" href="./agora-crida.css?v=2026101402">
   <script defer src="./agora-crida.js?v=2026101402"></script>
@@ -63,7 +66,7 @@
   <footer class="editorial-footer"><div class="editorial-shell editorial-footer__inner"><div><a class="editorial-brand" href="./"><span class="editorial-brand__mark">ia</span><span class="editorial-brand__name"><strong>intel·ligència</strong><span>artificial.cat</span></span></a><p>Actualitat, context i recursos sobre intel·ligència artificial en català.</p></div><nav><a href="./redaccio.html">Sobre IA.cat</a><a href="./eines.html">Guies</a><a href="./dossiers.html">Dossiers</a><a href="./arxiu.html">Arxiu</a></nav></div></footer>
 
   <script src="./tribuna.js?v=2026121109a"></script>
-  <script src="./tribuna-arxiu.js?v=2026121206p"></script>
+  <script src="./tribuna-arxiu.js?v=2026121303a"></script>
   <script src="./series.js?v=2026102002c"></script>
   <script src="./peces.js?v=2026112401b"></script>
   <script src="./lector.js?v=2026102201b"></script>
@@ -183,6 +186,82 @@
         origen.className = 'tribuna-origen';
         ambEnllacos(origen, String(t.origin));
         cos.appendChild(origen);
+      }
+      // Vídeo relacionat (camp opcional «video», 13.12.2026): mateix format que les notícies
+      // (video.css, video.js). Miniatura amb botó; el reproductor de YouTube, des de
+      // youtube-nocookie.com, només es carrega quan el lector hi fa clic.
+      var v = t.video;
+      if (v && /^[A-Za-z0-9_-]{11}$/.test(String(v.id || ''))) {
+        var IDIOMES = { ca: 'català', en: 'anglès', es: 'castellà', fr: 'francès', de: 'alemany', it: 'italià', pt: 'portuguès' };
+        var vTitol = String(v.titol || '').trim();
+        var vIdioma = String(v.idioma || 'en').toLowerCase();
+        var sec = document.createElement('section');
+        sec.className = 'iac-video';
+        sec.setAttribute('aria-labelledby', 'video-title');
+        var vh = document.createElement('h2');
+        vh.id = 'video-title';
+        vh.textContent = 'Vídeo relacionat';
+        sec.appendChild(vh);
+        var frame = document.createElement('div');
+        frame.className = 'iac-video__frame';
+        var boto = document.createElement('button');
+        boto.type = 'button';
+        boto.className = 'iac-video__play';
+        boto.dataset.videoId = v.id;
+        boto.dataset.videoLang = vIdioma;
+        boto.dataset.videoTitle = vTitol || 'Vídeo de YouTube';
+        boto.setAttribute('aria-label', 'Reprodueix el vídeo' + (vTitol ? ': ' + vTitol : ''));
+        var mini = document.createElement('img');
+        mini.src = 'https://i.ytimg.com/vi/' + v.id + '/hqdefault.jpg';
+        mini.alt = '';
+        mini.loading = 'lazy';
+        mini.width = 480;
+        mini.height = 360;
+        var icona = document.createElement('span');
+        icona.className = 'iac-video__icon';
+        icona.setAttribute('aria-hidden', 'true');
+        boto.appendChild(mini);
+        boto.appendChild(icona);
+        frame.appendChild(boto);
+        sec.appendChild(frame);
+        var meta = document.createElement('p');
+        meta.className = 'iac-video__meta';
+        if (vTitol) {
+          var st = document.createElement('strong');
+          st.textContent = vTitol;
+          meta.appendChild(st);
+          meta.appendChild(document.createTextNode(' · '));
+        }
+        if (v.canal) {
+          if (/^https:\/\/(www\.)?youtube\.com\//.test(String(v.canalUrl || ''))) {
+            var ca = document.createElement('a');
+            ca.href = v.canalUrl; ca.target = '_blank'; ca.rel = 'noopener noreferrer';
+            ca.textContent = v.canal;
+            meta.appendChild(ca);
+          } else {
+            meta.appendChild(document.createTextNode(v.canal));
+          }
+          meta.appendChild(document.createTextNode(' · '));
+        }
+        var yt = document.createElement('a');
+        yt.href = 'https://www.youtube.com/watch?v=' + v.id; yt.target = '_blank'; yt.rel = 'noopener noreferrer';
+        yt.textContent = 'YouTube ↗';
+        meta.appendChild(yt);
+        sec.appendChild(meta);
+        if (v.resum) {
+          var res = document.createElement('p');
+          res.className = 'iac-video__resum';
+          res.textContent = String(v.resum);
+          sec.appendChild(res);
+        }
+        var nota = document.createElement('p');
+        nota.className = 'iac-video__nota';
+        nota.textContent = (vIdioma !== 'ca'
+          ? (IDIOMES[vIdioma] ? 'Vídeo en ' + IDIOMES[vIdioma] + '.' : 'Vídeo en una altra llengua.') +
+            ' Els subtítols en català són la traducció automàtica de YouTube i poden trigar uns segons a sortir; si no hi surten: ⚙ Configuració › Subtítols › Traducció automàtica › Català. '
+          : '') + 'El reproductor de YouTube només es carrega quan hi fas clic.';
+        sec.appendChild(nota);
+        cos.appendChild(sec);
       }
       // Compartir: sempre l'adreça fixa de la peça (/tribuna/<id>), que no canvia
       // quan se n'arxiva una de nova. També passa a ser la canònica.
