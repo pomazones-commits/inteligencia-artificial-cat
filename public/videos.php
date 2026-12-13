@@ -8,7 +8,7 @@ declare(strict_types=1);
 // escriu a mà: per treure un vídeo, «exclou» a video-channels.json.
 //
 // Privacitat: les miniatures són al nostre servidor (/assets/videos/) i el
-// reproductor de youtube-nocookie.com només es carrega quan el lector fa clic
+// reproductor de youtube-nocookie.com es carrega quan el vídeo és a la pantalla
 // (public/video.js, el mateix de les notícies). Si una miniatura no s'ha pogut
 // baixar, la targeta surt amb un fons llis: mai no es demana a i.ytimg.com.
 // ---------------------------------------------------------------------------
@@ -95,7 +95,7 @@ iacat_capcalera([
     <header class="seccio-hero">
       <div><p class="editorial-kicker">Vídeos</p><h1 class="editorial-display">La IA, en vídeo. <em>De la font, sense intermediaris.</em></h1>
       <p class="editorial-lede"><?= $total ? $total . ' vídeos dels últims ' . $limitDies . ' dies' : 'Els vídeos dels últims dies' ?>: les peces de les televisions en català, les presentacions dels laboratoris i la recerca explicada pels mateixos científics. Quan un vídeo explica una notícia que hem publicat, hi trobaràs l’enllaç.</p></div>
-      <aside><strong>Com l’hem fet</strong>Només hi entren vídeos dels canals oficials d’una llista tancada, i dels canals generalistes només els que parlen d’IA. Es recullen sols diverses vegades al dia i s’ordenen per tema. El reproductor de YouTube no es carrega fins que hi fas clic, i els vídeos en una altra llengua s’obren amb la traducció automàtica al català, que pot trigar uns segons a aparèixer.<?php if ($actualitzat !== ''): ?><br><br>Darrera recollida: <?= iacat_e(iacat_data_llarga(substr($actualitzat, 0, 10))) ?>.<?php endif; ?></aside>
+      <aside><strong>Com l’hem fet</strong>Només hi entren vídeos dels canals oficials d’una llista tancada, i dels canals generalistes només els que parlen d’IA. Es recullen sols diverses vegades al dia i s’ordenen per tema. El reproductor de YouTube (youtube-nocookie.com) es carrega quan el vídeo apareix a la pantalla, i els vídeos en una altra llengua surten amb els subtítols originals.<?php if ($actualitzat !== ''): ?><br><br>Darrera recollida: <?= iacat_e(iacat_data_llarga(substr($actualitzat, 0, 10))) ?>.<?php endif; ?></aside>
     </header>
 
 <?php if ($total): ?>
@@ -117,7 +117,7 @@ iacat_capcalera([
 <?php else: ?>
     <p class="seccio-nota">Encara no hi ha cap vídeo recollit. La llista s’omple sola des dels canals oficials diverses vegades al dia: torna-hi d’aquí a una estona.</p>
 <?php endif; ?>
-    <p class="seccio-nota">Per veure els subtítols en català: ⚙ Configuració › Subtítols › Traducció automàtica › Català (YouTube no deixa que el web els hi posi sol). Hi trobes a faltar algun canal oficial o algun vídeo no hi hauria de ser? <a href="mailto:pomazona@gmail.com?subject=V%C3%ADdeos%20IA.cat">Escriu-nos</a>.</p>
-  <script defer src="/video.js?v=2026121304a"></script>
+    <p class="seccio-nota">Els vídeos en una altra llengua surten amb els subtítols originals, si en tenen: YouTube no ofereix la traducció automàtica al català als vídeos incrustats. Hi trobes a faltar algun canal oficial o algun vídeo no hi hauria de ser? <a href="mailto:pomazona@gmail.com?subject=V%C3%ADdeos%20IA.cat">Escriu-nos</a>.</p>
+  <script defer src="/video.js?v=2026121305a"></script>
 <?php
 iacat_peu();

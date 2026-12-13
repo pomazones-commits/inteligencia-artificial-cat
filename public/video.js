@@ -35,47 +35,30 @@
     return apiPromise;
   }
 
-  // Demana els subtítols en català i diu si ara mateix ho són (pista pròpia en
-  // català o traducció automàtica de YouTube al català).
+  // Subtítols (13.12.2026, prova al navegador d'en Rafael): YouTube ja no mostra
+  // la traducció automàtica al català als vídeos incrustats si el lector no té
+  // la sessió de Google oberta (al reproductor de youtube-nocookie.com, mai):
+  // el menú diu «Català» però no surt cap text. Abans el web la forçava i el
+  // lector es quedava SENSE subtítols. Ara: si el vídeo té pista pròpia en
+  // català, es tria; si no, es deixa la pista original (cc_load_policy=1 la
+  // mostra), que és millor que res.
   function catalanCaptions(player) {
     try {
-      try { player.loadModule('captions'); } catch { /* ja carregat */ }
       const tracks = player.getOption('captions', 'tracklist') || [];
-      if (!tracks.length) return false;
-      if (esCatala(player)) return true;
-      const own = tracks.find(track => (track.languageCode || '').toLowerCase().startsWith('ca'));
-      if (own) {
-        player.setOption('captions', 'track', { languageCode: own.languageCode });
-      } else {
-        // Traducció automàtica de YouTube a partir de la pista original (millor
-        // la feta per persones que l'automàtica).
-        const base = tracks.find(track => track.kind !== 'asr') || tracks[0];
-        player.setOption('captions', 'track', {
-          languageCode: base.languageCode,
-          translationLanguage: { languageCode: 'ca', languageName: 'Català' }
-        });
-      }
-      return esCatala(player);
-    } catch {
-      return false;
-    }
-  }
-
-  function esCatala(player) {
-    try {
+      const own = tracks.find(track => (track.languageCode || '').toLowerCase().startsWith('ca') && !track.translationLanguage);
+      if (!own) return tracks.length > 0;
       const actual = player.getOption('captions', 'track') || {};
-      const tl = actual.translationLanguage && actual.translationLanguage.languageCode;
-      return String(tl || actual.languageCode || '').toLowerCase().startsWith('ca');
+      if (String(actual.languageCode || '').toLowerCase().startsWith('ca') && !actual.translationLanguage) return true;
+      player.setOption('captions', 'track', { languageCode: own.languageCode });
+      return false;
     } catch {
       return false;
     }
   }
 
-  // 13.12.2026 (vídeo d'OpenAI que sortia en anglès): YouTube carrega la seva
-  // pista per defecte uns segons després d'arrencar i trepitjava la nostra tria.
-  // Ara s'insisteix cada segon durant els primers 20 segons de reproducció i,
-  // un cop en català, encara es vigila 8 segons més per si YouTube la canvia.
-  // Després es deixa estar: si el lector tria una altra llengua, mana ell.
+  // YouTube carrega la seva pista per defecte uns segons després d'arrencar i
+  // pot trepitjar la tria: s'hi torna durant els primers 20 segons, només si el
+  // vídeo té pista pròpia en català.
   function vigilaCatala(player) {
     if (player.__vigilaCatala) return;
     player.__vigilaCatala = true;
@@ -84,7 +67,7 @@
     const t = setInterval(() => {
       intents += 1;
       if (catalanCaptions(player)) confirmats += 1;
-      if (confirmats >= 8 || intents >= 28) clearInterval(t);
+      if (confirmats >= 5 || intents >= 20) clearInterval(t);
     }, 1000);
   }
 
@@ -248,7 +231,7 @@
     if (v.resum) sec.appendChild(el('p', 'iac-video__resum', String(v.resum)));
     sec.appendChild(el('p', 'iac-video__nota', (idioma !== 'ca'
       ? (IDIOMES[idioma] ? `Vídeo en ${IDIOMES[idioma]}.` : 'Vídeo en una altra llengua.') +
-        ' Per veure els subtítols en català: ⚙ Configuració › Subtítols › Traducció automàtica › Català (YouTube no deixa que el web els hi posi sol). '
+        ' Surt amb els subtítols originals, si en té: YouTube no ofereix la traducció automàtica al català als vídeos incrustats. '
       : '') + 'El reproductor de YouTube (youtube-nocookie.com) es carrega quan el vídeo apareix a la pantalla.'));
     contenidor.appendChild(sec);
     vigila(sec);
