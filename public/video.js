@@ -173,7 +173,7 @@
     if (v.resum) sec.appendChild(el('p', 'iac-video__resum', String(v.resum)));
     sec.appendChild(el('p', 'iac-video__nota', (idioma !== 'ca'
       ? (IDIOMES[idioma] ? `Vídeo en ${IDIOMES[idioma]}.` : 'Vídeo en una altra llengua.') +
-        ' Els subtítols en català són la traducció automàtica de YouTube i poden trigar uns segons a sortir; si no hi surten: ⚙ Configuració › Subtítols › Traducció automàtica › Català. '
+        ' Per veure els subtítols en català: ⚙ Configuració › Subtítols › Traducció automàtica › Català (YouTube no deixa que el web els hi posi sol). '
       : '') + 'El reproductor de YouTube només es carrega quan hi fas clic.'));
     contenidor.appendChild(sec);
     return sec;
