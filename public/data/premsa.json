@@ -1,8 +1,41 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-13T09:16:34.250Z",
+ "actualitzat": "2026-12-13T13:17:06.914Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "cc521f4870d0",
+   "mitja": "Nació Digital",
+   "font": "naciodigital-totes",
+   "icona": "/assets/premsa/nacio-digital.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Què és Muse, la nova IA de WhatsApp que pot consultar el teu correu i fer compres per tu",
+   "url": "https://naciodigital.cat/next/tecnologia/que-es-muse-la-nova-ia-de-whatsapp-que-pot-consultar-el-teu-correu-i-fer-compres-per-tu.html",
+   "publicat": "2026-12-13T12:07:38.000Z"
+  },
+  {
+   "id": "0bb626392cde",
+   "mitja": "À Punt",
+   "font": "apunt",
+   "icona": "/assets/premsa/a-punt.ico",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Més de 500 alumnes d'FP de l'Ausiàs March de València s’entrenen amb simuladors d’intel·ligència artificial",
+   "url": "https://www.apuntmedia.es/noticies/societat/500-alumnes-d-fp-l-ausias-march-valencia-s-entrenen-simuladors-d-intel-ligencia-artificial_1_1915466.html",
+   "publicat": "2026-12-13T09:49:25.000Z"
+  },
+  {
+   "id": "5f4728a464c8",
+   "mitja": "Información",
+   "font": "informacion-totes",
+   "icona": "/assets/premsa/informacion.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Volar sobre el Postiguet o conducir por la Explanada: así es el videojuego de Alicante creado en 12 días con IA",
+   "url": "https://www.informacion.es/alicante/2026/12/13/volar-postiguet-o-conducir-explanada-dv-loc-137436671.html",
+   "publicat": "2026-12-13T09:31:20.000Z"
+  },
   {
    "id": "b75c5f9432c3",
    "mitja": "El Periódico",
@@ -2741,39 +2774,6 @@
    "titol": "La intel·ligència artificial farà els cribratges de càncer de pulmó davant la falta de radiòlegs",
    "url": "https://www.diaridegirona.cat/catalunya/2026/12/06/intelligencia-artificial-cribratges-cancer-pulmo-radiolegs-137239222.html",
    "publicat": "2026-12-06T15:42:03.000Z"
-  },
-  {
-   "id": "8dc573e2fe54",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Éric Sadin; “Los autores desaparecerán en la década de 2030 si no actuamos contra la IA”",
-   "url": "https://www.lavanguardia.com/cultura/20261206/11702204/eric-sadin-libro-fil-guadalajara-ia.html",
-   "publicat": "2026-12-06T14:14:24.000Z"
-  },
-  {
-   "id": "a7ed9aa1e648",
-   "mitja": "El Periódico",
-   "font": "elperiodico",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Cançons fetes amb IA: ¿a qui aplaudim si ja no hi ha ningú a l’altra banda?",
-   "url": "https://www.elperiodico.cat/oci-i-cultura/20261206/cancons-fetes-ia-aplaudim-hi-ha-137236911",
-   "publicat": "2026-12-06T12:52:24.000Z"
-  },
-  {
-   "id": "930da2c9aaa4",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Un modelo de IA predice el riesgo de enfermedad usando únicamente la forma del cuerpo",
-   "url": "https://www.elperiodico.com/es/sociedad/20261206/modelo-ia-predice-riesgo-enfermedad-137233420",
-   "publicat": "2026-12-06T10:29:34.000Z"
   }
  ]
 }
