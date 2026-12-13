@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-12",
-  "title": "Quan la IA deixa de respondre i passa a actuar",
-  "dek": "Atacs informàtics, robots, microscopis i reserves de viatges: avui la majoria de notícies parlen d'agents que executen, no de models que conversen.",
+  "date": "2026-12-13",
+  "title": "La persona al circuit, una salvaguarda més fràgil que no sembla",
+  "dek": "Etiquetes d'avís, aprovacions d'experts i verificacions per ordinador: avui diverses notícies mostren que posar una persona o un control al mig no garanteix, per si sol, que el control funcioni.",
   "body": [
-    "Ahir el fil era la confiança: qui comprova què fa la màquina. Avui la pregunta ha fet un pas més enllà, perquè les notícies del dissabte parlen menys del que la IA diu i més del que la IA fa. Agents que ataquen xarxes de governs, agents que busquen errors al codi de Firefox, agents que mouen robots, que governen un microscopi o que reserven un viatge. La intel·ligència artificial que coneixíem com una finestra de conversa s'ha convertit, en una sola edició, en una cadena d'accions al món real, i això canvia la mena de preguntes que cal fer-se.",
-    "La notícia que ho fa més palpable és l'informe de CrowdStrike: un grup vinculat a la Xina ha atacat unes 290 organitzacions de gairebé 60 països amb un sistema d'agents que un sol operador dirigia amb unes 200 instruccions curtes. El cost calculat per a nou dies d'un dels servidors no arriba als 3.000 dòlars, als preus públics de DeepSeek. La mateixa jornada, Mozilla explicava que un sistema d'agents d'OpenAI l'ha ajudat a trobar 146 errors a Firefox en tres setmanes, i Trump ordenava a les agències federals fer servir la IA per defensar-se. L'atac i la defensa ja funcionen amb la mateixa eina.",
-    "El salt també és físic. Unitree ha publicat en obert habilitats perquè agents com Claude Code o Codex facin plegar camises o jugar a escacs als seus robots, i Black Forest Labs, coneguda pels seus models d'imatge, compra una empresa suïssa que ensenya robots industrials a manipular peces flexibles. A «Nature Methods», un equip de Harbin presenta un microscopi en què un model de llenguatge decideix on mirar i com ajustar-se. I a casa nostra, eDreams, amb la seu central a Barcelona, deixa que l'agent Muse de Meta busqui i reservi viatges. Són quatre àmbits diferents i una mateixa idea: el model ja no aconsella, executa.",
-    "Al capdamunt d'aquesta escala hi ha la possibilitat que la IA actuï sobre si mateixa. Anthropic ha passat de «baix» a «incert» el risc que els models automatitzin la recerca en IA, i Califòrnia, per ordre de Newsom, encarrega protocols d'apagada d'emergència i indicadors per vigilar les IA que es milloren soles. OpenAI, per la seva banda, estrena GPT-6.3 Astra, capaç de treballar hores seguides en una sola tasca. Convé no barrejar plans: que un agent faci una reserva no té res a veure amb una IA que s'accelera sola. Però totes aquestes notícies apunten cap al mateix lloc, que és la delegació.",
-    "Hi ha, és clar, soroll i repetició. La sortida a borsa de DeepSeek o la nova versió de Midjourney són notícies de mercat i de producte, no de rumb. El que sí que és nou és la proporció: gairebé la meitat de l'edició parla de sistemes que prenen decisions en cadena sense que una persona en validi cada pas. I hi ha una absència que fa pensar: cap de les notícies d'avui sobre agents no explica què passa quan s'equivoquen. Ni la nota d'eDreams, ni el dipòsit de Unitree, que recomana tenir a mà un botó d'aturada, ni el microscopi de Harbin no en donen xifres.",
-    "Demà caldrà mirar dues coses. D'una banda, si la campanya que descriu CrowdStrike té continuïtat en altres informes independents i si algú, a més de l'empresa que ven la protecció, confirma l'abast de les intrusions. De l'altra, com responen els reguladors a aquesta IA que actua: l'ordre de Califòrnia és un primer intent, però parla de les IA de frontera i no dels milers d'agents petits que ja reserven, compren i ataquen. La ciència d'avui, amb l'estudi de Cornell a «PNAS», recordava que els grups mixtos de persones i màquines funcionen millor que les màquines soles. Potser aquesta és la pregunta que ve: on hi deixem la persona."
+    "Ahir acabàvem preguntant on hi deixem la persona, ara que els agents d'IA ja no només conversen sinó que actuen. L'edició del diumenge hi respon de manera indirecta, i no gaire tranquil·litzadora. Gairebé totes les notícies amb més substància d'avui parlen d'algun mecanisme pensat perquè una persona o una comprovació facin de fre: una etiqueta que avisa, un expert que dona el vistiplau, un programa que verifica una demostració, un metge que supervisa la màquina. I en gairebé tots els casos, la lectura atenta mostra que el mecanisme existeix, però que no fa exactament el que se n'espera.",
+    "El cas més net és l'experiment presentat al congrés EMNLP amb 1.000 lectors nord-americans: els comentaris generats per agents d'IA coordinats van fer moure més opinions que els humans, i marcar-los com a «probablement generats per IA» no va canviar res. Els lectors deien que se'n refiaven menys, i tanmateix canviaven d'opinió igual. Un altre treball del mateix congrés, de la Universitat del Sud de Califòrnia, apunta en la mateixa direcció per un altre camí: davant d'algú angoixat, GPT-4.1 deriva cada cop més cap a l'ajuda professional, que sobre el paper és la resposta prudent, però ho fa després de preguntar cada vegada menys què li passa.",
+    "La medicina hi afegeix la cara inversa del problema. A «Nature Reviews Gastroenterology & Hepatology», un equip de Harvard, Johns Hopkins i la Universitat de Massachusetts proposa aprendre de l'aviació perquè la IA que ajuda a fer colonoscòpies no faci perdre habilitat als endoscopistes. No és que la persona sobri, sinó que el sistema s'ha de dissenyar perquè continuï sabent fer la feina. Hitachi i Sakana AI, que s'alien perquè agents d'IA trobin i reparin errors al codi de trens i xarxes elèctriques, prometen que cap solució no s'aplicarà sense l'aprovació d'un expert. És una bona regla, però l'estudi de les colonoscòpies recorda que l'aprovació val el que val l'atenció de qui la dona.",
+    "Les matemàtiques ofereixen el contrapunt més interessant. OpenAI ha penjat demostracions de la conjectura abc i de la hipòtesi de Riemann estesa, i al vespre s'ha sabut que un matemàtic del MIT, Andrew Sutherland, ha comprovat en Lean la part de Riemann sense trobar-hi cap error. És una verificació molt més sòlida que una etiqueta o un vistiplau. Però el mateix Sutherland escriu que no resol si els enunciats formals diuen el que afirmen els articles. Fins i tot la comprovació més rigorosa deixa una pregunta oberta que només pot respondre la comunitat d'especialistes. L'estudi de Frankfurt sobre Gemini, que dona per bona o no una afirmació electoral segons la llengua, mostra què passa quan aquesta capa no hi és.",
+    "No tot el que ha passat avui va per aquí. Hi ha notícies de mercat i de poder que segueixen el seu curs: OpenAI ajorna al 2027 el seu primer aparell i no va arribar al novembre a la majoria dels seus objectius d'ingressos i Huawei diu que ha venut més d'un milió de xips Ascend. També l'informe de Group-IB, que xifra en 54 les entitats financeres afectades per intrusions amb agents d'IA des de l'agost, continua el fil d'ahir sobre l'atac automatitzat, amb el mateix matís: les xifres són d'una empresa que ven la protecció. A casa nostra, l'Ausiàs March de València fa practicar més de 500 alumnes d'FP amb simuladors d'IA, i un professor hi insisteix que no és per fer la feina per ells.",
+    "La tendència que s'hi veu, i que convé llegir encara com a hipòtesi, és un desplaçament de la pregunta: ja no n'hi ha prou de saber si hi ha una persona o un control al circuit, sinó si aquest control canvia de debò el resultat. És la demanda que fan també els antics treballadors de seguretat d'OpenAI i Anthropic que s'han incorporat a l'entitat Encode per impulsar lleis. Demà caldrà mirar si algun especialista en teoria de nombres es pronuncia sobre els enunciats d'OpenAI, i si alguna plataforma o regulador respon a l'evidència que les etiquetes d'IA, tal com estan pensades, no protegeixen els lectors."
   ],
   "signals": [
     {
-      "title": "Un grup vinculat a la Xina ataca 290 organitzacions amb milers d'agents d'IA",
-      "slug": "crowdstrike-vapor-panda-agents-ia-290-organitzacions"
+      "title": "Els comentaris d'IA coordinats fan canviar d'opinió encara que portin un avís",
+      "slug": "comentaris-coordinats-ia-canvien-opinio-etiquetes"
     },
     {
-      "title": "Unitree publica en obert habilitats perquè els agents d'IA facin anar els seus robots",
-      "slug": "unitree-robotskills-habilitats-obertes-agents-ia"
+      "title": "Metges i enginyers volen aprendre de l'aviació perquè la IA no faci pitjors els endoscopistes",
+      "slug": "endoscopia-ia-llicons-aviacio-interficies"
     },
     {
-      "title": "Anthropic eleva a «incert» el risc que la IA acceleri sola la seva pròpia recerca",
-      "slug": "anthropic-risc-recerca-automatica-ia-incert"
+      "title": "ACTUALITZACIÓ: La demostració de Riemann d'OpenAI supera totes les comprovacions informàtiques d'un matemàtic del MIT",
+      "slug": "actualitzacio-riemann-openai-lean-mit"
     },
     {
-      "title": "ACTUALITZACIÓ: Mozilla troba 146 errors a Firefox en tres setmanes amb el model de ciberseguretat d'OpenAI",
-      "slug": "mozilla-gpt-6-cyber-146-errors-firefox"
+      "title": "Un xatbot fa cada setmana menys preguntes a qui li explica que se sent malament",
+      "slug": "xatbot-pregunta-menys-persones-angoixades-usc"
     }
   ]
 }
