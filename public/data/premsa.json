@@ -1,8 +1,30 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-13T13:17:06.914Z",
+ "actualitzat": "2026-12-13T17:15:38.680Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "fcdfa40249d2",
+   "mitja": "El Mundo",
+   "font": "elmundo-tec",
+   "icona": "/assets/premsa/el-mundo.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "El director ejecutivo de Anthropic advierte de que la IA es impredecible y pide priorizar la seguridad",
+   "url": "https://www.elmundo.es/tecnologia/2026/12/13/6b1eccc921efa0a6788b456e.html",
+   "publicat": "2026-12-13T16:51:49.000Z"
+  },
+  {
+   "id": "005d273504d7",
+   "mitja": "À Punt",
+   "font": "apunt",
+   "icona": "/assets/premsa/a-punt.ico",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Muse, la intel·ligència artificial de Meta que pot comprar, reservar viatges i gestionar el correu per nosaltres",
+   "url": "https://www.apuntmedia.es/noticies/societat/video-muse-intel-ligencia-artificial-meta-comprar-reservar-viatges-gestionar-correu_1_1915509.html",
+   "publicat": "2026-12-13T13:41:51.000Z"
+  },
   {
    "id": "cc521f4870d0",
    "mitja": "Nació Digital",
@@ -2752,28 +2774,6 @@
    "titol": "La IA que ajuda les llengües minoritàries",
    "url": "https://www.eltemps.cat/article/68309/la-ia-que-ajuda-les-llengues-minoritaries",
    "publicat": "2026-12-07T04:00:00.000Z"
-  },
-  {
-   "id": "478947f5e859",
-   "mitja": "Diari de Girona",
-   "font": "diaridegirona",
-   "icona": "/assets/premsa/diari-de-girona.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Tossa de Mar estrena una ruta audioguiada amb intel·ligència artificial per descobrir el seu passat artístic",
-   "url": "https://www.diaridegirona.cat/selva/2026/12/06/tossa-mar-estrena-ruta-audioguiada-137241242.html",
-   "publicat": "2026-12-06T15:49:10.000Z"
-  },
-  {
-   "id": "6bffea3bd397",
-   "mitja": "Diari de Girona",
-   "font": "diaridegirona",
-   "icona": "/assets/premsa/diari-de-girona.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "La intel·ligència artificial farà els cribratges de càncer de pulmó davant la falta de radiòlegs",
-   "url": "https://www.diaridegirona.cat/catalunya/2026/12/06/intelligencia-artificial-cribratges-cancer-pulmo-radiolegs-137239222.html",
-   "publicat": "2026-12-06T15:42:03.000Z"
   }
  ]
 }
