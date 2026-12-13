@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-12T17:24:21.158Z",
+  "generat": "2026-12-13T05:15:38.851Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -112,7 +112,7 @@
       "programa": "La primera pedra",
       "estat": "ok",
       "audios": 800,
-      "sobre_ia": 1
+      "sobre_ia": 0
     },
     {
       "font": "omny",
@@ -135,9 +135,8 @@
       "font": "wordpress",
       "emissora": "RAB Ràdio",
       "programa": "Món Digital",
-      "estat": "ok",
-      "audios": 27,
-      "sobre_ia": 2
+      "estat": "error",
+      "error": "fetch failed"
     },
     {
       "font": "wordpress",
