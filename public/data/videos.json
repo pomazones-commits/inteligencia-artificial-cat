@@ -1,6 +1,6 @@
 {
  "nota": "GENERAT per automation/scripts/recull-videos.mjs (workflow videos.yml). No l'editis a mà: per treure un vídeo, posa'n l'identificador a \"exclou\" d'automation/video-channels.json.",
- "actualitzat": "2026-12-14T05:22:39.404Z",
+ "actualitzat": "2026-12-14T05:55:41.849Z",
  "canals": 19,
  "videos": [
   {
@@ -1511,6 +1511,38 @@
    "resum": "Vídeo oficial d'OpenAI, en anglès, amb què l'empresa presenta GPT-6.2 Astra i GPT-6.2 Sol com a models pensats per a la feina real. Va sortir el 17 de novembre, el mateix dia del llançament."
   },
   {
+   "id": "DGwOs-uvHjs",
+   "titol": "Getty Images v Stability AI: copyright case explainer",
+   "canal": "technollama",
+   "canalId": "UCWQeasAA_ZvrFMGKLXK4j1A",
+   "canalUrl": "https://www.youtube.com/@technollama",
+   "grup": "relacionat",
+   "categoria": "altres",
+   "idioma": "en",
+   "publicat": "2026-11-14T05:22:39.404Z",
+   "descripcio": "Getty Images v Stability AI: the case, the judgment and the appeal Getty sued Stability AI in London over Stable Diffusion.",
+   "miniatura": "/assets/videos/DGwOs-uvHjs.jpg",
+   "noticia": "getty-perd-apel-lacio-stability-ai-regne-unit",
+   "noticiaTitol": "Un tribunal britànic tomba l'apel·lació de Getty contra Stability AI per drets d'autor",
+   "resum": "Vídeo explicatiu del canal TechnoLlama sobre el plet de Getty Images contra Stability AI a Londres per Stable Diffusion: de què l'acusava Getty, què va decidir la sentència de primera instància i per què es va recórrer. Es va publicar abans de la sentència d'apel·lació."
+  },
+  {
+   "id": "Qs7rQZ7iYrc",
+   "titol": "Keynote: Gobernar la IA: seguridad, oportunidades y retos | 20ENISE Auditorio Principal",
+   "canal": "INCIBE",
+   "canalId": "UCbjukas7kPs_YoyeHbrHGgw",
+   "canalUrl": "https://www.youtube.com/@INCIBE",
+   "grup": "relacionat",
+   "categoria": "societat",
+   "idioma": "es",
+   "publicat": "2026-11-14T05:22:39.404Z",
+   "descripcio": "Ponencia magistral de la AESIA sobre los marcos de gobernanza y supervisión de la inteligencia artificial, equilibrando el ...",
+   "miniatura": "/assets/videos/Qs7rQZ7iYrc.jpg",
+   "peca": "tribuna/alberto-gago-aesia-la-ia-pot-ser-un-copilot-el-conductor-continua-sent-la",
+   "pecaTitol": "Alberto Gago (AESIA): «La IA pot ser un copilot; el conductor continua sent la persona»",
+   "resum": "Conferència de l'Agència Espanyola de Supervisió de la Intel·ligència Artificial (AESIA) a les jornades ENISE de l'INCIBE sobre com governar la IA: els marcs de supervisió, la seguretat i l'equilibri entre els riscos i les oportunitats de la tecnologia, els mateixos temes que l'entrevista."
+  },
+  {
    "id": "_ESlXHZ1Cs4",
    "titol": "Primera cimera europea sobre intel·ligència artificial",
    "canal": "3CatInfo",
@@ -1799,6 +1831,22 @@
    "resum": "Discurs inaugural del GTC Berlín 2026, en què el director general de NVIDIA, Jensen Huang, s'adreça a la indústria europea. És la intervenció que dona context a la notícia; el vídeo és en anglès."
   },
   {
+   "id": "I_bNMyxDgvo",
+   "titol": "Lockheed Taps OpenAI to Solve F-35 Challenges",
+   "canal": "Bloomberg Tech",
+   "canalId": "UCrM7B7SL_g1edFOnmj-SDKg",
+   "canalUrl": "https://www.youtube.com/@BloombergTech",
+   "grup": "relacionat",
+   "categoria": "empreses",
+   "idioma": "en",
+   "publicat": "2026-10-15T05:22:39.404Z",
+   "descripcio": "Lockheed Martin is taking a model-agnostic approach to AI, using 55 different large language models across its business while ...",
+   "miniatura": "/assets/videos/I_bNMyxDgvo.jpg",
+   "noticia": "lockheed-martin-openai-chatgpt-codex-plantilla",
+   "noticiaTitol": "Lockheed Martin estén ChatGPT i Codex a tota la plantilla en un acord amb OpenAI",
+   "resum": "Peça de Bloomberg Tech de fa dos mesos sobre com Lockheed Martin fa servir OpenAI per resoldre problemes del programa F-35, dins d'una estratègia que combina desenes de models de llenguatge de diverses empreses. És el precedent de l'acord que ara s'estén a tota la plantilla."
+  },
+  {
    "id": "Jh6mgf9M06M",
    "titol": "Gemini 4 Argon: What’s new and what’s next",
    "canal": "Google for Developers",
@@ -2017,54 +2065,6 @@
    "peca": "tribuna/andres-pedreno-universitat-d-alacant-la-cursa-de-la-ia-ja-es-cosa-de-dos-i",
    "pecaTitol": "Andrés Pedreño (Universitat d’Alacant): «La cursa de la IA ja és cosa de dos, i Europa la comenta des de la grada»",
    "resum": "Presentació a la Fundación LAB Mediterráneo del llibre d'Andrés Pedreño i Luis Moreno «Europa frente a EEUU y China», sobre l'aposta per la IA que Europa havia de fer per no quedar enrere davant dels Estats Units i la Xina."
-  },
-  {
-   "id": "DGwOs-uvHjs",
-   "titol": "Getty Images v Stability AI: copyright case explainer",
-   "canal": "technollama",
-   "canalId": "UCWQeasAA_ZvrFMGKLXK4j1A",
-   "canalUrl": "https://www.youtube.com/@technollama",
-   "grup": "relacionat",
-   "categoria": "altres",
-   "idioma": "en",
-   "publicat": "2026-11-14T05:22:39.404Z",
-   "descripcio": "Getty Images v Stability AI: the case, the judgment and the appeal Getty sued Stability AI in London over Stable Diffusion.",
-   "miniatura": "/assets/videos/DGwOs-uvHjs.jpg",
-   "noticia": "getty-perd-apel-lacio-stability-ai-regne-unit",
-   "noticiaTitol": "Un tribunal britànic tomba l'apel·lació de Getty contra Stability AI per drets d'autor",
-   "resum": "Vídeo explicatiu del canal TechnoLlama sobre el plet de Getty Images contra Stability AI a Londres per Stable Diffusion: de què l'acusava Getty, què va decidir la sentència de primera instància i per què es va recórrer. Es va publicar abans de la sentència d'apel·lació."
-  },
-  {
-   "id": "I_bNMyxDgvo",
-   "titol": "Lockheed Taps OpenAI to Solve F-35 Challenges",
-   "canal": "Bloomberg Tech",
-   "canalId": "UCrM7B7SL_g1edFOnmj-SDKg",
-   "canalUrl": "https://www.youtube.com/@BloombergTech",
-   "grup": "relacionat",
-   "categoria": "empreses",
-   "idioma": "en",
-   "publicat": "2026-10-15T05:22:39.404Z",
-   "descripcio": "Lockheed Martin is taking a model-agnostic approach to AI, using 55 different large language models across its business while ...",
-   "miniatura": "/assets/videos/I_bNMyxDgvo.jpg",
-   "noticia": "lockheed-martin-openai-chatgpt-codex-plantilla",
-   "noticiaTitol": "Lockheed Martin estén ChatGPT i Codex a tota la plantilla en un acord amb OpenAI",
-   "resum": "Peça de Bloomberg Tech de fa dos mesos sobre com Lockheed Martin fa servir OpenAI per resoldre problemes del programa F-35, dins d'una estratègia que combina desenes de models de llenguatge de diverses empreses. És el precedent de l'acord que ara s'estén a tota la plantilla."
-  },
-  {
-   "id": "Qs7rQZ7iYrc",
-   "titol": "Keynote: Gobernar la IA: seguridad, oportunidades y retos | 20ENISE Auditorio Principal",
-   "canal": "INCIBE",
-   "canalId": "UCbjukas7kPs_YoyeHbrHGgw",
-   "canalUrl": "https://www.youtube.com/@INCIBE",
-   "grup": "relacionat",
-   "categoria": "societat",
-   "idioma": "es",
-   "publicat": "2026-11-14T05:22:39.404Z",
-   "descripcio": "Ponencia magistral de la AESIA sobre los marcos de gobernanza y supervisión de la inteligencia artificial, equilibrando el ...",
-   "miniatura": "/assets/videos/Qs7rQZ7iYrc.jpg",
-   "peca": "tribuna/alberto-gago-aesia-la-ia-pot-ser-un-copilot-el-conductor-continua-sent-la",
-   "pecaTitol": "Alberto Gago (AESIA): «La IA pot ser un copilot; el conductor continua sent la persona»",
-   "resum": "Conferència de l'Agència Espanyola de Supervisió de la Intel·ligència Artificial (AESIA) a les jornades ENISE de l'INCIBE sobre com governar la IA: els marcs de supervisió, la seguretat i l'equilibri entre els riscos i les oportunitats de la tecnologia, els mateixos temes que l'entrevista."
   }
  ]
 }
