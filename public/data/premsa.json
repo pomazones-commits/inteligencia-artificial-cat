@@ -1,8 +1,74 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-14T13:15:58.362Z",
+ "actualitzat": "2026-12-14T17:16:25.636Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "693155554ca4",
+   "mitja": "elDiario.es",
+   "font": "eldiario-tec",
+   "icona": "/assets/premsa/eldiario-es.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Trump recibe reproches por su inacción ante la IA y los aranceles mientras regala una tribuna a Putin para defender su invasión de Ucrania",
+   "url": "https://www.eldiario.es/internacional/trump-recibe-reproches-inaccion-ia-aranceles-regala-tribuna-putin-defender-invasion-ucrania_1_13735909.html",
+   "publicat": "2026-12-14T17:10:52.000Z"
+  },
+  {
+   "id": "519f5fc06737",
+   "mitja": "El Nacional",
+   "font": "elnacional-oneconomia",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Alec Baldwin proposa que els Oscar tinguin categoria per a pel·lícules amb IA",
+   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/alec-baldwin-proposa-oscar-tinguin-categoria-pellicules-ia_1740129_102.html",
+   "publicat": "2026-12-14T15:23:33.000Z"
+  },
+  {
+   "id": "0f7cacfc5816",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Una IA detecta construcciones en todo el planeta analizando datos de satélites: hasta puede predecir cuándo estarán terminadas",
+   "url": "https://www.levante-emv.com/tendencias21/2026/12/14/ia-detecta-construcciones-planeta-analizando-137475291.html",
+   "publicat": "2026-12-14T14:22:54.000Z"
+  },
+  {
+   "id": "e2b61b51ced7",
+   "mitja": "Nació Digital",
+   "font": "naciodigital-totes",
+   "icona": "/assets/premsa/nacio-digital.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "El Gremi d'Editors preveu tancar el 2026 amb un creixement del 3% i reclama regular l'ús de la IA",
+   "url": "https://naciodigital.cat/cultura-i-mitjans/el-gremi-deditors-preveu-tancar-el-2026-amb-un-creixement-del-3-i-reclama-regular-lus-de-la-ia.html",
+   "publicat": "2026-12-14T13:56:06.000Z"
+  },
+  {
+   "id": "16e0cb59b0c8",
+   "mitja": "El Nacional",
+   "font": "elnacional-oneconomia",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "La IA supera TikTok en influència sobre les decisions de compra",
+   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/ia-supera-tiktok-en-influencia-sobre-decisions-compra_1740066_102.html",
+   "publicat": "2026-12-14T13:43:02.000Z"
+  },
+  {
+   "id": "94012bf7c779",
+   "mitja": "Última Hora",
+   "font": "ultimahora-totes",
+   "icona": "/assets/premsa/ultima-hora.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Un agente de IA logra saltarse la protección anticopia del HDMI con claves expuestas en monitores de 31 marcas",
+   "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/14/2769697/agente-logra-saltarse-proteccion-anticopia-del-hdmi-claves-expuestas-monitores-marcas.html",
+   "publicat": "2026-12-14T13:13:00.000Z"
+  },
   {
    "id": "f8ea1fcf335e",
    "mitja": "La Vanguardia",
@@ -2640,72 +2706,6 @@
    "titol": "Estas gafas con IA parecen convencionales, pero esconden una pantalla y te ayudan a organizar el día",
    "url": "https://cincodias.elpais.com/smartlife/gadgets/2026-12-08/vale-la-pena-comprar-unas-gafas-inteligentes-en-2026.html",
    "publicat": "2026-12-07T17:30:00.000Z"
-  },
-  {
-   "id": "060ac6d7cd28",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "El matemático que plantó cara a OpenAI por un problema de un millón de dólares, entre las diez figuras científicas del año",
-   "url": "https://www.elperiodico.com/es/sociedad/20261207/personalidades-ciencia-2026-nature-matematico-tristan-buckmaster-desafio-openai-problema-millon-euros-ecuacion-navier-stokes-137264176",
-   "publicat": "2026-12-07T16:00:10.000Z"
-  },
-  {
-   "id": "5beb65c5e396",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "El BIS ve saludable un pinchazo de la IA en Bolsa, pero alerta de una escalada de la deuda tecnológica",
-   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-07/el-bis-ve-saludable-un-pinchazo-de-la-ia-en-bolsa-pero-alerta-de-una-escalada-de-la-deuda-tecnologica.html",
-   "publicat": "2026-12-07T15:17:25.000Z"
-  },
-  {
-   "id": "968890e1e4a1",
-   "mitja": "Regió7",
-   "font": "regio7",
-   "icona": "/assets/premsa/regio7.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Cançons fetes amb IA: a qui aplaudim?",
-   "url": "https://www.regio7.cat/cultures/2026/12/07/cancons-fetes-amb-ia-qui-137252232.html",
-   "publicat": "2026-12-07T15:05:18.000Z"
-  },
-  {
-   "id": "6cd7f72f4084",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Jensen Huang, CEO de NVIDIA, dispone de tal fortuna que podría recomprar su patrimonio inmobiliario 2.300 veces",
-   "url": "https://www.lavanguardia.com/gente/20261207/11702797/jensen-huang-nvidia-fortuna-millones-patrimonio-inmobiliario-2-300.html",
-   "publicat": "2026-12-07T15:02:09.000Z"
-  },
-  {
-   "id": "872d64c94663",
-   "mitja": "El Periódico",
-   "font": "elperiodico-tec",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Tesla i SpaceX cancel·len les negociacions per fusionar-se",
-   "url": "https://www.elperiodico.cat/tecnologia/20261207/tesla-spacex-cancellen-negociacions-fusio-elon-musk-empresa-tecnologia-137266690",
-   "publicat": "2026-12-07T14:20:23.000Z"
-  },
-  {
-   "id": "94979ef14a07",
-   "mitja": "El Nacional",
-   "font": "elnacional-totes",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "L'home que va predir que la IA s'enduria el 40% de les feines ara diu que es va quedar curt",
-   "url": "https://www.elnacional.cat/ca/tecnologia/home-va-predir-ia-enduria-40-feines-ara-diu-es-va-quedar-curt_1736931_102.html",
-   "publicat": "2026-12-07T14:00:00.000Z"
   }
  ]
 }
