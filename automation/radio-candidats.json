@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-13T08:06:29.408Z",
+  "generat": "2026-12-14T02:35:53.621Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -8,7 +8,7 @@
       "programa": "Revolució 4.0",
       "estat": "ok",
       "audios": 60,
-      "sobre_ia": 4
+      "sobre_ia": 6
     },
     {
       "font": "3cat",
@@ -136,7 +136,7 @@
       "emissora": "RAB Ràdio",
       "programa": "Món Digital",
       "estat": "ok",
-      "audios": 29,
+      "audios": 30,
       "sobre_ia": 2
     },
     {
@@ -155,7 +155,7 @@
       "nom_web": "Ràdio Capital. La ràdio de l'Empordà",
       "icona_web": "https://i0.wp.com/www.radiocapital.cat/wp-content/uploads/2014/09/cropped-logo_tune_in.png?fit=512%2C512&ssl=1",
       "estat": "ok",
-      "audios": 25,
+      "audios": 24,
       "sobre_ia": 2
     },
     {
@@ -177,5 +177,40 @@
       "sobre_ia": 3
     }
   ],
-  "candidats": []
+  "candidats": [
+    {
+      "id": "3cat-1300498",
+      "emissora": "Catalunya Ràdio",
+      "programa": "Revolució 4.0",
+      "programa_url": "https://www.3cat.cat/3cat/revolucio/",
+      "data": "2026-12-13",
+      "durada": "11 min",
+      "titol_original": "Europa encara és a temps de competir tecnològicament amb els Estats Units i la Xina",
+      "descripcio_original": "Parlem del repte d'aconseguir que Europa tingui sobirania tecnològica i no depengui de les grans potències mundials. Xantal Llavina conversa amb Christian Canton, director associat del Barcelona Supercomputing Center, que explica per què Europa ha de concentrar els seus recursos en àmbits estratègics i com Catalunya pot convertir-se en un referent en tecnologies intel·ligents. També descobreix la feina de la IA Factory del BSC, una iniciativa que ofereix a les empreses, especialment a les pimes i les start-ups, accés gratuït a supercomputació i assessorament per desenvolupar els seus projectes.",
+      "descripcio_curta": false,
+      "ia_al_titol": false,
+      "url": "https://www.3cat.cat/3cat/europa-encara-es-a-temps-de-competir-tecnologicament-amb-els-estats-units-i-la-x/audio/1300498/",
+      "reproductor": {
+        "tipus": "3cat",
+        "id": "1300498"
+      }
+    },
+    {
+      "id": "3cat-1300500",
+      "emissora": "Catalunya Ràdio",
+      "programa": "Revolució 4.0",
+      "programa_url": "https://www.3cat.cat/3cat/revolucio/",
+      "data": "2026-12-13",
+      "durada": "13 min",
+      "titol_original": "Cirurgia robòtica, 5G i dades: així serà la medicina del futur",
+      "descripcio_original": "Parlem de com la tecnologia està transformant la medicina i oferint noves eines als professionals sanitaris per diagnosticar, prevenir i tractar malalties. Xantal Llavina conversa amb Alex Carballo, de Vodafone, i Javier Tapia, director general del Bioclúster d'Innovació i Salut, que expliquen com la intel·ligència artificial pot ajudar els metges, com la cirurgia robòtica permet operar amb més precisió i com el 5G obre la porta a intervencions a distància. També analitzen el pas d'una medicina reactiva a una de predictiva, capaç d'anticipar-se a les malalties.",
+      "descripcio_curta": false,
+      "ia_al_titol": false,
+      "url": "https://www.3cat.cat/3cat/cirurgia-robotica-5g-i-dades-aixi-sera-la-medicina-del-futur/audio/1300500/",
+      "reproductor": {
+        "tipus": "3cat",
+        "id": "1300500"
+      }
+    }
+  ]
 }
