@@ -1,8 +1,63 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-14T05:17:06.121Z",
+ "actualitzat": "2026-12-14T09:21:17.358Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "aedb7584b4ac",
+   "mitja": "El País",
+   "font": "elpais-tec",
+   "icona": "/assets/premsa/el-pais.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Lanzar un ciberataque sin saber programar: así permite la IA a cualquiera convertirse en ciberdelincuente",
+   "url": "https://elpais.com/tecnologia/2026-12-14/lanzar-un-ciberataque-sin-saber-programar-asi-permite-la-ia-a-cualquiera-convertirse-en-ciberdelincuente.html",
+   "publicat": "2026-12-14T08:00:00.000Z"
+  },
+  {
+   "id": "d7938bdd62c1",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Euribor en 2027, según ChatGPT: tres escenarios y cómo cambiaría la cuota de tu hipoteca",
+   "url": "https://www.lavanguardia.com/comprar/finanzas/20261214/11703736/prevision-euribor-2027-chatgpt-hipotecas-mkt-witm.html",
+   "publicat": "2026-12-14T07:54:12.000Z"
+  },
+  {
+   "id": "f0c928ad5476",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "“Como se usen los ordenadores cuánticos para hackear con IA, se va a liar parda”: el programador y empresario Fran Villalba alerta de las amenazas de la era poscuántica",
+   "url": "https://www.lavanguardia.com/neo/seguridad/20261214/11707397/usen-ordenadores-cuanticos-hackear-ia-liar-parda-programador-empresario-fran-villalba-alerta-amenazas-poscuantica.html",
+   "publicat": "2026-12-14T07:33:24.000Z"
+  },
+  {
+   "id": "6801668efe43",
+   "mitja": "Las Provincias",
+   "font": "lasprovincias",
+   "icona": "/assets/premsa/las-provincias.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La inteligencia artificial tropieza con la electrónica: un nuevo test revela sus límites al interpretar circuitos",
+   "url": "https://www.lasprovincias.es/tecnologia/inteligencia-artificial-tropieza-electronica-rlt_arx-20261214071222-nt.html",
+   "publicat": "2026-12-14T07:25:22.000Z"
+  },
+  {
+   "id": "74dfc2aa5b48",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Dario Amodei rebaja el riesgo de extinción humana por la IA: “Es mucho menor al 10%”",
+   "url": "https://www.lavanguardia.com/vida/20261214/11707760/dario-amodei-rebaja-riesgo-extincion-humana-ia-menor-10.html",
+   "publicat": "2026-12-14T06:07:37.000Z"
+  },
   {
    "id": "94cf1f0837f0",
    "mitja": "La Vanguardia",
@@ -13,6 +68,17 @@
    "titol": "La IA es capaz de inventar lenguajes que los humanos no pueden entender",
    "url": "https://www.lavanguardia.com/vida/20261214/11707464/ia-capaz-inventar-lenguajes-humanos-entender.html",
    "publicat": "2026-12-14T05:00:00.000Z"
+  },
+  {
+   "id": "12a5ab712fea",
+   "mitja": "Diari d'Andorra",
+   "font": "diariandorra",
+   "icona": "/assets/premsa/diari-d-andorra.ico",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Saúl Larrayad: “La IA perd molta informació que va més enllà de les paraules”",
+   "url": "https://www.diariandorra.ad/la-contra/261214/saul-larrayad-ia-perd-molta-informacio-mes-enlla-les-paraules_210991.html",
+   "publicat": "2026-12-14T04:47:37.000Z"
   },
   {
    "id": "f78ee1f39bad",
@@ -2688,72 +2754,6 @@
    "publicat": "2026-12-07T09:31:55.000Z",
    "noticia": "upv-ia-missatges-masclistes-cancons",
    "noticiaTitol": "La UPV estudia on fallen les IA que busquen missatges masclistes en les cançons"
-  },
-  {
-   "id": "113dd9792612",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "YouTube dejará de pagar las regalías de suscripción por las canciones creadas totalmente con IA",
-   "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/07/2765193/youtube-dejara-pagar-regalias-suscripcion-por-canciones-creadas-totalmente-ia.html",
-   "publicat": "2026-12-07T09:21:00.000Z"
-  },
-  {
-   "id": "f2230c9b76fd",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "El Ibex 35 abre la semana por debajo de los 19.500 puntos con el foco puesto en Nvidia y la Fed",
-   "url": "https://www.elperiodico.com/es/economia/20261207/economia-ibex-abre-semana-plano-dudas-nvidia-espera-fed-137255244",
-   "publicat": "2026-12-07T09:16:50.000Z"
-  },
-  {
-   "id": "63e8affa8e9f",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "El bitcoin rebota tras la debacle cripto por la amenaza de la IA",
-   "url": "https://www.lavanguardia.com/economia/20261207/11702535/bitcoin-criptomonedas-ia-inteligencia-artificial-seguridad.html",
-   "publicat": "2026-12-07T08:50:22.000Z"
-  },
-  {
-   "id": "29ff26b8f853",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Las Bolsas lidian con las preocupaciones en torno a la IA",
-   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-07/la-bolsa-y-el-ibex-35.html",
-   "publicat": "2026-12-07T08:17:48.000Z"
-  },
-  {
-   "id": "d49f3a913031",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "El IBEX 35 abre plano en la apertura antes de los exámenes de la Fed y Nvidia",
-   "url": "https://www.ultimahora.es/noticias/nacional/2026/12/07/2765155/ibex-abre-plano-apertura-antes-examenes-fed-nvidia.html",
-   "publicat": "2026-12-07T08:14:00.000Z"
-  },
-  {
-   "id": "997a0d363414",
-   "mitja": "Ara",
-   "font": "ara",
-   "icona": "/assets/premsa/ara.svg",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Més IA a canvi de menys sobirania?",
-   "url": "https://www.ara.cat/internacional/mes-ia-canvi-menys-sobirania_129_5932555.html",
-   "publicat": "2026-12-07T06:00:19.000Z"
   }
  ]
 }
