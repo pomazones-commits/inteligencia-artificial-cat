@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Barcelona",
+    "category": "IA I SOCIETAT",
+    "date": "14.12.2026",
+    "title": "Barcelona i el Banc d'Espanya crearan un pol de fintech i IA al centre de la ciutat",
+    "summary": "L'edifici del banc al centre de la ciutat acollirà empreses i proves pilot de pagaments, anàlisi de dades i serveis públics digitals, impulsades per Barcelona Activa.",
+    "detail": "L'Ajuntament de Barcelona fa anys que vol convertir la ciutat en un centre d'empreses tecnològiques, i ho fa a través de Barcelona Activa i d'una xarxa de pols d'activitat econòmica especialitzats. Mentrestant, la seu del Banc d'Espanya a la plaça de Catalunya, un dels edificis més visibles del centre, buscava un ús nou.\n\nL'alcalde, Jaume Collboni, i el governador del Banc d'Espanya, José Luis Escrivá, han signat un acord per crear-hi un pol d'activitat econòmica dedicat a la tecnologia financera (fintech) i a la intel·ligència artificial. Segons la nota del banc, l'objectiu és ajudar a crear i consolidar empreses, atraure i retenir talent especialitzat i provar solucions en condicions reals, amb projectes pilot en sistemes de pagament, anàlisi de dades i digitalització dels serveis públics. Les dues institucions crearan un espai d'experimentació conjunt dins de l'entorn de proves urbanes de Barcelona, on les solucions s'assajaran en situacions reals i sota supervisió, amb les eines i l'experiència de Barcelona Innova. Una comissió mixta definirà com serà el pol, quines activitats farà i com funcionarà.\n\nCollboni va dir que Barcelona vol reforçar la seva posició com a capital científica i tecnològica, i Escrivá va destacar la tradició emprenedora de la ciutat i la seva capacitat d'atraure talent i inversió internacional. El governador també va lligar l'acord a la necessitat de millorar la confiança en les tecnologies que estan canviant els serveis financers, un sector en què la IA ja es fa servir per detectar fraus, concedir crèdits o atendre clients.\n\nDe moment és una declaració d'intencions. Ni la nota del Banc d'Espanya ni l'Ajuntament no han concretat cap pressupost, calendari d'obertura, nombre d'empreses ni personal, i tot això ho haurà de decidir la comissió de treball que es constituirà ara.",
+    "source": "Banc d'Espanya (nota de premsa)",
+    "url": "https://www.bde.es/wbe/en/noticias-eventos/actualidad-banco-espana/notas-banco-espana/el-banco-de-espana-y-el-ayuntamiento-de-barcelona-impulsaran-un-polo-de-actividad-economica-especializado-en-fintech-e-inteligencia-artificial.html",
+    "image": "./assets/barcelona-banc-espanya-pol-fintech-ia-placa-catalunya-20261214.jpg",
+    "slug": "barcelona-banc-espanya-pol-fintech-ia-placa-catalunya"
+  },
+  {
     "place": "València",
     "category": "IA I SOCIETAT",
     "date": "13.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.ara.cat/societat/educacio/educacio-recomana-als-instituts-demanin-families-autoritzacio-ia_1_5938374.html",
     "image": "./assets/educacio-recomana-autoritzacio-families-ia-instituts-20261210.jpg",
     "slug": "educacio-recomana-autoritzacio-families-ia-instituts"
-  },
-  {
-    "place": "Andorra",
-    "category": "IA I SOCIETAT",
-    "date": "10.12.2026",
-    "title": "Andorra obre un expedient sancionador a una empresa del Tarter per cursos d'IA",
-    "summary": "Alumnes denuncien que van pagar més de 3.000 euros per un curs en línia que prometia pràctiques pagades. Consum tramita les queixes des del maig.",
-    "detail": "L'interès per aprendre a fer servir la IA ha fet néixer una oferta enorme de cursos en línia, i amb ella també les queixes de clients. A Andorra, l'Àrea de Comerç, Competència i Consum del Govern rep des del 27 de maig reclamacions contra una empresa amb seu al Tarter que ven formació en IA, segons publica el Diari d'Andorra.\n\nEls alumnes expliquen que, després d'una classe gratuïta i d'una entrevista amb un comercial, se'ls oferia un curs de tres mesos de més de 3.000 euros amb la promesa de pràctiques pagades des del primer mes: uns ingressos garantits de 625 euros i un mínim de cinc projectes mensuals a través d'una empresa tecnològica externa. El contracte, però, excloïa qualsevol garantia sobre el volum de feina, i aquest és el centre de les queixes. A qui no podia pagar se l'adreçava a un préstec al consum d'una entitat financera externa, i els alumnes diuen que se'ls demanava renunciar al dret de desistiment. El Govern ha obert un expedient sancionador a l'empresa i tramita les reclamacions una per una; algunes ja s'han resolt a favor dels clients.\n\nEl cas il·lustra un risc de la febre de la IA: la promesa de feina ràpida en un sector de moda com a ganxo per vendre formació cara. Els afectats avisen que s'estan oferint cursos semblants, i el Govern recorda que les reclamacions es poden presentar amb el formulari oficial del web de l'administració.\n\nLes xifres que donen els denunciants, més de tres milions d'euros i centenars d'afectats, no són oficials: el Govern no n'ha confirmat ni el nombre de víctimes ni l'abast econòmic. L'executiu diu que no ha iniciat cap actuació coordinada amb les autoritats espanyoles ni amb la policia, i l'expedient és administratiu, no penal.",
-    "source": "Diari d'Andorra",
-    "url": "https://www.diariandorra.ad/nacional/261210/onada-d-estafes-cursos-d-ia_210692.html",
-    "image": "./assets/andorra-consum-expedient-estafes-cursos-ia-20261210.jpg",
-    "slug": "andorra-consum-expedient-estafes-cursos-ia"
   }
 ];
