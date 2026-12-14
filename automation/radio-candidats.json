@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-14T05:15:57.387Z",
+  "generat": "2026-12-14T17:16:28.307Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -136,8 +136,8 @@
       "emissora": "RAB Ràdio",
       "programa": "Món Digital",
       "estat": "ok",
-      "audios": 30,
-      "sobre_ia": 2
+      "audios": 32,
+      "sobre_ia": 3
     },
     {
       "font": "wordpress",
@@ -165,7 +165,7 @@
       "nom_web": "Tarragona Ràdio - Notícies, programes i podcasts de Tarragona",
       "icona_web": "https://www.tarragonaradio.cat/wp-content/uploads/2021/02/cropped-cropped-logo-tarragona-radio-1.png",
       "estat": "ok",
-      "audios": 6,
+      "audios": 5,
       "sobre_ia": 0
     },
     {
@@ -177,5 +177,27 @@
       "sobre_ia": 3
     }
   ],
-  "candidats": []
+  "candidats": [
+    {
+      "id": "rab-23165",
+      "emissora": "RAB Ràdio",
+      "programa": "Món Digital",
+      "programa_url": "https://rab.cat/",
+      "data": "2026-12-14",
+      "durada": "",
+      "titol_original": "La FIL de Guadalajara, la demostració que el llibre encara té molt de futur",
+      "descripcio_original": "La FIL de Guadalajara confirma la vitalitat de la indústria editorial en la 40a edició, malgrat la concentració empresarial i els desafiaments de la intel·ligència artificial. Alfredo Castro analitza a Connexió amb Mèxic de RAB Ràdio els grans protagonistes de la fira, la presència catalana i el moment que viu el món del llibre. La …",
+      "descripcio_curta": false,
+      "ia_al_titol": false,
+      "url": "https://rab.cat/2026/12/14/fil-guadalajara-2026-futur-llibre/",
+      "reproductor": {
+        "tipus": "youtube",
+        "id": "tLtH_VCS2qg"
+      },
+      "etiquetes_web": [
+        "CULTURA",
+        "ENTREVISTES"
+      ]
+    }
+  ]
 }
