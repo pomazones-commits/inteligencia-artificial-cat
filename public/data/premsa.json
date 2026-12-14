@@ -1,8 +1,30 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-14T02:13:15.053Z",
+ "actualitzat": "2026-12-14T05:17:06.121Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "94cf1f0837f0",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La IA es capaz de inventar lenguajes que los humanos no pueden entender",
+   "url": "https://www.lavanguardia.com/vida/20261214/11707464/ia-capaz-inventar-lenguajes-humanos-entender.html",
+   "publicat": "2026-12-14T05:00:00.000Z"
+  },
+  {
+   "id": "f78ee1f39bad",
+   "mitja": "El País",
+   "font": "elpais-tec",
+   "icona": "/assets/premsa/el-pais.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "El mapa de la expansión de los centros de datos en Europa: pueden consumir tanta energía como Alemania y emitir tantos gases como Bélgica",
+   "url": "https://elpais.com/tecnologia/2026-12-14/el-mapa-de-la-expansion-de-los-centros-de-datos-en-europa-pueden-consumir-tanta-energia-como-alemania-y-emitir-tantos-gases-como-belgica.html",
+   "publicat": "2026-12-14T04:30:00.000Z"
+  },
   {
    "id": "f8a8731c9396",
    "mitja": "La Vanguardia",
@@ -13,6 +35,17 @@
    "titol": "Preguntas de IA y vuelta",
    "url": "https://www.lavanguardia.com/opinion/20261214/11707256/preguntas-ia-vuelta.html",
    "publicat": "2026-12-13T23:30:00.000Z"
+  },
+  {
+   "id": "c118df3fa6dd",
+   "mitja": "VilaWeb",
+   "font": "vilaweb",
+   "icona": "/assets/premsa/vilaweb.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Militars israelians confessen l’estratègia IA del genocidi de Gaza",
+   "url": "https://www.vilaweb.cat/noticies/militars-israelians-confessen-lestrategia-ia-del-genocidi-de-gaza",
+   "publicat": "2026-12-13T20:40:12.000Z"
   },
   {
    "id": "235d3849275c",
@@ -2721,61 +2754,6 @@
    "titol": "Més IA a canvi de menys sobirania?",
    "url": "https://www.ara.cat/internacional/mes-ia-canvi-menys-sobirania_129_5932555.html",
    "publicat": "2026-12-07T06:00:19.000Z"
-  },
-  {
-   "id": "5c19a9fe0c65",
-   "mitja": "Levante-EMV",
-   "font": "levante-totes",
-   "icona": "/assets/premsa/levante-emv.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Sergi Solera, experto en tutores virtuales: “La IA suele estar entrenada para hacer lo que le digas, no para enseñarte”",
-   "url": "https://www.levante-emv.com/comunitat-valenciana/2026/12/07/sergi-solera-experto-tutores-virtuales-137245966.html",
-   "publicat": "2026-12-07T05:00:56.000Z"
-  },
-  {
-   "id": "636144d8fd8c",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "De los sueños de Hilbert a la IA: la evolución de los grandes problemas de las matemáticas",
-   "url": "https://www.lavanguardia.com/participacion/red-lectores/20261207/11700811/suenos-hilbert-ia-evolucion-grandes-problemas-matematicas.html",
-   "publicat": "2026-12-07T05:00:00.000Z"
-  },
-  {
-   "id": "8dccc9239c84",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Algunos expertos creen posible un apocalipsis de la IA: ¿Qué necesitas hacer para estar preparado?",
-   "url": "https://www.lavanguardia.com/neo/ia/20261207/11693193/expertos-creen-posible-apocalipsis-ia-que-necesitas-preparado.html",
-   "publicat": "2026-12-07T05:00:00.000Z"
-  },
-  {
-   "id": "cb307617c49e",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "“Un proyecto SEO requiere tiempo y dedicación, y más ahora con la IA”: así trabaja la agencia Paco Rubén",
-   "url": "https://www.lavanguardia.com/empresas-de-vanguardia/historias-de-exito/20261207/11701808/proyecto-seo-requiere-dedicacion-mas-ia-asi-trabaja-agencia-paco-ruben.html",
-   "publicat": "2026-12-07T05:00:00.000Z"
-  },
-  {
-   "id": "cf46e17d64da",
-   "mitja": "El País",
-   "font": "elpais-tec",
-   "icona": "/assets/premsa/el-pais.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Una comunicación irresponsable de los avances criptográficos de la IA",
-   "url": "https://elpais.com/tecnologia/2026-12-07/una-comunicacion-irresponsable-de-los-avances-criptograficos-de-la-ia.html",
-   "publicat": "2026-12-07T04:30:01.000Z"
   }
  ]
 }
