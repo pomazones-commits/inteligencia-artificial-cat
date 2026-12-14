@@ -1,8 +1,85 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-14T17:16:25.636Z",
+ "actualitzat": "2026-12-14T21:44:21.365Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "b5c9fb43e1d5",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "El cap d'IA de Microsoft posa data perquè la IA superi els humans a l'oficina: \"Probablement el 2027\"",
+   "url": "https://www.elnacional.cat/ca/tecnologia/cap-ia-microsoft-posa-data-arribada-ia-superar-humans-oficina-probablement-2027_1740291_102.html",
+   "publicat": "2026-12-14T21:00:00.000Z"
+  },
+  {
+   "id": "49a70f14027c",
+   "mitja": "El Mundo",
+   "font": "elmundo-tec",
+   "icona": "/assets/premsa/el-mundo.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Google se suma a la carrera de los agentes de IA pero la UE se queda fuera",
+   "url": "https://www.elmundo.es/tecnologia/innovacion/2026/12/14/6b2041acfc6c836e768b4571.html",
+   "publicat": "2026-12-14T19:24:34.000Z"
+  },
+  {
+   "id": "56439db78a7f",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Nous detalls del misteriós dispositiu d'OpenAI i Jony Ive: forma de dònut i preu de 400 dòlars",
+   "url": "https://www.elnacional.cat/ca/tecnologia/nous-detalls-misterios-dispositiu-openai-jony-ive-forma-donut-preu-400-dolars_1740234_102.html",
+   "publicat": "2026-12-14T18:40:00.000Z"
+  },
+  {
+   "id": "b61130499278",
+   "mitja": "Alicante Plaza",
+   "font": "alicanteplaza",
+   "icona": "/assets/premsa/alicante-plaza.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "INNOVACIÓN | El CENID, la UA y la UMH presentan sus avances en IA para impulsar el uso digital del valenciano de proximidad",
+   "url": "https://alicanteplaza.es/alicanteplaza/innovacion-alicante/el-cenid-la-ua-y-la-umh-presentan-sus-avances-en-ia-para-impulsar-el-uso-digital-del-valenciano-de-proximidad",
+   "publicat": "2026-12-14T18:28:54.000Z"
+  },
+  {
+   "id": "44122b66514a",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "La IA y las redes de nueva generación catapultan a HPE, que factura 46.700 millones de dólares en 2026",
+   "url": "https://cincodias.elpais.com/companias/2026-12-14/la-ia-y-las-redes-de-nueva-generacion-catapultan-a-hpe-que-factura-46700-millones-de-dolares-en-2026.html",
+   "publicat": "2026-12-14T18:25:33.000Z"
+  },
+  {
+   "id": "1be6bcbc738c",
+   "mitja": "Diario de Mallorca",
+   "font": "diariodemallorca-totes",
+   "icona": "/assets/premsa/diario-de-mallorca.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Ni fechas importantes ni terminaciones en 7: estos son los números favoritos de la IA para ganar el Gordo de la Lotería de Navidad 2026",
+   "url": "https://www.diariodemallorca.es/sociedad/2026/12/14/fechas-importantes-terminaciones-7-son-dvl-137480374.html",
+   "publicat": "2026-12-14T17:52:19.000Z"
+  },
+  {
+   "id": "5dc4f41e6309",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "GPT-6.3 Astra: la IA d'OpenAI ja sent i veu per si sola (i treballa sola més de 24 hores)",
+   "url": "https://www.elnacional.cat/ca/tecnologia/gpt-63-astra-ia-openai-ja-sent-veu-si-mateixa-i-treballa-sola-mes-24-hores_1740204_102.html",
+   "publicat": "2026-12-14T17:30:00.000Z"
+  },
   {
    "id": "693155554ca4",
    "mitja": "elDiario.es",
@@ -10,7 +87,7 @@
    "icona": "/assets/premsa/eldiario-es.png",
    "llengua": "es",
    "ambit": "estatal",
-   "titol": "Trump recibe reproches por su inacción ante la IA y los aranceles mientras regala una tribuna a Putin para defender su invasión de Ucrania",
+   "titol": "Trump recibe reproches por su inacción ante la IA y los aranceles mientras da voz a Putin para defender la invasión de Ucrania en el G20",
    "url": "https://www.eldiario.es/internacional/trump-recibe-reproches-inaccion-ia-aranceles-regala-tribuna-putin-defender-invasion-ucrania_1_13735909.html",
    "publicat": "2026-12-14T17:10:52.000Z"
   },
@@ -109,7 +186,7 @@
    "icona": "/assets/premsa/cinco-dias.png",
    "llengua": "es",
    "ambit": "estatal",
-   "titol": "Anthropic reclama el liderazgo de la IA para EE UU y respalda la iniciativa de limitar ventas a China",
+   "titol": "Anthropic se dispara a máximos históricos en Bolsa tras recibir unas previsiones de sus bancos de más de 900.000 millones en ingresos",
    "url": "https://elpais.com/economia/2026-12-14/anthropic-reclama-el-liderazgo-de-la-ia-para-ee-uu-y-respalda-la-iniciativa-de-limitar-a-china.html",
    "publicat": "2026-12-14T10:23:21.000Z"
   },
@@ -2673,39 +2750,6 @@
    "titol": "El abogado de Nvidia al Congreso de Estados Unidos: “No sé en qué estaba pensando Jensen”",
    "url": "https://elpais.com/us/2026-12-07/el-abogado-de-nvidia-al-congreso-de-estados-unidos-no-se-en-que-estaba-pensando-jensen.html",
    "publicat": "2026-12-07T21:55:59.000Z"
-  },
-  {
-   "id": "5441ffefeb70",
-   "mitja": "El Nacional",
-   "font": "elnacional-totes",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Samsung usa IA en rentadores, neveres i SmartThings: què és el que és capaç de fer i què no",
-   "url": "https://www.elnacional.cat/ca/tecnologia/samsung-usa-ia-en-rentadores-neveres-smartthings-es-es-capac-fer-no_1737114_102.html",
-   "publicat": "2026-12-07T20:00:00.000Z"
-  },
-  {
-   "id": "948d193d890d",
-   "mitja": "El Nacional",
-   "font": "elnacional-oneconomia",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Hernández de Cos situa els riscos de la IA en la banca entre les prioritats del BCE",
-   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/hernandez-cos-situa-riscos-ia-banca-prioritat-bce_1737108_102.html",
-   "publicat": "2026-12-07T19:18:00.000Z"
-  },
-  {
-   "id": "83002e021d80",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Estas gafas con IA parecen convencionales, pero esconden una pantalla y te ayudan a organizar el día",
-   "url": "https://cincodias.elpais.com/smartlife/gadgets/2026-12-08/vale-la-pena-comprar-unas-gafas-inteligentes-en-2026.html",
-   "publicat": "2026-12-07T17:30:00.000Z"
   }
  ]
 }
