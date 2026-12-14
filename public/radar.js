@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Catalunya",
+    "category": "IA I SOCIETAT",
+    "date": "14.12.2026",
+    "title": "Sorli inverteix 4,5 milions en balances amb IA i caixes d'autocobrament",
+    "summary": "La cadena de supermercats catalana digitalitza les botigues amb etiquetes electròniques i pantalles, i diu que la IA també li va servir per passar la plantilla a cinc dies de feina.",
+    "detail": "Els supermercats són un dels llocs on la IA arriba de manera més discreta: en la previsió de comandes, en els preus i en els horaris de la plantilla. El Grup Sorli, empresa familiar catalana amb més d'un segle d'història, més de 2.300 treballadors a Catalunya i 106 supermercats, a més de centres esportius Sorlisport, cafeteries, gasolineres i un hotel, ha fet públic un pla per digitalitzar la seva xarxa de botigues.\n\nSegons informa VIA Empresa a partir d'un comunicat de la companyia, la inversió és de 4,5 milions d'euros i inclou balances amb IA, etiquetes electròniques de preus, caixes d'autocobrament i pantalles digitals. L'empresa diu que el pla vol millorar l'experiència del client i l'eficiència i reduir l'impacte ambiental, i que una de les idees és alliberar el personal de tasques repetitives, com canviar a mà les etiquetes dels preus, perquè pugui dedicar més temps als clients. A més, Sorli explica que la IA li va servir per optimitzar els horaris del nou calendari laboral, que des del juny ha reduït la setmana de feina de sis a cinc dies a totes les botigues, i que això va accelerar un projecte que havia començat un any abans.\n\nÉs un cas d'adopció de la IA en una empresa catalana de distribució de mida mitjana, lluny dels grans grups internacionals, i amb un ús que toca alhora la botiga i l'organització de la feina. La reducció de la setmana laboral és, a més, una resposta a la dificultat del comerç per trobar i retenir personal.\n\nLa informació surt de l'empresa i deixa moltes preguntes sense resposta: com repartirà la inversió, en quants establiments i amb quin calendari, què fan exactament les balances amb IA (normalment, reconèixer la fruita i la verdura sense que el client hagi de buscar el codi) ni quin efecte tindran les caixes d'autocobrament en els llocs de feina. Tampoc no s'han publicat dades sobre l'estalvi o els resultats de l'eina d'horaris.",
+    "source": "VIA Empresa",
+    "url": "https://www.viaempresa.cat/economia/sorli-inverteix-45-milions-euros-en-ia-confirma-salt-cap-supermercat-futur_2244842_102.html",
+    "image": "./assets/sorli-inverteix-ia-balances-supermercats-20261214.jpg",
+    "slug": "sorli-inverteix-ia-balances-supermercats"
+  },
+  {
     "place": "Barcelona",
     "category": "IA I SOCIETAT",
     "date": "14.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.diariandorra.ad/nacional/261210/andorra-financara-amb-800-000-euros-empresa-d-intel-ligencia-artificial-cancer_210765.html",
     "image": "./assets/andorra-800000-euros-vayiria-ia-cancer-20261211.jpg",
     "slug": "andorra-800000-euros-vayiria-ia-cancer"
-  },
-  {
-    "place": "Catalunya",
-    "category": "EDUCACIÓ",
-    "date": "10.12.2026",
-    "title": "Educació recomana als instituts demanar permís a les famílies perquè els alumnes facin servir la IA",
-    "summary": "El Departament ha enviat als centres dos documents, d'un centenar de pàgines, amb pautes per a l'ús de la IA a partir dels 14 anys. Els alumnes de batxillerat hauran d'explicar en un annex com l'han feta servir al treball de recerca.",
-    "detail": "Al setembre, el president de la Generalitat, Salvador Illa, va anunciar la voluntat del Govern de prohibir l'ús de la IA als menors de 14 anys a les escoles. Faltava concretar com s'havia de fer servir a partir d'aquesta edat. Segons ha publicat aquest dijous el diari Ara, el Departament d'Educació ha enviat a les escoles i els instituts dos documents, d'un centenar de pàgines en total, amb recomanacions sobre com fer servir la IA amb els alumnes.\n\nLes pautes recomanen que els centres demanin a les famílies dels alumnes de més de 14 anys una autorització per fer servir models d'IA, tot i que el mateix document recorda que l'ús ordinari d'aquestes eines en l'activitat educativa té una base legal d'interès públic i que, en general, no necessita el consentiment de l'alumne ni de les famílies. Els estudiants no hi han d'introduir dades personals pròpies ni d'altres persones, i es recomana desactivar les funcions de memòria i d'entrenament amb les dades dels usuaris. Cada centre ha de crear un grup de treball que proposi com incorporar-la, i abans cal valorar la competència del professorat. Els menors de 14 anys no la faran servir, però sí que se'ls ha d'ensenyar què és i com funciona, també a les tutories, parlant del seu ús ètic, crític i responsable.\n\nOn les pautes són més concretes és en el treball de recerca de batxillerat. Els alumnes hauran de detallar en un annex com han fet servir la IA, per exemple les preguntes que han fet a eines com ChatGPT o si l'han feta servir per trobar bibliografia. Els tutors hauran de seguir aquest ús a les reunions habituals i comprovar si els alumnes contrasten la informació amb altres fonts. El document recomana fer servir la IA després d'haver escrit el text, per revisar-lo, i no abans, perquè fer-ho al principi pot impedir que l'alumne estructuri el seu propi text i en pot esborrar la reflexió personal. També demana que els alumnes qüestionin els biaixos de la IA, i dona més pes a la defensa oral: segons el text, és «més important que mai fer emergir la veu pròpia de l'estudiant».\n\nLes recomanacions deixen preguntes obertes. La combinació d'una autorització recomanada amb una base legal que diu que no cal consentiment pot generar dubtes als centres, i de fet la premsa del dia ha interpretat el text de maneres diferents. Tampoc no està clar com es comprovarà que un annex reflecteixi tot l'ús real de la IA, ni amb quins recursos els centres faran la formació del professorat que la mateixa guia considera prèvia. Són recomanacions, no una norma, i caldrà veure com les apliquen els instituts.",
-    "source": "Ara",
-    "url": "https://www.ara.cat/societat/educacio/educacio-recomana-als-instituts-demanin-families-autoritzacio-ia_1_5938374.html",
-    "image": "./assets/educacio-recomana-autoritzacio-families-ia-instituts-20261210.jpg",
-    "slug": "educacio-recomana-autoritzacio-families-ia-instituts"
   }
 ];
