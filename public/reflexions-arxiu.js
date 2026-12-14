@@ -1,5 +1,38 @@
 window.IA_REFLEXIONS_ARXIU = [
   {
+    "date": "2026-12-13",
+    "title": "La persona al circuit, una salvaguarda més fràgil que no sembla",
+    "dek": "Etiquetes d'avís, aprovacions d'experts i verificacions per ordinador: avui diverses notícies mostren que posar una persona o un control al mig no garanteix, per si sol, que el control funcioni.",
+    "body": [
+      "Ahir acabàvem preguntant on hi deixem la persona, ara que els agents d'IA ja no només conversen sinó que actuen. L'edició del diumenge hi respon de manera indirecta, i no gaire tranquil·litzadora. Gairebé totes les notícies amb més substància d'avui parlen d'algun mecanisme pensat perquè una persona o una comprovació facin de fre: una etiqueta que avisa, un expert que dona el vistiplau, un programa que verifica una demostració, un metge que supervisa la màquina. I en gairebé tots els casos, la lectura atenta mostra que el mecanisme existeix, però que no fa exactament el que se n'espera.",
+      "El cas més net és l'experiment presentat al congrés EMNLP amb 1.000 lectors nord-americans: els comentaris generats per agents d'IA coordinats van fer moure més opinions que els humans, i marcar-los com a «probablement generats per IA» no va canviar res. Els lectors deien que se'n refiaven menys, i tanmateix canviaven d'opinió igual. Un altre treball del mateix congrés, de la Universitat del Sud de Califòrnia, apunta en la mateixa direcció per un altre camí: davant d'algú angoixat, GPT-4.1 deriva cada cop més cap a l'ajuda professional, que sobre el paper és la resposta prudent, però ho fa després de preguntar cada vegada menys què li passa.",
+      "La medicina hi afegeix la cara inversa del problema. A «Nature Reviews Gastroenterology & Hepatology», un equip de Harvard, Johns Hopkins i la Universitat de Massachusetts proposa aprendre de l'aviació perquè la IA que ajuda a fer colonoscòpies no faci perdre habilitat als endoscopistes. No és que la persona sobri, sinó que el sistema s'ha de dissenyar perquè continuï sabent fer la feina. Hitachi i Sakana AI, que s'alien perquè agents d'IA trobin i reparin errors al codi de trens i xarxes elèctriques, prometen que cap solució no s'aplicarà sense l'aprovació d'un expert. És una bona regla, però l'estudi de les colonoscòpies recorda que l'aprovació val el que val l'atenció de qui la dona.",
+      "Les matemàtiques ofereixen el contrapunt més interessant. OpenAI ha penjat demostracions de la conjectura abc i de la hipòtesi de Riemann estesa, i al vespre s'ha sabut que un matemàtic del MIT, Andrew Sutherland, ha comprovat en Lean la part de Riemann sense trobar-hi cap error. És una verificació molt més sòlida que una etiqueta o un vistiplau. Però el mateix Sutherland escriu que no resol si els enunciats formals diuen el que afirmen els articles. Fins i tot la comprovació més rigorosa deixa una pregunta oberta que només pot respondre la comunitat d'especialistes. L'estudi de Frankfurt sobre Gemini, que dona per bona o no una afirmació electoral segons la llengua, mostra què passa quan aquesta capa no hi és.",
+      "No tot el que ha passat avui va per aquí. Hi ha notícies de mercat i de poder que segueixen el seu curs: OpenAI ajorna al 2027 el seu primer aparell i no va arribar al novembre a la majoria dels seus objectius d'ingressos i Huawei diu que ha venut més d'un milió de xips Ascend. També l'informe de Group-IB, que xifra en 54 les entitats financeres afectades per intrusions amb agents d'IA des de l'agost, continua el fil d'ahir sobre l'atac automatitzat, amb el mateix matís: les xifres són d'una empresa que ven la protecció. A casa nostra, l'Ausiàs March de València fa practicar més de 500 alumnes d'FP amb simuladors d'IA, i un professor hi insisteix que no és per fer la feina per ells.",
+      "La tendència que s'hi veu, i que convé llegir encara com a hipòtesi, és un desplaçament de la pregunta: ja no n'hi ha prou de saber si hi ha una persona o un control al circuit, sinó si aquest control canvia de debò el resultat. És la demanda que fan també els antics treballadors de seguretat d'OpenAI i Anthropic que s'han incorporat a l'entitat Encode per impulsar lleis. Demà caldrà mirar si algun especialista en teoria de nombres es pronuncia sobre els enunciats d'OpenAI, i si alguna plataforma o regulador respon a l'evidència que les etiquetes d'IA, tal com estan pensades, no protegeixen els lectors."
+    ],
+    "signals": [
+      {
+        "title": "Els comentaris d'IA coordinats fan canviar d'opinió encara que portin un avís",
+        "slug": "comentaris-coordinats-ia-canvien-opinio-etiquetes"
+      },
+      {
+        "title": "Metges i enginyers volen aprendre de l'aviació perquè la IA no faci pitjors els endoscopistes",
+        "slug": "endoscopia-ia-llicons-aviacio-interficies"
+      },
+      {
+        "title": "ACTUALITZACIÓ: La demostració de Riemann d'OpenAI supera totes les comprovacions informàtiques d'un matemàtic del MIT",
+        "slug": "actualitzacio-riemann-openai-lean-mit"
+      },
+      {
+        "title": "Un xatbot fa cada setmana menys preguntes a qui li explica que se sent malament",
+        "slug": "xatbot-pregunta-menys-persones-angoixades-usc"
+      }
+    ],
+    "read": "3 MIN",
+    "words": 671
+  },
+  {
     "date": "2026-12-12",
     "title": "Quan la IA deixa de respondre i passa a actuar",
     "dek": "Atacs informàtics, robots, microscopis i reserves de viatges: avui la majoria de notícies parlen d'agents que executen, no de models que conversen.",
@@ -2904,38 +2937,5 @@ window.IA_REFLEXIONS_ARXIU = [
     ],
     "read": "3 MIN",
     "words": 694
-  },
-  {
-    "date": "2026-09-10",
-    "title": "El dia en què ningú es va poder fiar de la seva pròpia paraula",
-    "dek": "Un investigador denuncia la cursa cap a la superintel·ligència, un matemàtic acusa un investigador d'OpenAI d'haver-lo pressionat per l'autoria d'una prova, i el Departament de Justícia investiga si Nvidia va enginyar un acord per esquivar el control antimonopoli: avui la credibilitat de qui parlava ha pesat tant com el que deia.",
-    "body": [
-      "Avui el fil que travessa gairebé totes les notícies no és cap avenç tècnic concret, sinó una mateixa pregunta repetida en quatre àmbits diferents: es pot confiar en la paraula de qui l'ha donada? Jacob Coxon deixa Anthropic i OpenAI denunciant que el sector es juga la vida de tothom per arribar primer a la superintel·ligència, i un responsable d'alineament d'Anthropic li dona la raó en públic. Un matemàtic acusa un investigador d'OpenAI d'haver-lo pressionat perquè retirés un coautor d'Anthropic d'una prova, un dia abans que la mateixa OpenAI proclamés haver resolt en solitari un problema relacionat. Califòrnia legisla perquè ningú s'hagi de fiar només de l'autoinforme d'un laboratori. I el Departament de Justícia investiga si Nvidia va dissenyar un acord de 20.000 milions precisament per no haver de retre'n comptes.",
-      "El que hi ha de nou de debò és que la cautela que ahir demanàvem amb la prova de Navier-Stokes d'OpenAI —«cal llegir-la amb reserves fins que la comunitat matemàtica la revisi»— avui s'ha concretat en un fet incòmode i verificable: un dia abans de l'anunci, un investigador d'OpenAI hauria pressionat perquè es retirés un coautor d'Anthropic d'una prova relacionada. No cal esperar la revisió del teorema per veure que la disputa sobre qui es queda el crèdit ja diu alguna cosa real sobre com es reparteix el mèrit quan hi ha diners i prestigi en joc. En canvi, els números de rendiment que DeepSeek dona per al seu nou V4.1 Flash, sense cap taula de referències publicada, són el mateix patró d'autoinforme sense contrastar de sempre: soroll, no novetat.",
-      "La tendència que s'hi apunta és un desplaçament, encara incipient, cap a la verificació externa i no voluntària: Califòrnia no demana bones pràctiques, crea un registre legal d'auditors i en prohibeix l'exercici a qui no hi consti; el Departament de Justícia no es fia de la justificació pública de Nvidia sobre el seu acord amb Groq, i hi envia una petició formal d'informació. Són respostes encara incompletes —el registre californià no serà operatiu fins al 2029, la investigació de Nvidia només n'és a la primera fase—, però marquen una diferència amb els codis de conducta merament declaratius que han dominat la conversa sobre governança de la IA durant bona part de l'any.",
-      "La ciència d'avui, en canvi, ofereix el contrast que fa falta: un model d'IA i la NASA obren en accés lliure trenta capes de dades lunars i el codi que les llegeix, un equip franc-nord-americà publica a Nature un mètode de simulació molecular amb els seus límits explicats sense embuts, i estudis sobre genòmica, robòtica i botànica de Berkeley, el MIT i Kew arriben acompanyats de dades i mètode revisables. És exactament allò que falta a les afirmacions de Nvidia, DeepSeek o OpenAI sobre els seus propis èxits: la disposició a posar-se a l'abast de qui vulgui comprovar-ho.",
-      "Mentrestant, el diner continua movent-se al seu propi ritme, indiferent a totes aquestes preguntes de confiança: Google hi suma 13.000 milions d'euros a Finlàndia, Kepler Computing surt de l'ombra amb un xip de memòria encara sense provar a escala industrial, i Harvey capta 550 milions més fins als 15.600 milions de valoració. És la mateixa dinàmica que ja apuntàvem ahir: la infraestructura i el capital avancen a un ritme que cap dels mecanismes de verificació d'avui —ni els legals, ni els científics, ni els judicials— pot seguir de prop, i que ni Califòrnia ni el Departament de Justícia pretenen encara frenar.",
-      "De cara als propers dies caldrà mirar si algun matemàtic independent es pronuncia sobre qui va arribar primer a la prova de Navier-Stokes i sobre l'acusació de pressió contra Bubeck, com respon Nvidia a la petició d'informació del Departament de Justícia, i si l'entrada de Paul Christiano al consell de la fundació d'OpenAI —anunciada ahir mateix— es tradueix en cap decisió real abans que la propera controvèrsia de crèdit o de seguretat torni a posar a prova la paraula d'algun laboratori."
-    ],
-    "signals": [
-      {
-        "title": "Un investigador d'Anthropic dimiteix públicament i acusa el sector d'apostar amb la vida de tothom per arribar primer a la superintel·ligència",
-        "slug": "jacob-coxon-dimissio-anthropic-risc-superintelligencia"
-      },
-      {
-        "title": "Un matemàtic acusa un investigador d'OpenAI d'haver-lo pressionat perquè retirés un coautor d'Anthropic d'una prova sobre les equacions d'Euler",
-        "slug": "openai-anthropic-disputa-autoria-navier-stokes-bubeck"
-      },
-      {
-        "title": "Califòrnia aprova les primeres lleis dels Estats Units que obliguen a auditar la intel·ligència artificial amb avaluadors independents",
-        "slug": "california-lleis-auditoria-ia-newsom"
-      },
-      {
-        "title": "El Departament de Justícia dels EUA investiga si Nvidia va dissenyar el seu acord de 20.000 milions amb Groq per esquivar el control antimonopoli",
-        "slug": "nvidia-groq-doj-investigacio-antitrust"
-      }
-    ],
-    "read": "3 MIN",
-    "words": 653
   }
 ];
