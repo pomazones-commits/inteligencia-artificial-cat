@@ -1,8 +1,52 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-13T17:20:34.226Z",
+ "actualitzat": "2026-12-14T02:13:15.053Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "f8a8731c9396",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Preguntas de IA y vuelta",
+   "url": "https://www.lavanguardia.com/opinion/20261214/11707256/preguntas-ia-vuelta.html",
+   "publicat": "2026-12-13T23:30:00.000Z"
+  },
+  {
+   "id": "235d3849275c",
+   "mitja": "Diari La Veu",
+   "font": "diarilaveu",
+   "icona": "/assets/premsa/diari-la-veu.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Quines professions estan amenaçades per la intel·ligència artificial?",
+   "url": "https://www.diarilaveu.cat/societat/quines-professions-estan-amenacades-per-la-intelligencia-artificial-661682",
+   "publicat": "2026-12-13T20:30:00.000Z"
+  },
+  {
+   "id": "4118b6521009",
+   "mitja": "elDiario.es",
+   "font": "eldiario-tec",
+   "icona": "/assets/premsa/eldiario-es.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Silvio Lorusso: \"En LinkedIn se utiliza hasta la muerte de tu abuela para conseguir un trabajo\"",
+   "url": "https://www.eldiario.es/catalunya/silvio-lorusso-linkedin-utiliza-muerte-abuela-trabajo_1_13723945.html",
+   "publicat": "2026-12-13T20:14:20.000Z"
+  },
+  {
+   "id": "93746037e2dc",
+   "mitja": "Las Provincias",
+   "font": "lasprovincias",
+   "icona": "/assets/premsa/las-provincias.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La IA se resiste, pero finalmente apuesta que Llorca será el candidato del PP para seguir al frente del Consell",
+   "url": "https://www.lasprovincias.es/politica/ia-resiste-finalmente-apuesta-llorca-candidato-pp-20261213200142-nt.html",
+   "publicat": "2026-12-13T19:33:42.000Z"
+  },
   {
    "id": "fcdfa40249d2",
    "mitja": "El Mundo",
@@ -2732,50 +2776,6 @@
    "titol": "Una comunicación irresponsable de los avances criptográficos de la IA",
    "url": "https://elpais.com/tecnologia/2026-12-07/una-comunicacion-irresponsable-de-los-avances-criptograficos-de-la-ia.html",
    "publicat": "2026-12-07T04:30:01.000Z"
-  },
-  {
-   "id": "5faadd9a13cc",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Los ‘neoclouds’ se convierten en el epítome del riesgo extremo de la inversión en IA",
-   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-07/los-neoclouds-se-convierten-en-el-epitome-del-riesgo-extremo-de-la-inversion-en-ia.html",
-   "publicat": "2026-12-07T04:30:00.000Z"
-  },
-  {
-   "id": "62c7b240cee2",
-   "mitja": "El País",
-   "font": "elpais-tec",
-   "icona": "/assets/premsa/el-pais.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "España y Europa tratan de acelerar su paso a la criptografía postcuántica tras la alerta de EE UU",
-   "url": "https://elpais.com/tecnologia/2026-12-07/espana-y-europa-tratan-de-acelerar-su-paso-a-la-criptografia-postcuantica-tras-la-alerta-de-ee-uu.html",
-   "publicat": "2026-12-07T04:30:00.000Z"
-  },
-  {
-   "id": "a655d0c5fb1b",
-   "mitja": "El Periódico",
-   "font": "elperiodico",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Cançons fetes amb IA: ¿a qui aplaudim?",
-   "url": "https://www.elperiodico.cat/oci-i-cultura/20261207/cancons-fetes-amb-ia-qui-137250551",
-   "publicat": "2026-12-07T04:01:07.000Z"
-  },
-  {
-   "id": "de9a03af87db",
-   "mitja": "El Temps",
-   "font": "eltemps",
-   "icona": "/assets/premsa/el-temps.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "La IA que ajuda les llengües minoritàries",
-   "url": "https://www.eltemps.cat/article/68309/la-ia-que-ajuda-les-llengues-minoritaries",
-   "publicat": "2026-12-07T04:00:00.000Z"
   }
  ]
 }
