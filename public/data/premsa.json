@@ -1,8 +1,74 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-14T09:35:22.482Z",
+ "actualitzat": "2026-12-14T13:15:58.362Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "f8ea1fcf335e",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "El guionista de 'Bad Boys 5' recurre a la inteligencia artificial para completar la película en menos de un mes",
+   "url": "https://www.lavanguardia.com/cultura/cine/20261214/11708065/guionista-bad-boys-5-recurre-inteligencia-artificial-completar-pelicula-mes.html",
+   "publicat": "2026-12-14T12:04:59.000Z"
+  },
+  {
+   "id": "89b5cd2fad15",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Elon Musk assegura que la IA ja és capaç de millorar-se a si mateixa: \"Cada cicle de millora és més curt\"",
+   "url": "https://www.elnacional.cat/ca/tecnologia/elon-musk-assegura-ia-ja-es-capac-millorar-se-si-mateixa-cada-cicle-millora-es-mes-curt_1739862_102.html",
+   "publicat": "2026-12-14T11:00:00.000Z"
+  },
+  {
+   "id": "67c92655e9cc",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La inteligencia artificial y la falta de comprensión lectora: los retos editoriales de 2027",
+   "url": "https://www.lavanguardia.com/cultura/20261214/11707976/inteligencia-artificial-falta-comprension-lectora-retos-editoriales-2027.html",
+   "publicat": "2026-12-14T10:50:52.000Z"
+  },
+  {
+   "id": "cc3a4de01311",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Anthropic reclama el liderazgo de la IA para EE UU y respalda la iniciativa de limitar ventas a China",
+   "url": "https://elpais.com/economia/2026-12-14/anthropic-reclama-el-liderazgo-de-la-ia-para-ee-uu-y-respalda-la-iniciativa-de-limitar-a-china.html",
+   "publicat": "2026-12-14T10:23:21.000Z"
+  },
+  {
+   "id": "ce701f42f0a9",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "¿Se nos está escapando la IA de las manos? Los ciberataques inteligentes ya pueden paralizar bancos y tecnológicas",
+   "url": "https://www.levante-emv.com/tendencias21/2026/12/14/escapando-ia-manos-ciberataques-inteligentes-137462818.html",
+   "publicat": "2026-12-14T10:17:20.000Z"
+  },
+  {
+   "id": "4a080a9923d8",
+   "mitja": "El País",
+   "font": "elpais-tec",
+   "icona": "/assets/premsa/el-pais.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "La inteligencia artificial da impulso en la industria",
+   "url": "https://elpais.com/tecnologia/branded/la-red-que-lo-hace-posible/2026-12-14/la-inteligencia-artificial-da-impulso-en-la-industria.html",
+   "publicat": "2026-12-14T09:00:29.000Z"
+  },
   {
    "id": "aedb7584b4ac",
    "mitja": "El País",
@@ -46,6 +112,17 @@
    "titol": "La inteligencia artificial tropieza con la electrónica: un nuevo test revela sus límites al interpretar circuitos",
    "url": "https://www.lasprovincias.es/tecnologia/inteligencia-artificial-tropieza-electronica-rlt_arx-20261214071222-nt.html",
    "publicat": "2026-12-14T07:25:22.000Z"
+  },
+  {
+   "id": "3422ca1b947b",
+   "mitja": "elDiario.es",
+   "font": "eldiario-tec",
+   "icona": "/assets/premsa/eldiario-es.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Caídas en WhatsApp, Instagram y Facebook por un fallo técnico en Meta",
+   "url": "https://www.eldiario.es/tecnologia/fallo-tecnico-meta-provoca-caidas-servicio-whatsapp-facebook-e-instagram_1_13733851.html",
+   "publicat": "2026-12-14T06:30:14.000Z"
   },
   {
    "id": "74dfc2aa5b48",
@@ -2629,118 +2706,6 @@
    "titol": "L'home que va predir que la IA s'enduria el 40% de les feines ara diu que es va quedar curt",
    "url": "https://www.elnacional.cat/ca/tecnologia/home-va-predir-ia-enduria-40-feines-ara-diu-es-va-quedar-curt_1736931_102.html",
    "publicat": "2026-12-07T14:00:00.000Z"
-  },
-  {
-   "id": "33b0a0191608",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Anthropic indemniza con 8,6 millones de euros a la editorial de Harry Potter por usar sus libros sin permiso para entrenar a Claude",
-   "url": "https://www.lavanguardia.com/vida/20261207/11702711/anthropic-indemniza-8-6-millones-euros-editorial-harry-potter-libros-permiso-entrenar-claude.html",
-   "publicat": "2026-12-07T12:18:04.000Z"
-  },
-  {
-   "id": "f6935a9596a6",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Respuestas de la IA de Google, ChatGPT y Meta destacan los efectos positivos de las redes sociales en menores por delante de los negativos",
-   "url": "https://www.lavanguardia.com/vida/20261207/11702677/respuestas-ia-google-chatgpt-meta-destacan-efectos-positivos-redes-sociales-menores-delante-negativos.html",
-   "publicat": "2026-12-07T11:44:59.000Z"
-  },
-  {
-   "id": "58f88911b921",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Sam Altman, CEO de OpenAI, sobre la capacidad real de la IA: “Nuestras intuiciones sobre lo que es posible o no que hagan los modelos son erróneas”",
-   "url": "https://www.lavanguardia.com/neo/sociedad-neo/20261207/11702671/sam-altman-ceo-openai-capacidad-real-ia-intuiciones-modelos-erroneas.html",
-   "publicat": "2026-12-07T11:29:46.000Z"
-  },
-  {
-   "id": "b6d6e6e61a5d",
-   "mitja": "Levante-EMV",
-   "font": "levante-totes",
-   "icona": "/assets/premsa/levante-emv.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "L'Ibex 35 obri la setmana pla expectant pels dubtes sobre Nvidia i a l'espera de la Fed",
-   "url": "https://www.levante-emv.com/en-valencia/2026/12/07/libex-35-obri-setmana-pla-137259127.html",
-   "publicat": "2026-12-07T11:25:41.000Z"
-  },
-  {
-   "id": "fd636663daf2",
-   "mitja": "3CatInfo",
-   "font": "3catinfo",
-   "icona": "/assets/premsa/3catinfo.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "La foto de Feijóo amb el narcotraficant Sito Miñanco és falsa, està feta amb IA",
-   "url": "https://www.3cat.cat/3catinfo/la-foto-de-feijoo-amb-el-narcotraficant-sito-minanco-es-falsa-esta-feta-amb-ia/noticia/3444013",
-   "publicat": "2026-12-07T11:13:23.000Z"
-  },
-  {
-   "id": "bfc764fc8a5a",
-   "mitja": "El Nacional",
-   "font": "elnacional-totes",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Científics de Stanford descobreixen gràcies a la IA tres tipus de cervell ocults darrere del TDAH i l'ansietat",
-   "url": "https://www.elnacional.cat/ca/tecnologia/cientifics-stanford-descobreixen-gracies-ia-tres-tipus-cervell-ocults-darrere-tdah-ansietat_1736820_102.html",
-   "publicat": "2026-12-07T11:10:00.000Z"
-  },
-  {
-   "id": "e22e79d20171",
-   "mitja": "Diari La Veu",
-   "font": "diarilaveu",
-   "icona": "/assets/premsa/diari-la-veu.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "La IA de Castelló de la Plana excloïa el valencià per “decisió política”",
-   "url": "https://www.diarilaveu.cat/llengua/la-ia-de-castello-de-la-plana-excloia-el-valencia-per-decisio-politica-660951",
-   "publicat": "2026-12-07T10:56:01.000Z",
-   "noticia": "castello-assistent-ia-ajuntament-catala-sindic",
-   "noticiaTitol": "L'assistent d'IA de l'Ajuntament de Castelló ja respon en català després d'una queixa al Síndic"
-  },
-  {
-   "id": "a8289fc372fb",
-   "mitja": "Levante-EMV",
-   "font": "levante-totes",
-   "icona": "/assets/premsa/levante-emv.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La inteligencia artificial analiza las letras de las canciones en español para detectar mensajes machistas",
-   "url": "https://www.levante-emv.com/tendencias21/2026/12/07/inteligencia-artificial-analiza-letras-canciones-137257484.html",
-   "publicat": "2026-12-07T10:35:05.000Z"
-  },
-  {
-   "id": "a2c2c8d31c26",
-   "mitja": "El Nacional",
-   "font": "elnacional-oneconomia",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "YouTube vol crear un detector de veus clonades i desmonetitzar la música amb IA",
-   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/youtube-vol-crear-detector-veus-clonades-desmonetitzar-musica-ia_1736754_102.html",
-   "publicat": "2026-12-07T09:49:11.000Z"
-  },
-  {
-   "id": "d3bcee96098a",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "YouTube cambia las normas contra la IA y dejará de repartir ingresos de suscripciones a canciones sintéticas: “Mi voz es mi historia”",
-   "url": "https://www.lavanguardia.com/neo/ia/20261207/11702570/youtube-normas-ia-ingresos-suscripciones-canciones-sinteticas.html",
-   "publicat": "2026-12-07T09:37:45.000Z"
   }
  ]
 }
