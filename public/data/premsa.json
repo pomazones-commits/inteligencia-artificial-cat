@@ -1,8 +1,96 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-15T05:12:51.096Z",
+ "actualitzat": "2026-12-15T09:14:17.586Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "33c91271e73d",
+   "mitja": "Última Hora",
+   "font": "ultimahora-totes",
+   "icona": "/assets/premsa/ultima-hora.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Los líderes de Tesla, OpenAI y Palantir se unen a la cena del G20 sin Jensen Huang",
+   "url": "https://www.ultimahora.es/noticias/internacional/2026/12/15/2770171/lideres-tesla-openai-palantir-unen-cena-del-g20-jensen-huang.html",
+   "publicat": "2026-12-15T09:06:00.000Z"
+  },
+  {
+   "id": "445e95853607",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "'Deepfakes' sexuales: la UE los castiga, aunque no se publiquen",
+   "url": "https://www.lavanguardia.com/vida/20261215/11708785/deepfakes-sexuales-ue-castiga-publiquen-smr.html",
+   "publicat": "2026-12-15T09:00:53.000Z"
+  },
+  {
+   "id": "305c7de23feb",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Tono bajista en las Bolsas por las negativas perspectivas en el sector de la IA",
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-15/la-bolsa-y-el-ibex-35.html",
+   "publicat": "2026-12-15T08:04:49.000Z"
+  },
+  {
+   "id": "ae493324a97b",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Apple lanza la actualización 27.3 para sus dispositivos: grandes mejoras para Siri AI",
+   "url": "https://cincodias.elpais.com/smartlife/lifestyle/2026-12-15/apple-actualizacion-273-mejoras-siri-ai.html",
+   "publicat": "2026-12-15T08:00:00.000Z"
+  },
+  {
+   "id": "0b7674bddd8a",
+   "mitja": "Las Provincias",
+   "font": "lasprovincias",
+   "icona": "/assets/premsa/las-provincias.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Crean un simulador interactivo para poner a prueba la destreza de la inteligencia artificial ante averías industriales",
+   "url": "https://www.lasprovincias.es/tecnologia/crean-simulador-interactivo-para-rlt_arx-20261215071223-nt.html",
+   "publicat": "2026-12-15T07:25:23.000Z"
+  },
+  {
+   "id": "12ea9df67d67",
+   "mitja": "Las Provincias",
+   "font": "lasprovincias",
+   "icona": "/assets/premsa/las-provincias.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Un algoritmo de aprendizaje automático detecta distintos perfiles de mortalidad por cáncer colorrectal",
+   "url": "https://www.lasprovincias.es/sociedad/algoritmo-aprendizaje-automatico-detecta-rlt_med-20261215071245-nt.html",
+   "publicat": "2026-12-15T07:00:45.000Z"
+  },
+  {
+   "id": "0c66e445a3c2",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Enviar correos, hacer reservas y comprar por ti: todo lo que puede hacer Muse, el agente de IA de Meta",
+   "url": "https://www.elperiodico.com/es/tecnologia/20261215/muse-meta-agente-ia-usos-correos-reservas-compras-dv-137471154",
+   "publicat": "2026-12-15T07:00:40.000Z"
+  },
+  {
+   "id": "1cd399c485bf",
+   "mitja": "3CatInfo",
+   "font": "3catinfo",
+   "icona": "/assets/premsa/3catinfo.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Què està passant amb l'encriptació a internet: pot comportar un fre a la IA per primer cop?",
+   "url": "https://www.3cat.cat/3catinfo/que-esta-passant-amb-lencriptacio-a-internet-pot-comportar-un-fre-a-la-ia-per-primer-cop/noticia/3444539",
+   "publicat": "2026-12-15T06:18:11.000Z"
+  },
   {
    "id": "c1cac65d0702",
    "mitja": "El Periódico",
@@ -81,6 +169,17 @@
    "publicat": "2026-12-15T04:40:00.000Z"
   },
   {
+   "id": "12c1f8a98db6",
+   "mitja": "El País",
+   "font": "elpais-tec",
+   "icona": "/assets/premsa/el-pais.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Le he dado las llaves de mi ordenador a una inteligencia artificial: esto es lo que puede hacer por mí",
+   "url": "https://elpais.com/tecnologia/tu-tecnologia/2026-12-15/le-he-dado-las-llaves-de-mi-ordenador-a-una-inteligencia-artificial-esto-es-lo-que-puede-hacer-por-mi.html",
+   "publicat": "2026-12-15T04:30:01.000Z"
+  },
+  {
    "id": "47c90160085f",
    "mitja": "elDiario.es",
    "font": "eldiario-tec",
@@ -89,7 +188,9 @@
    "ambit": "estatal",
    "titol": "El dueño de los centros comerciales Parquesur o La Maquinista planea rastrear con IA la ropa de los clientes para subir alquileres",
    "url": "https://www.eldiario.es/tecnologia/dueno-centros-comerciales-parquesur-maquinista-planea-rastrear-ia-ropa-clientes-subir-alquileres_1_13727916.html",
-   "publicat": "2026-12-14T21:57:01.000Z"
+   "publicat": "2026-12-14T21:57:01.000Z",
+   "noticia": "urw-centres-comercials-ia-segueix-roba-clients-lloguers",
+   "noticiaTitol": "L'amo de La Maquinista vol seguir els clients per la roba amb IA per apujar lloguers"
   },
   {
    "id": "b5c9fb43e1d5",
@@ -2662,63 +2763,6 @@
    "titol": "La inteligencia artificial ayudará a combatir el mosquito tigre con miles de ejemplares estériles",
    "url": "https://www.diaridetarragona.com/salud/277690/inteligencia-artificial-ayuda-combatir-mosquito-tigre-miles-ejemplares-esteriles.html",
    "publicat": "2026-12-08T09:25:14.000Z"
-  },
-  {
-   "id": "6bbb0f5dd674",
-   "mitja": "Levante-EMV",
-   "font": "levante-totes",
-   "icona": "/assets/premsa/levante-emv.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Dos nuevas IA de Anthropic y OpenAI encuentran fallos en los sistemas matemáticos que protegen nuestros datos en Internet",
-   "url": "https://www.levante-emv.com/tendencias21/2026/12/08/nuevas-ia-anthropic-openai-encuentran-137278815.html",
-   "publicat": "2026-12-08T08:40:02.000Z"
-  },
-  {
-   "id": "9a69a453fb96",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Las Bolsas recuperan el aliento mientras mejora el sentimiento sobre la IA",
-   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-08/la-bolsa-y-el-ibex-35.html",
-   "publicat": "2026-12-08T08:06:48.000Z"
-  },
-  {
-   "id": "57cd9892c066",
-   "mitja": "Diari de Tarragona",
-   "font": "diaridetarragona",
-   "icona": "/assets/premsa/diari-de-tarragona.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La IA dispara las trampas en los exámenes de la URV: el centro abre 10 expedientes en Tarragona",
-   "url": "https://www.diaridetarragona.com/educacion/277685/ia-dispara-trampas-examenes-urv-centro-abre-10-expedientes-tarragona.html",
-   "publicat": "2026-12-08T07:51:17.000Z",
-   "noticia": "urv-expedients-trampes-examens-ia",
-   "noticiaTitol": "La URV obre deu expedients a estudiants per fer trampes amb la IA"
-  },
-  {
-   "id": "a543b579b155",
-   "mitja": "Las Provincias",
-   "font": "lasprovincias",
-   "icona": "/assets/premsa/las-provincias.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Una arquitectura de IA inspirada en el cerebro humano logra frenar las alucinaciones dividiendo los modelos en dos hemisferios",
-   "url": "https://www.lasprovincias.es/tecnologia/arquitectura-inspirada-cerebro-humano-rlt_arx-20261208071230-nt.html",
-   "publicat": "2026-12-08T07:25:30.000Z"
-  },
-  {
-   "id": "25b1b2f8671f",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La brecha en el uso de la IA amenaza la competitividad de las pymes",
-   "url": "https://www.lavanguardia.com/empresas-de-vanguardia/historias-de-exito/20261208/11702313/brecha-ia-amenaza-competitividad-pymes.html",
-   "publicat": "2026-12-08T06:00:00.000Z"
   }
  ]
 }
