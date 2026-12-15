@@ -1,8 +1,32 @@
 {
  "nota": "GENERAT per automation/scripts/recull-videos.mjs (workflow videos.yml). No l'editis a mà: per treure un vídeo, posa'n l'identificador a \"exclou\" d'automation/video-channels.json.",
- "actualitzat": "2026-12-15T13:17:17.363Z",
+ "actualitzat": "2026-12-15T17:13:04.206Z",
  "canals": 19,
  "videos": [
+  {
+   "id": "FL5Gp-2FZyk",
+   "titol": "How a CodeRabbit designer used Codex to ship on day one",
+   "canal": "OpenAI",
+   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
+   "grup": "empreses",
+   "categoria": "programacio",
+   "idioma": "en",
+   "publicat": "2026-12-15T16:55:52.000Z",
+   "descripcio": "On her first day at CodeRabbit, product designer Isabella Wang asked Codex, “Hi, how do I make a PR?” By the end of the day, her first change was live. Now Isabella uses Codex to turn designs into working previews and ship them herself. Watch how she built CodeRabbit’s loading animation out of paren",
+   "miniatura": "/assets/videos/FL5Gp-2FZyk.jpg"
+  },
+  {
+   "id": "lmYbIq5JTno",
+   "titol": "Designing a Drone from Scratch with Codex",
+   "canal": "OpenAI",
+   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
+   "grup": "empreses",
+   "categoria": "programacio",
+   "idioma": "en",
+   "publicat": "2026-12-15T16:43:37.000Z",
+   "descripcio": "All four mounting holes line up. So why does the flight controller still hit the drone frame in eight places? Tony Loehr uses Codex and the Physical Engineering plugin to design Lantern 65, a 65 mm indoor quadcopter. See how he models the frame in CAD, routes a custom flight controller in KiCad, and",
+   "miniatura": "/assets/videos/lmYbIq5JTno.jpg"
+  },
   {
    "id": "eqBcfT7LqeY",
    "titol": "Finland's President Stubb Warns AI Could Spiral 'Out of Control' Within Six Months at G20 | AC1N",
@@ -1491,30 +1515,6 @@
    "miniatura": "/assets/videos/DLV3XRdJAog.jpg"
   },
   {
-   "id": "bGiFYYrmnAg",
-   "titol": "School Day | Make A Day Do Anything with ChatGPT",
-   "canal": "OpenAI",
-   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
-   "grup": "empreses",
-   "categoria": "societat",
-   "idioma": "en",
-   "publicat": "2026-11-24T17:09:11.000Z",
-   "descripcio": "When an unexpected change of plans throws Marla and Ava’s day off course, the pair embark on a spontaneous adventure with a little help from ChatGPT. ChatGPT can move things around, plan trips and create room in your day to spend doing things you love, with people you love. With ChatGPT, you can Mak",
-   "miniatura": "/assets/videos/bGiFYYrmnAg.jpg"
-  },
-  {
-   "id": "z7tcQiyLK8E",
-   "titol": "How Eli Lilly and Company Accelerates Drug Discovery with NVIDIA",
-   "canal": "NVIDIA",
-   "canalId": "UCHuiy8bXnmK5nisYHUd1J5g",
-   "grup": "empreses",
-   "categoria": "salut",
-   "idioma": "en",
-   "publicat": "2026-11-24T16:37:11.000Z",
-   "descripcio": "Chris Lesniewski, Associate VP of Enterprise Infrastructure Services at Eli Lilly and Company, explains how AI and NVIDIA technology help turn decades of data into \"an incredible scientific instrument that we can use to discover new medicines.\" Learn more about how our customers across industries ha",
-   "miniatura": "/assets/videos/z7tcQiyLK8E.jpg"
-  },
-  {
    "id": "06uhmzB7mAE",
    "titol": "Anthropic surt a borsa batent tots els rècords",
    "canal": "3CatInfo",
@@ -2099,6 +2099,22 @@
    "resum": "Taula rodona d'unes jornades del Ministeri de Treball i Economia Social, en castellà, dedicada a l'ús de la IA en la gestió algorítmica de la feina, el tema central de l'entrevista amb la UGT de Catalunya."
   },
   {
+   "id": "zv0q7ucRrtk",
+   "titol": "Dr. Boris Bolliet | Agents for scientific discovery",
+   "canal": "INI Seminar Room 1",
+   "canalId": "UCGc4QqRcj5ApgXYhVkhaRpw",
+   "canalUrl": "https://www.youtube.com/@iniseminarroom1",
+   "grup": "relacionat",
+   "categoria": "ciencia",
+   "idioma": "en",
+   "publicat": "2026-02-18T13:17:17.363Z",
+   "descripcio": "Title: Agents for scientific discovery Speaker: Dr Boris Bolliet (University of Cambridge) Date: 10th Feb 2026 - 13:40 to 13:55 ...",
+   "miniatura": "/assets/videos/zv0q7ucRrtk.jpg",
+   "noticia": "agents-ia-cambridge-competicio-cosmologia",
+   "noticiaTitol": "Uns agents d'IA guiats per astrofísics de Cambridge guanyen una competició de cosmologia",
+   "resum": "Conferència de Boris Bolliet, un dels autors de l'estudi, a l'Institut Isaac Newton de Cambridge (febrer del 2026) sobre com es poden fer servir sistemes de diversos agents d'IA en la recerca científica, el tipus d'eina que el seu equip va aplicar a la competició de cosmologia."
+  },
+  {
    "id": "fA8qENELlYY",
    "titol": "Thermal Breakthrough, with David Tearse (CEO of Karman Industries)",
    "canal": "Arkaea Media Group",
@@ -2256,22 +2272,6 @@
    "peca": "tribuna/andres-pedreno-universitat-d-alacant-la-cursa-de-la-ia-ja-es-cosa-de-dos-i",
    "pecaTitol": "Andrés Pedreño (Universitat d’Alacant): «La cursa de la IA ja és cosa de dos, i Europa la comenta des de la grada»",
    "resum": "Presentació a la Fundación LAB Mediterráneo del llibre d'Andrés Pedreño i Luis Moreno «Europa frente a EEUU y China», sobre l'aposta per la IA que Europa havia de fer per no quedar enrere davant dels Estats Units i la Xina."
-  },
-  {
-   "id": "zv0q7ucRrtk",
-   "titol": "Dr. Boris Bolliet | Agents for scientific discovery",
-   "canal": "INI Seminar Room 1",
-   "canalId": "UCGc4QqRcj5ApgXYhVkhaRpw",
-   "canalUrl": "https://www.youtube.com/@iniseminarroom1",
-   "grup": "relacionat",
-   "categoria": "ciencia",
-   "idioma": "en",
-   "publicat": "2026-02-18T13:17:17.363Z",
-   "descripcio": "Title: Agents for scientific discovery Speaker: Dr Boris Bolliet (University of Cambridge) Date: 10th Feb 2026 - 13:40 to 13:55 ...",
-   "miniatura": "/assets/videos/zv0q7ucRrtk.jpg",
-   "noticia": "agents-ia-cambridge-competicio-cosmologia",
-   "noticiaTitol": "Uns agents d'IA guiats per astrofísics de Cambridge guanyen una competició de cosmologia",
-   "resum": "Conferència de Boris Bolliet, un dels autors de l'estudi, a l'Institut Isaac Newton de Cambridge (febrer del 2026) sobre com es poden fer servir sistemes de diversos agents d'IA en la recerca científica, el tipus d'eina que el seu equip va aplicar a la competició de cosmologia."
   }
  ]
 }
