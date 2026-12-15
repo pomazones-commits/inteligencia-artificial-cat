@@ -1,8 +1,151 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-15T09:14:17.586Z",
+ "actualitzat": "2026-12-15T13:11:51.363Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "3a8286c3e5e1",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "OpenAI llança Skydive, una manera sorprenent de controlar el teu Mac mitjançant la veu amb ChatGPT",
+   "url": "https://www.elnacional.cat/ca/tecnologia/openai-llanca-skydive-manera-sorprenent-controlar-teu-mac-mitjancant-veu-chatgpt_1740645_102.html",
+   "publicat": "2026-12-15T13:05:00.000Z"
+  },
+  {
+   "id": "48aa128b20c0",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Una trama con ramificaciones en Alicante utiliza la inteligencia artificial para estafar a extranjeros",
+   "url": "https://www.levante-emv.com/sucesos/2026/12/15/trama-alicante-utiliza-inteligencia-inteligencia-artificial-para-estafar-a-extranjeros-137509753.html",
+   "publicat": "2026-12-15T12:41:17.000Z"
+  },
+  {
+   "id": "c156fc52d53b",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La IA permite simular la visita de los Reyes Magos a casa: \"Tecnológicamente es impresionante, pero ¿es necesario emocionalmente?\"",
+   "url": "https://www.elperiodico.com/es/sociedad/20261215/ia-permite-simular-visita-reyes-magos-137505953",
+   "publicat": "2026-12-15T12:19:31.000Z"
+  },
+  {
+   "id": "bbac9dbf5242",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Què pots fer amb Siri AI? Apple comparteix 7 coses útils que pots provar",
+   "url": "https://www.elnacional.cat/ca/tecnologia/qu-pots-fer-siri-ai-apple-comparteix-7-coses-utils-pots-provar_1740594_102.html",
+   "publicat": "2026-12-15T11:42:35.000Z"
+  },
+  {
+   "id": "a33f6af304ba",
+   "mitja": "Segre",
+   "font": "segre",
+   "icona": "/assets/premsa/segre.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Desarticulada des de Lleida i Navarra una trama d’estafes mitjançant IA en serveis de regularització d’estrangers",
+   "url": "https://www.segre.com/ca/lleida/261215/desarticulada-des-lleida-i-navarra-trama-d-estafes-mitjancant-ia-serveis-regularitzacio-d-estrangers_1429933.html",
+   "publicat": "2026-12-15T11:36:29.000Z"
+  },
+  {
+   "id": "393c3db233d5",
+   "mitja": "Valencia Plaza",
+   "font": "valenciaplaza",
+   "icona": "/assets/premsa/valencia-plaza.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Plaza Innovación | Harvard elige The Terminal Hub entre sus sedes europeas para buscar proyectos de IA que transformen la salud",
+   "url": "https://valenciaplaza.com/valenciaplaza/plaza-innovacion/harvard-elige-the-terminal-hub-entre-sus-sedes-europeas-para-buscar-proyectos-de-ia-que-transformen-la-salud",
+   "publicat": "2026-12-15T11:29:13.000Z"
+  },
+  {
+   "id": "6e6117879e52",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La ansiedad sobre la inteligencia artificial protagoniza las palabras del año 2026",
+   "url": "https://www.elperiodico.com/es/ocio-y-cultura/20261215/ansiedad-inteligencia-artificial-protagoniza-palabras-ano-2026-diccionario-ia-137498429",
+   "publicat": "2026-12-15T11:11:39.000Z"
+  },
+  {
+   "id": "f0e565a34135",
+   "mitja": "Última Hora",
+   "font": "ultimahora-totes",
+   "icona": "/assets/premsa/ultima-hora.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "El 86% de los adolescentes entre 12 y 18 años utiliza IA para estudiar, hacer tareas o resolver dudas, según un estudio",
+   "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/15/2770305/adolescentes-entre-anos-utiliza-para-estudiar-hacer-tareas-resolver-dudas-segun-estudio.html",
+   "publicat": "2026-12-15T11:05:46.000Z"
+  },
+  {
+   "id": "f8f7c1e89585",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "DKV reconoce tres proyectos educativos de Madrid, Cataluña y Extremadura que aplican IA y robótica al cuidado de la salud y el entorno",
+   "url": "https://www.elperiodico.com/es/comunicacion-empresarial/20261215/dkv-reconoce-tres-proyectos-educativos-137502027",
+   "publicat": "2026-12-15T10:34:09.000Z"
+  },
+  {
+   "id": "fb8f2cd3d9ef",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "De Facebook a ChatGPT: seis de cada diez mayores de 55 años usan la IA y las redes sociales, pero temen las estafas",
+   "url": "https://www.elperiodico.com/es/sociedad/20261215/mayores-senior-internet-inteligencia-artificial-redes-137389062",
+   "publicat": "2026-12-15T10:30:35.000Z"
+  },
+  {
+   "id": "a7f1544f801a",
+   "mitja": "Diario de Mallorca",
+   "font": "diariodemallorca-totes",
+   "icona": "/assets/premsa/diario-de-mallorca.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Finlandia advierte de una \"catástrofe\" de la IA en un G-20 más preocupado por su regulación",
+   "url": "https://www.diariodemallorca.es/internacional/2026/12/15/finlandia-advierte-catastrofe-ia-g20-trump-regulacion-china-tecnologia-137500350.html",
+   "publicat": "2026-12-15T10:03:03.000Z"
+  },
+  {
+   "id": "2e4992ee2986",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "El 86% de los adolescentes entre 12 y 18 años usa IA para estudiar, hacer tareas o resolver dudas",
+   "url": "https://www.lavanguardia.com/local/valencia/20261215/11708861/86-adolescentes-12-18-anos-ia-estudiar-tareas-resolver-dudas.html",
+   "publicat": "2026-12-15T09:53:59.000Z"
+  },
+  {
+   "id": "2ffaa281d812",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "La española Zinco levanta 23 millones para su IA de servicios profesionales para pymes",
+   "url": "https://cincodias.elpais.com/companias/2026-12-15/la-espanola-zinco-levanta-23-millones-para-su-ia-de-servicios-profesionales-para-pymes.html",
+   "publicat": "2026-12-15T09:51:57.000Z"
+  },
   {
    "id": "33c91271e73d",
    "mitja": "Última Hora",
@@ -2631,138 +2774,6 @@
    "titol": "Microsoft reclama una llei per limitar els riscos de la intel·ligència artificial",
    "url": "https://www.elpuntavui.cat/societat/article/15-ciencia/2696645-microsoft-reclama-una-llei-per-limitar-els-riscos-de-la-intel-ligencia-artificial.html",
    "publicat": "2026-12-08T16:24:54.000Z"
-  },
-  {
-   "id": "175445c43d4b",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La IA puede hacer el trabajo, pero no enseñar el oficio",
-   "url": "https://www.elperiodico.com/es/opinion/20261208/ia-trabajo-ensenar-oficio-audiovisual-articulo-elena-neira-137289974",
-   "publicat": "2026-12-08T16:19:33.000Z"
-  },
-  {
-   "id": "da948e1983b4",
-   "mitja": "Levante-EMV",
-   "font": "levante-totes",
-   "icona": "/assets/premsa/levante-emv.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Estados Unidos imputa a un cuarto directivo del principal cliente de Nvidia por el contrabando de sus chips a China",
-   "url": "https://www.levante-emv.com/internacional/2026/12/08/directivos-empresa-cliente-nvidia-amante-huang-megaspeed-espia-china-contacto-eeuu-chips-contrabando-137289888.html",
-   "publicat": "2026-12-08T16:00:16.000Z"
-  },
-  {
-   "id": "14eabd53a4f0",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "OpenAI afirma haber refutado la conjetura de Poincaré suave en cuatro dimensiones",
-   "url": "https://www.lavanguardia.com/vida/20261208/11703282/openai-anuncia-haber-refutado-conjetura-poincare-suave-cuatro-dimensiones.html",
-   "publicat": "2026-12-08T15:35:24.000Z"
-  },
-  {
-   "id": "415069ee2d6f",
-   "mitja": "Ara",
-   "font": "ara",
-   "icona": "/assets/premsa/ara.svg",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "El ‘New York Times’ demanda l’empresa d’IA d’Elon Musk",
-   "url": "https://www.ara.cat/media/new-york-times-demanda-l-empresa-d-ia-d-elon-musk_25_5936708.html",
-   "publicat": "2026-12-08T15:35:07.000Z"
-  },
-  {
-   "id": "87e1c1003b5c",
-   "mitja": "À Punt",
-   "font": "apunt",
-   "icona": "/assets/premsa/a-punt.ico",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "La IA descarta el València del descens",
-   "url": "https://www.apuntmedia.es/esports/futbol/valencia-fort-fora-casa-descens_1_1914303.html",
-   "publicat": "2026-12-08T14:01:03.000Z"
-  },
-  {
-   "id": "cba37f50d968",
-   "mitja": "Levante-EMV",
-   "font": "levante-totes",
-   "icona": "/assets/premsa/levante-emv.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "El matemático que plantó cara a OpenAI entra en la lista de los diez científicos del año de Nature",
-   "url": "https://www.levante-emv.com/tendencias21/2026/12/08/matematico-planto-cara-openai-entra-137279484.html",
-   "publicat": "2026-12-08T14:01:02.000Z"
-  },
-  {
-   "id": "98def1116b2c",
-   "mitja": "3CatInfo",
-   "font": "3catinfo",
-   "icona": "/assets/premsa/3catinfo.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "El New York Times denuncia una filial de SpaceX per entrenar la IA Grok amb articles seus",
-   "url": "https://www.3cat.cat/3catinfo/el-new-york-times-denuncia-una-filial-de-spacex-per-entrenar-la-ia-grok-amb-articles-seus/noticia/3444162",
-   "publicat": "2026-12-08T13:25:11.000Z"
-  },
-  {
-   "id": "443c432763d8",
-   "mitja": "Ara",
-   "font": "ara",
-   "icona": "/assets/premsa/ara.svg",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Un inversor de Nvidia denuncia la junta per restituir Jensen Huang",
-   "url": "https://www.ara.cat/economia/tecnologia/inversor-nvidia-denuncia-junta-restituir-jensen-huang_1_5936598.html",
-   "publicat": "2026-12-08T12:14:04.000Z"
-  },
-  {
-   "id": "a28894cde0f0",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La BBC logra que dos asistentes de IA den instrucciones correctas para fabricar una bomba",
-   "url": "https://www.lavanguardia.com/vida/20261208/11703195/bbc-logra-dos-asistentes-ia-den-instrucciones-correctas-fabricar-bomba.html",
-   "publicat": "2026-12-08T11:49:15.000Z"
-  },
-  {
-   "id": "ffb69bf20ded",
-   "mitja": "Diari de Girona",
-   "font": "diaridegirona",
-   "icona": "/assets/premsa/diari-de-girona.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Dues noves IA d’Anthropic i OpenAI troben errors en els sistemes matemàtics que protegeixen les nostres dades a internet",
-   "url": "https://www.diaridegirona.cat/espanya-internacional/2026/12/08/noves-ia-anthropic-openai-troben-errors-seguretat-dades-internet-137283023.html",
-   "publicat": "2026-12-08T11:34:19.000Z"
-  },
-  {
-   "id": "080aa2da21ca",
-   "mitja": "El Periódico",
-   "font": "elperiodico",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "La URV de Tarragona detecta un augment notable de l’ús de dispositius electrònics i IA en exàmens i treballs acadèmics",
-   "url": "https://www.elperiodico.cat/tarragona/20261208/urv-universitat-tarragona-detecta-notable-augment-dispositius-electronics-intelligencia-artificial-137283314",
-   "publicat": "2026-12-08T10:37:04.000Z"
-  },
-  {
-   "id": "4781dd34a8cb",
-   "mitja": "Diari de Tarragona",
-   "font": "diaridetarragona",
-   "icona": "/assets/premsa/diari-de-tarragona.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La inteligencia artificial ayudará a combatir el mosquito tigre con miles de ejemplares estériles",
-   "url": "https://www.diaridetarragona.com/salud/277690/inteligencia-artificial-ayuda-combatir-mosquito-tigre-miles-ejemplares-esteriles.html",
-   "publicat": "2026-12-08T09:25:14.000Z"
   }
  ]
 }
