@@ -1,8 +1,96 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-14T21:44:21.365Z",
+ "actualitzat": "2026-12-15T05:12:51.096Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "c1cac65d0702",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Busup recibe 3,5 millones de euros para crecer en Estados Unidos y acelerar la adopción de la IA",
+   "url": "https://www.elperiodico.com/es/economia/20261215/busup-recibe-3-5-millones-bbva-estados-unidos-ia-inteligencia-artificial-137367141",
+   "publicat": "2026-12-15T05:00:48.000Z"
+  },
+  {
+   "id": "3c6d0cae5389",
+   "mitja": "Valencia Plaza",
+   "font": "valenciaplaza",
+   "icona": "/assets/premsa/valencia-plaza.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Comunitat Valenciana | La revolución de la IA y la jubilación del 'baby boom' abren una década clave para repensar la Administración pública",
+   "url": "https://valenciaplaza.com/valenciaplaza/comunitat-valenciana1/la-revolucion-de-la-ia-y-la-jubilacion-del-baby-boom-abren-una-decada-clave-para-repensar-la-administracion-publica",
+   "publicat": "2026-12-15T05:00:06.000Z"
+  },
+  {
+   "id": "3cdad2f98183",
+   "mitja": "Valencia Plaza",
+   "font": "valenciaplaza",
+   "icona": "/assets/premsa/valencia-plaza.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Opinión | ¿Quién tiene las llaves de nuestra inteligencia artificial?",
+   "url": "https://valenciaplaza.com/valenciaplaza/opinion/quien-tiene-las-llaves-de-nuestra-inteligencia-artificial",
+   "publicat": "2026-12-15T05:00:05.000Z"
+  },
+  {
+   "id": "823ec4570a43",
+   "mitja": "Alicante Plaza",
+   "font": "alicanteplaza",
+   "icona": "/assets/premsa/alicante-plaza.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Cultura | El arte efímero de Fogueres, ante el espejo: costes al alza, IA y la memoria de los pioneros",
+   "url": "https://alicanteplaza.es/alicanteplaza/cultura/el-arte-efimero-de-fogueres-ante-el-espejo-costes-al-alza-ia-y-la-memoria-de-los-pioneros",
+   "publicat": "2026-12-15T05:00:05.000Z"
+  },
+  {
+   "id": "f8c7d573c7ee",
+   "mitja": "Valencia Plaza",
+   "font": "valenciaplaza",
+   "icona": "/assets/premsa/valencia-plaza.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Plaza Innovación | El Colegio de Ingenieros Industriales acerca a las pymes las claves para convertir la IA y los datos en rentabilidad",
+   "url": "https://valenciaplaza.com/valenciaplaza/plaza-innovacion/el-colegio-de-ingenieros-industriales-acerca-a-las-pymes-las-claves-para-convertir-la-ia-y-los-datos-en-rentabilidad",
+   "publicat": "2026-12-15T05:00:05.000Z"
+  },
+  {
+   "id": "67ceff2fd7c4",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La IA que lee tiques y evita que los pequeños gastos queden fuera de la contabilidad",
+   "url": "https://www.lavanguardia.com/empresas-de-vanguardia/historias-de-exito/20261215/11693223/ia-lee-tiques-evita-pequenos-gastos-queden-fuera-contabilidad.html",
+   "publicat": "2026-12-15T05:00:00.000Z"
+  },
+  {
+   "id": "ceb975c760f4",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Las claves: Amodei advierte de los grandes peligros de la IA si no hay alguien como él al mando",
+   "url": "https://cincodias.elpais.com/opinion/2026-12-15/las-claves-amodei-advierte-de-los-grandes-peligros-de-la-ia-si-no-hay-alguien-como-el-al-mando.html",
+   "publicat": "2026-12-15T04:40:00.000Z"
+  },
+  {
+   "id": "47c90160085f",
+   "mitja": "elDiario.es",
+   "font": "eldiario-tec",
+   "icona": "/assets/premsa/eldiario-es.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "El dueño de los centros comerciales Parquesur o La Maquinista planea rastrear con IA la ropa de los clientes para subir alquileres",
+   "url": "https://www.eldiario.es/tecnologia/dueno-centros-comerciales-parquesur-maquinista-planea-rastrear-ia-ropa-clientes-subir-alquileres_1_13727916.html",
+   "publicat": "2026-12-14T21:57:01.000Z"
+  },
   {
    "id": "b5c9fb43e1d5",
    "mitja": "El Nacional",
@@ -45,7 +133,9 @@
    "ambit": "catala",
    "titol": "INNOVACIÓN | El CENID, la UA y la UMH presentan sus avances en IA para impulsar el uso digital del valenciano de proximidad",
    "url": "https://alicanteplaza.es/alicanteplaza/innovacion-alicante/el-cenid-la-ua-y-la-umh-presentan-sus-avances-en-ia-para-impulsar-el-uso-digital-del-valenciano-de-proximidad",
-   "publicat": "2026-12-14T18:28:54.000Z"
+   "publicat": "2026-12-14T18:28:54.000Z",
+   "noticia": "universitats-alacant-elx-eines-ia-valencia",
+   "noticiaTitol": "Les universitats d'Alacant i Elx presenten eines d'IA obertes per al català"
   },
   {
    "id": "44122b66514a",
@@ -2629,127 +2719,6 @@
    "titol": "La brecha en el uso de la IA amenaza la competitividad de las pymes",
    "url": "https://www.lavanguardia.com/empresas-de-vanguardia/historias-de-exito/20261208/11702313/brecha-ia-amenaza-competitividad-pymes.html",
    "publicat": "2026-12-08T06:00:00.000Z"
-  },
-  {
-   "id": "6d8e8877904d",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "De aparecer en Google a ser recomendado por la IA: el nuevo reto de las empresas",
-   "url": "https://www.lavanguardia.com/empresas-de-vanguardia/historias-de-exito/20261208/11680836/aparecer-google-recomendado-ia-nuevo-reto-empresas.html",
-   "publicat": "2026-12-08T05:09:11.000Z"
-  },
-  {
-   "id": "4b35b525d419",
-   "mitja": "Levante-EMV",
-   "font": "levante-totes",
-   "icona": "/assets/premsa/levante-emv.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Ni miedo ni entusiasmo: ante la IA, comprensión y conocimiento",
-   "url": "https://www.levante-emv.com/opinion/2026/12/08/miedo-entusiasmo-ia-comprension-conocimiento-137261281.html",
-   "publicat": "2026-12-08T05:02:04.000Z"
-  },
-  {
-   "id": "82072ada477e",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Ni chips ni inteligencia artificial: científicos utilizan neuronas humanas para crear una nueva generación de ordenadores",
-   "url": "https://www.lavanguardia.com/neo/ciencia-neo/20261208/11694162/chips-inteligencia-artificial-cientificos-utilizan-neuronas-humanas-crear-nueva-generacion-ordenadores.html",
-   "publicat": "2026-12-08T05:00:00.000Z"
-  },
-  {
-   "id": "2dc42fc6ef6f",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "El coste extra de fabricar los chips que sostienen la IA y qué hacer con sus residuos peligrosos",
-   "url": "https://elpais.com/economia/2026-12-08/el-coste-extra-de-fabricar-los-chips-que-sostienen-la-ia-y-que-hacer-con-sus-residuos-peligrosos.html",
-   "publicat": "2026-12-08T04:45:00.000Z"
-  },
-  {
-   "id": "8a54140320cb",
-   "mitja": "Levante-EMV",
-   "font": "levante-totes",
-   "icona": "/assets/premsa/levante-emv.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Un estudio pionero en Riba-roja revela el impacto ambiental de utilizar ChatGPT en la Administración pública",
-   "url": "https://www.levante-emv.com/comunitat-valenciana/camp-de-turia/2026/12/08/estudio-pionero-riba-roja-revela-137265834.html",
-   "publicat": "2026-12-08T04:30:37.000Z"
-  },
-  {
-   "id": "48d4bfc43197",
-   "mitja": "El Nacional",
-   "font": "elnacional-totes",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Aquest és el número que la intel·ligència artificial proposa per al Gordo de la Loteria de Nadal 2026",
-   "url": "https://www.elnacional.cat/ca/loteries/numero-intelligencia-artificial-gordo-loteria_1736814_102.html",
-   "publicat": "2026-12-08T04:30:00.000Z"
-  },
-  {
-   "id": "2292f42feaf0",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Lanzan desde Andalucía una nueva navegación aérea autónoma que utiliza IA",
-   "url": "https://cincodias.elpais.com/companias/2026-12-08/lanzan-desde-andalucia-una-nueva-navegacion-aerea-autonoma-que-utiliza-ia.html",
-   "publicat": "2026-12-08T04:15:00.000Z"
-  },
-  {
-   "id": "4b5931e80e69",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "La IA se consolida como prioridad para los consejeros delegados, pero supone un reto para los consejos de administración",
-   "url": "https://cincodias.elpais.com/companias/2026-12-08/la-ia-se-consolida-como-prioridad-para-los-consejeros-delegados-pero-supone-un-reto-para-los-consejos-de-administracion.html",
-   "publicat": "2026-12-08T04:15:00.000Z"
-  },
-  {
-   "id": "a7792be70b75",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "¿La IA tiene límites?",
-   "url": "https://www.lavanguardia.com/opinion/20261208/11702892/ia-limites.html",
-   "publicat": "2026-12-07T23:30:00.000Z"
-  },
-  {
-   "id": "2935493b7db7",
-   "mitja": "El Mundo",
-   "font": "elmundo-tec",
-   "icona": "/assets/premsa/el-mundo.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Meta lanza Muse en España, un asistente de IA que hace gestiones desde WhatsApp",
-   "url": "https://www.elmundo.es/tecnologia/innovacion/2026/12/07/6b173104fdddffe84d8b458d.html",
-   "publicat": "2026-12-07T22:23:58.000Z"
-  },
-  {
-   "id": "bbc6fe2753ac",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "El abogado de Nvidia al Congreso de Estados Unidos: “No sé en qué estaba pensando Jensen”",
-   "url": "https://elpais.com/us/2026-12-07/el-abogado-de-nvidia-al-congreso-de-estados-unidos-no-se-en-que-estaba-pensando-jensen.html",
-   "publicat": "2026-12-07T21:55:59.000Z"
   }
  ]
 }
