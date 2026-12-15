@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Barcelona",
+    "category": "SEGURETAT",
+    "date": "15.12.2026",
+    "title": "Uns estafadors clonen amb IA la veu d'un advocat de Barcelona per enganyar immigrants",
+    "summary": "La Guàrdia Civil desarticula des de Lleida i Navarra una xarxa que es feia passar per un bufet barceloní per cobrar falsos tràmits de la regularització extraordinària.",
+    "detail": "La regularització extraordinària d'immigrants que es va obrir a principis del 2026 ha atret també els estafadors, que s'aprofiten de persones que necessiten papers i sovint no saben com funcionen els tràmits. La Guàrdia Civil ha desarticulat una d'aquestes xarxes amb una operació, batejada «@espejismos26», que han portat les seves unitats de Navarra i de Lleida. La investigació va començar amb dues denúncies a Cintruénigo, a Navarra.\n\nSegons informa el diari Segre, el grup tenia la base sobretot a Barcelona i a Colòmbia, amb ramificacions a Madrid, Alacant i Sevilla, i es feia passar per un conegut bufet d'advocats barceloní. Amb eines d'intel·ligència artificial copiaven la imatge i la veu del cap del despatx i feien trucades i videotrucades en nom seu, a més de fer servir perfils falsos a les xarxes socials i contactar les víctimes per WhatsApp. Els cobraven d'entrada 49 euros i una mitjana de 299 euros per sol·licitud, i de vegades els demanaven més diners per suposats problemes tècnics.\n\nEls investigadors han comptat 18 denúncies, però creuen que els afectats podrien ser més de 300, també a Lleida, i han rastrejat transferències per més de 70.000 euros. Les víctimes, a més, van lliurar documents personals com el passaport, el certificat d'antecedents penals o el de residència. Als implicats se'ls atribueixen delictes d'estafa continuada, blanqueig de capitals, pertinença a grup criminal, falsedat documental i usurpació d'identitat.\n\nEl cas mostra com la clonació de veu i d'imatge ja no és cosa de grans fraus financers: aquí s'ha fet servir per guanyar la confiança de persones vulnerables en un tràmit administratiu. Hi ha detalls que encara no són clars: la informació publicada parla d'un detingut i vuit investigats en un punt i de nou detinguts en un altre, i no s'ha difós quines eines concretes es van fer servir. La recomanació de sempre continua valent: els tràmits de la regularització es fan pels canals oficials i cap advocat de debò cobra per videotrucada a través de WhatsApp.",
+    "source": "Segre",
+    "url": "https://www.segre.com/ca/lleida/261215/desarticulada-des-lleida-i-navarra-trama-d-estafes-mitjancant-ia-serveis-regularitzacio-d-estrangers_1429933.html",
+    "image": "./assets/estafadors-clonen-amb-ia-veu-advocat-barcelona-immigrants-20261215.jpg",
+    "slug": "estafadors-clonen-amb-ia-veu-advocat-barcelona-immigrants"
+  },
+  {
     "place": "Alacant",
     "category": "IA I SOCIETAT",
     "date": "15.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.ara.cat/especials/l-apdcat-estrena-festival-infancia-escape-room-deepfakes_1_5937652.html",
     "image": "./assets/apdcat-escape-room-deepfakes-festival-infancia-20261212.jpg",
     "slug": "apdcat-escape-room-deepfakes-festival-infancia"
-  },
-  {
-    "place": "Barcelona",
-    "category": "IA I SOCIETAT",
-    "date": "11.12.2026",
-    "title": "Barcelona provarà una IA que detecta les barreres d'accessibilitat dels edificis d'habitatges",
-    "summary": "És un dels sis projectes pilot de La Ciutat Proactiva, que reben 500.000 euros. Un altre farà servir la IA per trobar terrats on fer espais comunitaris amb hivernacle.",
-    "detail": "L'Ajuntament de Barcelona fa anys que fa servir el programa La Ciutat Proactiva, de la Fundació Barcelona Innova, per provar solucions noves als carrers i edificis de la ciutat abans de decidir si les adopta. La setena edició s'ha dedicat a l'habitatge i a fer els edificis més sostenibles, eficients i accessibles.\n\nDe 47 propostes presentades, se n'han triat sis, que es repartiran 500.000 euros (fins a 80.000 euros cadascuna i com a màxim el 80% del cost). Una d'elles, Acceshome IA, combinarà la IA i la visió per computador amb la participació dels veïns per fer diagnòstics automàtics de les barreres arquitectòniques, comunicatives i cognitives dels edificis. N'han de sortir plans d'intervenció amb el cost estimat i una base de dades dels problemes d'accessibilitat dels habitatges de la ciutat. L'impulsen Francesc Sol de la Vega, Enrique Rovira-Beleta Cuyás i l'Associació l'Oliva. Un altre projecte, Coberta Social, de l'Institut d'Arquitectura Avançada de Catalunya (IAAC) i TectumGarden, convertirà el terrat d'un edifici amb serveis per a gent gran en un espai compartit amb hivernacle i farà servir una eina d'IA per localitzar altres terrats de Barcelona on es podria fer el mateix.\n\nEn una ciutat amb un parc d'edificis vell, saber on són les barreres és el primer pas per decidir on cal invertir. El tinent d'alcaldia d'Economia i Habitatge, Jordi Valls, va defensar que la innovació a Barcelona també ha de mirar l'habitatge des de la construcció.\n\nSón proves pilot: cada projecte té dotze mesos per desenvolupar-se i sis més perquè se n'avaluï l'impacte. La informació publicada no explica amb quines dades s'entrenarà la IA ni com es revisaran els diagnòstics automàtics, i els altres quatre projectes seleccionats no hi fan servir la IA.",
-    "source": "Metrópoli Abierta",
-    "url": "https://www.metropoliabierta.cat/informacio-municipal/20261211/barcelona-posa-marxa-sis-projectes-transformar-habitatges-rehabilitacio-mes-rapida-edificis-eficients-noves-cobertes-verdes/1003742819569_0.html",
-    "image": "./assets/barcelona-ia-barreres-accessibilitat-habitatges-20261211.jpg",
-    "slug": "barcelona-ia-barreres-accessibilitat-habitatges"
   }
 ];

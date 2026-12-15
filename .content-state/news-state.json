@@ -1,9 +1,72 @@
 {
   "editionDate": "2026-12-15",
-  "updatedAt": "2026-12-15T13:10:57.039Z",
-  "batches": 4,
+  "updatedAt": "2026-12-15T17:12:43.837Z",
+  "batches": 5,
   "target": 20,
   "items": [
+    {
+      "category": "AGENTS",
+      "read": "5 MIN",
+      "slug": "anthropic-43000-agents-alhora-vuit-per-empleat",
+      "title": "Anthropic ja fa treballar 43.000 agents d'IA alhora, vuit per cada empleat",
+      "excerpt": "Un informe del seu institut explica com els agents de Claude han passat en set mesos de fer encàrrecs curts a treballar en equips grans en feines de setmanes, i on fallen.",
+      "sourceName": "Anthropic Institute",
+      "sourceUrl": "https://www.anthropic.com/institute/scaling-agents",
+      "sourceDate": "15 de desembre de 2026",
+      "body": "Les grans empreses d'IA fa mesos que diuen que els agents, programes que encadenen tasques sense que ningú els vagi guiant pas a pas, canviaran la manera de treballar. Anthropic ha decidit mesurar-ho a casa seva. L'Anthropic Institute ha publicat aquest dimarts l'informe «Evidence from scaling agents at Anthropic», signat per Zhengdong Wang, Marina Favaro i Jack Clark, que segueix com s'ha estès l'ús d'agents de Claude dins de l'empresa entre el març i l'octubre del 2026.\n\nLes xifres són de l'empresa mateixa. A l'octubre, la seva plataforma interna més usada tenia uns 43.000 agents treballant alhora, quan la plantilla és d'unes 5.300 persones; a l'agost eren 30.000. El 72% dels agents ja treballa en equips de deu o més, quan al març eren l'1%, i les tasques que a una persona li costarien una setmana o més han passat del 4% a prop del 70% de la feina dels agents. En catorze proves internes, equips de cent agents arriben al 95% del resultat esperat unes deu vegades més de pressa que equips de deu, amb només un 14% més de consum. Amb models més nous, el guany de treballar en equip creix.\n\nL'informe també detalla què no funciona. Un equip d'agents va fer 61.435 peticions de permís en un sol dia per ordres rutinàries. Al cap d'un mes, es mantenia gairebé intacte el 75% del codi escrit pels agents, davant del 85% del codi humà. I com que llegir la feina d'una setmana d'agents costaria a un enginyer més de deu setmanes, ara són els mateixos agents els que es revisen: a l'octubre, un terç de tot el que generaven anava a comprovar la feina feta. L'empresa diu que cada agent treballa amb una identitat traçable, en entorns aïllats i amb la sortida a internet restringida.\n\nCal llegir-ho amb cautela. Totes les dades són internes i ningú de fora les ha comprovat; els autors admeten que el volum de missatges i de codi «gairebé segur» exagera el guany real de productivitat, que la dificultat de les tasques l'ha estimada un altre model de Claude i que fora de la recerca en IA els avantatges són menors. En una prova de disseny de fàrmacs, per exemple, cent agents només van igualar en la meitat de temps el que feien deu, i els assaigs de laboratori continuen trigant setmanes.",
+      "image": "./assets/anthropic-43000-agents-alhora-vuit-per-empleat-20261215.jpg"
+    },
+    {
+      "category": "SALUT",
+      "read": "4 MIN",
+      "slug": "ia-detecta-en-textos-senyals-crisi-salut-mental",
+      "title": "Una IA detecta en textos senyals de crisi de salut mental, però encara se n'escapen molts",
+      "excerpt": "Un sistema de la Universitat de Loughborough analitza dotze aspectes de l'estat d'ànim en un sol pas i explica per què marca cada missatge, segons «Scientific Reports».",
+      "sourceName": "Scientific Reports (via Medical Xpress)",
+      "sourceUrl": "https://medicalxpress.com/news/2026-12-ai-lines-people.html",
+      "sourceDate": "15 de desembre de 2026",
+      "body": "Moltes persones expliquen com se senten per escrit abans de parlar-ne amb ningú: en un missatge, un fòrum o un xat. Detectar-hi a temps un senyal d'alarma podria ajudar professionals i serveis de suport, però les eines que ho intenten solen mirar un sol problema cada vegada i no expliquen per què han marcat un text. Diego Resende Faria, investigador en informàtica de la Universitat de Loughborough, al Regne Unit, ha publicat a la revista «Scientific Reports» un sistema que vol resoldre totes dues coses.\n\nEl sistema es diu NALU i analitza alhora dotze aspectes de l'estat d'ànim d'una persona a partir del que escriu: l'humor, l'estrès i el llenguatge associat a l'ansietat, la depressió, les addiccions i els trastorns alimentaris. S'ha provat amb gairebé 590.000 textos en anglès i en portuguès del Brasil. En proves en què se li donaven dos textos, un amb senyals de risc i l'altre sense, va triar el de risc més del 98% de les vegades, i poques vegades va prendre per crisi un missatge corrent. A més, mostra els indicadors en què es basa perquè una persona els pugui revisar.\n\nAquesta transparència és el que el distingeix: un professional pot veure per què el sistema ha aixecat la mà i decidir si en fa cas. L'autor insisteix que la intenció no és substituir el criteri dels experts, sinó donar-los més informació. Ara l'està entrenant amb deu milions de textos per fer-ne un model específic de salut mental, i prepara una versió que hi afegiria el to de veu, l'expressió de la cara i el ritme cardíac, amb proves previstes per a principis del 2027 si les aprova un comitè d'ètica.\n\nEls límits són clars. NALU no està pensat per diagnosticar, i el mateix estudi reconeix que es va deixar molts missatges que sí que mostraven senyals de crisi: en un servei real, aquestes absències són justament les que més preocupen. La prova per parelles també és més fàcil que la situació habitual, en què el sistema ha de jutjar un sol text sense cap referència al costat. Les xifres detallades de sensibilitat són a l'article complet.",
+      "image": "./assets/ia-detecta-en-textos-senyals-crisi-salut-mental-20261215.jpg"
+    },
+    {
+      "category": "SALUT",
+      "read": "4 MIN",
+      "slug": "pacients-prefereixen-metge-huma-xatbot-espera",
+      "title": "Els pacients prefereixen el metge al xatbot, fins que l'espera s'allarga",
+      "excerpt": "Un estudi amb 750 adults dels Estats Units troba que la confiança en la IA mèdica depèn del context i que qui ha patit estigma a la consulta s'hi obre més.",
+      "sourceName": "Health Care Management Review (via Medical Xpress)",
+      "sourceUrl": "https://medicalxpress.com/news/2026-12-patients-medical-ai-conditional.html",
+      "sourceDate": "15 de desembre de 2026",
+      "body": "Els xatbots mèdics ja responen consultes de salut i alguns sistemes sanitaris els fan servir per descongestionar l'atenció primària. La pregunta és quan els pacients els accepten. Investigadors de la Universitat Texas Tech, la Universitat Carnegie Mellon, la Universitat de Stony Brook i la Universitat d'Indiana ho han estudiat en un article publicat a la revista «Health Care Management Review», encapçalat per Deidre Popovich.\n\nVan fer dos experiments amb adults dels Estats Units, de 300 i 450 participants, que havien d'imaginar que tenien un problema de salut lleu i rebien atenció d'una persona o d'un xatbot, triat a l'atzar. En general, els participants preferien el professional humà. Però aquesta preferència s'afeblia quan l'espera per veure'l era més llarga i entre les persones que ja se sentien còmodes amb la IA mèdica. També eren més oberts al xatbot els qui havien viscut situacions d'estigma a la consulta per qüestions de pes, de salut mental o d'identitat de gènere.\n\nEls autors en treuen que la confiança en la IA sanitària és condicional, no un sí o un no. Per a alguns pacients, un xatbot pot oferir una mena d'espai segur, on no se senten jutjats, i per això creuen que, ben integrats, aquests sistemes podrien millorar l'accés a l'atenció de persones que avui l'eviten. La lectura també té una cara incòmoda: si la gent acaba triant la màquina perquè la llista d'espera és massa llarga, el problema de fons continua sent la manca de professionals.\n\nL'estudi té límits importants. Els participants responien a situacions imaginades, no a una consulta real, on pesen el dolor, l'angoixa o la gravetat del problema. Es van reclutar per internet, de manera que probablement estan més avesats a la tecnologia que molts pacients, i les conclusions només valen per a problemes lleus i per a la població dels Estats Units.",
+      "image": "./assets/pacients-prefereixen-metge-huma-xatbot-espera-20261215.jpg"
+    },
+    {
+      "category": "INFRAESTRUCTURA",
+      "read": "4 MIN",
+      "slug": "neuralwatt-doblar-capacitat-centres-dades-sense-mes-electricitat",
+      "title": "Neuralwatt diu que pot doblar la capacitat dels centres de dades d'IA sense més electricitat",
+      "excerpt": "L'empresa emergent ajusta cada dècima de segon el consum dels xips perquè treballin on són més eficients, i acaba de rebre 7 milions de dòlars.",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+      "sourceDate": "15 de desembre de 2026",
+      "body": "La falta d'electricitat s'ha convertit en un dels grans colls d'ampolla de la IA. Les grans tecnològiques busquen energia allà on poden, fins i tot amb turbines de gas, mentre els centres de dades dediquen cada vegada més capacitat a la inferència, la fase en què un model ja entrenat respon les peticions dels usuaris. Neuralwatt, una empresa emergent nord-americana fundada per dos antics treballadors de Microsoft, Chad Gibson i Scott Chamberlain, proposa treure més feina del maquinari que ja hi ha.\n\nLa idea parteix d'un fet conegut: els xips gràfics que fan anar la IA són molt més eficients quan treballen per sota del seu màxim, perquè el rendiment no puja al mateix ritme que el consum. El seu programa principal, Optimize, ajusta cada cent mil·lisegons l'energia que gasta cada xip i l'alenteix quan la demanda ho permet, sense passar dels temps de resposta pactats amb els clients. En una prova amb Mercury Computing i una gran companyia elèctrica nord-americana que no s'ha identificat, el conjunt de servidors va gastar un 23,3% menys d'energia sense fer més lent el servei, segons l'empresa.\n\nNeuralwatt calcula que, si el seu programa s'instal·lés a tots els centres de dades que fan inferència, se'n podria doblar la capacitat sense augmentar la demanda elèctrica. Acaba de tancar una primera ronda de finançament de 7 milions de dòlars, encapçalada pel fons Blue Bear Capital, i vol posar a l'abast d'operadors més petits eines que fins ara només tenen els gegants del núvol. Meta i Microsoft ja han explicat que treballen en sistemes semblants.\n\nLes xifres, però, són de l'empresa. L'estalvi del 23,3% surt d'una sola prova, amb un soci que no té nom, i ningú de fora l'ha verificat. La promesa de doblar la capacitat és una estimació, i encara no se sap com funciona el sistema amb altres tipus de feina o de maquinari. Si funciona com diu, el guany vindria d'aprofitar millor el que ja està construït, no de fer menys necessari construir-ne més.",
+      "image": "./assets/neuralwatt-doblar-capacitat-centres-dades-sense-mes-electricitat-20261215.jpg",
+      "etiquetes": [
+        "centres-de-dades"
+      ]
+    },
+    {
+      "category": "SEGURETAT",
+      "read": "4 MIN",
+      "slug": "estafadors-clonen-amb-ia-veu-advocat-barcelona-immigrants",
+      "title": "Uns estafadors clonen amb IA la veu d'un advocat de Barcelona per enganyar immigrants",
+      "excerpt": "La Guàrdia Civil desarticula des de Lleida i Navarra una xarxa que es feia passar per un bufet barceloní per cobrar falsos tràmits de la regularització extraordinària.",
+      "sourceName": "Segre",
+      "sourceUrl": "https://www.segre.com/ca/lleida/261215/desarticulada-des-lleida-i-navarra-trama-d-estafes-mitjancant-ia-serveis-regularitzacio-d-estrangers_1429933.html",
+      "sourceDate": "15 de desembre de 2026",
+      "body": "La regularització extraordinària d'immigrants que es va obrir a principis del 2026 ha atret també els estafadors, que s'aprofiten de persones que necessiten papers i sovint no saben com funcionen els tràmits. La Guàrdia Civil ha desarticulat una d'aquestes xarxes amb una operació, batejada «@espejismos26», que han portat les seves unitats de Navarra i de Lleida. La investigació va començar amb dues denúncies a Cintruénigo, a Navarra.\n\nSegons informa el diari Segre, el grup tenia la base sobretot a Barcelona i a Colòmbia, amb ramificacions a Madrid, Alacant i Sevilla, i es feia passar per un conegut bufet d'advocats barceloní. Amb eines d'intel·ligència artificial copiaven la imatge i la veu del cap del despatx i feien trucades i videotrucades en nom seu, a més de fer servir perfils falsos a les xarxes socials i contactar les víctimes per WhatsApp. Els cobraven d'entrada 49 euros i una mitjana de 299 euros per sol·licitud, i de vegades els demanaven més diners per suposats problemes tècnics.\n\nEls investigadors han comptat 18 denúncies, però creuen que els afectats podrien ser més de 300, també a Lleida, i han rastrejat transferències per més de 70.000 euros. Les víctimes, a més, van lliurar documents personals com el passaport, el certificat d'antecedents penals o el de residència. Als implicats se'ls atribueixen delictes d'estafa continuada, blanqueig de capitals, pertinença a grup criminal, falsedat documental i usurpació d'identitat.\n\nEl cas mostra com la clonació de veu i d'imatge ja no és cosa de grans fraus financers: aquí s'ha fet servir per guanyar la confiança de persones vulnerables en un tràmit administratiu. Hi ha detalls que encara no són clars: la informació publicada parla d'un detingut i vuit investigats en un punt i de nou detinguts en un altre, i no s'ha difós quines eines concretes es van fer servir. La recomanació de sempre continua valent: els tràmits de la regularització es fan pels canals oficials i cap advocat de debò cobra per videotrucada a través de WhatsApp.",
+      "image": "./assets/estafadors-clonen-amb-ia-veu-advocat-barcelona-immigrants-20261215.jpg"
+    },
     {
       "category": "XIPS",
       "read": "4 MIN",
