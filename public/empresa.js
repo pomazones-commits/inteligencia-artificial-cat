@@ -15,7 +15,7 @@ window.IA_EMPRESA = [
     "author": "Tobías Romero Macías",
     "role": "Enginyer de forests i màster en incendis forestals, Vielca Medio Ambiente",
     "org": "Vielca Medio Ambiente",
-    "orgUrl": "https://www.vielca.com/",
+    "orgUrl": "https://vielcamedioambiente.com/",
     "eix": "ciencia-salut-i-robotica",
     "title": "Satèl·lits, IA i emergències: el que hem après",
     "excerpt": "Dos anys després de la dana, Tobías Romero, de Vielca Medio Ambiente, explica què poden aportar la teledetecció i la intel·ligència artificial davant les inundacions i els incendis forestals: abans, durant i després d'una emergència, i amb l'honestedat de dir fins on arriben.",
