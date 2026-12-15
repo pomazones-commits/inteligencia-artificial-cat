@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Alacant",
+    "category": "IA I SOCIETAT",
+    "date": "15.12.2026",
+    "title": "Les universitats d'Alacant i Elx presenten eines d'IA obertes per al català",
+    "summary": "Investigadors de la UA i la UMH han mostrat a la jornada «IA per al valencià» un connector web per fer més entenedors els textos, uns traductors i correctors lleugers i un sistema per traduir documents administratius.",
+    "detail": "Les llengües amb menys parlants corren el risc de quedar enrere si les eines d'IA només funcionen bé en anglès o en castellà. Per evitar-ho, la Generalitat Valenciana finança, a través de la Direcció General de Política Lingüística, el projecte ValencianIA, que coordina la fundació ValgrAI i que reuneix les universitats públiques valencianes. Aquest dilluns, el Centre d'Intel·ligència Digital (CENID) de la Universitat d'Alacant (UA) i la Universitat Miguel Hernández (UMH) d'Elx n'han mostrat els resultats en una jornada a la UA.\n\nL'equip del CENID —Elena Lloret, Isabel Espinosa, Robiert Sepúlveda i Yoan Gutiérrez— ha presentat AITANA-KIT, un conjunt d'eines lingüístiques per al català en la variant valenciana, i INCLENIA, un connector web que ajuda a fer més clara i accessible la informació digital. Segons Lloret, són eines obertes que respecten els criteris lingüístics que recomana la Generalitat. L'Institut Universitari d'Investigació Informàtica de la UA, amb Miquel Esplà, Juan Antonio Pérez Ortiz i Cristian García, ha presentat models compactes de traducció i de correcció que funcionen sense grans infraestructures de càlcul. I la UMH, amb José María Azorín i Joan Ignasi Soriano, ha mostrat un sistema per traduir textos administratius.\n\nEls projectes busquen que la llengua tingui eines pròpies i que puguin fer servir administracions, empreses i escoles sense dependre dels grans models comercials. Els models lleugers, en concret, permeten traduir i corregir en ordinadors corrents, i la traducció de documents administratius pot agilitar la comunicació de les institucions. La jornada l'ha obert el director general de Política Lingüística, Vicent Satorres.\n\nLa informació publicada no detalla on es poden descarregar les eines, amb quines dades s'han entrenat ni quins resultats donen en proves comparatives. El projecte en presentarà el balanç de tot l'any en una sessió de cloenda a València el 18 de desembre.",
+    "source": "Alicante Plaza",
+    "url": "https://alicanteplaza.es/alicanteplaza/innovacion-alicante/el-cenid-la-ua-y-la-umh-presentan-sus-avances-en-ia-para-impulsar-el-uso-digital-del-valenciano-de-proximidad",
+    "image": "./assets/universitats-alacant-elx-eines-ia-valencia-20261215.jpg",
+    "slug": "universitats-alacant-elx-eines-ia-valencia"
+  },
+  {
     "place": "Catalunya",
     "category": "IA I SOCIETAT",
     "date": "14.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.metropoliabierta.cat/informacio-municipal/20261211/barcelona-posa-marxa-sis-projectes-transformar-habitatges-rehabilitacio-mes-rapida-edificis-eficients-noves-cobertes-verdes/1003742819569_0.html",
     "image": "./assets/barcelona-ia-barreres-accessibilitat-habitatges-20261211.jpg",
     "slug": "barcelona-ia-barreres-accessibilitat-habitatges"
-  },
-  {
-    "place": "Andorra",
-    "category": "IA I SOCIETAT",
-    "date": "11.12.2026",
-    "title": "Andorra dona 800.000 euros a una empresa que analitzarà dades de càncer amb IA",
-    "summary": "Vayiria Biomedical Intelligence, filial del grup Pangaea Oncology, és l'única de 21 candidates que ha obtingut l'ajut d'Andorra Business per atreure empreses estrangeres. Preveu invertir-hi 10 milions en cinc anys.",
-    "detail": "Andorra fa anys que intenta diversificar una economia molt dependent del turisme i del comerç, i una de les eines és Andorra Business, l'agència pública de promoció econòmica, que aquest any ha obert una convocatòria d'ajuts d'un milió d'euros per atreure empreses estrangeres d'alt valor afegit. S'hi van presentar 21 sol·licituds, i només una ha rebut diners.\n\nSegons ha explicat la ministra d'Economia i presidenta d'Andorra Business, Conxita Marsol, amb la directora de l'agència, Judit Hidalgo, l'empresa és Vayiria Biomedical Intelligence, filial del grup espanyol Pangaea Oncology, que rebrà una subvenció de 800.000 euros. Desenvoluparà una plataforma que farà servir la IA per analitzar un gran dipòsit de dades clíniques, genòmiques i moleculars de pacients amb càncer, buscar-hi patrons entre pacients semblants i ajudar els professionals a triar el tractament més adequat per a cada tumor. Els clients previstos són hospitals, farmacèutiques i investigadors, i també podria servir per trobar pacients per a assajos clínics. L'empresa ja té oficines al país, preveu invertir-hi 10 milions d'euros en cinc anys, crear més d'una dotzena de llocs de feina qualificats i començar a treballar el gener del 2027.\n\nÉs un projecte poc habitual per a Andorra, que no té indústria biomèdica pròpia. Hidalgo va remarcar que funcionarà com un «laboratori sec»: no hi haurà laboratori ni centre assistencial al país, només el tractament de la informació. Les dades es recolliran fora, s'anonimitzaran i s'agregaran abans d'arribar a la plataforma andorrana, i el model de negoci, segons l'agència, no es basarà a vendre dades de pacients sinó el coneixement que se n'extregui. Els criteris d'avaluació van ser l'impacte en la diversificació econòmica, la capacitat d'inversió, la viabilitat del projecte i el retorn per al país.\n\nEls diners no es pagaran de cop: es lliuraran a mesura que l'empresa executi el projecte a Andorra. Queden preguntes obertes, com d'on sortiran exactament les dades, amb quins hospitals es treballarà i com es garantirà en la pràctica el consentiment dels pacients. Hidalgo assegura que el procés complirà els requisits europeus i les normes internacionals de protecció de dades i que es demanarà l'autorització dels pacients, però caldrà veure-ho quan la plataforma estigui en marxa.",
-    "source": "Diari d'Andorra",
-    "url": "https://www.diariandorra.ad/nacional/261210/andorra-financara-amb-800-000-euros-empresa-d-intel-ligencia-artificial-cancer_210765.html",
-    "image": "./assets/andorra-800000-euros-vayiria-ia-cancer-20261211.jpg",
-    "slug": "andorra-800000-euros-vayiria-ia-cancer"
   }
 ];

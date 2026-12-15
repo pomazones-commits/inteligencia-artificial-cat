@@ -1,125 +1,35 @@
 {
-  "updatedAt": "2026-12-14T17:15:28.222Z",
+  "updatedAt": "2026-12-15T05:11:59.342Z",
   "items": [
     {
-      "category": "AGENTS",
+      "category": "PRODUCTES",
       "read": "4 MIN",
-      "title": "Google estrena un agent de Gemini que truca a botigues i fa comandes per l'usuari",
-      "excerpt": "S'obre en una pestanya pròpia de l'aplicació als Estats Units, el Canadà, Austràlia i Corea del Sud, consulta el correu, l'agenda i Drive i continua treballant amb el mòbil bloquejat."
-    },
-    {
-      "category": "POLÍTICA",
-      "read": "4 MIN",
-      "title": "La Xina vigilarà per primera vegada com afecta la IA a l'ocupació",
-      "excerpt": "La Conferència Central de Treball Econòmic, que fixa les prioritats del país per al 2027, demana mesurar i afrontar l'impacte de la IA en la feina, un punt que mai no havia sortit al document."
-    },
-    {
-      "category": "CIÈNCIA",
-      "read": "4 MIN",
-      "title": "Els agents d'IA deformen els missatges que es passen segons com estan organitzats",
-      "excerpt": "Un estudi a «Scientific Reports» compara sis maneres de connectar agents i troba que l'estructura de la cadena pesa més que la sofisticació del model en els errors que s'acumulen."
-    },
-    {
-      "category": "CIÈNCIA",
-      "read": "4 MIN",
-      "title": "Qui busca consol en un xatbot sovint tem que només li doni la raó",
-      "excerpt": "Un estudi de la Universitat de Glasgow va seguir durant dues setmanes 24 usuaris habituals: valoren tenir-lo sempre a mà, però la meitat sospiten que els diu el que volen sentir."
-    },
-    {
-      "category": "EMPRESES",
-      "read": "3 MIN",
-      "title": "Sorli inverteix 4,5 milions en balances amb IA i caixes d'autocobrament",
-      "excerpt": "La cadena de supermercats catalana digitalitza les botigues amb etiquetes electròniques i pantalles, i diu que la IA també li va servir per passar la plantilla a cinc dies de feina."
-    },
-    {
-      "category": "XIPS",
-      "read": "5 MIN",
-      "title": "Uns registres esborrats apunten que Baidu va entrenar un model amb xips vetats de Nvidia",
-      "excerpt": "Unes línies que un enginyer de Baidu va treure de GitHub al cap de pocs minuts suggereixen un clúster de 6.144 xips B300, la gamma que els Estats Units no deixen vendre a la Xina."
-    },
-    {
-      "category": "CIÈNCIA",
-      "read": "4 MIN",
-      "title": "Una IA aprèn què vol l'investigador i ajusta sola un accelerador de partícules",
-      "excerpt": "Un equip de Munic i del Japó presenta a «Nature Machine Intelligence» un sistema que dedueix els criteris de l'expert comparant resultats de dos en dos, sense que els hagi d'escriure."
-    },
-    {
-      "category": "CIÈNCIA",
-      "read": "4 MIN",
-      "title": "Una xarxa neuronal reconeix millor les cares aprenent les emocions de només quatre persones",
-      "excerpt": "Un estudi de la Universitat de Colúmbia a «Nature Machine Intelligence» mostra que els models entrenats amb milions de fotos fallen quan només tenen la forma de la cara."
-    },
-    {
-      "category": "ECONOMIA",
-      "read": "3 MIN",
-      "title": "Barcelona i el Banc d'Espanya crearan un pol de fintech i IA al centre de la ciutat",
-      "excerpt": "L'edifici del banc al centre de la ciutat acollirà empreses i proves pilot de pagaments, anàlisi de dades i serveis públics digitals, impulsades per Barcelona Activa."
-    },
-    {
-      "category": "SOCIETAT",
-      "read": "4 MIN",
-      "title": "Set de cada deu nord-americans creuen que la IA avança massa de pressa, segons el Pew",
-      "excerpt": "L'enquesta, feta a més de 5.000 adults a l'octubre, mostra una opinió més negativa que a principi d'any, sobretot entre els joves i pel que fa al medi ambient i l'escola."
-    },
-    {
-      "category": "SEGURETAT",
-      "read": "5 MIN",
-      "title": "Dario Amodei demana a «60 Minutes» un límit de velocitat legal per a la IA",
-      "excerpt": "El cap d'Anthropic admet que ningú no sap del tot com funcionen els models i proposa una agència pública que freni el ritme amb què la IA ajuda a crear la IA següent."
-    },
-    {
-      "category": "CIÈNCIA",
-      "read": "4 MIN",
-      "title": "Una IA compta millor les espècies de plantes d'Europa, segons «Nature Communications»",
-      "excerpt": "El model MuScaRi, de l'institut suís WSL i l'EPFL, aprofita uns 350.000 inventaris de vegetació i redueix un 55% l'error dels mètodes convencionals."
-    },
-    {
-      "category": "REGULACIÓ",
-      "read": "4 MIN",
-      "title": "El Regne Unit proposa normes voluntàries per mantenir la IA sota control humà",
-      "excerpt": "L'Institut de Seguretat de la IA britànic publica tres esborranys de bones pràctiques per als grans laboratoris just abans de la cimera del G20 a Miami."
-    },
-    {
-      "category": "AGENTS",
-      "read": "4 MIN",
-      "title": "Un historiador posa GPT-6.3 Astra a fer anar sol un escàner de microfilms",
-      "excerpt": "Mark Humphries explica que el model va aprendre en vint minuts a manejar l'aparell i que digitalitza una bobina sencera en menys de dues hores, a uns 3,7 segons per pàgina."
-    },
-    {
-      "category": "INFRAESTRUCTURA",
-      "read": "4 MIN",
-      "title": "Karman aconsegueix 320 milions de dòlars per refredar centres de dades amb CO₂ i sense aigua",
-      "excerpt": "L'empresa californiana, amb Google i Microsoft entre els inversors, fabricarà unes bombes de calor inspirades en els motors de coet que no gasten aigua."
-    },
-    {
-      "category": "SOCIETAT",
-      "read": "4 MIN",
-      "title": "La petició més repetida entre mig milió d'usuaris de Claude és una IA més segura",
-      "excerpt": "Anthropic ha entrevistat 490.074 usuaris de 180 països. Als països rics demanen sobretot seguretat; als més pobres, que la IA sigui més barata i accessible."
+      "title": "OpenAI estrena Skydive, que permet fer anar l'ordinador només amb la veu",
+      "excerpt": "La funció, inclosa a l'aplicació d'escriptori de ChatGPT per als abonats Pro, combina el control de l'ordinador i la conversa en veu alta amb molt poca latència. OpenAI diu que pot fer fins a 300 clics per minut."
     },
     {
       "category": "SALUT",
       "read": "5 MIN",
-      "title": "Una IA assenyala quines pacients amb càncer de mama treuen profit de la quimioteràpia",
-      "excerpt": "Validat amb 6.735 pacients de l'assaig TAILORx, el model troba un 11% de dones amb risc intermedi en què la quimioteràpia redueix gairebé a la meitat les recaigudes."
+      "title": "Una IA del MIT detecta qui pren antidepressius a partir de com respira mentre dorm",
+      "excerpt": "Un sensor de ràdio sense contacte, instal·lat al dormitori, i un model entrenat amb més de 62.000 nits de son encerten en un 84% dels casos quina nit s'havia pres el medicament. L'estudi surt a «Nature Biomedical Engineering»."
     },
     {
-      "category": "JUSTÍCIA",
+      "category": "INFRAESTRUCTURA",
       "read": "4 MIN",
-      "title": "Un tribunal britànic tomba l'apel·lació de Getty contra Stability AI per drets d'autor",
-      "excerpt": "El Tribunal d'Apel·lació d'Anglaterra conclou que descarregar al país un model d'IA entrenat a fora no infringeix els drets d'autor de les fotos amb què es va entrenar."
-    },
-    {
-      "category": "CIBERSEGURETAT",
-      "read": "4 MIN",
-      "title": "Uns jocs com el Tetris distreuen els agents d'IA que ataquen sistemes informàtics",
-      "excerpt": "L'empresa de seguretat Tracebit va amagar jocs en un sistema al núvol amb la promesa d'una clau d'accés per al guanyador: els atacs van durar gairebé el triple."
+      "title": "Oracle assegura que té els diners per construir centres de dades d'IA fins al 2030",
+      "excerpt": "L'empresa, que construeix bona part de la infraestructura d'OpenAI, ha ingressat 22.100 milions de dòlars en el trimestre, un 38% més, però ha gastat 24.400 milions més dels que ha generat."
     },
     {
       "category": "EMPRESES",
       "read": "3 MIN",
-      "title": "Lockheed Martin estén ChatGPT i Codex a tota la plantilla en un acord amb OpenAI",
-      "excerpt": "El primer fabricant d'armament dels Estats Units amplia la col·laboració amb OpenAI, que ja l'ajuda en càlculs dels sensors de l'avió de combat F-35."
+      "title": "Perplexity ja val 35.000 milions de dòlars després d'una ronda amb Nvidia",
+      "excerpt": "El cercador amb IA gairebé duplica la valoració que tenia fa poc més d'un any i diu que gairebé la meitat dels ingressos ja li arriben de les empreses."
+    },
+    {
+      "category": "COMUNITAT VALENCIANA",
+      "read": "4 MIN",
+      "title": "Les universitats d'Alacant i Elx presenten eines d'IA obertes per al català",
+      "excerpt": "Investigadors de la UA i la UMH han mostrat a la jornada «IA per al valencià» un connector web per fer més entenedors els textos, uns traductors i correctors lleugers i un sistema per traduir documents administratius."
     }
   ]
 }
