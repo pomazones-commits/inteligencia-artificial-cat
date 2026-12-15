@@ -1,8 +1,41 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-15T13:11:51.363Z",
+ "actualitzat": "2026-12-15T17:13:46.157Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "e17b0cc106a6",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Gemini deixa de ser un simple xatbot: la nova IA de Google treballa per tu fins i tot quan no l'uses",
+   "url": "https://www.elnacional.cat/ca/tecnologia/gemini-deixa-ser-simple-chatbot-nova-ia-google-treballa-tu-fins-tot-quan-no-estas-usant_1740783_102.html",
+   "publicat": "2026-12-15T16:00:00.000Z"
+  },
+  {
+   "id": "3abee60a35c7",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "L'ansietat sobre la intel·ligència artificial protagonitza les paraules de l'any 2026",
+   "url": "https://www.levante-emv.com/en-valencia/2026/12/15/lansietat-intelligencia-artificial-protagonitza-les-137515714.html",
+   "publicat": "2026-12-15T14:33:57.000Z"
+  },
+  {
+   "id": "64fbb6e041c1",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Elias B. Issa, neurocientífico, sobre el reconocimiento facial de la IA: \"Hay muchas pistas como el pelo, la piel y el maquillaje\"",
+   "url": "https://www.levante-emv.com/tendencias21/2026/12/15/neurocientifico-reconocimiento-facial-inteligencia-artificial-137506243.html",
+   "publicat": "2026-12-15T14:00:01.000Z"
+  },
   {
    "id": "3a8286c3e5e1",
    "mitja": "El Nacional",
@@ -45,7 +78,7 @@
    "ambit": "catala",
    "titol": "Què pots fer amb Siri AI? Apple comparteix 7 coses útils que pots provar",
    "url": "https://www.elnacional.cat/ca/tecnologia/qu-pots-fer-siri-ai-apple-comparteix-7-coses-utils-pots-provar_1740594_102.html",
-   "publicat": "2026-12-15T11:42:35.000Z"
+   "publicat": "2026-12-15T11:42:00.000Z"
   },
   {
    "id": "a33f6af304ba",
@@ -56,7 +89,9 @@
    "ambit": "catala",
    "titol": "Desarticulada des de Lleida i Navarra una trama d’estafes mitjançant IA en serveis de regularització d’estrangers",
    "url": "https://www.segre.com/ca/lleida/261215/desarticulada-des-lleida-i-navarra-trama-d-estafes-mitjancant-ia-serveis-regularitzacio-d-estrangers_1429933.html",
-   "publicat": "2026-12-15T11:36:29.000Z"
+   "publicat": "2026-12-15T11:36:29.000Z",
+   "noticia": "estafadors-clonen-amb-ia-veu-advocat-barcelona-immigrants",
+   "noticiaTitol": "Uns estafadors clonen amb IA la veu d'un advocat de Barcelona per enganyar immigrants"
   },
   {
    "id": "393c3db233d5",
@@ -2741,39 +2776,6 @@
    "titol": "El escándalo de Nvidia desplaza a Europa el tráfico ilegal de chips hacia China",
    "url": "https://www.levante-emv.com/internacional/2026/12/08/europa-epicentro-red-contrabando-chips-ia-nvidia-china-restriccion-eeuu-huang-137292160.html",
    "publicat": "2026-12-08T17:19:19.000Z"
-  },
-  {
-   "id": "0b806f42859b",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Óscar Díez (Comisión Europea): “Si no hacemos nada en cuántica ahora, en diez años estaremos por detrás, como con la IA”",
-   "url": "https://www.elperiodico.com/es/economia/20261208/oscar-diez-comision-europea-cuantica-137284983",
-   "publicat": "2026-12-08T17:00:48.000Z"
-  },
-  {
-   "id": "d7431e7780d8",
-   "mitja": "Las Provincias",
-   "font": "lasprovincias",
-   "icona": "/assets/premsa/las-provincias.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La tecnología que dotará a los satélites de inteligencia artificial propia y comunicaciones cuánticas seguras",
-   "url": "https://www.lasprovincias.es/ciencia/tecnologia-dotara-satelites-inteligencia-rlt_esp-20261208041225-nt.html",
-   "publicat": "2026-12-08T16:30:25.000Z"
-  },
-  {
-   "id": "ca561702b35b",
-   "mitja": "El Punt Avui",
-   "font": "elpuntavui-societat",
-   "icona": "/assets/premsa/el-punt-avui.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Microsoft reclama una llei per limitar els riscos de la intel·ligència artificial",
-   "url": "https://www.elpuntavui.cat/societat/article/15-ciencia/2696645-microsoft-reclama-una-llei-per-limitar-els-riscos-de-la-intel-ligencia-artificial.html",
-   "publicat": "2026-12-08T16:24:54.000Z"
   }
  ]
 }
