@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-15T05:11:56.084Z",
+  "generat": "2026-12-15T23:39:03.964Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -16,7 +16,7 @@
       "programa": "Catalunya nit",
       "estat": "ok",
       "audios": 60,
-      "sobre_ia": 4
+      "sobre_ia": 3
     },
     {
       "font": "3cat",
@@ -126,7 +126,7 @@
       "font": "apunt",
       "emissora": "À Punt Ràdio",
       "programa": "",
-      "resultats": 3,
+      "resultats": 4,
       "estat": "ok",
       "audios": 0,
       "sobre_ia": 0
@@ -136,7 +136,7 @@
       "emissora": "RAB Ràdio",
       "programa": "Món Digital",
       "estat": "ok",
-      "audios": 31,
+      "audios": 33,
       "sobre_ia": 2
     },
     {
@@ -155,7 +155,7 @@
       "nom_web": "Ràdio Capital. La ràdio de l'Empordà",
       "icona_web": "https://i0.wp.com/www.radiocapital.cat/wp-content/uploads/2014/09/cropped-logo_tune_in.png?fit=512%2C512&ssl=1",
       "estat": "ok",
-      "audios": 24,
+      "audios": 21,
       "sobre_ia": 2
     },
     {
@@ -177,5 +177,23 @@
       "sobre_ia": 3
     }
   ],
-  "candidats": []
+  "candidats": [
+    {
+      "id": "3cat-1301039",
+      "emissora": "Catalunya Ràdio",
+      "programa": "Catalunya nit",
+      "programa_url": "https://www.3cat.cat/3cat/catalunya-nit/",
+      "data": "2026-12-15",
+      "durada": "11 min",
+      "titol_original": "El neuralès: la llengua de la intel·ligència artificial que els humans no podem entendre",
+      "descripcio_original": "La IA ja no només aprèn a parlar com nosaltres, sinó que també ha desenvolupat un llenguatge propi per comunicar-se entre màquines. Fins a quin punt ens ha de preocupar? Ho analitzem amb Román Orús, expert en intel·ligència artificial, amb qui també repassem l'any d'Anthropic i l'entrada d'Amazon a la cursa dels grans models d'IA.",
+      "descripcio_curta": false,
+      "ia_al_titol": true,
+      "url": "https://www.3cat.cat/3cat/el-neurales-la-llengua-de-la-intelligencia-artificial-que-els-humans-no-podem-en/audio/1301039/",
+      "reproductor": {
+        "tipus": "3cat",
+        "id": "1301039"
+      }
+    }
+  ]
 }
