@@ -1,5 +1,29 @@
 window.IA_RADAR = [
   {
+    "place": "Illes Balears",
+    "category": "IA I SOCIETAT",
+    "date": "16.12.2026",
+    "title": "El Govern balear demana parlar castellà en una reunió perquè la IA no entén el català",
+    "summary": "La petició es va fer al Consell Balear del Clima, que es gravava i es transcrivia amb un sistema d'IA per redactar-ne l'acta. Alguns membres hi van protestar i els responsables van aclarir que el castellà no era obligatori.",
+    "detail": "Cada vegada més administracions fan servir sistemes d'IA per transcriure reunions i redactar-ne les actes. El problema és que no totes aquestes eines entenen igual de bé totes les llengües, i el català sovint en surt perjudicat. Aquesta setmana n'hi ha hagut un exemple a les Illes Balears, en una reunió oficial del Govern.\n\nSegons explica l'Ara Balears, dilluns es va reunir el Consell Balear del Clima, l'òrgan consultiu creat per la llei balear de canvi climàtic i transició energètica del 2019, presidit pel conseller d'Empresa, Autònoms i Energia, Alejandro Sáenz de San Pedro. Molts membres hi participaven per videoconferència, i la sessió es gravava i es transcrivia automàticament amb un sistema d'IA perquè la transcripció servís d'acta oficial. Una funcionària va transmetre als assistents la petició que parlessin en castellà perquè el sistema tenia dificultats per reconèixer el català. Alguns membres es van sorprendre i es van queixar, i van reivindicar el dret a fer servir la llengua pròpia de les Illes. Els responsables van aclarir llavors que parlar en castellà no era obligatori. Alguns participants van continuar en català, però la major part de la reunió es va fer en castellà.\n\nEl català és la llengua pròpia de les Illes Balears i oficial juntament amb el castellà, segons l'article 4 de l'Estatut d'autonomia, i la llei de normalització lingüística reconeix el dret de parlar-lo en qualsevol reunió i en la relació amb l'administració. El cas mostra com una decisió tècnica, triar una eina de transcripció que no reconeix bé el català, pot acabar condicionant la llengua d'una reunió pública. No és un cas aïllat: fa pocs dies l'assistent d'IA de l'Ajuntament de Castelló va començar a respondre en català després d'una queixa al Síndic de Greuges.\n\nLa reunió va servir per emetre l'informe preceptiu favorable al Pla de transició energètica i canvi climàtic de les Illes, amb 88 actuacions i més de 10.378 milions d'euros d'inversió pública i privada fins al 2035. L'article no recull cap explicació més del Govern sobre quin sistema de transcripció fa servir ni per què no reconeix bé el català, i encara no se sap com quedaran reflectides a l'acta oficial les intervencions que es van fer en català.",
+    "source": "Ara Balears",
+    "url": "https://www.arabalears.cat/societat/govern-demana-parlar-castella-consell-balear-clima-perque-seva-ia-no-enten-catala_1_5945191.html",
+    "image": "./assets/govern-balear-demana-castella-consell-clima-ia-no-enten-catala-20261216.jpg",
+    "slug": "govern-balear-demana-castella-consell-clima-ia-no-enten-catala"
+  },
+  {
+    "place": "Terrassa",
+    "category": "IA I SOCIETAT",
+    "date": "16.12.2026",
+    "title": "Una empresa de Terrassa dissenya processadors per fer funcionar la IA dins de les fàbriques",
+    "summary": "AEInnova, nascuda a la UAB, treballa en una arquitectura experimental amb desenes de nuclis per analitzar les dades de les màquines a la mateixa planta, sense dependre de grans centres de dades.",
+    "detail": "La major part de la IA industrial depèn avui de grans centres de dades, on s'envien les dades de les màquines per analitzar-les. Una empresa de Terrassa vol fer-ho d'una altra manera: que el càlcul es faci a la mateixa fàbrica.\n\nSegons explica el Diari de Terrassa, AEInnova, una empresa fundada el 2014 com a escissió del departament de Microelectrònica de la Universitat Autònoma de Barcelona i coneguda pels seus sensors industrials sense fil alimentats amb calor residual, treballa en una arquitectura experimental de processadors amb desenes de nuclis que funcionen en paral·lel, supervisats per Linux o NuttX. L'objectiu és que aparells petits, instal·lats a la planta, analitzin les dades de les màquines i dels sensors i enviïn als sistemes de control només el resultat: que un motor comença a fallar, que una bomba té un problema o que es perd energia.\n\nEl fundador i conseller delegat, Raúl Aragonés, defensa que Catalunya pot fer tecnologia pròpia d'IA industrial en un nínxol d'arquitectures obertes i de baix cost, sense competir amb els grans fabricants de xips. «La fàbrica no necessita rebre més dades. Necessita rebre coneixement», resumeix. L'empresa també fa servir la IA per ajudar a dissenyar els processadors, però un enginyer n'ha de validar els resultats.\n\nÉs un projecte en fase experimental: l'article no dona xifres d'inversió, de cost ni de calendari, ni diu quan podria arribar a les fàbriques.",
+    "source": "Diari de Terrassa",
+    "url": "https://www.diarideterrassa.com/economia/processadors-dissenyats-a-terrassa-per-acostar-la-ia-a-les-fabriques.html",
+    "image": "./assets/aeinnova-terrassa-processadors-ia-fabriques-20261216.jpg",
+    "slug": "aeinnova-terrassa-processadors-ia-fabriques"
+  },
+  {
     "place": "Barcelona",
     "category": "SEGURETAT",
     "date": "15.12.2026",
@@ -70,29 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.lavanguardia.com/elllobregat/sociedad/20261212/11706695/hikvision-instala-dfactory-barcelona-impulsar-inteligencia-artificial-iot-industrial.html",
     "image": "./assets/hikvision-dfactory-barcelona-ia-industrial-20261213.jpg",
     "slug": "hikvision-dfactory-barcelona-ia-industrial"
-  },
-  {
-    "place": "Barcelona",
-    "category": "IA I SOCIETAT",
-    "date": "12.12.2026",
-    "title": "eDreams deixa que l'agent d'IA de Meta busqui i reservi viatges als usuaris d'Espanya",
-    "summary": "L'agència de viatges en línia, amb la seu central a Barcelona, és una de les primeres empreses connectades a Muse. L'agent compara i reserva, però demana permís a l'usuari abans de pagar.",
-    "detail": "Meta va obrir el 7 de desembre a la Unió Europea Muse, el seu agent personal d'intel·ligència artificial, que pot fer gestions en nom de l'usuari a través d'aplicacions i webs connectades. Perquè un agent així sigui útil, necessita empreses que li obrin la porta. Una de les primeres a Espanya és eDreams ODIGEO, el grup de viatges en línia que té la seu central a Barcelona.\n\nSegons la nota de l'empresa, els usuaris de Muse a Espanya ja poden demanar-li que busqui, compari i reservi viatges a eDreams, la marca principal del grup. L'agent fa servir la plataforma de l'agència, però demana permís abans de les accions importants, com ara fer un pagament. «Els viatgers comencen cada vegada més un viatge en una conversa, i la nostra feina és convertir aquesta conversa en un viatge real», diu el director de tecnologia, Carsten Bernhard. La integració comença a Espanya i l'empresa preveu estendre-la a altres mercats. Muse es pot fer servir a partir dels 18 anys des de les aplicacions mòbils, el web i WhatsApp.\n\nÉs un exemple de cap on van les empreses de comerç electrònic: si una part de les compres passa per agents d'IA, cal ser-hi connectat per no quedar fora. eDreams, que fa anys que aplica l'aprenentatge automàtic a la seva plataforma i diu que fa més de 6.000 milions de prediccions al dia, ho veu com un canal més per arribar als clients i atendre'ls després de la reserva, i aspira a tenir 13 milions de subscriptors del seu servei Prime el març del 2030.\n\nLa nota no dona cap xifra d'ús ni d'ingressos, ni explica què passa si l'agent s'equivoca en una reserva. Meta assegura que Muse no veu les contrasenyes ni les dades de pagament i que les converses no es fan servir per als anuncis, però l'usuari ha de decidir quines aplicacions hi connecta i quina informació li deixa recordar. Delegar compres a un agent continua tenint riscos que la nota de premsa no aborda.",
-    "source": "eDreams ODIGEO",
-    "url": "https://www.edreamsodigeo.com/press-releases/2026/12/edreams-odigeo-travellers-in-spain-can-now-let-muse-metas-personal-ai-agent-organise-their-trips/",
-    "image": "./assets/edreams-muse-meta-agent-reserva-viatges-20261212.jpg",
-    "slug": "edreams-muse-meta-agent-reserva-viatges"
-  },
-  {
-    "place": "Catalunya",
-    "category": "IA I SOCIETAT",
-    "date": "12.12.2026",
-    "title": "L'APDCAT porta al Festival de la Infància un joc d'escapada per detectar vídeos falsos",
-    "summary": "L'Autoritat Catalana de Protecció de Dades estrena «Dadàpolis», un joc en què els infants fan d'agents de dades, i un espectacle de màgia sobre les falsificacions fetes amb IA i el que es comparteix a internet.",
-    "detail": "Els vídeos, les fotos i els àudios falsos fets amb intel·ligència artificial —les ultrafalsificacions, sovint conegudes amb el mot anglès *deepfakes*— ja arriben als mòbils dels infants i adolescents, que sovint no tenen eines per distingir-los ni per saber què passa amb les dades que comparteixen. L'Autoritat Catalana de Protecció de Dades (APDCAT) vol que ho aprenguin jugant.\n\nSegons informa l'Ara, l'APDCAT estrena dues activitats al Festival de la Infància 2026. La primera és «Dadàpolis», un joc d'escapada (*escape room*) en què els infants fan d'agents de dades en una ciutat que els necessita per estar segura. El protagonista és en Totuvol, un personatge que recull dades amb uns ulls que són càmeres de vídeo i una panxa transparent, i que es posa malalt quan s'empassa dades que revelen massa coses de les persones. Al llarg de tres proves —el Mòdul de Proves, el Laboratori d'Imatges i la Càpsula de la Veritat—, els participants aprenen a distingir les dades que identifiquen algú de les dades sensibles, a pixelar la informació personal d'una imatge abans de compartir-la i a diferenciar vídeos, fotos i notes de veu. Qui ho supera rep el títol d'agent de dades.\n\nLa segona activitat és un espectacle de màgia, «MàgIA: creus el que veus?», que fa servir trucs per explicar a infants i famílies com es reconeix una ultrafalsificació, per què cal amagar la informació sensible, quin valor tenen les dades personals, per què cal anar amb compte amb el que es diu a una IA i què passa quan es perd el control del que es publica. Les funcions seran el diumenge 27 de desembre a les 11.00, el dimarts 29 a les 11.00, el dimecres 30 a les 17.00 i el dijous 31 a les 10.30.\n\nLa notícia no concreta l'edat recomanada de les activitats ni els horaris del joc d'escapada, i són propostes de sensibilització, no una formació reglada. Arriben en un moment en què les escoles catalanes també es plantegen com han de tractar la IA a l'aula: aquesta mateixa setmana, el Departament d'Educació ha recomanat als instituts que demanin permís a les famílies perquè els alumnes facin servir aquestes eines.",
-    "source": "Ara",
-    "url": "https://www.ara.cat/especials/l-apdcat-estrena-festival-infancia-escape-room-deepfakes_1_5937652.html",
-    "image": "./assets/apdcat-escape-room-deepfakes-festival-infancia-20261212.jpg",
-    "slug": "apdcat-escape-room-deepfakes-festival-infancia"
   }
 ];
