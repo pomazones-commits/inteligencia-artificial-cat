@@ -1,8 +1,74 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-16T13:12:59.500Z",
+ "actualitzat": "2026-12-16T15:40:43.591Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "a125c1bb9f31",
+   "mitja": "Diari de Terrassa",
+   "font": "diarideterrassa",
+   "icona": "/assets/premsa/diari-de-terrassa.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Processadors dissenyats a Terrassa per acostar la IA a les fàbriques",
+   "url": "https://www.diarideterrassa.com/economia/processadors-dissenyats-a-terrassa-per-acostar-la-ia-a-les-fabriques.html",
+   "publicat": "2026-12-16T15:19:07.000Z"
+  },
+  {
+   "id": "a82dce4bf487",
+   "mitja": "VilaWeb",
+   "font": "vilaweb",
+   "icona": "/assets/premsa/vilaweb.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "El president de Nvidia admet més relacions extramatrimonials amb dones estrangeres mentre l’empresa s’enfonsa a la borsa",
+   "url": "https://www.vilaweb.cat/noticies/jensen-huang-nvidia-relacions-extramatrimonials-espionatge",
+   "publicat": "2026-12-16T15:18:51.000Z"
+  },
+  {
+   "id": "ac0386bbb012",
+   "mitja": "El Nacional",
+   "font": "elnacional-oneconomia",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Nvidia perd uns 3 bilions de dòlars de capitalització des d'octubre",
+   "url": "https://www.elnacional.cat/oneconomia/ca/mercats/nvidia-perd-3-bilions-dolars-capitalitzacio-octubre_1741314_102.html",
+   "publicat": "2026-12-16T14:23:26.000Z"
+  },
+  {
+   "id": "81ed94c47325",
+   "mitja": "Última Hora",
+   "font": "ultimahora-totes",
+   "icona": "/assets/premsa/ultima-hora.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La IA no inventa nuevos ciberataques, pero los hace más rápidos y accesibles para cualquiera, advierte TrendAI",
+   "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/16/2771267/inventa-nuevos-ciberataques-pero-hace-mas-rapidos-accesibles-para-cualquiera-advierte-trendai.html",
+   "publicat": "2026-12-16T14:13:00.000Z"
+  },
+  {
+   "id": "3efbee5dc80b",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Cuatro estados de EE.UU. demandan a gigantes de la IA y exigen supervisión independiente",
+   "url": "https://www.lavanguardia.com/vida/20261216/11710142/cuatro-estados-ee-uu-demandan-gigantes-ia-exigen-supervision-independiente.html",
+   "publicat": "2026-12-16T13:55:11.000Z"
+  },
+  {
+   "id": "1aed9844fbb9",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La contaminación del mayor centro de datos de IA de Estados Unidos ya puede detectarse desde el espacio",
+   "url": "https://www.levante-emv.com/tendencias21/2026/12/16/contaminacion-mayor-centro-datos-ia-137557655.html",
+   "publicat": "2026-12-16T13:39:54.000Z"
+  },
   {
    "id": "fbaffa6cd086",
    "mitja": "Ara Balears",
@@ -131,7 +197,7 @@
    "icona": "/assets/premsa/levante-emv.png",
    "llengua": "es",
    "ambit": "catala",
-   "titol": "Innoval Clúster refuerza apuesta por la IA y anuncia la creación de un Consejo Consultivo",
+   "titol": "Innoval Clúster refuerza su apuesta por la IA y anuncia la creación de un Consejo Consultivo",
    "url": "https://www.levante-emv.com/costera/2026/12/16/innoval-cluster-refuerza-apuesta-ia-137545102.html",
    "publicat": "2026-12-16T10:19:35.000Z"
   },
@@ -189,6 +255,17 @@
    "titol": "Australia pide salvaguardas internacionales para la IA tras una ola de ciberataques sin precedentes",
    "url": "https://www.elperiodico.com/es/internacional/20261216/australia-pide-salvaguardas-internacionales-ia-137542311",
    "publicat": "2026-12-16T09:14:05.000Z"
+  },
+  {
+   "id": "d355e05fcb67",
+   "mitja": "À Punt",
+   "font": "apunt",
+   "icona": "/assets/premsa/a-punt.ico",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Xi Jinping i Donald Trump pacten cooperar en xips després de les tensions arran de l'escàndol de Nvidia",
+   "url": "https://www.apuntmedia.es/noticies/mon/presidents-xina-estats-units-xi-jinping-donald-trump-pacten-cooperar-semiconductors_1_1916165.html",
+   "publicat": "2026-12-16T09:06:35.000Z"
   },
   {
    "id": "d4fd0ddc8b84",
@@ -2697,83 +2774,6 @@
    "titol": "La letra pequeña de Muse, el nuevo agente de IA de Zuckerberg que ya lidera las descargas en España",
    "url": "https://www.eldiario.es/tecnologia/letra-pequena-muse-nuevo-agente-ia-zuckerberg-lidera-descargas-espana_1_13723372.html",
    "publicat": "2026-12-09T21:51:58.000Z"
-  },
-  {
-   "id": "14591751e692",
-   "mitja": "Información",
-   "font": "informacion-totes",
-   "icona": "/assets/premsa/informacion.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Inteligencia artificial, cuidados e inercia sanitaria",
-   "url": "https://www.informacion.es/opinion/2026/12/09/inteligencia-artificial-cuidados-inercia-sanitaria-137322032.html",
-   "publicat": "2026-12-09T21:00:21.000Z"
-  },
-  {
-   "id": "4288abcc1ddd",
-   "mitja": "El Nacional",
-   "font": "elnacional-totes",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "En l'any de la IA això va ser el més buscat a Google el 2026 pels espanyols",
-   "url": "https://www.elnacional.cat/ca/tecnologia/en-any-ia-aixo-va-ser-mes-buscat-google-2026-espanyols_1738011_102.html",
-   "publicat": "2026-12-09T21:00:00.000Z"
-  },
-  {
-   "id": "8feab3b6203b",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Escrivá pide un acuerdo global sobre la IA aunque recuerda que es solo software",
-   "url": "https://www.lavanguardia.com/economia/20261209/11704438/escriva-pide-acuerdo-global-sobre-ia-recuerda-software.html",
-   "publicat": "2026-12-09T19:58:32.000Z"
-  },
-  {
-   "id": "1bf9970961f7",
-   "mitja": "El Nacional",
-   "font": "elnacional-oneconomia",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Canva presenta Cora, el seu nou agent d'IA",
-   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/canva-presenta-cora-seu-nou-agent-ia_1737936_102.html",
-   "publicat": "2026-12-09T18:04:04.000Z"
-  },
-  {
-   "id": "449812398f5c",
-   "mitja": "El País",
-   "font": "elpais-tec",
-   "icona": "/assets/premsa/el-pais.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "El inesperado uso más popular del asistente de IA de Meta: eliminar las cuentas de quienes no te siguen",
-   "url": "https://elpais.com/tecnologia/2026-12-09/el-inesperado-uso-mas-popular-del-asistente-de-ia-de-meta-eliminar-las-cuentas-de-quienes-no-te-siguen.html",
-   "publicat": "2026-12-09T17:01:30.000Z"
-  },
-  {
-   "id": "6f13bf335f87",
-   "mitja": "El Nacional",
-   "font": "elnacional-totes",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "La NSA frena la investigació criptogràfica de Google, OpenAI i Anthropic: vol veure abans què descobreix la IA",
-   "url": "https://www.elnacional.cat/ca/tecnologia/nsa-frena-investigacio-criptografica-google-openai-anthropic-vol-veure-abans-descobreix-ia_1737765_102.html",
-   "publicat": "2026-12-09T17:00:00.000Z"
-  },
-  {
-   "id": "d8bf2dee22f5",
-   "mitja": "3CatInfo",
-   "font": "3catinfo",
-   "icona": "/assets/premsa/3catinfo.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "T'ha aparegut Muse al mòbil? Per què t'has de pensar bé si dones dades a l'assistent personal d'IA de Meta",
-   "url": "https://www.3cat.cat/3catinfo/que-es-muse-i-per-que-cal-pensar-sho-be-abans-de-donar-li-acces-al-teu-correu/noticia/3444281",
-   "publicat": "2026-12-09T16:51:32.000Z"
   }
  ]
 }
