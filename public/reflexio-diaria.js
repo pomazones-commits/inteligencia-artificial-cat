@@ -1,33 +1,32 @@
 window.IA_REFLEXIO_DIARIA = {
-  "date": "2026-12-15",
-  "title": "La màquina posa el volum; la persona, encara, el criteri",
-  "dek": "Des d'Anthropic fins a una asseguradora xinesa, les notícies d'avui coincideixen en una cosa: la IA multiplica la feina, però els millors resultats arriben quan algú la dirigeix i la revisa.",
+  "date": "2026-12-16",
+  "title": "El dia que la pregunta «qui ho comprova?» va arribar als jutjats",
+  "dek": "Avui s'han acumulat les afirmacions sense verificar i, al vespre, quatre estats dels EUA han demanat a un jutge que la seguretat de la IA la comprovi algú que no sigui qui la fabrica.",
   "body": [
-    "El dimarts ha deixat una coincidència que costa de veure si es llegeixen les notícies una per una. Anthropic explica que a l'octubre feia treballar 43.000 agents alhora, vuit per cada empleat, i que ja escriuen més del 90% del codi que s'incorpora als seus programes. Però el mateix informe admet que el volum de missatges i de codi «gairebé segur» exagera el guany real, i que al cap d'un mes es manté menys codi dels agents que no pas de les persones. La xifra impressiona; la lletra petita és més interessant.",
-    "Aquesta lletra petita es repeteix en els estudis del dia. A Cambridge, uns agents d'IA guiats per astrofísics van guanyar una competició de cosmologia, però l'article conclou que les millors solucions van sortir quan els humans dirigien més la màquina. A la Xina, una asseguradora va comprovar en gairebé 100.000 trucades que els venedors fets amb IA tanquen menys vendes, encara que permeten atendre clients els festius. I als Estats Units, els pacients prefereixen el metge al xatbot, fins que l'espera s'allarga. La IA guanya on hi ha buits; on hi ha una persona disponible, encara no la supera.",
-    "Fins i tot les eines de salut més prometedores d'avui porten aquest avís incorporat. El sistema de Loughborough que llegeix senyals de crisi en textos explica per què marca cada missatge, però no està pensat per diagnosticar i se n'escapen molts. El sensor del MIT que endevina qui pren antidepressius a partir de la respiració, o la IA que analitza 78.000 cors en 3D, són eines per a un professional, no substituts. És una tendència que val la pena subratllar: la recerca seriosa cada vegada presenta la IA com un instrument que algú ha de saber llegir.",
-    "L'altra cara del dia és la gana de dades. Florida exigeix a Meta explicacions sobre com el seu agent Muse tracta informació personal; uns documents judicials revelen que la mateixa Meta va planejar comprar un milió de llibres per escanejar-los; i l'amo de La Maquinista vol seguir els clients pel color de la roba amb les càmeres de seguretat per negociar lloguers. A Lleida i Navarra, la Guàrdia Civil ha desarticulat una xarxa que clonava amb IA la veu d'un advocat barceloní per estafar immigrants. Com més útil és la tecnologia, més val el que sap de nosaltres, i més fàcil és fer-la servir contra nosaltres.",
-    "Sota tot això continua la cursa de la infraestructura, amb un matís nou. Nvidia ha deixat d'enviar a la Xina xips que la llei li permet vendre, Anthropic es compromet quinze anys amb un centre de dades a Sydney i Oracle assegura que té diners per construir fins al 2030, tot i que gasta més del que ingressa. Al costat d'aquestes xifres, la proposta de Neuralwatt de doblar la capacitat aprofitant millor els xips que ja hi ha, encara sense verificar, apunta a una pregunta que tornarà: si el límit és l'electricitat, potser l'eficiència val tant com construir.",
-    "Ahir dèiem que tothom demanava el fre mentre la IA continuava entrant a casa i a la feina. Avui el retrat és més precís: entra, sí, però els resultats bons apareixen quan hi ha algú al volant. Demà caldrà mirar si les empreses que despleguen agents a escala mesuren el que de debò en surt, i no només quantes tasques fan, i si els reguladors, de Florida a Londres, arriben a temps de posar límits a l'ús de les dades que aquests agents necessiten per funcionar."
+    "Si s'haguessin de resumir les notícies d'avui en una sola frase, seria aquesta: molta gent diu coses de la IA i molt poca gent les pot comprovar. OpenAI assegura que un model seu ha demostrat la conjectura de Beal, un problema obert des del 1993. Un doctorand de la Universitat de Zhejiang diu a X que ha resolt JEPA, l'arquitectura que defensa Yann LeCun, sense article ni codi. OpenAI explica que Skydive no guarda la pantalla ni la veu de l'usuari. I l'asseguradora Allstate, gairebé un mes després de quedar-se sense sistemes, admet al regulador que creu que va patir ciberatacs fets amb IA, sense cap detall tècnic.",
+    "No són afirmacions equivalents, i convé no posar-les al mateix sac. La de Beal ve amb una prova publicada perquè els matemàtics la puguin repassar, una prova formal en Lean que un ordinador pot verificar pas a pas i que un matemàtic del MIT ja ha comprovat sense trobar-hi errors, tot i que el raonament escrit encara s'ha de revisar. La de JEPA, de moment, és només un missatge. La d'Allstate és la valoració interna d'una empresa que, alhora, sosté que l'incident no li tindrà cap efecte important. La diferència entre totes tres és exactament la que importa: si hi ha manera que algú de fora ho miri.",
+    "Aquesta és també la pregunta que hi ha darrere de la notícia més gran del dia. Rhode Island, Kentucky, Nou Mèxic i Nou Hampshire han demandat OpenAI, Anthropic, Google, Meta, SpaceX i quatre empreses xineses, i demanen que un jutge aturi els models més potents fins que un supervisor independent els doni per segurs. La frase del comunicat ho diu tot: les empreses d'IA no haurien de ser els seus propis inspectors de seguretat. És coherent amb el que el mateix dia s'ha sabut de Goodfire, que ha aconseguit 200 milions de dòlars precisament per auditar per dins els models d'OpenAI: la verificació externa s'està convertint en un negoci, en una exigència política i, ara, en un litigi.",
+    "La tendència també es veu en petit. Un estudi de la Universitat de Glasgow conclou que la gent dona a la IA més mèrit del que es mereix quan analitza el vídeo de les seves ulleres, i un altre de Waterloo, que els assistents per escriure correus ens encomanen el seu to sense que ens n'adonem. A les Illes Balears, en una reunió oficial, es va demanar als assistents que parlessin en castellà perquè l'eina de transcripció no entenia el català. Són casos en què la tecnologia condiciona les persones abans que ningú hagi comprovat si funciona com caldria. També hi ha la cara positiva: Brussel·les proposa que un algorisme no pugui decidir sol un acomiadament.",
+    "El que no hi ha encara és un acord sobre qui ha de fer aquesta comprovació ni amb quines eines. La demanda dels quatre estats és l'inici d'un procés, no una sentència, i caldrà veure si un tribunal pot imposar condicions a empreses que treballen a tot el món. Demà caldrà mirar com responen les companyies demandades, si la prova de Beal resisteix la revisió dels matemàtics i si el doctorand de Zhejiang publica res. Avui, en tot cas, la idea que la IA s'ha de poder verificar des de fora ha deixat de ser només una recomanació dels experts: ja és a les mans d'un jutge."
   ],
   "signals": [
     {
-      "title": "Anthropic ja fa treballar 43.000 agents d'IA alhora, vuit per cada empleat",
-      "slug": "anthropic-43000-agents-alhora-vuit-per-empleat"
+      "title": "Quatre estats dels EUA porten als tribunals les grans empreses d'IA per la seguretat",
+      "slug": "quatre-estats-eua-demanden-openai-anthropic-google-seguretat-ia"
     },
     {
-      "title": "Uns agents d'IA guiats per astrofísics de Cambridge guanyen una competició de cosmologia",
-      "slug": "agents-ia-cambridge-competicio-cosmologia"
+      "title": "OpenAI diu que una IA seva ha demostrat la conjectura de Beal, oberta des del 1993",
+      "slug": "openai-ia-demostrat-conjectura-beal"
     },
     {
-      "title": "Venedors fets amb IA venen menys que els humans, però cobreixen els festius",
-      "slug": "ia-generativa-reserva-centre-trucades-pnas-nexus"
+      "title": "Un doctorand xinès assegura que ha resolt JEPA, l'arquitectura de LeCun, sense publicar-ne res",
+      "slug": "doctorand-xines-assegura-resolt-jepa-lecun"
     },
     {
-      "title": "Florida exigeix a Meta explicacions sobre com el seu agent Muse tracta les dades personals",
-      "slug": "florida-cita-meta-agent-muse-dades-personals"
+      "title": "Goodfire, que audita per dins els models d'OpenAI, aconsegueix 200 milions de dòlars",
+      "slug": "goodfire-interpretabilitat-200-milions-auditor-openai"
     }
   ],
   "read": "3 MIN",
-  "words": 578
+  "words": 557
 };
