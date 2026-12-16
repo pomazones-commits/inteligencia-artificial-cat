@@ -1,8 +1,52 @@
 {
  "nota": "GENERAT per automation/scripts/recull-videos.mjs (workflow videos.yml). No l'editis a mà: per treure un vídeo, posa'n l'identificador a \"exclou\" d'automation/video-channels.json.",
- "actualitzat": "2026-12-16T17:17:13.678Z",
+ "actualitzat": "2026-12-16T19:49:55.173Z",
  "canals": 19,
  "videos": [
+  {
+   "id": "a22ukUDFHgY",
+   "titol": "Edit stems & extend tracks | How to with Lyria 4 (Ep. 2)",
+   "canal": "Google DeepMind",
+   "canalId": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+   "grup": "empreses",
+   "categoria": "ciencia",
+   "idioma": "en",
+   "publicat": "2026-12-16T18:15:50.000Z",
+   "descripcio": "Learn how to edit stems, extend arrangements, and in-paint audio in Lyria 4 without destroying your mix. In Episode 2 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea demonstrate how to isolate specific stem elements and make precise, targeted changes—giving crea",
+   "miniatura": "/assets/videos/a22ukUDFHgY.jpg"
+  },
+  {
+   "id": "IbHRPuFn_3g",
+   "titol": "Allstate Reports Suspected AI-Driven Cyberattacks Were Behind Major Service Disruptions",
+   "canal": "Forbes Breaking News",
+   "canalId": "UCg40OxZ1GYh3u3jBntB6DLg",
+   "canalUrl": "https://www.youtube.com/@ForbesBreakingNews",
+   "grup": "relacionat",
+   "categoria": "societat",
+   "idioma": "en",
+   "publicat": "2026-12-16T17:17:13.678Z",
+   "descripcio": "Insurance giant Allstate disclosed Tuesday that its systems were hit by suspected artificial intelligence-driven cyberattacks, forcing ...",
+   "miniatura": "/assets/videos/IbHRPuFn_3g.jpg",
+   "noticia": "allstate-admet-ciberatacs-ia-caiguda-sistemes",
+   "noticiaTitol": "L'asseguradora Allstate admet que uns ciberatacs fets amb IA van tombar els seus sistemes",
+   "resum": "Notícia de Forbes Breaking News sobre el document en què Allstate ha comunicat que els seus sistemes van patir uns ciberatacs que creu impulsats per IA, i que van obligar l'asseguradora a interrompre els serveis."
+  },
+  {
+   "id": "ygE91oB9rY0",
+   "titol": "4 States Sue Anthropic, OpenAI and Others Over Safety Concerns",
+   "canal": "TODAY",
+   "canalId": "UChDKyKQ59fYz3JO2fl0Z6sg",
+   "canalUrl": "https://www.youtube.com/@TODAY",
+   "grup": "relacionat",
+   "categoria": "societat",
+   "idioma": "en",
+   "publicat": "2026-12-16T17:17:13.678Z",
+   "descripcio": "Major AI companies, including OpenAI, Anthropic, Google and Meta are facing a federal lawsuit in the wake of suspected ...",
+   "miniatura": "/assets/videos/ygE91oB9rY0.jpg",
+   "noticia": "quatre-estats-eua-demanden-openai-anthropic-google-seguretat-ia",
+   "noticiaTitol": "Quatre estats dels EUA porten als tribunals les grans empreses d'IA per la seguretat",
+   "resum": "Peça informativa del programa TODAY, de la cadena NBC, sobre la demanda federal que quatre estats han presentat contra OpenAI, Anthropic, Google, Meta i altres empreses d'IA per la seguretat dels seus models més avançats."
+  },
   {
    "id": "QVjQIHkpx1I",
    "titol": "How Brex is testing OpenAI Daybreak to speed up security reviews",
@@ -1682,18 +1726,6 @@
    "miniatura": "/assets/videos/WN5O4vWCa54.jpg"
   },
   {
-   "id": "A4UNP-axGHU",
-   "titol": "How your dot can keep work moving while you’re away",
-   "canal": "OpenAI",
-   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
-   "grup": "empreses",
-   "categoria": "altres",
-   "idioma": "en",
-   "publicat": "2026-11-25T18:21:11.000Z",
-   "descripcio": "Even when you step away for the holidays, work doesn’t always stop. Your dot can help. Raymond walks through how his dot keeps an eye on ongoing projects, flags what needs his attention, and helps move work forward so he can review and approve next steps on the go. Steal Raymond’s workflow. Try thes",
-   "miniatura": "/assets/videos/A4UNP-axGHU.jpg"
-  },
-  {
    "id": "06uhmzB7mAE",
    "titol": "Anthropic surt a borsa batent tots els rècords",
    "canal": "3CatInfo",
@@ -2530,38 +2562,6 @@
    "peca": "tribuna/andres-pedreno-universitat-d-alacant-la-cursa-de-la-ia-ja-es-cosa-de-dos-i",
    "pecaTitol": "Andrés Pedreño (Universitat d’Alacant): «La cursa de la IA ja és cosa de dos, i Europa la comenta des de la grada»",
    "resum": "Presentació a la Fundación LAB Mediterráneo del llibre d'Andrés Pedreño i Luis Moreno «Europa frente a EEUU y China», sobre l'aposta per la IA que Europa havia de fer per no quedar enrere davant dels Estats Units i la Xina."
-  },
-  {
-   "id": "ygE91oB9rY0",
-   "titol": "4 States Sue Anthropic, OpenAI and Others Over Safety Concerns",
-   "canal": "TODAY",
-   "canalId": "UChDKyKQ59fYz3JO2fl0Z6sg",
-   "canalUrl": "https://www.youtube.com/@TODAY",
-   "grup": "relacionat",
-   "categoria": "societat",
-   "idioma": "en",
-   "publicat": "2026-12-16T17:17:13.678Z",
-   "descripcio": "Major AI companies, including OpenAI, Anthropic, Google and Meta are facing a federal lawsuit in the wake of suspected ...",
-   "miniatura": "/assets/videos/ygE91oB9rY0.jpg",
-   "noticia": "quatre-estats-eua-demanden-openai-anthropic-google-seguretat-ia",
-   "noticiaTitol": "Quatre estats dels EUA porten als tribunals les grans empreses d'IA per la seguretat",
-   "resum": "Peça informativa del programa TODAY, de la cadena NBC, sobre la demanda federal que quatre estats han presentat contra OpenAI, Anthropic, Google, Meta i altres empreses d'IA per la seguretat dels seus models més avançats."
-  },
-  {
-   "id": "IbHRPuFn_3g",
-   "titol": "Allstate Reports Suspected AI-Driven Cyberattacks Were Behind Major Service Disruptions",
-   "canal": "Forbes Breaking News",
-   "canalId": "UCg40OxZ1GYh3u3jBntB6DLg",
-   "canalUrl": "https://www.youtube.com/@ForbesBreakingNews",
-   "grup": "relacionat",
-   "categoria": "societat",
-   "idioma": "en",
-   "publicat": "2026-12-16T17:17:13.678Z",
-   "descripcio": "Insurance giant Allstate disclosed Tuesday that its systems were hit by suspected artificial intelligence-driven cyberattacks, forcing ...",
-   "miniatura": "/assets/videos/IbHRPuFn_3g.jpg",
-   "noticia": "allstate-admet-ciberatacs-ia-caiguda-sistemes",
-   "noticiaTitol": "L'asseguradora Allstate admet que uns ciberatacs fets amb IA van tombar els seus sistemes",
-   "resum": "Notícia de Forbes Breaking News sobre el document en què Allstate ha comunicat que els seus sistemes van patir uns ciberatacs que creu impulsats per IA, i que van obligar l'asseguradora a interrompre els serveis."
   }
  ]
 }
