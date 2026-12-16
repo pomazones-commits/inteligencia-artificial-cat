@@ -1,8 +1,63 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-16T15:40:43.591Z",
+ "actualitzat": "2026-12-16T17:14:06.327Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "86f0b5de110c",
+   "mitja": "Información",
+   "font": "informacion",
+   "icona": "/assets/premsa/informacion.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Robótica e inteligencia artificial muestran en Elda cómo dar una segunda vida al calzado",
+   "url": "https://www.informacion.es/fotos/elda/2026/12/16/robotica-inteligencia-artificial-muestran-elda-137566585.html",
+   "publicat": "2026-12-16T16:58:09.000Z"
+  },
+  {
+   "id": "f3b6aeb0f94b",
+   "mitja": "Regió7",
+   "font": "regio7",
+   "icona": "/assets/premsa/regio7.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Un professor amaga una instrucció absurda en un treball per descobrir qui fa servir ChatGPT: El truc per descobrir els alumnes que fan servir IA",
+   "url": "https://www.regio7.cat/vida-i-estil/2026/12/16/professor-amaga-instruccio-absurda-treball-137554895.html",
+   "publicat": "2026-12-16T16:45:02.000Z"
+  },
+  {
+   "id": "5155dfbc4cc2",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "La otra cara de la IA: la gestora de activos de Deutsche Bank creará más de 100 empleos en Madrid",
+   "url": "https://cincodias.elpais.com/fondos-y-planes/2026-12-16/la-otra-cara-de-la-ia-la-gestora-de-activos-de-deutsche-bank-creara-100-empleos-en-madrid.html",
+   "publicat": "2026-12-16T16:00:03.000Z"
+  },
+  {
+   "id": "08e0985e0873",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Murtra acelera la reorganización de Telefónica España para relanzar el crecimiento con la IA como motor",
+   "url": "https://www.elperiodico.com/es/economia/20261216/murtra-acelera-reorganizacion-telefonica-espana-137563060",
+   "publicat": "2026-12-16T15:48:12.000Z"
+  },
+  {
+   "id": "91d29fa77f9b",
+   "mitja": "El País",
+   "font": "elpais-tec",
+   "icona": "/assets/premsa/el-pais.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Un grupo de Estados de EE UU demanda a las grandes empresas de la IA por “actividad ultrapeligrosa” para la humanidad",
+   "url": "https://elpais.com/us/2026-12-16/un-grupo-de-estados-de-ee-uu-demanda-a-las-grandes-empresas-de-la-ia-por-actividad-ultrapeligrosa-para-la-humanidad.html",
+   "publicat": "2026-12-16T15:43:02.000Z"
+  },
   {
    "id": "a125c1bb9f31",
    "mitja": "Diari de Terrassa",
@@ -78,7 +133,9 @@
    "ambit": "catala",
    "titol": "El Govern demana parlar en castellà al Consell Balear del Clima perquè la seva IA no entén el català",
    "url": "https://www.arabalears.cat/societat/govern-demana-parlar-castella-consell-balear-clima-perque-seva-ia-no-enten-catala_1_5945191.html",
-   "publicat": "2026-12-16T12:45:53.000Z"
+   "publicat": "2026-12-16T12:45:53.000Z",
+   "noticia": "govern-balear-demana-castella-consell-clima-ia-no-enten-catala",
+   "noticiaTitol": "El Govern balear demana parlar castellà en una reunió perquè la IA no entén el català"
   },
   {
    "id": "73d1d04df140",
@@ -2719,61 +2776,6 @@
    "titol": "Onada d’estafes en cursos d’IA",
    "url": "https://www.diariandorra.ad/nacional/261210/onada-d-estafes-cursos-d-ia_210692.html",
    "publicat": "2026-12-10T04:17:25.000Z"
-  },
-  {
-   "id": "692f70d2320e",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "La senadora de EE UU Elizabeth Warren, inquisidora de Jensen Huang: “Las tostadoras están mejor reguladas que la inteligencia artificial”",
-   "url": "https://elpais.com/us/2026-12-10/la-senadora-de-ee-uu-elizabeth-warren-inquisidora-de-jensen-huang-las-tostadoras-estan-mejor-reguladas-que-la-inteligencia-artificial.html",
-   "publicat": "2026-12-10T03:39:32.000Z"
-  },
-  {
-   "id": "e7016af02d81",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Así funciona Muse, la nueva IA de Meta: te dice desde quién te ha dejado de seguir en Instagram hasta qué publicar para gustar más al algoritmo",
-   "url": "https://www.ultimahora.es/xaloc/dudas-respuestas/2026/12/10/2766487/asi-funciona-muse-nueva-meta-dice-desde-quien-dejado-seguir-instagram-hasta-publicar-para-gustar-mas-algoritmo.html",
-   "publicat": "2026-12-10T02:59:01.000Z"
-  },
-  {
-   "id": "e2e3143a9e8b",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Nvidia reduce el salario de Jensen Huang a un dólar hasta enero de 2028",
-   "url": "https://www.elperiodico.com/es/economia/20261210/nvidia-reduce-salario-jensen-huang-137335693",
-   "publicat": "2026-12-09T23:20:05.000Z"
-  },
-  {
-   "id": "8d0a69a79df4",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Nvidia detecta “debilidades materiales” en sus controles internos y admite que está siendo investigada por su relación con Megaspeed",
-   "url": "https://elpais.com/us/2026-12-09/nvidia-detecta-debilidades-materiales-en-sus-controles-internos.html",
-   "publicat": "2026-12-09T22:07:51.000Z"
-  },
-  {
-   "id": "e3a891744617",
-   "mitja": "elDiario.es",
-   "font": "eldiario-tec",
-   "icona": "/assets/premsa/eldiario-es.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "La letra pequeña de Muse, el nuevo agente de IA de Zuckerberg que ya lidera las descargas en España",
-   "url": "https://www.eldiario.es/tecnologia/letra-pequena-muse-nuevo-agente-ia-zuckerberg-lidera-descargas-espana_1_13723372.html",
-   "publicat": "2026-12-09T21:51:58.000Z"
   }
  ]
 }
