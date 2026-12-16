@@ -1,6 +1,6 @@
 {
  "nota": "GENERAT per automation/scripts/recull-videos.mjs (workflow videos.yml). No l'editis a mà: per treure un vídeo, posa'n l'identificador a \"exclou\" d'automation/video-channels.json.",
- "actualitzat": "2026-12-16T09:16:19.505Z",
+ "actualitzat": "2026-12-16T09:47:44.794Z",
  "canals": 19,
  "videos": [
   {
@@ -2237,6 +2237,22 @@
    "resum": "Taula rodona d'unes jornades del Ministeri de Treball i Economia Social, en castellà, dedicada a l'ús de la IA en la gestió algorítmica de la feina, el tema central de l'entrevista amb la UGT de Catalunya."
   },
   {
+   "id": "AtOpZ1L9egU",
+   "titol": "Inside Goodfire: Building safer AI systems with interpretability",
+   "canal": "BlueDot Impact",
+   "canalId": "UC42xehf3t1tf64kfQ7LQwxw",
+   "canalUrl": "https://www.youtube.com/@BlueDotImpact",
+   "grup": "relacionat",
+   "categoria": "altres",
+   "idioma": "en",
+   "publicat": "2026-04-20T09:16:19.505Z",
+   "descripcio": "How can we build safer AI systems with interpretability? ​Join Goodfire and BlueDot Impact for a look at how Goodfire is working ...",
+   "miniatura": "/assets/videos/AtOpZ1L9egU.jpg",
+   "noticia": "goodfire-interpretabilitat-200-milions-auditor-openai",
+   "noticiaTitol": "Goodfire, que audita per dins els models d'OpenAI, aconsegueix 200 milions de dòlars",
+   "resum": "Xerrada organitzada per BlueDot Impact, una entitat de formació en seguretat de la IA, sobre la feina de Goodfire: com fa servir la interpretabilitat, l'estudi de l'interior dels models, per fer sistemes d'IA més segurs. És d'abans de la ronda de finançament."
+  },
+  {
    "id": "zv0q7ucRrtk",
    "titol": "Dr. Boris Bolliet | Agents for scientific discovery",
    "canal": "INI Seminar Room 1",
@@ -2442,22 +2458,6 @@
    "peca": "tribuna/andres-pedreno-universitat-d-alacant-la-cursa-de-la-ia-ja-es-cosa-de-dos-i",
    "pecaTitol": "Andrés Pedreño (Universitat d’Alacant): «La cursa de la IA ja és cosa de dos, i Europa la comenta des de la grada»",
    "resum": "Presentació a la Fundación LAB Mediterráneo del llibre d'Andrés Pedreño i Luis Moreno «Europa frente a EEUU y China», sobre l'aposta per la IA que Europa havia de fer per no quedar enrere davant dels Estats Units i la Xina."
-  },
-  {
-   "id": "AtOpZ1L9egU",
-   "titol": "Inside Goodfire: Building safer AI systems with interpretability",
-   "canal": "BlueDot Impact",
-   "canalId": "UC42xehf3t1tf64kfQ7LQwxw",
-   "canalUrl": "https://www.youtube.com/@BlueDotImpact",
-   "grup": "relacionat",
-   "categoria": "altres",
-   "idioma": "en",
-   "publicat": "2026-04-20T09:16:19.505Z",
-   "descripcio": "How can we build safer AI systems with interpretability? ​Join Goodfire and BlueDot Impact for a look at how Goodfire is working ...",
-   "miniatura": "/assets/videos/AtOpZ1L9egU.jpg",
-   "noticia": "goodfire-interpretabilitat-200-milions-auditor-openai",
-   "noticiaTitol": "Goodfire, que audita per dins els models d'OpenAI, aconsegueix 200 milions de dòlars",
-   "resum": "Xerrada organitzada per BlueDot Impact, una entitat de formació en seguretat de la IA, sobre la feina de Goodfire: com fa servir la interpretabilitat, l'estudi de l'interior dels models, per fer sistemes d'IA més segurs. És d'abans de la ronda de finançament."
   }
  ]
 }
