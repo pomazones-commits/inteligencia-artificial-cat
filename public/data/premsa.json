@@ -1,8 +1,85 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-16T05:29:41.359Z",
+ "actualitzat": "2026-12-16T09:12:59.021Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "d4fd0ddc8b84",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Andy Burnham advierte de que un ciberataque asistido por IA podría bloquear las retiradas de efectivo de los cajeros",
+   "url": "https://elpais.com/economia/2026-12-16/andy-burnham-advierte-de-que-un-ciberataque-asistido-por-ia-podria-bloquear-las-retiradas-de-efectivo-de-los-cajeros.html",
+   "publicat": "2026-12-16T08:37:49.000Z"
+  },
+  {
+   "id": "39865bd1c631",
+   "mitja": "El Mundo",
+   "font": "elmundo-tec",
+   "icona": "/assets/premsa/el-mundo.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Del neuralés al gaberil: ¿está inventando la IA lenguajes misteriosos para escapar de nuestro control?",
+   "url": "https://www.elmundo.es/tecnologia/2026/12/16/6b2248c521efa05f2f8b4575.html",
+   "publicat": "2026-12-16T08:20:31.000Z"
+  },
+  {
+   "id": "a573eda9fad3",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "\"Dale a 'Enviar' cuando chasquee los dedos\": así es Skydive, la nueva función de ChatGPT que te permite controlar tu ordenador sin usar las manos",
+   "url": "https://www.elperiodico.com/es/tecnologia/20261216/skydive-chatgpt-inteligencia-artificial-control-ordenador-voz-dv-137515330",
+   "publicat": "2026-12-16T08:15:48.000Z"
+  },
+  {
+   "id": "14ebecd99f86",
+   "mitja": "Diari de Girona",
+   "font": "diaridegirona",
+   "icona": "/assets/premsa/diari-de-girona.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Ni dates importants ni terminacions en 7: aquests són els números preferits de la IA per guanyar la loteria de Nadal de 2026",
+   "url": "https://www.diaridegirona.cat/espanya-internacional/2026/12/16/numeros-preferits-ia-tocar-grossa-loteria-nadal-2026-137539535.html",
+   "publicat": "2026-12-16T07:41:43.000Z"
+  },
+  {
+   "id": "2698c5412245",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "La inteligencia artificial entra en el orden del día de los consejos de administración",
+   "url": "https://cincodias.elpais.com/legal/2026-12-16/la-inteligencia-artificial-entra-en-el-orden-del-dia-de-los-consejos-de-administracion.html",
+   "publicat": "2026-12-16T07:30:00.000Z"
+  },
+  {
+   "id": "f505d6c1162f",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Així pot la IA de Claude crear un widget a la teva mida per al teu iPhone o Android",
+   "url": "https://www.elnacional.cat/ca/tecnologia/aixi-pot-ia-claude-crear-widget-teva-mida-teu-iphone-android_1740987_102.html",
+   "publicat": "2026-12-16T07:30:00.000Z"
+  },
+  {
+   "id": "c9cd8415367d",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Las claves del G-20: rechazo a una regulación global de la IA, el bloque anti Trump en su club de golf y el regreso virtual de Putin",
+   "url": "https://www.lavanguardia.com/internacional/20261216/11709700/claves-g-20-rechazo-regulacion-global-ia-bloque-anti-trump-club-golf-regreso-putin.html",
+   "publicat": "2026-12-16T06:54:30.000Z"
+  },
   {
    "id": "6b6e8f8e59ef",
    "mitja": "El Periódico",
@@ -37,6 +114,17 @@
    "publicat": "2026-12-16T05:00:00.000Z"
   },
   {
+   "id": "4c73623f7a6e",
+   "mitja": "Segre",
+   "font": "segre",
+   "icona": "/assets/premsa/segre.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Un detingut i vuit imputats per suplantar un lletrat amb IA",
+   "url": "https://www.segre.com/ca/lleida/261216/detingut-i-vuit-imputats-per-suplantar-lletrat-amb-ia_1430914.html",
+   "publicat": "2026-12-16T04:49:04.000Z"
+  },
+  {
    "id": "e27b25798dac",
    "mitja": "Cinco Días",
    "font": "cincodias",
@@ -68,6 +156,17 @@
    "titol": "La IA accelera l’execució barata i ràpida de ciberatacs autònoms",
    "url": "https://www.elperiodico.cat/internacional/20261216/ia-accelera-l-execucio-barata-137534003",
    "publicat": "2026-12-16T04:01:07.000Z"
+  },
+  {
+   "id": "f9408ab3a87e",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Jensen Huang, consejero delegado de Nvidia, admite haber mantenido relaciones sexuales con más mujeres extranjeras",
+   "url": "https://elpais.com/us/2026-12-16/jensen-huang-consejero-delegado-de-nvidia-admite-haber-mantenido-relaciones-sexuales-con-mas-mujeres-extranjeras.html",
+   "publicat": "2026-12-16T02:25:43.000Z"
   },
   {
    "id": "2ee7a1b6a895",
@@ -2677,107 +2776,6 @@
    "titol": "La inteligencia artificial de OpenAI asegura haber resuelto el último gran enigma de la conjetura de Poincaré",
    "url": "https://www.levante-emv.com/tendencias21/2026/12/09/inteligencia-artificial-openai-asegura-haber-137306345.html",
    "publicat": "2026-12-09T10:28:00.000Z"
-  },
-  {
-   "id": "03ab40b2efa8",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Anthropic prohíbe el uso de Claude para crear ataques criptográficos",
-   "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/09/2766237/anthropic-prohibe-uso-claude-para-crear-ataques-criptograficos.html",
-   "publicat": "2026-12-09T09:49:04.000Z"
-  },
-  {
-   "id": "96712fccf2e5",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Muse llega a España: así funciona el agente de IA de Meta que gestiona tareas y realiza compras por ti",
-   "url": "https://www.lavanguardia.com/neo/ia/20261209/11703713/muse-llega-espana-agente-ia-meta-gestiona-tareas-compras.html",
-   "publicat": "2026-12-09T09:36:13.000Z"
-  },
-  {
-   "id": "f4ec45000f8f",
-   "mitja": "Información",
-   "font": "informacion-totes",
-   "icona": "/assets/premsa/informacion.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Turrones Picó resucita con inteligencia artificial al mítico abuelo de sus anuncios de Navidad de los 80",
-   "url": "https://www.informacion.es/alacanti/2026/12/09/turrones-pico-abuelo-anuncio-navidad-inteligencia-artificial-jijona-137303100.html",
-   "publicat": "2026-12-09T09:12:46.000Z"
-  },
-  {
-   "id": "31e2eb9fd6e3",
-   "mitja": "Información",
-   "font": "informacion",
-   "icona": "/assets/premsa/informacion.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "El mítico abuelo de Turrones Picó regresa con IA para reivindicar la inteligencia artesanal",
-   "url": "https://www.informacion.es/videos/alacanti/2026/12/09/mitico-abuelo-turrones-pico-regresa-137303221.html",
-   "publicat": "2026-12-09T09:10:15.000Z"
-  },
-  {
-   "id": "2e78e1fd2793",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Nothing presenta Ear (note) y Essential: auriculares de alta gama con grabación e inteligencia artificial",
-   "url": "https://www.elperiodico.com/es/tecnologia/20261209/nothing-presenta-ear-note-essential-137302456",
-   "publicat": "2026-12-09T08:56:48.000Z"
-  },
-  {
-   "id": "a75454e4dbd4",
-   "mitja": "El Nacional",
-   "font": "elnacional-totes",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Elon Musk va avisar a Obama sobre el perill de la IA el 2015: \"Si no fem res, destruirà la humanitat\"",
-   "url": "https://www.elnacional.cat/ca/tecnologia/elon-musk-va-avisar-obama-sobre-perill-ia-2015-si-no-fem-res-destruira-humanitat_1737486_102.html",
-   "publicat": "2026-12-09T08:54:00.000Z"
-  },
-  {
-   "id": "bc0156a08ec3",
-   "mitja": "elDiario.es",
-   "font": "eldiario-tec",
-   "icona": "/assets/premsa/eldiario-es.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Samsung hace la mayor compra de su historia para enfriar los centros de datos de la inteligencia artificial",
-   "url": "https://www.eldiario.es/tecnologia/samsung-mayor-compra-historia-enfriar-centros-datos-inteligencia-artificial_1_13723313.html",
-   "publicat": "2026-12-09T08:47:14.000Z",
-   "noticia": "samsung-compra-modexus-refrigeracio-centres-dades",
-   "noticiaTitol": "Samsung farà la compra més gran de la seva història per refredar centres de dades d'IA"
-  },
-  {
-   "id": "8af1449e009b",
-   "mitja": "El Nacional",
-   "font": "elnacional-oneconomia",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Anthropic restringeix Claude per protegir el xifrat",
-   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/anthropic-restringeix-claude-protegir-xifrat_1737468_102.html",
-   "publicat": "2026-12-09T08:19:23.000Z"
-  },
-  {
-   "id": "f2c25dc38484",
-   "mitja": "Diario de Mallorca",
-   "font": "diariodemallorca-totes",
-   "icona": "/assets/premsa/diario-de-mallorca.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "El Ibex 35 abre con una subida del 0,18% con Nvidia y la Fed en el foco",
-   "url": "https://www.diariodemallorca.es/economia/2026/12/09/ibex-35-abre-subida-0-137301396.html",
-   "publicat": "2026-12-09T08:04:33.000Z"
   }
  ]
 }
