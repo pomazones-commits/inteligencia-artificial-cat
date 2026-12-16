@@ -2,13 +2,6 @@
 
 Aquest repositori publica `inteligencia-artificial.cat`. El directori públic és `public/` i es desplega automàticament a Hostinger per FTP quan hi ha un push a `main` (workflow `desplega.yml`).
 
-## ENCÀRREC PUNTUAL — Skydive i JEPA, NOMÉS per a l'edició del 16.12.2026 (petició d'en Rafael, 15.12.2026)
-
-Caduca sol el 17.12.2026: a partir d'aquell dia, ignora aquesta secció. Les dues peces compten dins de les 5 del lot i s'hi apliquen tots els criteris de sempre (comprovació de fonts, foto, antirepetició). Preferència: lot de les 06.05; si un lot anterior del dia ja n'ha publicat una, no la repeteixis; si no hi ha cabut, la fa el lot següent.
-
-1. **JEPA (tema nou, no publicat mai al web).** Sun Junhan (Junhan Sun), doctorand de primer any de la Universitat de Zhejiang, va escriure a X el 13.12.2026 que ha «resolt completament» JEPA, l'arquitectura que defensa Yann LeCun com a alternativa als grans models de llenguatge, i que la publicarà en obert. ⚠️ A 15.12 és una **afirmació sense article, codi ni reproducció independent**: el titular i l'entradeta han de dir que ho **assegura** ell, mai que JEPA «s'ha resolt». Explica en llenguatge planer què és JEPA i distingeix l'anunci dels seus treballs previs (SADL, INTACT). Abans d'escriure, comprova si ja ha publicat res i què n'ha dit LeCun. Punts de partida: https://letsdatascience.com/news/zhejiang-phd-student-claims-he-solved-jepa-without-paper-or-abcc7a0a · https://www.aimodeling.com/en/news/slug/sun-junhan-jepa-solved-claim-fact-check · https://philippdubach.com/posts/someone-will-solve-jepa/
-2. **Skydive de ChatGPT: ACTUALITZACIÓ, no notícia nova.** Ja va sortir el 15.12 (`openai-skydive-controlar-ordinador-amb-la-veu`). L'angle que hi faltava: **els abonats Pro de l'Espai Econòmic Europeu, el Regne Unit i Suïssa encara no el tenen**; sí els de Business Premium de tot el món; només per a Mac, i Windows més endavant. Afegeix-hi què es guarda de la pantalla i la veu, quan demana confirmació, i les reaccions o proves independents que hi hagi. Precisa també la xifra: segons OpenAI, les 17 i 26 vegades són el temps de resposta respecte del **control de l'ordinador que ChatGPT ja tenia**, no respecte del servei de veu. Font primària: https://openai.com/index/meet-skydive/
-
 ## Flux editorial vigent (des del 17.07.2026)
 
 **Les sessions editorials NO escriuen mai directament `public/news.js`, `public/radar.js`, `public/analysis.js`, `public/reflection.js`, `public/daily-image.js`, `public/reflexio-diaria.js` ni `public/reflexions-arxiu.js`.** Aquests fitxers els genera el Content Hub (GitHub Actions) després de validar el contingut.
