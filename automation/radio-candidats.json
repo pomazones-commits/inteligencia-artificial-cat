@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-15T23:39:03.964Z",
+  "generat": "2026-12-16T05:14:01.233Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -48,7 +48,7 @@
       "programa": "La tàctica",
       "estat": "ok",
       "audios": 60,
-      "sobre_ia": 3
+      "sobre_ia": 1
     },
     {
       "font": "rtve",
@@ -72,7 +72,7 @@
       "programa": "La tarda de Ràdio 4",
       "estat": "ok",
       "audios": 60,
-      "sobre_ia": 3
+      "sobre_ia": 2
     },
     {
       "font": "rtve",
@@ -136,7 +136,7 @@
       "emissora": "RAB Ràdio",
       "programa": "Món Digital",
       "estat": "ok",
-      "audios": 33,
+      "audios": 31,
       "sobre_ia": 2
     },
     {
@@ -177,23 +177,5 @@
       "sobre_ia": 3
     }
   ],
-  "candidats": [
-    {
-      "id": "3cat-1301039",
-      "emissora": "Catalunya Ràdio",
-      "programa": "Catalunya nit",
-      "programa_url": "https://www.3cat.cat/3cat/catalunya-nit/",
-      "data": "2026-12-15",
-      "durada": "11 min",
-      "titol_original": "El neuralès: la llengua de la intel·ligència artificial que els humans no podem entendre",
-      "descripcio_original": "La IA ja no només aprèn a parlar com nosaltres, sinó que també ha desenvolupat un llenguatge propi per comunicar-se entre màquines. Fins a quin punt ens ha de preocupar? Ho analitzem amb Román Orús, expert en intel·ligència artificial, amb qui també repassem l'any d'Anthropic i l'entrada d'Amazon a la cursa dels grans models d'IA.",
-      "descripcio_curta": false,
-      "ia_al_titol": true,
-      "url": "https://www.3cat.cat/3cat/el-neurales-la-llengua-de-la-intelligencia-artificial-que-els-humans-no-podem-en/audio/1301039/",
-      "reproductor": {
-        "tipus": "3cat",
-        "id": "1301039"
-      }
-    }
-  ]
+  "candidats": []
 }
