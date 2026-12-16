@@ -440,9 +440,23 @@ def regenera_forcats(transport, fets: int, errors: int):
         resultat = sintetitza_i_puja(slug, text, transport)
         if resultat:
             fets += 1
-        elif resultat is False:
+        elif resultat is None:
+            PENDENTS_SEGONA_VOLTA.append((slug, text, True))
+        else:
             errors += 1
     return fets, errors
+
+
+# (slug, text, es_noticia) de les peces que la Joana no ha pogut fer a la primera.
+PENDENTS_SEGONA_VOLTA = []
+
+
+def alterna(noticies: list, signades: list) -> list:
+    """Intercala les dues llistes perquè cap de les dues no deixi l'altra sense torn."""
+    cua = []
+    for i in range(max(len(noticies), len(signades))):
+        cua += noticies[i:i + 1] + signades[i:i + 1]
+    return cua
 
 
 def _trossos(text: str, maxim: int = GEMINI_MAX_CARACTERS) -> list:
@@ -591,6 +605,23 @@ def sintetitza_gemini_wav(text: str, desti: Path, veu: str = GEMINI_VEU,
 EDGE_MAX_CARACTERS = int(os.environ.get("EDGE_MAX_CARACTERS", "700"))
 EDGE_TIMEOUT_TROS_S = 45          # un tros de 700 caràcters triga ~5-10 s
 EDGE_PAUSES = (5, 15, 30, 60)     # pauses entre intents d'un mateix tros
+# 17.12.2026 (decisió d'en Rafael): el 16.12 quatre peces es van encallar sempre
+# al mateix tros en dues passades i van gastar tot el temps: la tribuna, la
+# conversa i la reflexió no es van arribar a provar. Des d'ara, (1) un tros que
+# falla dues vegades es parteix per la meitat, i així fins a trossos petits;
+# (2) cada peça només pot fer perdre EDGE_SOSTRE_PECA_S per volta, i les que no
+# surten tenen una segona volta al final; (3) notícies i peces signades s'alternen;
+# (4) els trossos que ja han sortit es guarden i la segona volta els aprofita.
+EDGE_INTENTS_ABANS_DE_PARTIR = 2
+EDGE_MIN_CARACTERS_PARTIR = 160   # per sota d'això ja no es parteix: es reintenta
+EDGE_SOSTRE_PECA_S = int(os.environ.get("EDGE_SOSTRE_PECA_S", "180"))
+_edge_memoria = {}                # text del tros -> MP3 ja sintetitzat
+_edge_a_partir = set()            # trossos que ja han fallat sencers: es parteixen d'entrada
+# Si en una passada s'han hagut de partir 3 trossos, el servei no admet
+# peticions llargues: la resta de trossos grans es parteixen sense provar-los.
+EDGE_PARTITS_PER_REDUIR = 3
+EDGE_CARACTERS_REDUITS = 400
+_peca_inici_perdut = 0.0
 EDGE_SOSTRE_S = 25 * 60           # temps màxim perdut amb intents fallits per passada
 # Temps total de la passada (25.11.2026). A la prova real del 25.11 cada tros va
 # trigar ~30 s i cada notícia de 2 a 8 min: 20 notícies no caben en una passada.
@@ -638,13 +669,59 @@ def trossos_edge(text: str, maxim: int = EDGE_MAX_CARACTERS) -> list:
     return trossos
 
 
-def _edge_tros(text: str, desti: Path, slug: str, n: int, total: int) -> bool:
+def parteix_tros(text: str) -> list:
+    """Parteix un tros en dues meitats, pel final de frase més proper al mig (o
+    per una coma o un espai). Torna [text] si és massa curt per partir-lo."""
+    text = text.strip()
+    if len(text) < EDGE_MIN_CARACTERS_PARTIR:
+        return [text]
+    mig = len(text) / 2
+    for patro in (r"(?<=[.!?…;:»”])\s+|\n", r"(?<=,)\s+", r"\s+"):
+        talls = [m for m in re.finditer(patro, text)
+                 if len(text) * 0.2 <= m.start() <= len(text) * 0.8]
+        if talls:
+            t = min(talls, key=lambda m: abs(m.start() - mig))
+            return [text[:t.start()].strip(), text[t.end():].strip()]
+    return [text]
+
+
+def _edge_tros(text: str, desti: Path, slug: str, n, total: int) -> bool:
+    """Un tros amb la Joana. Si falla dues vegades, es parteix per la meitat i
+    cada meitat es prova per separat."""
+    if text in _edge_memoria:
+        desti.write_bytes(_edge_memoria[text])
+        return True
+    meitats = parteix_tros(text)
+    intents = EDGE_INTENTS_ABANS_DE_PARTIR if len(meitats) == 2 else len(EDGE_PAUSES) + 1
+    d_entrada = len(meitats) == 2 and (text in _edge_a_partir or (
+        len(_edge_a_partir) >= EDGE_PARTITS_PER_REDUIR and len(text) > EDGE_CARACTERS_REDUITS))
+    if not d_entrada:
+        if _edge_intents(text, desti, slug, n, total, intents):
+            _edge_memoria[text] = desti.read_bytes()
+            return True
+        if _EDGE_KO or len(meitats) != 2:
+            return False
+        _edge_a_partir.add(text)
+    print(f"{slug}, tros {n}/{total}: es parteix ({len(text)} → {len(meitats[0])} + {len(meitats[1])} caràcters).")
+    parts = []
+    for lletra, meitat in zip("ab", meitats):
+        sub = desti.with_name(f"{desti.stem}{lletra}.mp3")
+        if not _edge_tros(meitat, sub, slug, f"{n}{lletra}", total):
+            return False
+        parts.append(sub.read_bytes())
+    desti.write_bytes(b"".join(parts))
+    return True
+
+
+def _edge_intents(text: str, desti: Path, slug: str, n, total: int, intents: int) -> bool:
     """Un tros amb la Joana, amb reintents. True si ha deixat àudio a `desti`.
     Llança Ajornada si s'ha esgotat el temps de la passada."""
     global _EDGE_KO, _edge_perdut
     entrada = desti.with_suffix(".txt")
     entrada.write_text(text, encoding="utf-8")
-    for intent in range(len(EDGE_PAUSES) + 1):
+    for intent in range(intents):
+        if _edge_perdut - _peca_inici_perdut >= EDGE_SOSTRE_PECA_S:
+            raise Ajornada(f"el tros {n}/{total} ja ha fet perdre {int(_edge_perdut - _peca_inici_perdut)} s a la peça")
         if _edge_perdut >= EDGE_SOSTRE_S:
             raise Ajornada(f"la Joana ja ha fet perdre {int(_edge_perdut // 60)} min en aquesta passada")
         if intent:
@@ -666,14 +743,14 @@ def _edge_tros(text: str, desti: Path, slug: str, n: int, total: int) -> bool:
             return False
         except subprocess.TimeoutExpired:
             _edge_perdut += time.monotonic() - inici
-            print(f"AVÍS: edge-tts penjat amb {slug}, tros {n}/{total} (intent {intent + 1}/{len(EDGE_PAUSES) + 1}).")
+            print(f"AVÍS: edge-tts penjat amb {slug}, tros {n}/{total} (intent {intent + 1}/{intents}).")
             continue
         if resultat.returncode == 0 and desti.is_file() and desti.stat().st_size > 1000:
             return True
         _edge_perdut += time.monotonic() - inici
         darrera = (resultat.stderr or "").strip().splitlines()[-1:] or ["sense missatge"]
         print(f"AVÍS: edge-tts ha fallat amb {slug}, tros {n}/{total} "
-              f"(intent {intent + 1}/{len(EDGE_PAUSES) + 1}): {darrera[0][:160]}")
+              f"(intent {intent + 1}/{intents}): {darrera[0][:160]}")
         # 403 = Microsoft rebutja la connexió (com del 12 al 23.10.2026). Reintentar
         # no serveix: la resta de la passada va a la Kore.
         if "403" in (resultat.stderr or ""):
@@ -687,6 +764,8 @@ def _sintetitza_edge(fitxer_text: Path, mp3: Path, slug: str) -> bool:
     """Veu principal (la Joana, edge-tts), a trossos. True si ha deixat un MP3
     vàlid a `mp3`; False si cal passar al recanvi (403 o edge-tts absent).
     Llança Ajornada si la Joana no ha respost però s'ha de tornar a provar."""
+    global _peca_inici_perdut
+    _peca_inici_perdut = _edge_perdut
     trossos = trossos_edge(fitxer_text.read_text(encoding="utf-8"))
     if not trossos:
         return False
@@ -698,7 +777,7 @@ def _sintetitza_edge(fitxer_text: Path, mp3: Path, slug: str) -> bool:
         if not _edge_tros(tros, desti, slug, n, len(trossos)):
             if _EDGE_KO:
                 return False
-            raise Ajornada(f"el tros {n}/{len(trossos)} no ha sortit després de {len(EDGE_PAUSES) + 1} intents")
+            raise Ajornada(f"el tros {n}/{len(trossos)} no ha sortit, ni partit")
         parts.append(desti.read_bytes())
     mp3.write_bytes(b"".join(parts))
     return mp3.stat().st_size > MIDA_MINIMA
@@ -801,7 +880,7 @@ def sintetitza_i_puja(slug: str, text: str, transport):
                 correcte = _sintetitza_edge(fitxer_text, mp3, slug)
             except Ajornada as motiu:
                 if not KORE_SI_FALLA:
-                    print(f"AJORNAT {slug}: {motiu}; es tornarà a provar amb la Joana a la passada següent (sense Kore).")
+                    print(f"AJORNAT {slug}: {motiu}; es tornarà a provar amb la Joana (sense Kore).")
                     return None
                 correcte = False
         if not correcte and not _GEMINI_KO:
@@ -847,6 +926,8 @@ def main() -> int:
     #    que no pot entrar en bucle.
     fets, errors = regenera_forcats(transport, fets, errors)
     forcades = peces_forcades()
+    ja_provades = {slug for slug, _, _ in PENDENTS_SEGONA_VOLTA}
+    noticies, signades = [], []
 
     # 1) Les notícies de l'edició (comportament de sempre).
     if ARTICLES.is_file():
@@ -854,6 +935,8 @@ def main() -> int:
         for item in items:
             slug = (item.get("slug") or "").strip()
             if not slug:
+                continue
+            if slug in ja_provades:
                 continue
             if not refes and transport.ja_existeix(slug):
                 saltats += 1
@@ -864,13 +947,7 @@ def main() -> int:
             )
             if not text.strip():
                 continue
-            resultat = sintetitza_i_puja(slug, text, transport)
-            if resultat:
-                fets += 1
-            elif resultat is None:
-                ajornats += 1
-            else:
-                errors += 1
+            noticies.append((slug, text, True))
     else:
         print(f"No s'ha trobat {ARTICLES}; cap notícia a sintetitzar.")
 
@@ -924,15 +1001,35 @@ def main() -> int:
             )
             if not text:
                 continue
-            resultat = sintetitza_i_puja(slug, text, transport)
+            signades.append((slug, text, False))
+        except Exception as exc:  # les peces extres mai no trenquen la resta
+            print(f"AVÍS: error inesperat amb {fitxer}: {exc}")
+
+    # 3) Primera volta, alternant notícies i peces signades, i segona volta amb
+    #    les que s'han encallat (els trossos ja fets s'aprofiten).
+    for volta in (1, 2):
+        cua = alterna(noticies, signades) if volta == 1 else list(PENDENTS_SEGONA_VOLTA)
+        if volta == 2:
+            PENDENTS_SEGONA_VOLTA.clear()
+            if cua:
+                print(f"--- Segona volta: {len(cua)} peces ajornades.")
+        for slug, text, es_noticia in cua:
+            try:
+                resultat = sintetitza_i_puja(slug, text, transport)
+            except Exception as exc:
+                if es_noticia:
+                    raise
+                print(f"AVÍS: error inesperat amb {slug}: {exc}")
+                continue
             if resultat:
                 fets += 1
             elif resultat is None:
-                ajornats += 1
+                PENDENTS_SEGONA_VOLTA.append((slug, text, es_noticia))
+            elif es_noticia:
+                errors += 1
             else:
-                print(f"AVÍS: no s'ha pogut generar l'àudio de {fitxer.name} (no bloqueja res).")
-        except Exception as exc:  # les peces extres mai no trenquen la resta
-            print(f"AVÍS: error inesperat amb {fitxer}: {exc}")
+                print(f"AVÍS: no s'ha pogut generar l'àudio de {slug} (no bloqueja res).")
+    ajornats = len(PENDENTS_SEGONA_VOLTA)
 
     print(f"---\nGenerats: {fets} · Ja existien: {saltats} · Ajornats (la Joana no ha respost): {ajornats} · Errors: {errors}")
     # Els ajornats no fan fallar el workflow: si fallés, GitHub deixa de llançar
