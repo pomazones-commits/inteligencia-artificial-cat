@@ -1,8 +1,74 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-16T00:48:02.168Z",
+ "actualitzat": "2026-12-16T05:15:24.907Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "6b6e8f8e59ef",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Más ciberataques, IA y dependencia tecnológica: ¿por qué parece que Internet falla cada vez más?",
+   "url": "https://www.elperiodico.com/es/tecnologia/20261216/ciberataques-internet-falla-error-informatico-ciberseguridad-ia-137402517",
+   "publicat": "2026-12-16T05:00:38.000Z"
+  },
+  {
+   "id": "41c203351907",
+   "mitja": "Valencia Plaza",
+   "font": "valenciaplaza",
+   "icona": "/assets/premsa/valencia-plaza.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Tierra de empresas | De ropa para motoristas a tutores de IA para universidades: así emprenden los graduados de la V edición del master MSA de la UPV",
+   "url": "https://valenciaplaza.com/valenciaplaza/tierra-de-empresas/de-ropa-para-motoristas-a-tutores-de-ia-para-universidades-asi-emprenden-los-graduados-de-la-v-edicion-del-master-msa-de-la-upv",
+   "publicat": "2026-12-16T05:00:06.000Z"
+  },
+  {
+   "id": "14658195c46f",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La inteligencia artificial puede saber mucho de nosotros solo por cómo hablamos o escribimos",
+   "url": "https://www.lavanguardia.com/neo/ia/20261216/11707893/inteligencia-artificial-como-hablamos-escribimos.html",
+   "publicat": "2026-12-16T05:00:00.000Z"
+  },
+  {
+   "id": "e27b25798dac",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "La banca de inversión certifica el cierre del grifo de Nvidia para la IA",
+   "url": "https://elpais.com/economia/2026-12-16/la-banca-de-inversion-certifica-el-cierre-del-grifo-de-nvidia-para-la-ia.html",
+   "publicat": "2026-12-16T04:45:00.000Z"
+  },
+  {
+   "id": "fcebaaba17aa",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Hughes Beuzelin, consejero delegado de la gestora BDL: “Todo en la IA va demasiado rápido, la gente perderá mucho dinero”",
+   "url": "https://elpais.com/economia/negocios/2026-12-16/hughes-beuzelin-consejero-delegado-de-la-gestora-bdl-todo-en-la-ia-va-demasiado-rapido-la-gente-perdera-mucho-dinero.html",
+   "publicat": "2026-12-16T04:30:00.000Z"
+  },
+  {
+   "id": "5b19b2de0c41",
+   "mitja": "El Periódico",
+   "font": "elperiodico",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "La IA accelera l’execució barata i ràpida de ciberatacs autònoms",
+   "url": "https://www.elperiodico.cat/internacional/20261216/ia-accelera-l-execucio-barata-137534003",
+   "publicat": "2026-12-16T04:01:07.000Z"
+  },
   {
    "id": "2ee7a1b6a895",
    "mitja": "Las Provincias",
@@ -67,7 +133,9 @@
    "ambit": "catala",
    "titol": "Brussel·les intenta impedir que la IA pugui acomiadar treballadors sense intervenció humana",
    "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/brusselles-impedir-ia-acomiadar-treballadors-sense-intervencio-humana_1740912_102.html",
-   "publicat": "2026-12-15T19:28:34.000Z"
+   "publicat": "2026-12-15T19:28:34.000Z",
+   "noticia": "brusselles-prohibir-algorisme-decideixi-acomiadar-treballador",
+   "noticiaTitol": "Brussel·les proposa prohibir que un algorisme decideixi acomiadar un treballador"
   },
   {
    "id": "ed1924a5d071",
@@ -2710,61 +2778,6 @@
    "titol": "El Ibex 35 abre con una subida del 0,18% con Nvidia y la Fed en el foco",
    "url": "https://www.diariodemallorca.es/economia/2026/12/09/ibex-35-abre-subida-0-137301396.html",
    "publicat": "2026-12-09T08:04:33.000Z"
-  },
-  {
-   "id": "e7426222f5c4",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Las Bolsas europeas rebotan antes del examen de la Fed y Nvidia",
-   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-09/la-bolsa-y-el-ibex-35.html",
-   "publicat": "2026-12-09T08:02:18.000Z"
-  },
-  {
-   "id": "437aa42138a2",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "El cofundador de la matriz de TikTok dirigirá personalmente el desarrollo de modelos de IA",
-   "url": "https://cincodias.elpais.com/companias/2026-12-09/el-cofundador-de-la-matriz-de-tiktok-dirigira-personalmente-el-desarrollo-de-modelos-de-ia.html",
-   "publicat": "2026-12-09T06:58:54.000Z"
-  },
-  {
-   "id": "f047611cf656",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La nueva amenaza cuántica de la IA pone en alerta al sector bancario",
-   "url": "https://www.lavanguardia.com/economia/20261209/11703346/nueva-amenaza-cuantica-ia-pone-alerta-sector-bancario.html",
-   "publicat": "2026-12-09T05:00:00.000Z"
-  },
-  {
-   "id": "ce911c68dbd2",
-   "mitja": "Diari d'Andorra",
-   "font": "diariandorra",
-   "icona": "/assets/premsa/diari-d-andorra.ico",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Conferència sobre IA al servei de l’empresa",
-   "url": "https://www.diariandorra.ad/nacional/261209/conferencia-sobre-ia-servei-l-empresa_210633.html",
-   "publicat": "2026-12-09T04:56:52.000Z"
-  },
-  {
-   "id": "e0625e8b8a56",
-   "mitja": "Diari de Tarragona",
-   "font": "diaridetarragona",
-   "icona": "/assets/premsa/diari-de-tarragona.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Mosquits i IA: armes contra picades",
-   "url": "https://www.diaridetarragona.com/opinion/calidoscopi/277710/mosquits-i-ia-armes-picades.html",
-   "publicat": "2026-12-09T04:00:00.000Z"
   }
  ]
 }
