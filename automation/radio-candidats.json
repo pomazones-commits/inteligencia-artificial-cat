@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-16T09:12:18.840Z",
+  "generat": "2026-12-16T22:43:53.932Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -136,7 +136,7 @@
       "emissora": "RAB Ràdio",
       "programa": "Món Digital",
       "estat": "ok",
-      "audios": 31,
+      "audios": 32,
       "sobre_ia": 2
     },
     {
@@ -145,7 +145,7 @@
       "programa": "Actualitat",
       "nom_web": "Ràdio Sant Andreu",
       "estat": "ok",
-      "audios": 3,
+      "audios": 2,
       "sobre_ia": 0
     },
     {
@@ -155,7 +155,7 @@
       "nom_web": "Ràdio Capital. La ràdio de l'Empordà",
       "icona_web": "https://i0.wp.com/www.radiocapital.cat/wp-content/uploads/2014/09/cropped-logo_tune_in.png?fit=512%2C512&ssl=1",
       "estat": "ok",
-      "audios": 21,
+      "audios": 22,
       "sobre_ia": 2
     },
     {
@@ -165,17 +165,34 @@
       "nom_web": "Tarragona Ràdio - Notícies, programes i podcasts de Tarragona",
       "icona_web": "https://www.tarragonaradio.cat/wp-content/uploads/2021/02/cropped-cropped-logo-tarragona-radio-1.png",
       "estat": "ok",
-      "audios": 5,
+      "audios": 4,
       "sobre_ia": 0
     },
     {
       "font": "rtva",
       "emissora": "Ràdio Nacional d'Andorra",
       "programa": "",
-      "estat": "ok",
-      "audios": 300,
-      "sobre_ia": 3
+      "estat": "error",
+      "error": "HTTP 403"
     }
   ],
-  "candidats": []
+  "candidats": [
+    {
+      "id": "3cat-1301166",
+      "emissora": "Catalunya Ràdio",
+      "programa": "Catalunya nit",
+      "programa_url": "https://www.3cat.cat/3cat/catalunya-nit/",
+      "data": "2026-12-16",
+      "durada": "14 min",
+      "titol_original": "Oscar del Estal, mestre: \"Has de crear una atmosfera en què doni gust participar\"",
+      "descripcio_original": "Com es pot aconseguir que els alumnes aprenguin anglès mentre se senten com estrelles de la Premier League? L'Oscar del Estal, mestre de l'Escola Splai de Nou Barris i reconegut com un dels millors docents del país, ha convertit l'aula en un camp de futbol per revolucionar l'aprenentatge. Parlem amb ell sobre innovació educativa, intel·ligència artificial i igualtat d'oportunitats.",
+      "descripcio_curta": false,
+      "ia_al_titol": false,
+      "url": "https://www.3cat.cat/3cat/oscar-del-estal-mestre-has-de-crear-una-atmosfera-en-que-doni-gust-participar/audio/1301166/",
+      "reproductor": {
+        "tipus": "3cat",
+        "id": "1301166"
+      }
+    }
+  ]
 }
