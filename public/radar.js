@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Terrassa",
+    "category": "IA I SOCIETAT",
+    "date": "17.12.2026",
+    "title": "Una empresa de Terrassa dissenya un xip per fer servir la IA a les fàbriques sense el núvol",
+    "summary": "AEInnova, nascuda a la UAB, treballa en una arquitectura experimental que analitzaria dins la planta les dades de motors i bombes per detectar avaries.",
+    "detail": "La majoria d'aplicacions d'IA industrial envien les dades dels sensors a grans centres de dades externs, que les analitzen i retornen el resultat. Per a moltes fàbriques això vol dir dependre de la connexió, pagar per un servei al núvol i deixar sortir informació sensible de la planta. AEInnova, una empresa de Terrassa creada el 2014 com a escissió del departament de Microelectrònica de la Universitat Autònoma de Barcelona (UAB), vol fer aquesta anàlisi a dins, amb equips de baix cost.\n\nEl seu fundador i conseller delegat, Raúl Aragonés, explica al Diari de Terrassa que desenvolupa una arquitectura de processador experimental amb desenes de nuclis que treballen en paral·lel, supervisats per sistemes operatius com Linux o NuttX. No vol fer un superordinador, sinó un xip pensat per executar algorismes d'IA industrial: detectar que un motor comença a fallar, una avaria mecànica en una bomba o pèrdues d'energia en una instal·lació. «La fàbrica no necessita rebre més dades. Necessita rebre coneixement», resumeix. L'empresa ja fabricava sensors sense fil que s'alimenten de la calor residual de les instal·lacions i que fan part del càlcul al mateix sensor.\n\nEl projecte encaixa amb una tendència de fons, la de portar la IA a prop d'on es generen les dades per guanyar rapidesa, privadesa i estalvi energètic. Aragonés defensa que Catalunya pot crear tecnologia pròpia en aquest terreny si busca nínxols concrets en comptes de competir amb gegants com Nvidia, i admet que la IA ja els ajuda a accelerar el disseny i les proves, sempre amb la validació d'un enginyer.\n\nDe moment és una arquitectura en fase experimental. L'article no dona dades de rendiment, calendari de fabricació, clients ni finançament, de manera que encara no es pot saber si el xip arribarà a les plantes ni amb quin cost. És el projecte d'una empresa petita, i el seu valor dependrà de les proves en condicions reals.",
+    "source": "Diari de Terrassa",
+    "url": "https://www.diarideterrassa.com/economia/processadors-dissenyats-a-terrassa-per-acostar-la-ia-a-les-fabriques.html",
+    "image": "./assets/aeinnova-terrassa-processador-ia-fabriques-20261217.jpg",
+    "slug": "aeinnova-terrassa-processador-ia-fabriques"
+  },
+  {
     "place": "Illes Balears",
     "category": "IA I SOCIETAT",
     "date": "16.12.2026",
@@ -10,18 +22,6 @@ window.IA_RADAR = [
     "url": "https://www.arabalears.cat/societat/govern-demana-parlar-castella-consell-balear-clima-perque-seva-ia-no-enten-catala_1_5945191.html",
     "image": "./assets/govern-balear-demana-castella-consell-clima-ia-no-enten-catala-20261216.jpg",
     "slug": "govern-balear-demana-castella-consell-clima-ia-no-enten-catala"
-  },
-  {
-    "place": "Terrassa",
-    "category": "IA I SOCIETAT",
-    "date": "16.12.2026",
-    "title": "Una empresa de Terrassa dissenya processadors per fer funcionar la IA dins de les fàbriques",
-    "summary": "AEInnova, nascuda a la UAB, treballa en una arquitectura experimental amb desenes de nuclis per analitzar les dades de les màquines a la mateixa planta, sense dependre de grans centres de dades.",
-    "detail": "La major part de la IA industrial depèn avui de grans centres de dades, on s'envien les dades de les màquines per analitzar-les. Una empresa de Terrassa vol fer-ho d'una altra manera: que el càlcul es faci a la mateixa fàbrica.\n\nSegons explica el Diari de Terrassa, AEInnova, una empresa fundada el 2014 com a escissió del departament de Microelectrònica de la Universitat Autònoma de Barcelona i coneguda pels seus sensors industrials sense fil alimentats amb calor residual, treballa en una arquitectura experimental de processadors amb desenes de nuclis que funcionen en paral·lel, supervisats per Linux o NuttX. L'objectiu és que aparells petits, instal·lats a la planta, analitzin les dades de les màquines i dels sensors i enviïn als sistemes de control només el resultat: que un motor comença a fallar, que una bomba té un problema o que es perd energia.\n\nEl fundador i conseller delegat, Raúl Aragonés, defensa que Catalunya pot fer tecnologia pròpia d'IA industrial en un nínxol d'arquitectures obertes i de baix cost, sense competir amb els grans fabricants de xips. «La fàbrica no necessita rebre més dades. Necessita rebre coneixement», resumeix. L'empresa també fa servir la IA per ajudar a dissenyar els processadors, però un enginyer n'ha de validar els resultats.\n\nÉs un projecte en fase experimental: l'article no dona xifres d'inversió, de cost ni de calendari, ni diu quan podria arribar a les fàbriques.",
-    "source": "Diari de Terrassa",
-    "url": "https://www.diarideterrassa.com/economia/processadors-dissenyats-a-terrassa-per-acostar-la-ia-a-les-fabriques.html",
-    "image": "./assets/aeinnova-terrassa-processadors-ia-fabriques-20261216.jpg",
-    "slug": "aeinnova-terrassa-processadors-ia-fabriques"
   },
   {
     "place": "Barcelona",
