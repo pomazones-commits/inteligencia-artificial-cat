@@ -1,8 +1,74 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-17T09:11:58.088Z",
+ "actualitzat": "2026-12-17T11:17:34.969Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "03378dadbeed",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Protección de Datos alerta a los profesores del uso de ChatGPT para corregir exámenes y evaluar a los alumnos",
+   "url": "https://www.elperiodico.com/es/sociedad/20261217/agencia-proteccion-datos-alerta-profesores-uso-ia-corregir-examenes-137285752",
+   "publicat": "2026-12-17T11:16:09.000Z"
+  },
+  {
+   "id": "e2cd4507604f",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "España ante el mundo en 2027: reajuste con Marruecos, riesgos del euroescepticismo e impacto de la IA",
+   "url": "https://www.levante-emv.com/internacional/2026/12/17/espana-mundo-2027-reajuste-marruecos-elcano-informe-137589411.html",
+   "publicat": "2026-12-17T11:00:23.000Z"
+  },
+  {
+   "id": "833738898018",
+   "mitja": "Última Hora",
+   "font": "ultimahora-totes",
+   "icona": "/assets/premsa/ultima-hora.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Google rectifica: las escuelas podrán usar el buscador sin la obligación de activar las funciones de IA de Gemini",
+   "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/17/2771795/google-rectifica-escuelas-podran-usar-buscador-obligacion-activar-funciones-gemini.html",
+   "publicat": "2026-12-17T10:35:59.000Z"
+  },
+  {
+   "id": "61821bd9aff9",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "El ‘rally’ de Anthropic reabre la vía para la salida a Bolsa de OpenAI, que debe convencer de su crecimiento",
+   "url": "https://elpais.com/economia/2026-12-17/el-rally-de-anthropic-reabre-la-via-para-la-salida-a-bolsa-de-openai-que-debe-convencer-de-su-crecimiento.html",
+   "publicat": "2026-12-17T10:29:36.000Z"
+  },
+  {
+   "id": "944e72a63d44",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Muse, el nuevo asistente de IA que ha aparecido en WhatsApp: “Lo utilizaremos todos; es la mayor innovación desde que en 2009 se inventó el botón de 'me gusta'”",
+   "url": "https://www.lavanguardia.com/neo/20261217/11710786/muse-nuevo-asistente-ia-aparecido-whatsapp-utilizaremos-todos-mayor-innovacion-2009-invento-boton-me-gusta-epm.html",
+   "publicat": "2026-12-17T10:19:22.000Z"
+  },
+  {
+   "id": "02662c16b8b8",
+   "mitja": "dBalears",
+   "font": "dbalears",
+   "icona": "/assets/premsa/dbalears.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "El Govern pretén obligar els representants de la societat civil a parlar en castellà amb l’excusa que les actes de les reunions es fan amb IA",
+   "url": "https://www.dbalears.cat/balears/llengua/2026/12/17/424969/govern-preten-obligar-els-representants-societat-civil-parlar-castella-amb-excusa-les-actes-les-reunions-fan-amb-ia.html",
+   "publicat": "2026-12-17T10:01:00.000Z"
+  },
   {
    "id": "930f13058ccc",
    "mitja": "Levante-EMV",
@@ -2708,72 +2774,6 @@
    "titol": "Educació concreta la resposta a la IA a les aules: orientacions pels alumnes i autorització de les famílies",
    "url": "https://naciodigital.cat/societat/educacio-concreta-la-resposta-a-la-ia-a-les-aules-orientacions-pels-alumnes-i-autoritzacio-de-les-families.html",
    "publicat": "2026-12-10T14:37:41.000Z"
-  },
-  {
-   "id": "e737f922e57a",
-   "mitja": "Información",
-   "font": "informacion-totes",
-   "icona": "/assets/premsa/informacion.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Dario Amodei, director ejecutivo de Anthropic, elegido personaje del año por la revista 'Time'",
-   "url": "https://www.informacion.es/internacional/2026/12/10/dario-amodei-maximo-ejecutivo-anthropic-137357943.html",
-   "publicat": "2026-12-10T14:18:58.000Z"
-  },
-  {
-   "id": "dd5baa00f22a",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Google lanza minis, así es el rival que quiere competir con Dots de OpenAI",
-   "url": "https://cincodias.elpais.com/smartlife/lifestyle/2026-12-10/google-minis-competir-dots-openai.html",
-   "publicat": "2026-12-10T14:00:00.000Z"
-  },
-  {
-   "id": "38ecb1fefa86",
-   "mitja": "El Periódico",
-   "font": "elperiodico-tec",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Dario Amodei, director executiu d’Anthropic, elegit personatge de l’any per la revista Time’",
-   "url": "https://www.elperiodico.cat/internacional/20261210/dario-amodei-maxim-executiu-anthropic-137357931",
-   "publicat": "2026-12-10T13:18:58.000Z"
-  },
-  {
-   "id": "d2ac1f6672dc",
-   "mitja": "Levante-EMV",
-   "font": "levante-totes",
-   "icona": "/assets/premsa/levante-emv.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Macron avisa de una \"nueva era de la guerra\" marcada por la IA y la robótica y urge a la UE a cooperar en rearme",
-   "url": "https://www.levante-emv.com/internacional/2026/12/10/macron-advierte-inteligencia-artificial-abre-nueva-era-guerra-137354196.html",
-   "publicat": "2026-12-10T13:07:22.000Z"
-  },
-  {
-   "id": "a7ed1c2153ea",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Educació aconseja pedir permiso a las familias para usar la IA en clase, aunque la ley no lo exige",
-   "url": "https://www.lavanguardia.com/vida/20261210/11704984/alumnos-podran-utilizar-ia-clase-partir-14-anos-consentimiento-padres.html",
-   "publicat": "2026-12-10T12:59:16.000Z"
-  },
-  {
-   "id": "c1efdb1282ae",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Catalunya pide al alumnado de Bachillerato que detalle en los Treballs de Recerca todo uso de la IA y los 'prompts' empleados",
-   "url": "https://www.elperiodico.com/es/sociedad/20261210/catalunya-pide-alumnado-bachillerato-declarar-uso-ia-treball-de-recerca-tr-anexo-137343097",
-   "publicat": "2026-12-10T12:45:21.000Z"
   }
  ]
 }
