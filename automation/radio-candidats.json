@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-17T17:15:40.539Z",
+  "generat": "2026-12-17T22:58:05.472Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -135,18 +135,15 @@
       "font": "wordpress",
       "emissora": "RAB Ràdio",
       "programa": "Món Digital",
-      "estat": "ok",
-      "audios": 31,
-      "sobre_ia": 2
+      "estat": "error",
+      "error": "fetch failed"
     },
     {
       "font": "wordpress",
       "emissora": "Ràdio Sant Andreu",
       "programa": "Actualitat",
-      "nom_web": "Ràdio Sant Andreu",
-      "estat": "ok",
-      "audios": 2,
-      "sobre_ia": 0
+      "estat": "error",
+      "error": "HTTP 403"
     },
     {
       "font": "wordpress",
