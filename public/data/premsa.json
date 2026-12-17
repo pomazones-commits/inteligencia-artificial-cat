@@ -1,8 +1,52 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-17T17:14:48.109Z",
+ "actualitzat": "2026-12-17T18:06:00.682Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "e7cf2616fd94",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La oficina de ciberseguridad de la UE alerta de ataques con IA en Navidad: \"Es un riesgo para la continuidad del negocio\"",
+   "url": "https://www.elperiodico.com/es/economia/20261217/oficina-ciberseguridad-ue-alerta-ataques-ia-navidad-137611929",
+   "publicat": "2026-12-17T18:03:38.000Z"
+  },
+  {
+   "id": "d0d818051ca8",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Los abogados de Barcelona tendrán una guía sobre el uso de la IA para evitar la falsa jurisprudencia o recursos excesivamente extensos",
+   "url": "https://www.elperiodico.com/es/sociedad/20261217/abogados-barcelona-tendran-guia-ia-abogados-buenas-practicas-137611346",
+   "publicat": "2026-12-17T17:49:52.000Z"
+  },
+  {
+   "id": "feaaefdb98d9",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La IA resucita a Clark Gable 65 años después de su muerte",
+   "url": "https://www.elperiodico.com/es/ocio-y-cultura/20261217/ia-resucita-clark-gable-65-137610823",
+   "publicat": "2026-12-17T17:37:02.000Z"
+  },
+  {
+   "id": "d2039686c139",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "El secretario de Comercio de Trump da por segura la imputación de la amante de Huang por la venta de chips de Nvidia a China",
+   "url": "https://www.elperiodico.com/es/internacional/20261217/congreso-eeuu-cuestiona-gobierno-trump-permitir-venta-chips-nvidia-china-137609794",
+   "publicat": "2026-12-17T17:18:09.000Z"
+  },
   {
    "id": "c34d0bb4b2da",
    "mitja": "Ara",
@@ -2730,50 +2774,6 @@
    "titol": "Rodalies, connectar el nord i el sud i la IA, els pròxims reptes",
    "url": "https://www.elperiodico.cat/societat/20261211/rodalies-connectar-nord-sud-ia-137375918",
    "publicat": "2026-12-11T04:01:43.000Z"
-  },
-  {
-   "id": "84aa08fee028",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "La IA: catastrofismes, visionaris, blufs",
-   "url": "https://www.ultimahora.es/opinion/tribuna/2026/12/11/2767527/catastrofismes-visionaris-blufs.html",
-   "publicat": "2026-12-11T03:48:01.000Z"
-  },
-  {
-   "id": "87fdf482ab54",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Reblandecidos por la IA",
-   "url": "https://www.lavanguardia.com/opinion/20261211/11705149/reblandecidos-ia.html",
-   "publicat": "2026-12-10T23:30:00.000Z"
-  },
-  {
-   "id": "4d56ead6bcfa",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La banca española reivindica su fortaleza ante el aumento de la competencia y el impacto de la IA",
-   "url": "https://www.elperiodico.com/es/economia/20261210/banca-espanola-reivindica-fortaleza-aumento-137373346",
-   "publicat": "2026-12-10T21:37:23.000Z"
-  },
-  {
-   "id": "d65b3d9fedd8",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "El jefe de Nvidia promete cambios para impedir que empresas chinas utilicen sus chips",
-   "url": "https://www.elperiodico.com/es/internacional/20261210/jefe-nvidia-promete-cambios-impedir-uso-por-parte-de-china-137372197",
-   "publicat": "2026-12-10T20:28:59.000Z"
   }
  ]
 }
