@@ -1,8 +1,24 @@
 {
  "nota": "GENERAT per automation/scripts/recull-videos.mjs (workflow videos.yml). No l'editis a mà: per treure un vídeo, posa'n l'identificador a \"exclou\" d'automation/video-channels.json.",
- "actualitzat": "2026-12-17T05:15:34.506Z",
+ "actualitzat": "2026-12-17T06:05:26.646Z",
  "canals": 19,
  "videos": [
+  {
+   "id": "AWu3BnLwXFc",
+   "titol": "Google agrees to pay $1 billion, allow schools to turn off AI search features in FTC settlement",
+   "canal": "CBS News",
+   "canalId": "UC8p1vwvWtl6T73JiExfWs1g",
+   "canalUrl": "https://www.youtube.com/@CBSNews",
+   "grup": "relacionat",
+   "categoria": "societat",
+   "idioma": "en",
+   "publicat": "2026-12-17T05:15:34.506Z",
+   "descripcio": "Google has agreed to pay $1 billion and let K-12 schools access a version of its search engine that doesn't include any AI ...",
+   "miniatura": "/assets/videos/AWu3BnLwXFc.jpg",
+   "noticia": "google-paga-1000-milions-ftc-gemini-menors-escoles",
+   "noticiaTitol": "Google pagarà 1.000 milions de dòlars per haver ofert Gemini a menors sense permís dels pares",
+   "resum": "Peça informativa de CBS News sobre l'acord: Google pagarà 1.000 milions de dòlars per tancar el cas amb la Comissió Federal de Comerç i deixarà que les escoles facin servir una versió del cercador sense funcions d'IA."
+  },
   {
    "id": "UOM938uBhm0",
    "titol": "How MIXI uses Codex to test games and help employees build software",
@@ -2562,22 +2578,6 @@
    "peca": "tribuna/andres-pedreno-universitat-d-alacant-la-cursa-de-la-ia-ja-es-cosa-de-dos-i",
    "pecaTitol": "Andrés Pedreño (Universitat d’Alacant): «La cursa de la IA ja és cosa de dos, i Europa la comenta des de la grada»",
    "resum": "Presentació a la Fundación LAB Mediterráneo del llibre d'Andrés Pedreño i Luis Moreno «Europa frente a EEUU y China», sobre l'aposta per la IA que Europa havia de fer per no quedar enrere davant dels Estats Units i la Xina."
-  },
-  {
-   "id": "AWu3BnLwXFc",
-   "titol": "Google agrees to pay $1 billion, allow schools to turn off AI search features in FTC settlement",
-   "canal": "CBS News",
-   "canalId": "UC8p1vwvWtl6T73JiExfWs1g",
-   "canalUrl": "https://www.youtube.com/@CBSNews",
-   "grup": "relacionat",
-   "categoria": "societat",
-   "idioma": "en",
-   "publicat": "2026-12-17T05:15:34.506Z",
-   "descripcio": "Google has agreed to pay $1 billion and let K-12 schools access a version of its search engine that doesn't include any AI ...",
-   "miniatura": "/assets/videos/AWu3BnLwXFc.jpg",
-   "noticia": "google-paga-1000-milions-ftc-gemini-menors-escoles",
-   "noticiaTitol": "Google pagarà 1.000 milions de dòlars per haver ofert Gemini a menors sense permís dels pares",
-   "resum": "Peça informativa de CBS News sobre l'acord: Google pagarà 1.000 milions de dòlars per tancar el cas amb la Comissió Federal de Comerç i deixarà que les escoles facin servir una versió del cercador sense funcions d'IA."
   }
  ]
 }
