@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Barcelona",
+    "category": "IA I SOCIETAT",
+    "date": "17.12.2026",
+    "title": "La tecnològica vietnamita FPT obrirà al gener una oficina d'IA a Barcelona",
+    "summary": "FPT Ibérica oferirà a les empreses serveis d'intel·ligència artificial, dades i núvol des de la capital catalana, amb el suport d'un equip de més de 500 professionals que treballaran des de fora.",
+    "detail": "FPT és el grup tecnològic més gran del Vietnam i treballa a Europa des del 2008, on ja és present en deu països. Diu que té més de 37.000 enginyers que treballen amb eines d'IA arreu del món i s'ha especialitzat a fer de soci tecnològic de grans empreses en la modernització dels seus sistemes.\n\nAquest 17 de desembre, en un comunicat datat a Barcelona, el grup ha anunciat que entra a l'Estat espanyol amb una filial, FPT Ibérica, i que la seva oficina de Barcelona començarà a funcionar el gener del 2027. Des d'aquí oferirà serveis d'intel·ligència artificial, dades, núvol, SAP i modernització de sistemes, amb tres sectors prioritaris: energia i serveis, indústria i automoció, i comerç i turisme. El comunicat explica que l'oficina tindrà el suport d'un equip dedicat de més de 500 professionals que treballaran des de fora del país, a més d'especialistes castellanoparlants a l'Amèrica Llatina. El conseller delegat de FPT Software, Pham Minh Tuan, diu que l'Estat espanyol és «el següent pas estratègic» del grup i que vol ser «un soci de confiança en la transformació amb IA».\n\nPer a Barcelona, l'arribada suma un altre nom a la llista d'empreses estrangeres que hi instal·len centres d'IA i tecnologia. FPT diu que vol aprofundir l'aliança que ja té amb multinacionals presents a l'Estat, com Airbus, i establir lligams amb empreses, universitats i centres d'innovació locals, i presenta l'oficina com l'embrió d'un nucli de talent propi.\n\nEl comunicat no diu quantes persones contractarà a Barcelona ni quina inversió hi farà: els més de 500 professionals són un equip que treballarà a distància, no una plantilla local. Tampoc no detalla l'adreça de l'oficina ni el calendari de contractacions, i caldrà veure quins clients d'aquí acaba aconseguint.",
+    "source": "FPT (Business Wire, via Yahoo Finance)",
+    "url": "https://finance.yahoo.com/technology/ai/articles/fpt-enters-spain-establishing-strategic-121500307.html",
+    "image": "./assets/fpt-obre-oficina-ia-barcelona-entrada-espanya-20261217.jpg",
+    "slug": "fpt-obre-oficina-ia-barcelona-entrada-espanya"
+  },
+  {
     "place": "Tarragona",
     "category": "IA I SOCIETAT",
     "date": "17.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.bde.es/wbe/en/noticias-eventos/actualidad-banco-espana/notas-banco-espana/el-banco-de-espana-y-el-ayuntamiento-de-barcelona-impulsaran-un-polo-de-actividad-economica-especializado-en-fintech-e-inteligencia-artificial.html",
     "image": "./assets/barcelona-banc-espanya-pol-fintech-ia-placa-catalunya-20261214.jpg",
     "slug": "barcelona-banc-espanya-pol-fintech-ia-placa-catalunya"
-  },
-  {
-    "place": "València",
-    "category": "IA I SOCIETAT",
-    "date": "13.12.2026",
-    "title": "Més de 500 alumnes d'FP d'un institut de València practiquen amb simuladors d'IA",
-    "summary": "El centre Ausiàs March ha organitzat una jornada amb quinze activitats en què la IA fa de pacient amb un infart, de client d'una farmàcia o de banc que negocia un préstec.",
-    "detail": "La formació professional és de les etapes educatives on més pes té la pràctica, i on més costa reproduir a l'aula les situacions reals de la feina: atendre un pacient en una urgència o un client al taulell. El centre de formació professional Ausiàs March de València ha començat a fer servir la IA per acostar-s'hi, amb un projecte que À Punt presenta com a pioner a la Comunitat Valenciana.\n\nEn una sola jornada, més de 500 alumnes van passar per quinze activitats interactives pensades per posar a prova el que aprenen a classe. Els de Farmàcia atenen una consulta: un micròfon recull la conversa i la IA n'analitza el contingut i avalua com han dispensat els medicaments. Els de Laboratori Clínic atenen un pacient virtual que acaba de patir un infart, l'han de calmar i explicar-li que l'ambulància ja és en camí. En una altra activitat, els estudiants negocien les condicions d'un préstec amb una IA que intenta aconseguir el millor tracte per a l'entitat financera.\n\nFrancisco Cuesta, professor d'Informàtica del centre, compara la IA amb un entrenador personal que obliga l'alumne a practicar les tècniques de negociació o els protocols sanitaris, i insisteix que no es tracta de fer la feina per ells, sinó d'exigir-los que apliquin més el que saben. El centre vol incorporar aquestes eines a les classes de manera progressiva per preparar els futurs professionals per a les situacions reals de cada sector.\n\nLa informació publicada no diu quin programari fan servir els simuladors, qui els ha desenvolupat ni si el projecte té el suport de la Conselleria d'Educació. Tampoc no hi ha cap avaluació de si els alumnes aprenen més amb aquests simuladors que amb les pràctiques habituals: de moment és una experiència d'un sol centre.",
-    "source": "À Punt",
-    "url": "https://www.apuntmedia.es/noticies/societat/500-alumnes-d-fp-l-ausias-march-valencia-s-entrenen-simuladors-d-intel-ligencia-artificial_1_1915466.html",
-    "image": "./assets/ausias-march-valencia-fp-simuladors-ia-20261213.jpg",
-    "slug": "ausias-march-valencia-fp-simuladors-ia"
   }
 ];
