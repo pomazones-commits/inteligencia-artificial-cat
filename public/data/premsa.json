@@ -1,8 +1,19 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-17T13:15:10.449Z",
+ "actualitzat": "2026-12-17T13:29:31.620Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "616d71e90ed5",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La UPV ensaya su “modelo aeropuerto” para evitar que se copie: “No puede ser que a los estudiantes honestos los superen los que usan la IA para copiar”",
+   "url": "https://www.levante-emv.com/comunitat-valenciana/2026/12/17/upv-ensaya-modelo-aeropuerto-evitar-137598408.html",
+   "publicat": "2026-12-17T13:17:41.000Z"
+  },
   {
    "id": "d0dc30f48cb4",
    "mitja": "VilaWeb",
@@ -2763,17 +2774,6 @@
    "titol": "Llums i ombres de l'ús de la IA a les aules en una guia: el Govern fixa límits als docents",
    "url": "https://www.elnacional.cat/ca/societat/llums-ombres-us-ia-aules-en-guia-govern-fixa-limits-docents_1738431_102.html",
    "publicat": "2026-12-10T15:31:50.000Z"
-  },
-  {
-   "id": "03ff9bfa8f12",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Las acciones de Nvidia aceleran su caída tras los resultados y ya pierden un 47% desde máximos",
-   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-10/las-acciones-de-nvidia-reaccionan-tras-un-informe-de-resultados-que-deja-a-los-inversores-entre-el-temor-y-el-alivio.html",
-   "publicat": "2026-12-10T15:11:11.000Z"
   }
  ]
 }
