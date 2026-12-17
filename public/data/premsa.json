@@ -1,8 +1,85 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-17T18:06:00.682Z",
+ "actualitzat": "2026-12-17T22:34:12.202Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "d92307f0cadb",
+   "mitja": "Diari de Terrassa",
+   "font": "diarideterrassa",
+   "icona": "/assets/premsa/diari-de-terrassa.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "“Amb la IA la gent s’ha de formar i transformar la manera de pensar”",
+   "url": "https://www.diarideterrassa.com/gent-de-terrassa/carolina-artiel-salazar-fundadora-de-cf-consulting-amb-la-ia-la-gent-sha-de-formar-i-transformar-la-manera-de-pensar.html",
+   "publicat": "2026-12-17T19:23:12.000Z"
+  },
+  {
+   "id": "f93b62f584b2",
+   "mitja": "3CatInfo",
+   "font": "3catinfo",
+   "icona": "/assets/premsa/3catinfo.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Science tria l'avenç científic de l'any: l'ús de la IA en les matemàtiques, que resol grans enigmes",
+   "url": "https://www.3cat.cat/3catinfo/science-tria-lavenc-cientific-de-lany-lus-de-la-ia-en-les-matematiques-que-resol-grans-enigmes/noticia/3445899",
+   "publicat": "2026-12-17T19:04:28.000Z"
+  },
+  {
+   "id": "88be02b699fe",
+   "mitja": "Las Provincias",
+   "font": "lasprovincias",
+   "icona": "/assets/premsa/las-provincias.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La inteligencia artificial y los satélites de órbita baja se alían para revolucionar la predicción meteorológica global",
+   "url": "https://www.lasprovincias.es/ciencia/inteligencia-artificial-satelites-orbita-rlt_esp-20261217071222-nt.html",
+   "publicat": "2026-12-17T19:00:22.000Z"
+  },
+  {
+   "id": "160fbf5be353",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La revista 'Science' elige la revolución de la IA en matemáticas como el avance científico del año",
+   "url": "https://www.elperiodico.com/es/sociedad/20261217/revolucion-inteligencia-artificial-matematicas-avance-cientifico-2026-revista-science-137602586",
+   "publicat": "2026-12-17T19:00:11.000Z"
+  },
+  {
+   "id": "4f119946e0ff",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La revolución de la IA en matemáticas, elegida como el avance científico más importante de 2026",
+   "url": "https://www.lavanguardia.com/ciencia/20261217/11711055/revolucion-ia-matematicas-elegida-avance-cientifico-mas-importante-2026.html",
+   "publicat": "2026-12-17T19:00:00.000Z"
+  },
+  {
+   "id": "c63c455f9571",
+   "mitja": "El País",
+   "font": "elpais-tec",
+   "icona": "/assets/premsa/el-pais.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "La IA que ha puesto patas arriba las matemáticas, elegido hito científico del año",
+   "url": "https://elpais.com/ciencia/2026-12-17/la-ia-que-ha-puesto-patas-arriba-las-matematicas-elegido-hito-cientifico-del-ano.html",
+   "publicat": "2026-12-17T19:00:00.000Z"
+  },
+  {
+   "id": "d9a3d9c1d468",
+   "mitja": "Información",
+   "font": "informacion-totes",
+   "icona": "/assets/premsa/informacion.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Alerta europea por ciberataques de la IA: se aconseja desconectar equipos de internet",
+   "url": "https://www.informacion.es/economia/2026/12/17/alerta-europea-ciberataques-ia-aconseja-desconectar-internet-137612365.html",
+   "publicat": "2026-12-17T18:10:22.000Z"
+  },
   {
    "id": "e7cf2616fd94",
    "mitja": "El Periódico",
@@ -46,6 +123,17 @@
    "titol": "El secretario de Comercio de Trump da por segura la imputación de la amante de Huang por la venta de chips de Nvidia a China",
    "url": "https://www.elperiodico.com/es/internacional/20261217/congreso-eeuu-cuestiona-gobierno-trump-permitir-venta-chips-nvidia-china-137609794",
    "publicat": "2026-12-17T17:18:09.000Z"
+  },
+  {
+   "id": "aac9c325dc65",
+   "mitja": "3CatInfo",
+   "font": "3catinfo",
+   "icona": "/assets/premsa/3catinfo.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Europa alerta de més ciberatacs per Nadal i avisa les empreses: \"Els agents d'IA no fan vacances\"",
+   "url": "https://www.3cat.cat/3catinfo/europa-alerta-dun-final-dany-complicat-pels-ciberatacs-i-aconsella-apagar-el-que-no-necessitis/noticia/3445823",
+   "publicat": "2026-12-17T17:03:23.000Z"
   },
   {
    "id": "c34d0bb4b2da",
@@ -1149,7 +1237,7 @@
   {
    "id": "ed1924a5d071",
    "mitja": "El Nacional",
-   "font": "elnacional-totes",
+   "font": "elnacional",
    "icona": "/assets/premsa/el-nacional.webp",
    "llengua": "ca",
    "ambit": "catala",
@@ -2686,94 +2774,6 @@
    "titol": "Huang anuncia nous controls perquè els xips de Nvidia evitin el contraban a la Xina",
    "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/huang-nous-controls-perque-xips-nvidia-evitin-contraban-xina_1738608_102.html",
    "publicat": "2026-12-11T07:39:47.000Z"
-  },
-  {
-   "id": "a55ebdd3ce16",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "¿Quién vigilará ahora a la IA en los juzgados?",
-   "url": "https://cincodias.elpais.com/legal/2026-12-11/quien-vigilara-ahora-a-la-ia-en-los-juzgados.html",
-   "publicat": "2026-12-11T07:30:00.000Z"
-  },
-  {
-   "id": "ba698ecc17f2",
-   "mitja": "Diari de Girona",
-   "font": "diaridegirona",
-   "icona": "/assets/premsa/diari-de-girona.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "L'advertiment del Trueta als boletaires que utilitzen la intel·ligència artificial",
-   "url": "https://www.diaridegirona.cat/comarques/2026/12/11/ladvertiment-trueta-als-boletaires-utilitzen-137365959.html",
-   "publicat": "2026-12-11T05:30:18.000Z"
-  },
-  {
-   "id": "176aa5124ca4",
-   "mitja": "Diari d'Andorra",
-   "font": "diariandorra",
-   "icona": "/assets/premsa/diari-d-andorra.ico",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Magistrats, batlles i fiscals es formaran en l’ús de la IA",
-   "url": "https://www.diariandorra.ad/nacional/261211/magistrats-batlles-i-fiscals-formaran-l-us-ia_210805.html",
-   "publicat": "2026-12-11T05:18:33.000Z"
-  },
-  {
-   "id": "b979619416ab",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "\"La IA y el triunfo de una sociedad impaciente\"",
-   "url": "https://www.elperiodico.com/es/entre-todos/participacion/ia-triunfo-sociedad-impaciente-carta-tomas-peralta-137250828",
-   "publicat": "2026-12-11T05:15:30.000Z"
-  },
-  {
-   "id": "a4efc6b82fd0",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Tensor impulsa desde Barcelona una nueva generación de vehículos autónomos con inteligencia artificial",
-   "url": "https://www.elperiodico.com/es/consorci-zona-franca/20261211/tensor-impulsa-barcelona-nueva-generacion-vehiculos-autonomos-inteligencia-artificial-bc-137092001",
-   "publicat": "2026-12-11T04:30:15.000Z"
-  },
-  {
-   "id": "d3c0bd03427d",
-   "mitja": "El Nacional",
-   "font": "elnacional-totes",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "De la intel·ligència artificial a les noves energies: 12 professions que marcaran el futur laboral",
-   "url": "https://www.elnacional.cat/ca/societat/intelligencia-artificial-noves-energies-12-professions-marcaran-futur-laboral_1738401_102.html",
-   "publicat": "2026-12-11T04:30:00.000Z"
-  },
-  {
-   "id": "7ade50e71729",
-   "mitja": "Diari d'Andorra",
-   "font": "diariandorra",
-   "icona": "/assets/premsa/diari-d-andorra.ico",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Una empresa referent a Europa en oncologia i IA aterrarà al país",
-   "url": "https://www.diariandorra.ad/nacional/261211/empresa-referent-europa-oncologia-i-ia-aterrara-pais_210790.html",
-   "publicat": "2026-12-11T04:29:44.000Z"
-  },
-  {
-   "id": "3a963ea32f83",
-   "mitja": "El Periódico",
-   "font": "elperiodico",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Rodalies, connectar el nord i el sud i la IA, els pròxims reptes",
-   "url": "https://www.elperiodico.cat/societat/20261211/rodalies-connectar-nord-sud-ia-137375918",
-   "publicat": "2026-12-11T04:01:43.000Z"
   }
  ]
 }
