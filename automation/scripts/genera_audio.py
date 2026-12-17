@@ -615,6 +615,9 @@ EDGE_PAUSES = (5, 15, 30, 60)     # pauses entre intents d'un mateix tros
 EDGE_INTENTS_ABANS_DE_PARTIR = 2
 EDGE_MIN_CARACTERS_PARTIR = 160   # per sota d'això ja no es parteix: es reintenta
 EDGE_SOSTRE_PECA_S = int(os.environ.get("EDGE_SOSTRE_PECA_S", "180"))
+# El sostre creix amb la llargada: el 17.12 una peça d'11 trossos es va aturar a
+# l'últim amb 180 s fixos, i es van perdre els 10 trossos ja fets.
+EDGE_SOSTRE_PER_TROS_S = 45
 _edge_memoria = {}                # text del tros -> MP3 ja sintetitzat
 _edge_a_partir = set()            # trossos que ja han fallat sencers: es parteixen d'entrada
 # Si en una passada s'han hagut de partir 3 trossos, el servei no admet
@@ -720,7 +723,7 @@ def _edge_intents(text: str, desti: Path, slug: str, n, total: int, intents: int
     entrada = desti.with_suffix(".txt")
     entrada.write_text(text, encoding="utf-8")
     for intent in range(intents):
-        if _edge_perdut - _peca_inici_perdut >= EDGE_SOSTRE_PECA_S:
+        if _edge_perdut - _peca_inici_perdut >= max(EDGE_SOSTRE_PECA_S, EDGE_SOSTRE_PER_TROS_S * total):
             raise Ajornada(f"el tros {n}/{total} ja ha fet perdre {int(_edge_perdut - _peca_inici_perdut)} s a la peça")
         if _edge_perdut >= EDGE_SOSTRE_S:
             raise Ajornada(f"la Joana ja ha fet perdre {int(_edge_perdut // 60)} min en aquesta passada")
