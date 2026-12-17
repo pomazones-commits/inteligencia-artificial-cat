@@ -1,8 +1,74 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-17T05:12:07.602Z",
+ "actualitzat": "2026-12-17T09:11:58.088Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "930f13058ccc",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Gusanos de IA: crece el temor a ciberataques protagonizados por programas que aprenden solos",
+   "url": "https://www.levante-emv.com/tendencias21/2026/12/17/gusanos-ia-crece-temor-ciberataques-137583450.html",
+   "publicat": "2026-12-17T08:41:04.000Z"
+  },
+  {
+   "id": "d53cdfdd11df",
+   "mitja": "À Punt",
+   "font": "apunt",
+   "icona": "/assets/premsa/a-punt.ico",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "La IA et mira als ulls | Episodi 3",
+   "url": "https://www.apuntmedia.es/programes/codi-valencia/ia-et-mira-als-ulls-episodi-3_135_1913056.html",
+   "publicat": "2026-12-17T08:00:23.000Z"
+  },
+  {
+   "id": "dfbe614cf3b3",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Android 17 QPR3 Beta 6 ya está aquí, ¡novedades para Gemini y varias correcciones de errores",
+   "url": "https://cincodias.elpais.com/smartlife/lifestyle/2026-12-17/android-17-qpr3-beta-6-oficial-novedades.html",
+   "publicat": "2026-12-17T08:00:00.000Z"
+  },
+  {
+   "id": "b3ff7a5d0c73",
+   "mitja": "El Nacional",
+   "font": "elnacional-oneconomia",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "La despesa en IA de les administracions a Espanya es multiplica per tres i ja voreja els 150 milions d'euros",
+   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/despesa-en-ia-administracions-espanya-es-multiplica-tres-ja-voreja-150-milions-euros_1741605_102.html",
+   "publicat": "2026-12-17T07:47:00.000Z"
+  },
+  {
+   "id": "9cd46a7df1cb",
+   "mitja": "El Nacional",
+   "font": "elnacional-oneconomia",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "La Unió Europea avisa d'atacs cibernètics amb IA durant el Nadal",
+   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/unio-europea-avisa-atacs-cibernetics-ia-durant-nadal_1741569_102.html",
+   "publicat": "2026-12-17T07:06:57.000Z"
+  },
+  {
+   "id": "b216c1b8d72d",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La tecnológica vietnamita FPT abre una sede sobre IA en la Torre Glòries de Barcelona y fichará a 500 trabajadores",
+   "url": "https://www.elperiodico.com/es/economia/20261217/tecnologica-vietnamita-fpt-abre-hub-ia-inteligencia-artificial-barcelona-500-trabajadores-137464759",
+   "publicat": "2026-12-17T07:00:02.000Z"
+  },
   {
    "id": "800fdc77d225",
    "mitja": "El Periódico",
@@ -100,7 +166,9 @@
    "ambit": "catala",
    "titol": "El gazapo con la IA en el recurso de una empresa de Tarragona: «Te propongo una redacción más clara»",
    "url": "https://www.diaridetarragona.com/economia/278348/gazapo-ia-recurso-empresa-tarragona-te-propongo-redaccion-clara.html",
-   "publicat": "2026-12-17T04:00:00.000Z"
+   "publicat": "2026-12-17T04:00:00.000Z",
+   "noticia": "tribunal-contractes-recurs-empresa-tarragona-frase-ia",
+   "noticiaTitol": "Una empresa de Tarragona presenta un recurs amb una frase oblidada d'un assistent d'IA"
   },
   {
    "id": "2c8b4bf9a5a4",
@@ -254,7 +322,7 @@
    "ambit": "catala",
    "titol": "Google presenta Gemini Titanium, su nueva IA de vanguardia para frenar los ataques automatizados",
    "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/16/2771423/google-presenta-gemini-titanium-nueva-vanguardia-para-frenar-ataques-automatizados.html",
-   "publicat": "2026-12-16T16:59:50.000Z"
+   "publicat": "2026-12-16T16:59:00.000Z"
   },
   {
    "id": "86f0b5de110c",
@@ -1237,7 +1305,7 @@
   {
    "id": "b5c9fb43e1d5",
    "mitja": "El Nacional",
-   "font": "elnacional-totes",
+   "font": "elnacional",
    "icona": "/assets/premsa/el-nacional.webp",
    "llengua": "ca",
    "ambit": "catala",
@@ -1259,7 +1327,7 @@
   {
    "id": "56439db78a7f",
    "mitja": "El Nacional",
-   "font": "elnacional-totes",
+   "font": "elnacional",
    "icona": "/assets/premsa/el-nacional.webp",
    "llengua": "ca",
    "ambit": "catala",
@@ -1305,7 +1373,7 @@
   {
    "id": "5dc4f41e6309",
    "mitja": "El Nacional",
-   "font": "elnacional-totes",
+   "font": "elnacional",
    "icona": "/assets/premsa/el-nacional.webp",
    "llengua": "ca",
    "ambit": "catala",
@@ -1393,7 +1461,7 @@
   {
    "id": "89b5cd2fad15",
    "mitja": "El Nacional",
-   "font": "elnacional-totes",
+   "font": "elnacional",
    "icona": "/assets/premsa/el-nacional.webp",
    "llengua": "ca",
    "ambit": "catala",
@@ -2706,72 +2774,6 @@
    "titol": "Catalunya pide al alumnado de Bachillerato que detalle en los Treballs de Recerca todo uso de la IA y los 'prompts' empleados",
    "url": "https://www.elperiodico.com/es/sociedad/20261210/catalunya-pide-alumnado-bachillerato-declarar-uso-ia-treball-de-recerca-tr-anexo-137343097",
    "publicat": "2026-12-10T12:45:21.000Z"
-  },
-  {
-   "id": "d22279b99b36",
-   "mitja": "El Periódico",
-   "font": "elperiodico",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Recuperar la confiança en Rodalies, la connexió nord-sud de l’àrea de Barcelona i l’aplicació de la IA, grans reptes de la mobilitat metropolitana",
-   "url": "https://www.elperiodico.cat/barcelona/20261210/recuperar-confianca-rodalies-connexio-nord-sud-aplicacio-intelligencia-artificial-reptes-mobilitat-metropolitana-137346055",
-   "publicat": "2026-12-10T12:39:28.000Z"
-  },
-  {
-   "id": "4ddb9a0332c0",
-   "mitja": "Levante-EMV",
-   "font": "levante-totes",
-   "icona": "/assets/premsa/levante-emv.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "L'IBEX 35 cau un 0,20 % després de l'obertura, pendent de la inflació i Nvidia",
-   "url": "https://www.levante-emv.com/en-valencia/2026/12/10/libex-35-cau-0-20-137350099.html",
-   "publicat": "2026-12-10T12:16:30.000Z"
-  },
-  {
-   "id": "f0a166080f98",
-   "mitja": "3CatInfo",
-   "font": "3catinfo",
-   "icona": "/assets/premsa/3catinfo.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Usos de la IA en escoles i instituts: a partir dels 14 anys i amb autorització familiar",
-   "url": "https://www.3cat.cat/3catinfo/usos-de-la-ia-en-escoles-i-instituts-a-partir-dels-14-anys-i-amb-autoritzacio-familiar/noticia/3444461",
-   "publicat": "2026-12-10T12:08:51.000Z"
-  },
-  {
-   "id": "49f5da45230d",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Muse, el agente personal de IA de Meta, ya funciona en Messenger y Facebook",
-   "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/10/2767211/muse-agente-personal-meta-funciona-messenger-facebook.html",
-   "publicat": "2026-12-10T12:05:00.000Z"
-  },
-  {
-   "id": "41c4e0f97bb7",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "¿Qué significa que la inteligencia artificial se esté escapando del control humano?",
-   "url": "https://www.lavanguardia.com/vida/20261210/11704951/que-significa-inteligencia-artificial-este-escapando-control-humano.html",
-   "publicat": "2026-12-10T11:39:08.000Z"
-  },
-  {
-   "id": "a32090107c1c",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Enrique Serra (CBNK Banco): \"La IA permitirá incorporar capacidades que antes estaban reservadas a grandes bancos\"",
-   "url": "https://www.elperiodico.com/es/economia/20261210/enrique-serra-cbnk-banco-ia-137348347",
-   "publicat": "2026-12-10T11:37:17.000Z"
   }
  ]
 }
