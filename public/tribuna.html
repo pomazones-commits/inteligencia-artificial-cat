@@ -22,6 +22,10 @@
     .article-body-clean h2.tribuna-seccio { margin: 38px 0 12px; font-family: Newsreader, serif; font-size: 26px; line-height: 1.2; letter-spacing: -.015em; }
     .article-body-clean ul.tribuna-pics { margin: 0 0 22px; padding-left: 22px; }
     .article-body-clean ul.tribuna-pics li { margin: 0 0 10px; line-height: 1.6; }
+    /* Figures dins del cos, com a «Estudis» (17.12.2026): bloc «![peu](./assets/<fitxer>.jpg)». */
+    .article-body-clean figure.estudi-figura { margin: 30px 0 32px; }
+    .article-body-clean figure.estudi-figura img { display: block; width: 100%; height: auto; border: 1px solid #e3e7ef; background: #fff; }
+    .article-body-clean figure.estudi-figura figcaption { margin-top: 10px; font-size: 13.5px; line-height: 1.55; color: #5d6472; }
     .article-body-clean p.tribuna-origen { margin-top: 34px; padding-top: 16px; border-top: 1px solid #e3e7ef; color: #5d6472; font-size: 14px; }
     .article-body-clean p.tribuna-origen a { word-break: break-word; }
   </style>
@@ -159,6 +163,26 @@
           ambCursiva(h2, text.slice(3).trim());
           cos.appendChild(h2);
           perAlLector.push(h2.textContent);
+          return;
+        }
+        // «![peu](./assets/<fitxer>)» = figura (17.12.2026), igual que a estudi.html.
+        var figura = /^!\[([^\]]*)\]\((\.\/assets\/[A-Za-z0-9._-]+)\)$/.exec(text.trim());
+        if (figura) {
+          var fig = document.createElement('figure');
+          fig.className = 'estudi-figura';
+          var img = document.createElement('img');
+          img.src = figura[2];
+          img.alt = figura[1];
+          img.loading = 'lazy';
+          img.decoding = 'async';
+          fig.appendChild(img);
+          if (figura[1]) {
+            var peu = document.createElement('figcaption');
+            peu.textContent = figura[1];
+            fig.appendChild(peu);
+            perAlLector.push(figura[1]);
+          }
+          cos.appendChild(fig);
           return;
         }
         if (text.indexOf('•') === 0) {
