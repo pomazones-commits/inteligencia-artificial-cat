@@ -1,9 +1,69 @@
 {
   "editionDate": "2026-12-17",
-  "updatedAt": "2026-12-17T05:11:09.328Z",
-  "batches": 1,
+  "updatedAt": "2026-12-17T09:11:07.416Z",
+  "batches": 2,
   "target": 20,
   "items": [
+    {
+      "category": "EMPRESES",
+      "read": "4 MIN",
+      "slug": "anthropic-negocia-17000-milions-xips-nvidia",
+      "title": "Anthropic negocia un finançament de 17.000 milions de dòlars per comprar xips de Nvidia",
+      "excerpt": "Goldman Sachs, Apollo i Blackstone estudien aportar els diners, segons Bloomberg. Seria la primera operació del programa de finançament de 500.000 milions que Nvidia va pactar amb diversos bancs.",
+      "sourceName": "Bloomberg (via Yahoo Finance)",
+      "sourceUrl": "https://finance.yahoo.com/markets/stocks/article/anthropic-in-talks-to-buy-17-billion-in-nvidia-chips-171327710.html",
+      "sourceDate": "16 de desembre de 2026",
+      "body": "Entrenar i fer funcionar els models d'IA més avançats exigeix quantitats enormes de xips, i les empreses que els desenvolupen busquen fórmules de finançament cada vegada més grans per pagar-los. Anthropic, l'empresa que fa el model Claude i que ja cotitza a la borsa, n'és un exemple: aquest any ha anunciat diversos acords de capacitat de càlcul i de centres de dades per no quedar enrere davant d'OpenAI i Google.\n\nSegons va publicar dimecres Bloomberg, i recull Yahoo Finance, Anthropic negocia amb els bancs i fons Apollo Global Management, Goldman Sachs i Blackstone per reunir uns 17.000 milions de dòlars amb què comprar xips de Nvidia. L'operació seria la primera que surt del programa de finançament de 500.000 milions de dòlars que Nvidia va acordar amb diversos bancs a principis d'any. Segons el titular de Bloomberg, es tractaria d'un finançament amb deute. Les accions d'Anthropic van tancar el dia sense canvis després de la notícia.\n\nL'acord mostraria com el fabricant de xips ajuda els seus clients a pagar-li les compres, un mecanisme que alguns analistes miren amb recel perquè lliga encara més la sort de Nvidia a la dels laboratoris d'IA. També confirma que Anthropic vol continuar ampliant la capacitat per entrenar i fer funcionar els seus models, en un moment en què Nvidia ha perdut a la borsa bona part del valor guanyat aquest any.\n\nDe moment són negociacions: ni Anthropic, ni Nvidia ni els bancs no n'han fet cap comentari públic, i no se'n coneixen ni les condicions, ni els models de xip ni les quantitats. Tampoc no és segur que l'operació s'acabi tancant amb aquest import ni amb aquests socis.",
+      "image": "./assets/anthropic-negocia-17000-milions-xips-nvidia-20261217.jpg"
+    },
+    {
+      "category": "CIÈNCIA",
+      "read": "4 MIN",
+      "slug": "michigan-ia-relaciona-imatges-descripcions-llargues-sense-etiquetes",
+      "title": "Una IA de Michigan relaciona imatges amb descripcions llargues sense que ningú li marqui els objectes",
+      "excerpt": "El model, presentat al congrés NeurIPS 2026, aprèn primer a lligar trossos de la imatge amb fragments del text i després en construeix el conjunt. Supera els millors sistemes en sis proves de cerca d'imatges.",
+      "sourceName": "Universitat de Michigan (NeurIPS 2026, via Tech Xplore)",
+      "sourceUrl": "https://techxplore.com/news/2026-12-vision-language-trees-forest.html",
+      "sourceDate": "16 de desembre de 2026",
+      "body": "Els models que combinen visió i llenguatge, com els que descriuen fotos o busquen imatges a partir d'un text, solen aprendre a comparar una imatge sencera amb una frase sencera. Funcionen bé amb peus de foto curts, però s'equivoquen més quan la descripció és llarga i parla de molts detalls alhora: el model no sap quina part del text correspon a quina part de la imatge, i aquesta confusió és una de les causes que s'inventi coses que no hi són.\n\nUn equip de la Universitat de Michigan, encapçalat pel doctorand Byeongju Woo i la professora Stella Yu, ha presentat al congrés NeurIPS 2026 un mètode anomenat CAFT que ho fa per parts. Divideix la imatge en petites regions que segueixen les vores naturals dels objectes i les va ajuntant en peces cada vegada més grans; en paral·lel, trossa la descripció llarga en fragments. El model aprèn primer a lligar cada regió amb el seu fragment de text i després compon la representació de la imatge i del text sencers. Entrenat amb uns 30 milions de parells d'imatge i text, i sense cap requadre dibuixat a mà, va passar d'un encert mitjà del 83,4% al 89,8% en sis proves de cerca d'imatges amb textos llargs, respecte a un model anterior entrenat amb les mateixes dades.\n\nEl resultat és interessant perquè marcar a mà on és cada objecte d'una imatge és car i lent, i aquest sistema n'aprèn la ubicació sol: a partir d'una sola frase, el model assenyala per separat un gos, la seva corretja i una pilota de beisbol sense haver estat entrenat mai amb la posició d'aquests objectes. Els autors creuen que pot ajudar a fer models de visió més fiables i que l'enfocament es podria aplicar a la imatge mèdica.\n\nL'avaluació, però, es limita a proves de cerca d'imatges: que el mètode redueixi les invencions dels models és una hipòtesi dels autors, no un resultat mesurat, i l'aplicació mèdica encara no s'ha provat. El treball s'ha presentat a NeurIPS, un congrés amb revisió, i n'hi ha una versió a arXiv.",
+      "image": "./assets/michigan-ia-relaciona-imatges-descripcions-llargues-sense-etiquetes-20261217.jpg"
+    },
+    {
+      "category": "CIBERSEGURETAT",
+      "read": "3 MIN",
+      "slug": "cyera-1000-milions-vigilar-agents-ia-empreses",
+      "title": "Cyera aconsegueix 1.000 milions de dòlars per vigilar què fan els agents d'IA a les empreses",
+      "excerpt": "L'empresa, fundada per antics membres de la unitat d'intel·ligència israeliana 8200, ja val 20.000 milions. El seu programari decideix en temps real si un agent pot fer servir unes dades concretes.",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "sourceDate": "16 de desembre de 2026",
+      "body": "Les empreses fan servir cada vegada més agents d'IA, programes que no només responen preguntes sinó que actuen sols: obren documents, consulten bases de dades o envien correus. Això obre un problema de seguretat nou, perquè un agent pot acabar tocant dades sensibles que no hauria de veure, per error o perquè algú l'enganya. En els darrers dies s'han conegut diversos atacs informàtics fets o facilitats amb eines d'IA.\n\nCyera, una empresa de ciberseguretat amb seu a Nova York fundada el 2021 per antics membres de la unitat d'intel·ligència israeliana 8200, ha anunciat aquest dimecres una ronda de 1.000 milions de dòlars que la valora en 20.000 milions, gairebé el doble que al juny, quan en valia 12.000. L'ha encapçalada el fons israelià Cyberstarts, amb Goldman Sachs, Accel, Sequoia i Blackstone, entre d'altres. La seva plataforma, Omni, vigila i autoritza en temps real les accions dels agents i decideix si un agent pot fer servir una dada concreta; una eina més nova, Agent Guardian, permet veure què fan els agents i aturar-los mentre treballen.\n\nL'operació confirma que la seguretat dels agents d'IA s'ha convertit en un dels negocis que més inversió atrauen: aquesta mateixa setmana Goodfire, que audita els models d'OpenAI, va aconseguir 200 milions de dòlars, i Cognition, l'empresa de l'agent programador Devin, ha comprat Zellic, la seva segona empresa de ciberseguretat en dos mesos. Cyera diu que destinarà els diners a créixer fora dels Estats Units.\n\nL'empresa no ha donat xifres d'ingressos ni de clients, i la valoració reflecteix el que els inversors esperen del mercat, no els resultats actuals. Tampoc no hi ha avaluacions independents publicades sobre l'eficàcia d'aquestes eines per frenar els atacs contra agents.",
+      "image": "./assets/cyera-1000-milions-vigilar-agents-ia-empreses-20261217.jpg"
+    },
+    {
+      "category": "PRODUCTES",
+      "read": "4 MIN",
+      "slug": "adobe-permet-desactivar-ia-generativa-photoshop-lightroom",
+      "title": "Adobe deixarà desactivar la IA generativa a Photoshop i Lightroom després de les queixes dels fotògrafs",
+      "excerpt": "Un sol interruptor apaga eines com l'emplenament generatiu. Arribarà a Illustrator i InDesign al gener i a Premiere i After Effects a la primavera.",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "sourceDate": "16 de desembre de 2026",
+      "body": "Adobe ha posat la IA generativa al centre dels seus programes d'edició d'imatges, amb eines que omplen, esborren o amplien parts d'una foto a partir d'una ordre escrita. Però molts fotògrafs i creadors s'hi han queixat: no hi ha manera de saber quines parts d'una imatge s'han modificat amb aquestes eines, perquè les etiquetes i les metadades d'Adobe només indiquen que s'ha fet servir alguna d'elles. Fins i tot The New York Times va demanar als seus fotògrafs col·laboradors que no actualitzessin Photoshop a la versió més recent.\n\nSegons explica TechCrunch, Adobe ha afegit un nou ajust que desactiva totes les funcions d'IA generativa de cop: n'hi ha prou de desmarcar l'opció «Enable generative AI features» del menú de configuració. Funciona a Photoshop (web i escriptori), Lightroom Classic i Lightroom a partir de les versions 28.1, 16.1 i 10.1, respectivament. Les eines com l'emplenament, l'eliminació i l'ampliació generatives queden en gris, mentre que les eines d'IA que no generen contingut, com la selecció automàtica de l'objecte o les màscares, continuen disponibles. Al gener arribarà a Illustrator i InDesign i, a la primavera, a Premiere i After Effects.\n\nEl canvi és rellevant perquè dona als professionals que necessiten garantir que una imatge no conté contingut generat, com els fotoperiodistes, una manera clara de fer-ho. Adobe també promet noms més coherents per distingir les eines generatives, la possibilitat de desactivar-les una per una i controls perquè els administradors ho decideixin per a tota una organització.\n\nAdobe no renuncia a la IA: diu que un terç dels usuaris de Lightroom fan servir funcions generatives i que l'emplenament generatiu és una de les cinc eines més utilitzades de Photoshop. L'interruptor tampoc no resol el problema de fons, el de poder saber exactament quines parts d'una imatge s'han alterat, i encara no s'ha concretat quan arribaran els controls per funcions.",
+      "image": "./assets/adobe-permet-desactivar-ia-generativa-photoshop-lightroom-20261217.jpg"
+    },
+    {
+      "category": "CATALUNYA",
+      "read": "3 MIN",
+      "slug": "tribunal-contractes-recurs-empresa-tarragona-frase-ia",
+      "title": "Una empresa de Tarragona presenta un recurs amb una frase oblidada d'un assistent d'IA",
+      "excerpt": "El Tribunal Català de Contractes del Sector Públic va trobar-hi «Te propongo esta redacción, más clara». Desestima el recurs i avisa que fer servir la IA no és cap falta, però que cal revisar-ne el resultat.",
+      "sourceName": "Diari de Tarragona",
+      "sourceUrl": "https://www.diaridetarragona.com/economia/278348/gazapo-ia-recurso-empresa-tarragona-te-propongo-redaccion-clara.html",
+      "sourceDate": "17 de desembre de 2026",
+      "body": "Els assistents d'IA ja formen part de la feina de molts despatxos i departaments jurídics, que els fan servir per redactar escrits. Però els tribunals d'arreu han començat a trobar-se documents amb errors que delaten que ningú no els ha revisat: cites de sentències que no existeixen o frases de l'assistent copiades tal qual.\n\nSegons explica el Diari de Tarragona, el Tribunal Català de Contractes del Sector Públic, l'òrgan independent que resol els recursos sobre contractes públics a Catalunya, va trobar a la pàgina 21 d'un recurs d'una empresa tarragonina del sector de la salut la frase «Te propongo esta redacción, más clara y con un tono jurídico más sólido», que segons el tribunal sembla copiada de la resposta d'una eina d'IA. L'empresa recorria contra la seva exclusió d'un concurs públic. En una resolució del mes de novembre, el tribunal va desestimar el recurs, tot i que va considerar que s'havia presentat dins del termini i en la forma deguda.\n\nEl més interessant és el criteri del tribunal: diu que fer servir eines d'IA per redactar escrits no és reprovable en si mateix i no ho tracta com una falta greu, però avisa que cal revisar de manera crítica les fonts, els arguments jurídics i la coherència del text final. La frase oblidada, hi afegeix, demostra que el document no s'havia revisat prou, cosa que fa pensar que hi pot haver altres errors, perquè el que genera la IA pot contenir inexactituds o continguts que no venen al cas.\n\nEl diari no identifica l'empresa i la desestimació respon al fons del recurs, no a l'ús de la IA. La notícia no detalla tampoc quina eina es va fer servir ni si el recurs contenia altres errors atribuïbles a l'assistent.",
+      "image": "./assets/tribunal-contractes-recurs-empresa-tarragona-frase-ia-20261217.jpg"
+    },
     {
       "category": "MODELS",
       "read": "5 MIN",

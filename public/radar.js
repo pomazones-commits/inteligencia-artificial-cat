@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Tarragona",
+    "category": "IA I SOCIETAT",
+    "date": "17.12.2026",
+    "title": "Una empresa de Tarragona presenta un recurs amb una frase oblidada d'un assistent d'IA",
+    "summary": "El Tribunal Català de Contractes del Sector Públic va trobar-hi «Te propongo esta redacción, más clara». Desestima el recurs i avisa que fer servir la IA no és cap falta, però que cal revisar-ne el resultat.",
+    "detail": "Els assistents d'IA ja formen part de la feina de molts despatxos i departaments jurídics, que els fan servir per redactar escrits. Però els tribunals d'arreu han començat a trobar-se documents amb errors que delaten que ningú no els ha revisat: cites de sentències que no existeixen o frases de l'assistent copiades tal qual.\n\nSegons explica el Diari de Tarragona, el Tribunal Català de Contractes del Sector Públic, l'òrgan independent que resol els recursos sobre contractes públics a Catalunya, va trobar a la pàgina 21 d'un recurs d'una empresa tarragonina del sector de la salut la frase «Te propongo esta redacción, más clara y con un tono jurídico más sólido», que segons el tribunal sembla copiada de la resposta d'una eina d'IA. L'empresa recorria contra la seva exclusió d'un concurs públic. En una resolució del mes de novembre, el tribunal va desestimar el recurs, tot i que va considerar que s'havia presentat dins del termini i en la forma deguda.\n\nEl més interessant és el criteri del tribunal: diu que fer servir eines d'IA per redactar escrits no és reprovable en si mateix i no ho tracta com una falta greu, però avisa que cal revisar de manera crítica les fonts, els arguments jurídics i la coherència del text final. La frase oblidada, hi afegeix, demostra que el document no s'havia revisat prou, cosa que fa pensar que hi pot haver altres errors, perquè el que genera la IA pot contenir inexactituds o continguts que no venen al cas.\n\nEl diari no identifica l'empresa i la desestimació respon al fons del recurs, no a l'ús de la IA. La notícia no detalla tampoc quina eina es va fer servir ni si el recurs contenia altres errors atribuïbles a l'assistent.",
+    "source": "Diari de Tarragona",
+    "url": "https://www.diaridetarragona.com/economia/278348/gazapo-ia-recurso-empresa-tarragona-te-propongo-redaccion-clara.html",
+    "image": "./assets/tribunal-contractes-recurs-empresa-tarragona-frase-ia-20261217.jpg",
+    "slug": "tribunal-contractes-recurs-empresa-tarragona-frase-ia"
+  },
+  {
     "place": "Terrassa",
     "category": "IA I SOCIETAT",
     "date": "17.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.apuntmedia.es/noticies/societat/500-alumnes-d-fp-l-ausias-march-valencia-s-entrenen-simuladors-d-intel-ligencia-artificial_1_1915466.html",
     "image": "./assets/ausias-march-valencia-fp-simuladors-ia-20261213.jpg",
     "slug": "ausias-march-valencia-fp-simuladors-ia"
-  },
-  {
-    "place": "Barcelona",
-    "category": "IA I SOCIETAT",
-    "date": "13.12.2026",
-    "title": "La xinesa Hikvision s'instal·la a DFactory Barcelona per buscar projectes d'IA industrial",
-    "summary": "El fabricant de càmeres i sistemes de vigilància s'incorpora a l'espai d'indústria 4.0 del Consorci de la Zona Franca. Vol col·laborar amb empreses d'IA, sensors i robòtica per portar les seves solucions a les fàbriques.",
-    "detail": "DFactory Barcelona és l'espai que el Consorci de la Zona Franca de Barcelona (CZFB) va crear per reunir empreses de la indústria 4.0: intel·ligència artificial, robòtica, impressió 3D, sensors i ciberseguretat. Hi té ara un nou inquilí: Hikvision, una multinacional xinesa fundada el 2001 que va començar fabricant càmeres de vídeo i seguretat.\n\nLa directora general del CZFB, Blanca Sorigué, es va reunir divendres amb el president de Hikvision Iberia per formalitzar-ne l'entrada. Segons La Vanguardia, l'empresa vol fer servir DFactory per trobar-se amb altres tecnològiques, compartir coneixement i estudiar projectes conjunts en IA, internet de les coses i robòtica que després es puguin aplicar en entorns industrials. Hikvision combina càmeres, sensors i models d'IA propis, la família Guanlan, per analitzar processos amb vídeo, detectar canvis de temperatura amb càmeres tèrmiques, controlar accessos o identificar situacions de risc a les fàbriques.\n\nPer a DFactory és una incorporació de pes: Hikvision diu que té presència en més de 180 països i més de 59.000 treballadors, la meitat dedicats a la recerca. L'espai de la Zona Franca, que és ple, té previst passar dels 17.000 als 60.000 metres quadrats amb quatre edificis nous.\n\nLa notícia no concreta cap inversió, ni llocs de treball ni projectes signats. A més, Hikvision és una empresa controvertida: des del 2019 és a la llista negra comercial dels Estats Units per la seva relació amb la vigilància de la població uigur a Xinjiang, i diversos països limiten l'ús de les seves càmeres en edificis públics.",
-    "source": "La Vanguardia",
-    "url": "https://www.lavanguardia.com/elllobregat/sociedad/20261212/11706695/hikvision-instala-dfactory-barcelona-impulsar-inteligencia-artificial-iot-industrial.html",
-    "image": "./assets/hikvision-dfactory-barcelona-ia-industrial-20261213.jpg",
-    "slug": "hikvision-dfactory-barcelona-ia-industrial"
   }
 ];
