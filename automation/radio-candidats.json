@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-16T22:43:53.932Z",
+  "generat": "2026-12-17T05:11:05.772Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -72,7 +72,7 @@
       "programa": "La tarda de Ràdio 4",
       "estat": "ok",
       "audios": 60,
-      "sobre_ia": 2
+      "sobre_ia": 1
     },
     {
       "font": "rtve",
@@ -136,7 +136,7 @@
       "emissora": "RAB Ràdio",
       "programa": "Món Digital",
       "estat": "ok",
-      "audios": 32,
+      "audios": 30,
       "sobre_ia": 2
     },
     {
@@ -172,27 +172,10 @@
       "font": "rtva",
       "emissora": "Ràdio Nacional d'Andorra",
       "programa": "",
-      "estat": "error",
-      "error": "HTTP 403"
+      "estat": "ok",
+      "audios": 300,
+      "sobre_ia": 3
     }
   ],
-  "candidats": [
-    {
-      "id": "3cat-1301166",
-      "emissora": "Catalunya Ràdio",
-      "programa": "Catalunya nit",
-      "programa_url": "https://www.3cat.cat/3cat/catalunya-nit/",
-      "data": "2026-12-16",
-      "durada": "14 min",
-      "titol_original": "Oscar del Estal, mestre: \"Has de crear una atmosfera en què doni gust participar\"",
-      "descripcio_original": "Com es pot aconseguir que els alumnes aprenguin anglès mentre se senten com estrelles de la Premier League? L'Oscar del Estal, mestre de l'Escola Splai de Nou Barris i reconegut com un dels millors docents del país, ha convertit l'aula en un camp de futbol per revolucionar l'aprenentatge. Parlem amb ell sobre innovació educativa, intel·ligència artificial i igualtat d'oportunitats.",
-      "descripcio_curta": false,
-      "ia_al_titol": false,
-      "url": "https://www.3cat.cat/3cat/oscar-del-estal-mestre-has-de-crear-una-atmosfera-en-que-doni-gust-participar/audio/1301166/",
-      "reproductor": {
-        "tipus": "3cat",
-        "id": "1301166"
-      }
-    }
-  ]
+  "candidats": []
 }
