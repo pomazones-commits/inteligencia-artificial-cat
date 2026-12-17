@@ -1,8 +1,129 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-16T23:16:04.116Z",
+ "actualitzat": "2026-12-17T05:12:07.602Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "800fdc77d225",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "'Dune' como advertencia: todo lo que la obra magna de la ciencia-ficción nos explica de los peligros de la IA",
+   "url": "https://www.elperiodico.com/es/ocio-y-cultura/20261217/dune-pelicula-peligro-ia-cine-final-explicado-137263592",
+   "publicat": "2026-12-17T05:01:22.000Z"
+  },
+  {
+   "id": "3f529ca7c297",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La compra de IA por parte de la administración pública se dispara con 150 millones adjudicados en 2026, el triple que hace tres años",
+   "url": "https://www.elperiodico.com/es/economia/20261217/compra-ia-parte-administracion-publica-se-dispara-2026-137546782",
+   "publicat": "2026-12-17T05:01:07.000Z"
+  },
+  {
+   "id": "3f1585d23654",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La IA deja sin trabajo a los padres: los agentes empiezan a comprar regalos navideños",
+   "url": "https://www.lavanguardia.com/economia/20261217/11710296/ia-navidad-pablo-foncillas-pf-video-seo-lv.html",
+   "publicat": "2026-12-17T05:00:00.000Z"
+  },
+  {
+   "id": "77451ead4191",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Google quiere poner límites a los agentes de IA: Chrome podría añadirles restricciones únicas",
+   "url": "https://www.lavanguardia.com/neo/ia/20261217/11707869/google-quiere-poner-limites-agentes-ia-chrome-anadirles-restricciones-unicas.html",
+   "publicat": "2026-12-17T05:00:00.000Z"
+  },
+  {
+   "id": "68149b77e8fd",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Los europeos recelan de la IA: piden frenar su desarrollo, advierten del riesgo de burbuja y dudan de su valor",
+   "url": "https://elpais.com/economia/2026-12-17/los-europeos-recelan-de-la-ia-piden-frenar-su-desarrollo-advierten-del-riesgo-de-burbuja-y-dudan-de-su-valor.html",
+   "publicat": "2026-12-17T04:45:00.000Z"
+  },
+  {
+   "id": "aac9cc6c910d",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Terence Tao, matemático: “Si sustituimos a los estudiantes de doctorado por inteligencias artificiales, nos quedaremos sin la próxima generación de científicos”",
+   "url": "https://www.lavanguardia.com/clic/20261217/11709713/terence-tao-matematico-sustituimos-estudiantes-doctorado-inteligencias-artificiales-quedaremos-proxima-generacion-cientificos.html",
+   "publicat": "2026-12-17T04:35:00.000Z"
+  },
+  {
+   "id": "3ac388fbc81e",
+   "mitja": "El Nacional",
+   "font": "elnacional-oneconomia",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Què farem amb el temps que ens torni la intel·ligència artificial?",
+   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/farem-temps-ens-torni-intelligencia-artificial_1739952_102.html",
+   "publicat": "2026-12-17T04:30:00.000Z"
+  },
+  {
+   "id": "b205eb893fd2",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Las administraciones públicas españolas disparan la compra de IA y alcanzan los 148 millones este año",
+   "url": "https://cincodias.elpais.com/companias/2026-12-17/las-administraciones-publicas-espanolas-disparan-la-compra-de-ia-y-alcanzan-los-148-millones-este-ano.html",
+   "publicat": "2026-12-17T04:15:00.000Z"
+  },
+  {
+   "id": "e7b6e4c67006",
+   "mitja": "Diari de Tarragona",
+   "font": "diaridetarragona",
+   "icona": "/assets/premsa/diari-de-tarragona.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "El gazapo con la IA en el recurso de una empresa de Tarragona: «Te propongo una redacción más clara»",
+   "url": "https://www.diaridetarragona.com/economia/278348/gazapo-ia-recurso-empresa-tarragona-te-propongo-redaccion-clara.html",
+   "publicat": "2026-12-17T04:00:00.000Z"
+  },
+  {
+   "id": "2c8b4bf9a5a4",
+   "mitja": "Última Hora",
+   "font": "ultimahora-totes",
+   "icona": "/assets/premsa/ultima-hora.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Los participantes en el concurso de carteles de Sant Antoni deben declarar si han usado IA",
+   "url": "https://www.ultimahora.es/noticias/part-forana/2026/12/17/2771367/participante-concurso-carteles-sant-antoni-deben-declarar-usan-ia.html",
+   "publicat": "2026-12-17T03:48:01.000Z"
+  },
+  {
+   "id": "28219964c755",
+   "mitja": "Las Provincias",
+   "font": "lasprovincias",
+   "icona": "/assets/premsa/las-provincias.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Las gafas con IA al volante: la nueva forma de conducir que preparan Mercedes y Meta para 2027",
+   "url": "https://www.lasprovincias.es/sociedad/gafas-ia-volante-nueva-forma-conducir-preparan-20261215020640-nt.html",
+   "publicat": "2026-12-17T01:06:41.000Z"
+  },
   {
    "id": "457a260f3ca6",
    "mitja": "Ara",
@@ -199,7 +320,9 @@
    "ambit": "catala",
    "titol": "Processadors dissenyats a Terrassa per acostar la IA a les fàbriques",
    "url": "https://www.diarideterrassa.com/economia/processadors-dissenyats-a-terrassa-per-acostar-la-ia-a-les-fabriques.html",
-   "publicat": "2026-12-16T15:19:07.000Z"
+   "publicat": "2026-12-16T15:19:07.000Z",
+   "noticia": "aeinnova-terrassa-processador-ia-fabriques",
+   "noticiaTitol": "Una empresa de Terrassa dissenya un xip per fer servir la IA a les fàbriques sense el núvol"
   },
   {
    "id": "a82dce4bf487",
@@ -2649,129 +2772,6 @@
    "titol": "Enrique Serra (CBNK Banco): \"La IA permitirá incorporar capacidades que antes estaban reservadas a grandes bancos\"",
    "url": "https://www.elperiodico.com/es/economia/20261210/enrique-serra-cbnk-banco-ia-137348347",
    "publicat": "2026-12-10T11:37:17.000Z"
-  },
-  {
-   "id": "b859de3b9ce9",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Banco Santander apuesta por la IA para acelerar la digitalización y reforzar la relación con sus clientes",
-   "url": "https://www.elperiodico.com/es/economia/20261210/banco-santander-apuesta-ia-acelerar-137346860",
-   "publicat": "2026-12-10T11:21:50.000Z"
-  },
-  {
-   "id": "4ab46de5b0c7",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "YouTube extiende a todos los usuarios la herramienta de detecta 'deepfakes' con su imagen",
-   "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/10/2767149/youtube-extiende-todos-usuarios-herramienta-detecta-deepfakes-imagen.html",
-   "publicat": "2026-12-10T11:14:00.000Z"
-  },
-  {
-   "id": "ef74d4772958",
-   "mitja": "Alicante Plaza",
-   "font": "alicanteplaza",
-   "icona": "/assets/premsa/alicante-plaza.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Tierra de empresas | Mario de Felipe (ASV): \"La IA nos permite afrontar proyectos que antes no podíamos asumir\"",
-   "url": "https://alicanteplaza.es/alicanteplaza/tierra-de-empresas-alicante/mario-de-felipe-asv-la-ia-nos-permite-afrontar-proyectos-que-antes-no-podiamos-asumir",
-   "publicat": "2026-12-10T11:08:29.000Z"
-  },
-  {
-   "id": "a4c4393767c6",
-   "mitja": "Ara",
-   "font": "ara",
-   "icona": "/assets/premsa/ara.svg",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Educació recomana als instituts que demanin a les famílies una autorització per usar la IA",
-   "url": "https://www.ara.cat/societat/educacio/educacio-recomana-als-instituts-demanin-families-autoritzacio-ia_1_5938374.html",
-   "publicat": "2026-12-10T11:00:53.000Z",
-   "noticia": "educacio-recomana-autoritzacio-families-ia-instituts",
-   "noticiaTitol": "Educació recomana als instituts demanar permís a les famílies perquè els alumnes facin servir la IA"
-  },
-  {
-   "id": "27a3eabaab0a",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Un informe pronosticó cómo sería el fin de la humanidad por la IA y se está cumpliendo punto por punto",
-   "url": "https://www.lavanguardia.com/neo/ia/20261210/11704887/informe-pronostico-fin-humanidad-ia-cumpliendo-punto.html",
-   "publicat": "2026-12-10T10:57:20.000Z"
-  },
-  {
-   "id": "d916ab0ddccb",
-   "mitja": "Diari d'Andorra",
-   "font": "diariandorra",
-   "icona": "/assets/premsa/diari-d-andorra.ico",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Restablert l'accés a ChatGPT després d'una incidència en el servei que ha durat hores",
-   "url": "https://www.diariandorra.ad/nacional/261210/caiguda-mundial-chatgpt-incidencia-dificulta-l-acces-les-converses-dels-usuaris_210747.html",
-   "publicat": "2026-12-10T10:15:30.000Z"
-  },
-  {
-   "id": "e62c72114ea0",
-   "mitja": "El Nacional",
-   "font": "elnacional-oneconomia",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "El nou sou de Jensen Huang a Nvidia que ningú envejarà: 1 dòlar a l'any",
-   "url": "https://www.elnacional.cat/oneconomia/ca/empreses/sou-jensen-huang-nvidia-1-dolar-any_1738203_102.html",
-   "publicat": "2026-12-10T10:06:11.000Z"
-  },
-  {
-   "id": "e6b5d599a2cd",
-   "mitja": "El Nacional",
-   "font": "elnacional-totes",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "No funciona ChatGPT? El xatbot d'OpenAI registra incidències avui",
-   "url": "https://www.elnacional.cat/ca/societat/no-funciona-chatpgt-xatbot-openai-incidencies_1350889_102.html",
-   "publicat": "2026-12-10T09:56:00.000Z"
-  },
-  {
-   "id": "ed1d7662cf41",
-   "mitja": "Ara",
-   "font": "ara",
-   "icona": "/assets/premsa/ara.svg",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Nvidia retalla el sou de Jensen Huang a un dòlar l’any",
-   "url": "https://www.ara.cat/economia/tecnologia/nvidia-retalla-sou-jensen-huang-dolar-l-any_1_5938333.html",
-   "publicat": "2026-12-10T09:54:15.000Z"
-  },
-  {
-   "id": "a05668b8d4e7",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Deusto investiga el uso de IA y sensores inteligentes para mejorar la seguridad alimentaria de forma ágil y accesible",
-   "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/10/2766951/deusto-investiga-uso-sensores-inteligentes-para-mejorar-seguridad-alimentaria-forma-agil-accesible.html",
-   "publicat": "2026-12-10T08:59:54.000Z"
-  },
-  {
-   "id": "efbdfa5c0988",
-   "mitja": "Información",
-   "font": "informacion",
-   "icona": "/assets/premsa/informacion.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Anthropic restringe el trabajo de criptografía de Claude frente a las preocupaciones por el vertiginoso desarrollo de la IA",
-   "url": "https://www.informacion.es/tendencias21/2026/12/10/anthropic-restringe-trabajo-criptografia-claude-137339352.html",
-   "publicat": "2026-12-10T08:40:48.000Z"
   }
  ]
 }
