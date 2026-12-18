@@ -1,8 +1,63 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-17T22:34:12.202Z",
+ "actualitzat": "2026-12-18T05:14:28.764Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "baa3e56957d0",
+   "mitja": "Regió7",
+   "font": "regio7",
+   "icona": "/assets/premsa/regio7.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "‘Science’ tria la IA en matemàtiques com a avenç de l’any",
+   "url": "https://www.regio7.cat/societat/2026/12/18/science-tria-ia-matematiques-com-137622969.html",
+   "publicat": "2026-12-18T05:01:59.000Z"
+  },
+  {
+   "id": "45ed66601db3",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La asesoría que ha puesto a trabajar a la inteligencia artificial",
+   "url": "https://www.lavanguardia.com/empresas-de-vanguardia/historias-de-exito/20261218/11707812/asesoria-puesto-trabajar-inteligencia-artificial.html",
+   "publicat": "2026-12-18T05:00:00.000Z"
+  },
+  {
+   "id": "d53c93190bb3",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "La ardua tarea de vigilar a quienes controlan la IA",
+   "url": "https://cincodias.elpais.com/aniversario/48-a/2026-12-18/la-ardua-tarea-de-vigilar-a-quienes-controlan-la-ia.html",
+   "publicat": "2026-12-18T04:30:00.000Z"
+  },
+  {
+   "id": "e43cc5fa7fd0",
+   "mitja": "El Nacional",
+   "font": "elnacional-oneconomia",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "La intel·ligència artificial ha matat l'esforç i ningú ha anat al vetllatori",
+   "url": "https://www.elnacional.cat/oneconomia/ca/opinio/intelligencia-artificial-ha-matat-esforc-ningu-ha-anart-vetllatori-mookie-tenembaum_1741551_102.html",
+   "publicat": "2026-12-18T04:30:00.000Z"
+  },
+  {
+   "id": "c85d3e4953e5",
+   "mitja": "3CatInfo",
+   "font": "3catinfo",
+   "icona": "/assets/premsa/3catinfo.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Nvidia: El secretari de Comerç dels EUA eludeix responsabilitats i confia que s'imputi Alice Huang",
+   "url": "https://www.3cat.cat/3catinfo/nvidia-el-secretari-de-comerc-dels-eua-eludeix-responsabilitats-i-confia-que-simputi-alice-huang/noticia/3445939",
+   "publicat": "2026-12-17T22:50:45.000Z"
+  },
   {
    "id": "d92307f0cadb",
    "mitja": "Diari de Terrassa",
@@ -2719,61 +2774,6 @@
    "titol": "La advertencia de un hospital de Girona a los buscadores de setas que utilizan la inteligencia artificial para identificar especies: \"No siempre acierta\"",
    "url": "https://www.elperiodico.com/es/sociedad/20261211/advertencia-hospital-girona-buscadores-setas-137382432",
    "publicat": "2026-12-11T09:27:09.000Z"
-  },
-  {
-   "id": "d9d9fab35eec",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "El Ibex resiste los 19.000 puntos en una semana de nervios marcada por la Fed y las dudas sobre la IA",
-   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-11/la-bolsa-y-el-ibex-35.html",
-   "publicat": "2026-12-11T09:04:52.000Z"
-  },
-  {
-   "id": "405112edbf29",
-   "mitja": "El Mundo",
-   "font": "elmundo-tec",
-   "icona": "/assets/premsa/el-mundo.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Una universidad australiana crea una tipografía especial para impedir que la IA copie textos",
-   "url": "https://www.elmundo.es/tecnologia/innovacion/2026/12/11/6b1bb206fdddffe94d8b45a9.html",
-   "publicat": "2026-12-11T08:19:22.000Z"
-  },
-  {
-   "id": "c380cf00b635",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Las dudas con la IA y las subidas de tipos castigan otra vez a las bolsas",
-   "url": "https://www.lavanguardia.com/economia/20261211/11705761/riesgos-ia-subidas-tipos-castigan-bolsas.html",
-   "publicat": "2026-12-11T08:19:03.000Z"
-  },
-  {
-   "id": "de235e992203",
-   "mitja": "Información",
-   "font": "informacion-totes",
-   "icona": "/assets/premsa/informacion.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "El Ibex 35 suaviza su caída y aguanta los 19.000 puntos en una semana de tensión por la IA",
-   "url": "https://www.informacion.es/economia/2026/12/11/caidas-bolsas-globales-dudas-ia-137379601.html",
-   "publicat": "2026-12-11T07:59:48.000Z"
-  },
-  {
-   "id": "5c705a3bff22",
-   "mitja": "El Nacional",
-   "font": "elnacional-oneconomia",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Huang anuncia nous controls perquè els xips de Nvidia evitin el contraban a la Xina",
-   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/huang-nous-controls-perque-xips-nvidia-evitin-contraban-xina_1738608_102.html",
-   "publicat": "2026-12-11T07:39:47.000Z"
   }
  ]
 }
