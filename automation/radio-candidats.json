@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-18T05:14:25.709Z",
+  "generat": "2026-12-18T09:12:49.777Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -24,7 +24,7 @@
       "programa": "El matí de Catalunya Ràdio",
       "estat": "ok",
       "audios": 60,
-      "sobre_ia": 0
+      "sobre_ia": 1
     },
     {
       "font": "3cat",
@@ -136,7 +136,7 @@
       "emissora": "RAB Ràdio",
       "programa": "Món Digital",
       "estat": "ok",
-      "audios": 31,
+      "audios": 32,
       "sobre_ia": 2
     },
     {
@@ -165,7 +165,7 @@
       "nom_web": "Tarragona Ràdio - Notícies, programes i podcasts de Tarragona",
       "icona_web": "https://www.tarragonaradio.cat/wp-content/uploads/2021/02/cropped-cropped-logo-tarragona-radio-1.png",
       "estat": "ok",
-      "audios": 3,
+      "audios": 2,
       "sobre_ia": 0
     },
     {
@@ -179,37 +179,20 @@
   ],
   "candidats": [
     {
-      "id": "rtve-17360032",
-      "emissora": "Ràdio 4",
-      "programa": "L'altra ràdio",
-      "programa_url": "https://www.rtve.es/play/audios/laltra-radio/",
+      "id": "3cat-1301335",
+      "emissora": "Catalunya Ràdio",
+      "programa": "El matí de Catalunya Ràdio",
+      "programa_url": "https://www.3cat.cat/3cat/el-mati-de-catalunya-radio/",
       "data": "2026-12-18",
-      "durada": "53 min",
-      "titol_original": "Paola, la radioaficionada amb veu sintètica i intel·ligència artificial",
-      "descripcio_original": "Tots els anys porten coses noves. I aquest any 2026 que està acabant ens ha portat els primers contactes a les bandes de radioaficionat amb veus sintètiques i intel·ligències artificials que operen estacions de radioaficionat. Aquest és el cas de la Paola, un agent d’intel·ligència artificial, dissenyat per automatitzar l’atenció als clients d’una empresa, que també apareix en alguna banda de radioafició, a Catalunya. Al programa escoltem algun del seus contactes recents.",
-      "descripcio_curta": false,
+      "durada": "6 min",
+      "titol_original": "Puigdemont al Parlament, escorcoll a la seu de Vox i ciberatacs amb IA",
+      "descripcio_original": "Els titulars per arrencar el dia.",
+      "descripcio_curta": true,
       "ia_al_titol": true,
-      "url": "https://www.rtve.es/play/audios/laltra-radio/paola-radioaficionada-veu-sintetica-intel-ligencia-artificial/17360032/",
+      "url": "https://www.3cat.cat/3cat/puigdemont-al-parlament-escorcoll-a-la-seu-de-vox-i-ciberatacs-amb-ia/audio/1301335/",
       "reproductor": {
-        "tipus": "rtve",
-        "id": "17360032"
-      }
-    },
-    {
-      "id": "rtve-17365055",
-      "emissora": "Ràdio 4",
-      "programa": "La tarda de Ràdio 4",
-      "programa_url": "https://www.rtve.es/play/audios/la-tarda-de-radio-4/",
-      "data": "2026-12-17",
-      "durada": "30 min",
-      "titol_original": "OBK, una història d'amor amb la música que no s'acaba",
-      "descripcio_original": "Fa 35 anys que OBK posa banda sonora a diverses generacions. Avui, Jordi Sánchez viu una segona joventut musical: més de 90 concerts en un any i un nou disc, Vértigo, després de dotze anys sense publicar cançons inèdites. El 30 de desembre tornarà a Barcelona per actuar al Sant Jordi Club. A La Tarda, conversem amb l'ànima d'OBK sobre música, amor, nostàlgia, el pas del temps i el repte de continuar reinventant-se sense perdre l'essència. A més plantegem un repte improvisat, li demanem a la IA que creï una cançó a l’estil OBK… li donarà l'aprovació, Jordi Sánchez?",
-      "descripcio_curta": false,
-      "ia_al_titol": false,
-      "url": "https://www.rtve.es/play/audios/la-tarda-de-radio-4/tarda-radio-4-obk-historia-damor-amb-musica-no-sacaba/17365055/",
-      "reproductor": {
-        "tipus": "rtve",
-        "id": "17365055"
+        "tipus": "3cat",
+        "id": "1301335"
       }
     }
   ]
