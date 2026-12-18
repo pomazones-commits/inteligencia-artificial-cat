@@ -1,8 +1,30 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-18T17:14:57.483Z",
+ "actualitzat": "2026-12-18T20:51:22.181Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "a01e68dc91d2",
+   "mitja": "Diari La Veu",
+   "font": "diarilaveu",
+   "icona": "/assets/premsa/diari-la-veu.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Fast falles, slow falles: què crema la IA",
+   "url": "https://www.diarilaveu.cat/societat/fast-falles-slow-falles-que-crema-la-ia-662576",
+   "publicat": "2026-12-18T20:30:00.000Z"
+  },
+  {
+   "id": "a01d02c208a7",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Una herramienta con IA analiza las notas de los médicos en busca de soledad para ayudar a prevenir el suicidio",
+   "url": "https://www.elperiodico.com/es/sanidad/20261218/herramienta-ia-analiza-notas-medicos-en-busca-soledad-prevenir-suicidio-137651066",
+   "publicat": "2026-12-18T17:17:37.000Z"
+  },
   {
    "id": "cb17c41fe21c",
    "mitja": "El Periódico",
@@ -67,7 +89,7 @@
    "icona": "/assets/premsa/informacion.png",
    "llengua": "es",
    "ambit": "catala",
-   "titol": "La Fundación prohíbe la inteligencia artificial en el concurso del logotipo del Centenario de las Hogueras",
+   "titol": "La Fundación prohíbe el uso de la inteligencia artificial en el concurso del logotipo del Centenario de las Hogueras",
    "url": "https://www.informacion.es/alicante/2026/12/18/fundacion-prohibe-inteligencia-artificial-concurso-logotipo-centenario-hogueras-137640300.html",
    "publicat": "2026-12-18T13:48:06.000Z"
   },
@@ -903,7 +925,7 @@
   {
    "id": "9b86e3c2a92d",
    "mitja": "El Nacional",
-   "font": "elnacional-totes",
+   "font": "elnacional",
    "icona": "/assets/premsa/el-nacional.webp",
    "llengua": "ca",
    "ambit": "catala",
@@ -2675,50 +2697,6 @@
    "publicat": "2026-12-11T22:59:54.000Z",
    "noticia": "apdcat-escape-room-deepfakes-festival-infancia",
    "noticiaTitol": "L'APDCAT porta al Festival de la Infància un joc d'escapada per detectar vídeos falsos"
-  },
-  {
-   "id": "d61981a0f544",
-   "mitja": "Diari de Girona",
-   "font": "diaridegirona",
-   "icona": "/assets/premsa/diari-de-girona.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Espanya, a la cua de l'OCDE en l'ús de la IA amb finalitats professionals",
-   "url": "https://www.diaridegirona.cat/economia/2026/12/11/espanya-cua-locde-lus-ia-137388961.html",
-   "publicat": "2026-12-11T19:27:31.000Z"
-  },
-  {
-   "id": "11ea8030d6c4",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "WebMCP llega a Opera: IA para reservar mesa o realizar compras desde el navegador",
-   "url": "https://cincodias.elpais.com/smartlife/lifestyle/2026-12-11/webmcp-llega-navegador-opera.html",
-   "publicat": "2026-12-11T19:00:00.000Z"
-  },
-  {
-   "id": "d555ff011f06",
-   "mitja": "El Nacional",
-   "font": "elnacional-totes",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Grok Bot arriba a l'Apple Watch: la intel·ligència artificial d'Elon Musk s'instal·la al teu canell",
-   "url": "https://www.elnacional.cat/ca/tecnologia/grok-bot-arriba-apple-watch-intelligencia-artificial-elon-musk-installa-teu-canell_1739136_102.html",
-   "publicat": "2026-12-11T18:00:00.000Z"
-  },
-  {
-   "id": "93497ef75c8a",
-   "mitja": "Segre",
-   "font": "segre",
-   "icona": "/assets/premsa/segre.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Educació supedita utilitzar la IA als centres de Secundària al fet que les famílies ho avalin",
-   "url": "https://www.segre.com/ca/lleida/261211/educacio-supedita-utilitzar-ia-als-centres-secundaria-fet-les-families-ho-avalin_1427175.html",
-   "publicat": "2026-12-11T17:44:55.000Z"
   }
  ]
 }
