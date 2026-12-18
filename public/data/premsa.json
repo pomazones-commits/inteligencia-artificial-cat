@@ -1,8 +1,30 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-18T20:51:22.181Z",
+ "actualitzat": "2026-12-18T23:57:19.341Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "d0485fab70b0",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La mujer acusada de disparar contra Rihanna preguntó por su dirección y consejos judiciales a ChatGPT",
+   "url": "https://www.lavanguardia.com/gente/20261218/11712280/mujer-acusada-disparar-rihanna-pregunto-direccion-consejos-judiciales-chatgpt.html",
+   "publicat": "2026-12-18T22:36:51.000Z"
+  },
+  {
+   "id": "dde2438cf90c",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Un investigador de Google plega i alerta que la indústria podria provocar un \"Txernòbil de la IA\"",
+   "url": "https://www.elnacional.cat/ca/internacional/investigador-google-plega-alerta-industria-podria-provocar-txernobil-ia_1742694_102.html",
+   "publicat": "2026-12-18T21:23:00.000Z"
+  },
   {
    "id": "a01e68dc91d2",
    "mitja": "Diari La Veu",
@@ -903,7 +925,7 @@
   {
    "id": "0ae5e64f8135",
    "mitja": "El Nacional",
-   "font": "elnacional-totes",
+   "font": "elnacional",
    "icona": "/assets/premsa/el-nacional.webp",
    "llengua": "ca",
    "ambit": "catala",
@@ -2684,19 +2706,6 @@
    "titol": "Cuando la inteligencia artificial responde antes de que aprendamos a preguntar",
    "url": "https://www.lavanguardia.com/participacion/red-lectores/20261212/11704934/inteligencia-artificial-responde-aprendamos-preguntar.html",
    "publicat": "2026-12-12T04:30:00.000Z"
-  },
-  {
-   "id": "c48ce7db5b33",
-   "mitja": "Ara",
-   "font": "ara",
-   "icona": "/assets/premsa/ara.svg",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "L’APDCAT estrena al Festival de la Infància un ‘escape room’ contra les ‘deepfakes’",
-   "url": "https://www.ara.cat/especials/l-apdcat-estrena-festival-infancia-escape-room-deepfakes_1_5937652.html",
-   "publicat": "2026-12-11T22:59:54.000Z",
-   "noticia": "apdcat-escape-room-deepfakes-festival-infancia",
-   "noticiaTitol": "L'APDCAT porta al Festival de la Infància un joc d'escapada per detectar vídeos falsos"
   }
  ]
 }
