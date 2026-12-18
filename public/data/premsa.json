@@ -1,8 +1,74 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-18T10:50:42.671Z",
+ "actualitzat": "2026-12-18T13:14:04.617Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "52d06c667e4c",
+   "mitja": "Alicante Plaza",
+   "font": "alicanteplaza",
+   "icona": "/assets/premsa/alicante-plaza.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Tierra de empresas | AEPA impulsará la innovación, la ciencia y la ética en la IA en el III Congreso Mujeres y Tecnología",
+   "url": "https://alicanteplaza.es/alicanteplaza/tierra-de-empresas-alicante/aepa-impulsara-la-innovacion-la-ciencia-y-la-etica-en-la-ia-en-el-iii-congreso-mujeres-y-tecnologia",
+   "publicat": "2026-12-18T12:27:37.000Z"
+  },
+  {
+   "id": "d9c5707c3fa9",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Alexa estrena una función en Amazon Photos para explorar tus recuerdos con IA",
+   "url": "https://cincodias.elpais.com/smartlife/lifestyle/2026-12-18/alexa-amazon-photos-explorar-recuerdos-ia.html",
+   "publicat": "2026-12-18T12:00:00.000Z"
+  },
+  {
+   "id": "30f2b36eb566",
+   "mitja": "El Nacional",
+   "font": "elnacional-oneconomia",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "El BBVA signa una aliança amb Microsoft per crear un assistent d'IA intern",
+   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/bbva-signa-alianca-microsoft-crear-assistent-ia-intern_1742349_102.html",
+   "publicat": "2026-12-18T11:31:30.000Z"
+  },
+  {
+   "id": "aa3a0bd9ca44",
+   "mitja": "elDiario.es",
+   "font": "eldiario-tec",
+   "icona": "/assets/premsa/eldiario-es.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "La Fundación Jiménez Díaz pide a sus pacientes cambiar contraseñas tras el ciberataque con IA a Quirónsalud",
+   "url": "https://www.eldiario.es/tecnologia/fundacion-jimenez-diaz-pide-pacientes-cambiar-contrasena-ciberataque-ia-quironsalud_1_13746004.html",
+   "publicat": "2026-12-18T11:04:18.000Z"
+  },
+  {
+   "id": "8e0376615e9e",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "El equipo del biotecnólogo César de la Fuente diseña con IA una molécula capaz de combatir bacterias ocultas en células humanas de laboratorio",
+   "url": "https://www.levante-emv.com/sociedad/2026/12/18/equipo-biotecnologo-cesar-fuente-disena-137633447.html",
+   "publicat": "2026-12-18T11:04:15.000Z"
+  },
+  {
+   "id": "386627cf1d50",
+   "mitja": "Última Hora",
+   "font": "ultimahora-totes",
+   "icona": "/assets/premsa/ultima-hora.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "GPT-6.3 Astra se hace viral por deducir lo que alguien escribe y, supuestamente, adivinar contraseñas",
+   "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/18/2772595/gpt-astra-hace-viral-por-deducir-alguien-escribe-supuestamente-adivinar-contrasenas.html",
+   "publicat": "2026-12-18T10:58:00.000Z"
+  },
   {
    "id": "d3f1bc94f970",
    "mitja": "La Vanguardia",
@@ -1037,7 +1103,7 @@
   {
    "id": "41813a444577",
    "mitja": "El Nacional",
-   "font": "elnacional-totes",
+   "font": "elnacional",
    "icona": "/assets/premsa/el-nacional.webp",
    "llengua": "ca",
    "ambit": "catala",
@@ -2662,116 +2728,6 @@
    "titol": "Dario Amodei, Persona de l'Any per a TIME, adverteix sobre la IA: \"Les coses empitjoraran un temps\"",
    "url": "https://www.elnacional.cat/ca/tecnologia/dario-amodei-es-persona-any-time-adverteix-sobre-ia-coses-empitjoraran-durant-temps_1739019_102.html",
    "publicat": "2026-12-11T14:00:00.000Z"
-  },
-  {
-   "id": "92f14ccf73a4",
-   "mitja": "3CatInfo",
-   "font": "3catinfo",
-   "icona": "/assets/premsa/3catinfo.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Com és el \"neuralese\", l'idioma que parlen les IA i els humans no poden entendre",
-   "url": "https://www.3cat.cat/3catinfo/com-es-el-neuralese-lidioma-que-parlen-les-ia-i-els-humans-no-poden-entendre/noticia/3444707",
-   "publicat": "2026-12-11T13:02:44.000Z"
-  },
-  {
-   "id": "4220864ac773",
-   "mitja": "Regió7",
-   "font": "regio7",
-   "icona": "/assets/premsa/regio7.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Deixaries que la intel·ligència artificial comprés per tu? Un de cada tres espanyols ho faria",
-   "url": "https://www.regio7.cat/societat/2026/12/11/deixaries-intelligencia-artificial-compres-per-137394347.html",
-   "publicat": "2026-12-11T13:00:15.000Z"
-  },
-  {
-   "id": "cc35c74ae417",
-   "mitja": "Diario de Mallorca",
-   "font": "diariodemallorca-totes",
-   "icona": "/assets/premsa/diario-de-mallorca.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "¿Dejarías que la inteligencia artificial comprase por ti? Uno de cada tres españoles lo haría",
-   "url": "https://www.diariodemallorca.es/sociedad/2026/12/11/dejarias-inteligencia-artificial-comprase-tres-bc-137393779.html",
-   "publicat": "2026-12-11T12:52:50.000Z"
-  },
-  {
-   "id": "2752058b1bc4",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "La IA se queda rezagada en el trabajo: solo un 6% de empleados la usan a diario su entorno laboral",
-   "url": "https://elpais.com/economia/2026-12-11/la-ia-se-queda-rezagada-en-el-trabajo-solo-un-6-de-empleados-la-usan-a-diario-su-entorno-laboral.html",
-   "publicat": "2026-12-11T12:49:07.000Z"
-  },
-  {
-   "id": "9f12938a8a94",
-   "mitja": "elDiario.es",
-   "font": "eldiario-tec",
-   "icona": "/assets/premsa/eldiario-es.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Millones de pasaportes, incluidos los de Macron, Bill Gates o Angelina Jolie, a la vista en Internet por un fallo de seguridad",
-   "url": "https://www.eldiario.es/tecnologia/millones-pasaportes-incluidos-macron-bill-gates-angelina-jolie-vista-internet-fallo-seguridad_1_13729782.html",
-   "publicat": "2026-12-11T12:15:19.000Z"
-  },
-  {
-   "id": "4e6a00ce40b6",
-   "mitja": "Diario de Mallorca",
-   "font": "diariodemallorca-totes",
-   "icona": "/assets/premsa/diario-de-mallorca.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "España, a la cola de la OCDE en el uso con fines profesionales de la IA, pese a que el 72% de los adultos la utiliza",
-   "url": "https://www.diariodemallorca.es/economia/2026/12/11/espana-cola-ocde-fines-profesionales-137390747.html",
-   "publicat": "2026-12-11T12:07:24.000Z"
-  },
-  {
-   "id": "344348ac84e9",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Bill Gates prevé que en 2027 habrá ciberataques cada semana por el avance de la IA",
-   "url": "https://www.lavanguardia.com/vida/20261211/11706061/bill-gates-advierte-2027-habra-ciberataques-semana-avance-ia.html",
-   "publicat": "2026-12-11T11:52:33.000Z"
-  },
-  {
-   "id": "2781561fae84",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Un ingeniero de Google dimite por el descontrolado avance de la inteligencia artificial: “Incumplió su promesa de no desarrollar IA para armas autónomas”",
-   "url": "https://www.lavanguardia.com/neo/sociedad-neo/20261211/11706005/ingeniero-google-dimite-descontrolado-avance-inteligencia-artificial-desarrollar-ia-armas-autonomas.html",
-   "publicat": "2026-12-11T11:51:06.000Z"
-  },
-  {
-   "id": "7e9b490d1c40",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Dario Amodei, el hombre que nos asoma al cielo y al abismo",
-   "url": "https://www.lavanguardia.com/vida/20261211/11706022/dario-amodei-hombre-asoma-cielo-abismo.html",
-   "publicat": "2026-12-11T11:36:08.000Z"
-  },
-  {
-   "id": "f111e210d152",
-   "mitja": "El Nacional",
-   "font": "elnacional-oneconomia",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Iberdrola llança Energy AI Marketplace, una plataforma d'IA per al sector elèctric",
-   "url": "https://www.elnacional.cat/oneconomia/ca/empreses/iberdrola-llanca-energy-ai-marketplace-plataforma-ia-sector-electric_1738893_102.html",
-   "publicat": "2026-12-11T11:32:54.000Z"
   }
  ]
 }
