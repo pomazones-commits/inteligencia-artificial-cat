@@ -1,8 +1,19 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-18T16:31:08.452Z",
+ "actualitzat": "2026-12-18T17:14:57.483Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "cb17c41fe21c",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La IA acelera el cibercrimen y lo convierte en problema de seguridad nacional",
+   "url": "https://www.elperiodico.com/es/sociedad/20261218/ia-acelera-cibercimen-problema-seguridad-nacional-137646695",
+   "publicat": "2026-12-18T16:58:03.000Z"
+  },
   {
    "id": "3ccc9ab3b3ed",
    "mitja": "Cinco Días",
@@ -45,7 +56,9 @@
    "ambit": "catala",
    "titol": "Una IA guanya un concurs literari de Torredembarra: \"És el frau automatitzat global\"",
    "url": "https://www.3cat.cat/3catinfo/una-ia-guanya-un-concurs-literari-de-torredembarra-es-el-frau-automatitzat-global/noticia/3445638",
-   "publicat": "2026-12-18T14:00:09.000Z"
+   "publicat": "2026-12-18T14:00:09.000Z",
+   "noticia": "concurs-literari-torredembarra-desqualifica-guanyador-ia",
+   "noticiaTitol": "Un concurs literari de Torredembarra desqualifica el guanyador infantil: creu que era una IA"
   },
   {
    "id": "54d8f8bfbb36",
@@ -2706,28 +2719,6 @@
    "titol": "Educació supedita utilitzar la IA als centres de Secundària al fet que les famílies ho avalin",
    "url": "https://www.segre.com/ca/lleida/261211/educacio-supedita-utilitzar-ia-als-centres-secundaria-fet-les-families-ho-avalin_1427175.html",
    "publicat": "2026-12-11T17:44:55.000Z"
-  },
-  {
-   "id": "931f82a403ac",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Iberdrola lanza Energy AI Marketplace, una plataforma de inteligencia artificial para impulsar la transformación del sector eléctrico",
-   "url": "https://www.elperiodico.com/es/economia/20261211/iberdrola-lanza-energy-ai-marketplace-137404733",
-   "publicat": "2026-12-11T16:51:54.000Z"
-  },
-  {
-   "id": "b82497feb7db",
-   "mitja": "El Nacional",
-   "font": "elnacional-oneconomia",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Iberdrola llança Energy AI Marketplace per impulsar la IA en el sector elèctric",
-   "url": "https://www.elnacional.cat/oneconomia/ca/empreses/iberdrola-llanca-energy-ai-marketplace-impulsar-ia-sector-electric_1739124_102.html",
-   "publicat": "2026-12-11T16:41:07.000Z"
   }
  ]
 }
