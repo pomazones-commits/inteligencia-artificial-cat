@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-18T05:13:04.044Z",
+  "generat": "2026-12-18T05:14:25.709Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -56,7 +56,7 @@
       "programa": "L'altra ràdio",
       "estat": "ok",
       "audios": 60,
-      "sobre_ia": 0
+      "sobre_ia": 1
     },
     {
       "font": "rtve",
@@ -178,6 +178,23 @@
     }
   ],
   "candidats": [
+    {
+      "id": "rtve-17360032",
+      "emissora": "Ràdio 4",
+      "programa": "L'altra ràdio",
+      "programa_url": "https://www.rtve.es/play/audios/laltra-radio/",
+      "data": "2026-12-18",
+      "durada": "53 min",
+      "titol_original": "Paola, la radioaficionada amb veu sintètica i intel·ligència artificial",
+      "descripcio_original": "Tots els anys porten coses noves. I aquest any 2026 que està acabant ens ha portat els primers contactes a les bandes de radioaficionat amb veus sintètiques i intel·ligències artificials que operen estacions de radioaficionat. Aquest és el cas de la Paola, un agent d’intel·ligència artificial, dissenyat per automatitzar l’atenció als clients d’una empresa, que també apareix en alguna banda de radioafició, a Catalunya. Al programa escoltem algun del seus contactes recents.",
+      "descripcio_curta": false,
+      "ia_al_titol": true,
+      "url": "https://www.rtve.es/play/audios/laltra-radio/paola-radioaficionada-veu-sintetica-intel-ligencia-artificial/17360032/",
+      "reproductor": {
+        "tipus": "rtve",
+        "id": "17360032"
+      }
+    },
     {
       "id": "rtve-17365055",
       "emissora": "Ràdio 4",
