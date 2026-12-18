@@ -2,6 +2,18 @@ window.IA_RADAR = [
   {
     "place": "Barcelona",
     "category": "IA I SOCIETAT",
+    "date": "18.12.2026",
+    "title": "Barcelona suspèn durant un any les llicències per a nous centres de dades i empreses d'IA",
+    "summary": "L'Ajuntament vol fer un pla d'usos que digui on es poden instal·lar, amb quina mida i quina potència. Queden fora de la suspensió l'entorn del Barcelona Supercomputing Center i els projectes considerats estratègics.",
+    "detail": "Els centres de dades i les instal·lacions que fan funcionar la intel·ligència artificial necessiten molta electricitat i aigua i edificis molt grans. A Barcelona, fins ara, l'Ajuntament no tenia cap eina urbanística específica per decidir on es podien instal·lar i en quines condicions: havia de tramitar cada projecte que li arribava.\n\nSegons informa betevé, el govern de Jaume Collboni ha aprovat per decret una suspensió de llicències, publicada al Butlletí Oficial de la Província de Barcelona, que impedeix durant un any obrir a tota la ciutat noves empreses de processament i allotjament de dades i instal·lacions que acullin infraestructura tecnològica per processar i emmagatzemar informació. La mesura no afecta només les empreses d'IA, sinó tots els centres de dades. Hi ha tres excepcions: l'àmbit on hi ha el Barcelona Supercomputing Center, la Rambla, on ja hi havia una suspensió general d'activitats, i els projectes que una taula institucional de foment dels centres de dades consideri estratègics. La tinenta d'alcaldia d'Urbanisme, Laia Bonet, ha dit que l'objectiu és «evitar la barra lliure» i que «no és anar en contra de la tecnologia».\n\nDurant aquest any, l'Ajuntament ha de redactar un pla d'usos que fixi on es poden ubicar aquestes instal·lacions, quina mida i quina potència poden tenir i en quines condicions, perquè siguin compatibles amb els habitatges del voltant. El consistori argumenta que un creixement sense control podria perjudicar els veïns. La decisió arriba en un moment de molt interès inversor pel sector a Catalunya i pocs dies després que la tecnològica vietnamita FPT anunciés que obrirà un centre d'IA a la ciutat.\n\nLa informació de betevé no aclareix si el projecte d'FPT, que és una oficina i no pas un centre de dades, queda afectat per la suspensió, ni quins projectes en tràmit hi poden quedar aturats. Tampoc no se sap encara quins criteris farà servir la taula institucional per decidir quins projectes són estratègics i poden tirar endavant durant aquest any.",
+    "source": "betevé",
+    "url": "https://beteve.cat/politica/barcelona-veta-noves-empreses-ia-elabora-pla-usos",
+    "image": "./assets/barcelona-suspen-llicencies-centres-dades-empreses-ia-20261218.jpg",
+    "slug": "barcelona-suspen-llicencies-centres-dades-empreses-ia"
+  },
+  {
+    "place": "Barcelona",
+    "category": "IA I SOCIETAT",
     "date": "17.12.2026",
     "title": "El Col·legi de l'Advocacia de Barcelona alerta de recursos de 150 pàgines fets amb IA",
     "summary": "La degana, Cristina Vallejo, diu que l'abús de la IA ha disparat les queixes i que el col·legi aprovarà una guia de bones pràctiques el primer trimestre del 2027.",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://alicanteplaza.es/alicanteplaza/innovacion-alicante/el-cenid-la-ua-y-la-umh-presentan-sus-avances-en-ia-para-impulsar-el-uso-digital-del-valenciano-de-proximidad",
     "image": "./assets/universitats-alacant-elx-eines-ia-valencia-20261215.jpg",
     "slug": "universitats-alacant-elx-eines-ia-valencia"
-  },
-  {
-    "place": "Catalunya",
-    "category": "IA I SOCIETAT",
-    "date": "14.12.2026",
-    "title": "Sorli inverteix 4,5 milions en balances amb IA i caixes d'autocobrament",
-    "summary": "La cadena de supermercats catalana digitalitza les botigues amb etiquetes electròniques i pantalles, i diu que la IA també li va servir per passar la plantilla a cinc dies de feina.",
-    "detail": "Els supermercats són un dels llocs on la IA arriba de manera més discreta: en la previsió de comandes, en els preus i en els horaris de la plantilla. El Grup Sorli, empresa familiar catalana amb més d'un segle d'història, més de 2.300 treballadors a Catalunya i 106 supermercats, a més de centres esportius Sorlisport, cafeteries, gasolineres i un hotel, ha fet públic un pla per digitalitzar la seva xarxa de botigues.\n\nSegons informa VIA Empresa a partir d'un comunicat de la companyia, la inversió és de 4,5 milions d'euros i inclou balances amb IA, etiquetes electròniques de preus, caixes d'autocobrament i pantalles digitals. L'empresa diu que el pla vol millorar l'experiència del client i l'eficiència i reduir l'impacte ambiental, i que una de les idees és alliberar el personal de tasques repetitives, com canviar a mà les etiquetes dels preus, perquè pugui dedicar més temps als clients. A més, Sorli explica que la IA li va servir per optimitzar els horaris del nou calendari laboral, que des del juny ha reduït la setmana de feina de sis a cinc dies a totes les botigues, i que això va accelerar un projecte que havia començat un any abans.\n\nÉs un cas d'adopció de la IA en una empresa catalana de distribució de mida mitjana, lluny dels grans grups internacionals, i amb un ús que toca alhora la botiga i l'organització de la feina. La reducció de la setmana laboral és, a més, una resposta a la dificultat del comerç per trobar i retenir personal.\n\nLa informació surt de l'empresa i deixa moltes preguntes sense resposta: com repartirà la inversió, en quants establiments i amb quin calendari, què fan exactament les balances amb IA (normalment, reconèixer la fruita i la verdura sense que el client hagi de buscar el codi) ni quin efecte tindran les caixes d'autocobrament en els llocs de feina. Tampoc no s'han publicat dades sobre l'estalvi o els resultats de l'eina d'horaris.",
-    "source": "VIA Empresa",
-    "url": "https://www.viaempresa.cat/economia/sorli-inverteix-45-milions-euros-en-ia-confirma-salt-cap-supermercat-futur_2244842_102.html",
-    "image": "./assets/sorli-inverteix-ia-balances-supermercats-20261214.jpg",
-    "slug": "sorli-inverteix-ia-balances-supermercats"
   }
 ];
