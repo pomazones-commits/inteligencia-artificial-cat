@@ -1,8 +1,63 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-18T13:14:04.617Z",
+ "actualitzat": "2026-12-18T16:31:08.452Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "3ccc9ab3b3ed",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Micron se desploma en Bolsa tras decepcionar con sus previsiones y reabre dudas con la IA",
+   "url": "https://cincodias.elpais.com/companias/2026-12-18/micron-se-desploma-en-bolsa-tras-decepcionar-con-sus-previsiones-y-reabre-dudas-con-la-ia.html",
+   "publicat": "2026-12-18T15:57:20.000Z"
+  },
+  {
+   "id": "4ef40ec22de4",
+   "mitja": "Valencia Plaza",
+   "font": "valenciaplaza",
+   "icona": "/assets/premsa/valencia-plaza.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Comunitat Valenciana | Presentan ValencianIA, un proyecto que impulsa el futuro digital del valenciano con la IA",
+   "url": "https://valenciaplaza.com/valenciaplaza/comunitat-valenciana1/presentan-valenciania-un-proyecto-que-impulsa-el-futuro-digital-del-valenciano-con-la-ia",
+   "publicat": "2026-12-18T15:10:31.000Z"
+  },
+  {
+   "id": "66db8c1b1fc3",
+   "mitja": "Nació Digital",
+   "font": "naciodigital-totes",
+   "icona": "/assets/premsa/nacio-digital.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Què està passant amb els ciberatacs? «És una guerra, i la IA ens l'està guanyant»",
+   "url": "https://naciodigital.cat/societat/que-esta-passant-amb-els-ciberatacs-es-una-guerra-i-la-ia-ens-lesta-guanyant.html",
+   "publicat": "2026-12-18T14:59:48.000Z"
+  },
+  {
+   "id": "0bb797c4cf80",
+   "mitja": "3CatInfo",
+   "font": "3catinfo",
+   "icona": "/assets/premsa/3catinfo.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Una IA guanya un concurs literari de Torredembarra: \"És el frau automatitzat global\"",
+   "url": "https://www.3cat.cat/3catinfo/una-ia-guanya-un-concurs-literari-de-torredembarra-es-el-frau-automatitzat-global/noticia/3445638",
+   "publicat": "2026-12-18T14:00:09.000Z"
+  },
+  {
+   "id": "54d8f8bfbb36",
+   "mitja": "Información",
+   "font": "informacion-totes",
+   "icona": "/assets/premsa/informacion.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La Fundación prohíbe la inteligencia artificial en el concurso del logotipo del Centenario de las Hogueras",
+   "url": "https://www.informacion.es/alicante/2026/12/18/fundacion-prohibe-inteligencia-artificial-concurso-logotipo-centenario-hogueras-137640300.html",
+   "publicat": "2026-12-18T13:48:06.000Z"
+  },
   {
    "id": "52d06c667e4c",
    "mitja": "Alicante Plaza",
@@ -375,6 +430,17 @@
    "ambit": "estatal",
    "titol": "Cómo crear un correo electrónico para tu Dot de ChatGPT y qué puedes hacer con él",
    "url": "https://cincodias.elpais.com/smartlife/lifestyle/2026-12-17/como-crear-un-correo-electronico-para-tu-dot-de-chatgpt-y-que-puedes-hacer-con-el.html",
+   "publicat": "2026-12-17T16:00:00.000Z"
+  },
+  {
+   "id": "4623d6a84a1a",
+   "mitja": "Última Hora",
+   "font": "ultimahora-totes",
+   "icona": "/assets/premsa/ultima-hora.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "homming analiza los riesgos de desarrollar aplicaciones propias de gestión inmobiliaria con inteligencia artificial",
+   "url": "https://www.ultimahora.es/noticias/comunicados-empresariales/2026/12/17/2772843/homming-analiza-riesgos-desarrollar-aplicaciones-propias-gestion-inmobiliaria-inteligencia-artificial.html",
    "publicat": "2026-12-17T16:00:00.000Z"
   },
   {
@@ -2662,72 +2728,6 @@
    "titol": "Iberdrola llança Energy AI Marketplace per impulsar la IA en el sector elèctric",
    "url": "https://www.elnacional.cat/oneconomia/ca/empreses/iberdrola-llanca-energy-ai-marketplace-impulsar-ia-sector-electric_1739124_102.html",
    "publicat": "2026-12-11T16:41:07.000Z"
-  },
-  {
-   "id": "33d115ef7992",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Apple HomeView da la sorpresa: ya permite usar ChatGPT, Gemini o Claude en vez de Siri",
-   "url": "https://cincodias.elpais.com/smartlife/gadgets/2026-12-11/apple-homeview-chatgpt-gemini-claude-no-siri.html",
-   "publicat": "2026-12-11T16:00:00.000Z"
-  },
-  {
-   "id": "cf4b6f8d56ca",
-   "mitja": "elDiario.es",
-   "font": "eldiario-tec",
-   "icona": "/assets/premsa/eldiario-es.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "La IA conquista el día a día pero se atasca en el trabajo, según la OCDE",
-   "url": "https://www.eldiario.es/tecnologia/ia-conquista-dia-dia-atasca-trabajo-ocde_1_13730754.html",
-   "publicat": "2026-12-11T15:49:49.000Z"
-  },
-  {
-   "id": "e51a3066632d",
-   "mitja": "El Periódico",
-   "font": "elperiodico-tec",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Com eliminar Muse de WhatsApp: aquestes són les dues maneres de desconnectar el nou assistent personal de Meta",
-   "url": "https://www.elperiodico.cat/tecnologia/20261211/com-eliminar-muse-de-whatsapp-137400406",
-   "publicat": "2026-12-11T15:38:27.000Z"
-  },
-  {
-   "id": "952f6bd21a1c",
-   "mitja": "elDiario.es",
-   "font": "eldiario-tec",
-   "icona": "/assets/premsa/eldiario-es.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Un ciberataque ralentiza los sistemas de la Organización Nacional de Trasplantes",
-   "url": "https://www.eldiario.es/tecnologia/ciberataque-ralentiza-sistemas-organizacion-nacional-trasplantes_1_13730651.html",
-   "publicat": "2026-12-11T14:51:26.000Z"
-  },
-  {
-   "id": "9b6a10e04a69",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Vapor Panda despliega una de las mayores campañas de espionaje global con un 'framework' de agentes de IA",
-   "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/11/2768149/vapor-panda-despliega-las-mayores-campanas-espionaje-global-framework-agentes-ia.html",
-   "publicat": "2026-12-11T14:49:44.000Z"
-  },
-  {
-   "id": "3e5268fcd7b3",
-   "mitja": "El Nacional",
-   "font": "elnacional-totes",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Dario Amodei, Persona de l'Any per a TIME, adverteix sobre la IA: \"Les coses empitjoraran un temps\"",
-   "url": "https://www.elnacional.cat/ca/tecnologia/dario-amodei-es-persona-any-time-adverteix-sobre-ia-coses-empitjoraran-durant-temps_1739019_102.html",
-   "publicat": "2026-12-11T14:00:00.000Z"
   }
  ]
 }
