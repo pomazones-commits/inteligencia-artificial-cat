@@ -1,32 +1,33 @@
 window.IA_REFLEXIO_DIARIA = {
-  "date": "2026-12-17",
-  "title": "Qui té la mà a l'interruptor",
-  "dek": "Avui la IA ha guanyat interruptors per apagar-la en programes i escoles, i alhora s'ha vist com costa aturar-la allà on més pesa: als tribunals, a les exportacions de xips i a les armes.",
+  "date": "2026-12-18",
+  "title": "Més resultats dels que podem comprovar",
+  "dek": "Avui la IA ha produït demostracions, hipòtesis i alertes a un ritme que ningú no dona l'abast de verificar, i la pregunta del dia ha estat qui fa les comprovacions.",
   "body": [
-    "El dia ha deixat una paraula repetida: apagar. Adobe permetrà desactivar amb un sol interruptor la IA generativa de Photoshop i Lightroom després de les queixes dels fotògrafs. Google, per tancar el cas amb la FTC, deixarà que les escoles dels Estats Units facin servir el cercador sense les funcions d'IA, una cosa que fins ara deia que no es podia fer. I el papa Lleó XIV ha demanat prohibir les armes autònomes, els sistemes que poden acabar decidint qui viu i qui mor. Són tres escales molt diferents de la mateixa pregunta: qui pot dir que no a la IA, i on.",
-    "La novetat real és que aquest «no» ja no és només una reivindicació, sinó una funció que les empreses han hagut d'incloure en els seus productes, per pressió dels clients o d'un regulador. Però no tot el que es desactiva desapareix. Un estudi de Georgia Tech presentat a NeurIPS mostra que, en una de cada vuit proves, un fet que l'usuari havia demanat oblidar a un assistent es pot reconstruir a partir de les imatges que conserva. Apagar una funció és més fàcil que esborrar el que la màquina ja ha après de nosaltres.",
-    "On l'interruptor no és tècnic, sinó humà, el dia ha dut dos avisos des de Catalunya. El Tribunal Català de Contractes del Sector Públic ha desestimat el recurs d'una empresa de Tarragona que portava enganxada la frase d'un assistent, «Te propongo esta redacción, más clara», i ha recordat que fer servir la IA no és cap falta, però que cal revisar-ne el resultat. Hores després, el Col·legi de l'Advocacia de Barcelona ha alertat de recursos de 150 pàgines i de sentències inventades, i prepara una guia que farà de la supervisió humana una obligació professional.",
-    "En canvi, allà on hi ha més diners en joc, ningú no sembla tenir la mà a l'interruptor. Anthropic negocia 17.000 milions de dòlars per comprar xips de Nvidia, Cyera n'ha aconseguit 1.000 milions per vigilar què fan els agents d'IA a les empreses, i al Senat dels Estats Units el secretari de Comerç ha hagut de justificar per què va trigar més d'un any a vetar Megaspeed mentre li arribaven equips amb xips de Nvidia. Un estudi presentat a ICML afegeix un altre senyal: les empreses expliquen cada vegada menys el biaix i el cost ambiental dels seus models. I quatre antics investigadors d'OpenAI i Anthropic declaren sota jurament que la competència va pesar més que les salvaguardes.",
-    "El contrapunt ha arribat de la ciència. A Cornell, un model va predir que un compost de platí, plom i bismut seria superconductor a 2,93 kelvin, i el laboratori ho ha confirmat a 2,98. És un recordatori que la IA és més valuosa quan algú pot comprovar què ha fet. Demà caldrà mirar si els interruptors d'Adobe i Google s'estenen a altres empreses, com avança la investigació del Congrés sobre els xips desviats i si la guia de l'advocacia barcelonina inspira altres col·legis. La pregunta del dia, però, ja és clara: poder apagar la IA comença a ser un dret, i encara no sabem fins on arriba."
+    "La revista Science ha triat la IA aplicada a les matemàtiques com l'avenç científic de l'any, però amb una advertència que val per a tot el dia: moltes de les demostracions encara no s'han verificat i costen molt d'entendre. La resta de l'edició ha anat repetint la mateixa idea per camins diferents. Anthropic ha publicat centenars d'hipòtesis de biologia fetes per Claude, cap de confirmada al laboratori, i ofereix 100 milions perquè altres les provin. I un investigador de la Universitat Tsinghua diu que GPT-6.3 Astra li va trobar en unes deu hores un atac nou al xifratge de corbes el·líptiques, comprovat en part amb un programa i encara no del tot per cap persona.",
+    "El que hi ha de nou no és que la IA s'equivoqui, sinó que produeix més del que podem revisar. L'atac de Tsinghua, per exemple, és ara com ara més lent que els mètodes que ja es coneixien i no posa en perill cap cartera de Bitcoin: el risc no és el resultat, sinó la velocitat a què arribaran els següents. La mateixa asimetria apareix girada en una altra notícia: dues anàlisis fetes amb IA han revisat uns nou milions d'articles científics i n'han assenyalat 740 amb dades que semblen generades per ordinador. Les eines que acceleren la ciència també serveixen per auditar-la, però aquestes alertes tampoc no s'han comprovat a mà.",
+    "El problema es fa més greu quan qui ha de comprovar no pot entrar. L'informe de Transluce explica que els grans laboratoris no deixen que avaluadors independents provin a fons si els seus xatbots agreugen crisis de salut mental o addiccions. El mateix dia, la demanda de la família d'un home que es va suïcidar contra l'empresa de Grok posa un nom a aquest buit. I Amazon i Microsoft s'han afegit al pacte voluntari de la Casa Blanca, que preveu auditors externs però cap regulador ni cap sanció: la verificació, un cop més, queda en mans de qui ha de ser verificat.",
+    "Des de casa, la mateixa història té una escala petita i molt clara. Un concurs literari de Torredembarra ha desqualificat el guanyador de la categoria infantil, un premi de 150 euros, perquè l'organització creu que el relat i les respostes eren obra d'una IA. No ho van resoldre els detectors, que no són fiables, sinó la suma d'indicis i unes quantes preguntes fetes per persones. Fins i tot quan sembla que la tecnologia ho pot comprovar tot, l'última paraula continua depenent de qui té temps i criteri per mirar-s'ho.",
+    "No tot el dia ha anat d'aquí. Hi ha hagut ciència sòlida i ben verificada: el mètode de Penn que simula assajos clínics amb dades de quatre hospitals, publicat a The Lancet Digital Health, o l'estudi de Nature Climate Change que calcula que, segons com es reguli, la IA pot fer pujar fins a un 11% les emissions acumulades de CO₂ fins al 2040 o reduir-les una mica. I Barcelona ha suspès un any les llicències per a nous centres de dades. Però fins i tot aquestes peces parlen de decidir amb dades abans que la tecnologia decideixi per nosaltres.",
+    "Ahir parlàvem de qui té la mà a l'interruptor; avui la pregunta és qui té els ulls per comprovar. Caldrà veure, els pròxims dies, si les revistes que han rebut els avisos sobre dades generades confirmen els casos, si algú independent pot revisar de debò l'atac fet amb Astra i si alguna de les hipòtesis de Claude supera la prova del laboratori. Són tres termòmetres del mateix fenomen: la capacitat de produir resultats creix més de pressa que la de saber si són bons."
   ],
   "signals": [
     {
-      "title": "Adobe deixarà desactivar la IA generativa a Photoshop i Lightroom després de les queixes dels fotògrafs",
-      "slug": "adobe-permet-desactivar-ia-generativa-photoshop-lightroom"
+      "title": "La revista Science tria la IA aplicada a les matemàtiques com l'avenç científic de l'any",
+      "slug": "science-avenc-any-2026-ia-matematiques"
     },
     {
-      "title": "Google pagarà 1.000 milions de dòlars per haver ofert Gemini a menors sense permís dels pares",
-      "slug": "google-paga-1000-milions-ftc-gemini-menors-escoles"
+      "title": "Un investigador idea amb GPT-6.3 Astra un atac nou al xifratge de Bitcoin, encara inviable",
+      "slug": "gpt-63-astra-atac-xifratge-corbes-elliptiques-tsinghua"
     },
     {
-      "title": "Una empresa de Tarragona presenta un recurs amb una frase oblidada d'un assistent d'IA",
-      "slug": "tribunal-contractes-recurs-empresa-tarragona-frase-ia"
+      "title": "Dues anàlisis amb IA assenyalen 740 articles científics amb dades que semblen generades per ordinador",
+      "slug": "ia-detecta-740-articles-dades-generador-aleatori"
     },
     {
-      "title": "El Senat dels EUA pregunta per què Comerç va trigar més d'un any a vetar Megaspeed",
-      "slug": "senat-eua-lutnick-megaspeed-xips-nvidia"
+      "title": "Els grans laboratoris d'IA no deixen que avaluadors independents provin la seguretat dels seus xatbots",
+      "slug": "laboratoris-ia-avaluadors-independents-xatbots-transluce"
     }
   ],
   "read": "3 MIN",
-  "words": 518
+  "words": 602
 };
