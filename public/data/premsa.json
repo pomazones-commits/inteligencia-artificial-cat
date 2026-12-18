@@ -1,8 +1,74 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-18T05:14:28.764Z",
+ "actualitzat": "2026-12-18T09:13:55.216Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "c5b575fb63ec",
+   "mitja": "Valencia Plaza",
+   "font": "valenciaplaza",
+   "icona": "/assets/premsa/valencia-plaza.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Mercados | Las valencianas Substrate AI, cotizada de BME Growth, y Nextbit, impulsada por Lanzadera, se alían",
+   "url": "https://valenciaplaza.com/valenciaplaza/bolsas/las-valencianas-substrate-ai-cotizada-de-bme-growth-y-nextbit-impulsada-por-lanzadera-se-alian",
+   "publicat": "2026-12-18T08:58:05.000Z"
+  },
+  {
+   "id": "d9fea088e85f",
+   "mitja": "Información",
+   "font": "informacion",
+   "icona": "/assets/premsa/informacion.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La inteligencia artificial se adentra en los grandes enigmas matemáticos y protagoniza el avance científico del año, según Science",
+   "url": "https://www.informacion.es/tendencias21/2026/12/18/inteligencia-artificial-adentra-grandes-enigmas-137626714.html",
+   "publicat": "2026-12-18T08:40:07.000Z"
+  },
+  {
+   "id": "b42a8f00162b",
+   "mitja": "Las Provincias",
+   "font": "lasprovincias",
+   "icona": "/assets/premsa/las-provincias.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Un nuevo método comprime la memoria de los modelos de inteligencia artificial sin sacrificar su precisión lingüística",
+   "url": "https://www.lasprovincias.es/tecnologia/nuevo-metodo-comprime-memoria-rlt_arx-20261218071223-nt.html",
+   "publicat": "2026-12-18T07:25:23.000Z"
+  },
+  {
+   "id": "51c75c136921",
+   "mitja": "El Nacional",
+   "font": "elnacional-oneconomia",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Una empresa del Vietnam tria Barcelona per instal·lar un 'hub' d'IA",
+   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/empresa-vietnam-tria-barcelona-installar-hub-ia_1742151_102.html",
+   "publicat": "2026-12-18T06:58:18.000Z"
+  },
+  {
+   "id": "b7cdd5424bfd",
+   "mitja": "Ara",
+   "font": "ara",
+   "icona": "/assets/premsa/ara.svg",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "“El món ha canviat molt amb dos mesos”: la revolució de la IA en les matemàtiques, avenç científic de l’any",
+   "url": "https://www.ara.cat/ciencia-medi-ambient/mon-canviat-mesos-revolucio-ia-matematiques-avenc-cientific-l-any_1_5946568.html",
+   "publicat": "2026-12-18T06:02:43.000Z"
+  },
+  {
+   "id": "0c3fe8fdde74",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La acusada de disparar contra la casa de Rihanna consultó a ChatGPT cómo sobrevivir a un tiroteo",
+   "url": "https://www.elperiodico.com/es/ocio-y-cultura/20261218/acusada-disparar-casa-rihanna-consulto-137621119",
+   "publicat": "2026-12-18T06:00:49.000Z"
+  },
   {
    "id": "baa3e56957d0",
    "mitja": "Regió7",
@@ -1114,7 +1180,7 @@
   {
    "id": "f505d6c1162f",
    "mitja": "El Nacional",
-   "font": "elnacional-totes",
+   "font": "elnacional",
    "icona": "/assets/premsa/el-nacional.webp",
    "llengua": "ca",
    "ambit": "catala",
@@ -2708,72 +2774,6 @@
    "publicat": "2026-12-11T10:30:00.000Z",
    "noticia": "apple-homeview-chatgpt-claude-gemini",
    "noticiaTitol": "La pantalla domèstica d'Apple ja deixa parlar amb ChatGPT, Claude i Gemini"
-  },
-  {
-   "id": "5cb41e458972",
-   "mitja": "Información",
-   "font": "informacion-totes",
-   "icona": "/assets/premsa/informacion.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Este es el número del Gordo de la Lotería de Navidad 2026 que elige ChatGPT: solo se vende en dos puntos de España, uno \"cerca\" de Alicante, y no está disponible online",
-   "url": "https://www.informacion.es/sociedad/2026/12/11/numero-gordo-navidad-2026-chatgpt-estadisticas-02695-alicante-137383424.html",
-   "publicat": "2026-12-11T10:22:27.000Z"
-  },
-  {
-   "id": "a190b7cf191e",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "IA y menstruación: perpetúa mitos y utiliza fuentes de aplicaciones comerciales y redes sociales",
-   "url": "https://www.lavanguardia.com/vida/verificacion/20261211/11705877/ia-menstruacion-perpetua-mitos-utiliza-fuentes-aplicaciones-comerciales-redes-sociales.html",
-   "publicat": "2026-12-11T10:11:39.000Z"
-  },
-  {
-   "id": "afc6496caafc",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Nvidia sorprende con un giro de su modelo de negocio hacia el alquiler de chips que impacta en sus cuentas",
-   "url": "https://elpais.com/economia/2026-12-11/nvidia-sorprende-con-un-giro-de-su-modelo-de-negocio-hacia-el-alquiler-de-chips-que-impacta-en-sus-cuentas.html",
-   "publicat": "2026-12-11T09:53:56.000Z"
-  },
-  {
-   "id": "bd68fcf4e87e",
-   "mitja": "El País",
-   "font": "elpais-tec",
-   "icona": "/assets/premsa/el-pais.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Dario Amodei, de Anthropic, persona del año de la revista ‘Time’",
-   "url": "https://elpais.com/tecnologia/2026-12-11/dario-amodei-de-anthropic-persona-del-ano-de-la-revista-time.html",
-   "publicat": "2026-12-11T09:50:08.000Z"
-  },
-  {
-   "id": "2b63077e8a96",
-   "mitja": "Información",
-   "font": "informacion",
-   "icona": "/assets/premsa/informacion.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "El Ayuntamiento de Elda y Fobesa desarrollan un chatbot de WhatsApp para solicitar citas para la recogida gratuita de enseres de una manera más rápida y sencilla las 24 horas del día",
-   "url": "https://www.informacion.es/la-cronica-de-elda/2026/12/11/ayuntamiento-elda-fobesa-desarrollan-chatbot-137382799.html",
-   "publicat": "2026-12-11T09:39:27.000Z"
-  },
-  {
-   "id": "279364550a9b",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La advertencia de un hospital de Girona a los buscadores de setas que utilizan la inteligencia artificial para identificar especies: \"No siempre acierta\"",
-   "url": "https://www.elperiodico.com/es/sociedad/20261211/advertencia-hospital-girona-buscadores-setas-137382432",
-   "publicat": "2026-12-11T09:27:09.000Z"
   }
  ]
 }
