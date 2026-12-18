@@ -1,6 +1,6 @@
 {
  "nota": "GENERAT per automation/scripts/recull-videos.mjs (workflow videos.yml). No l'editis a mà: per treure un vídeo, posa'n l'identificador a \"exclou\" d'automation/video-channels.json.",
- "actualitzat": "2026-12-18T09:12:57.275Z",
+ "actualitzat": "2026-12-18T09:16:40.427Z",
  "canals": 19,
  "videos": [
   {
@@ -167,7 +167,10 @@
    "idioma": "en",
    "publicat": "2026-12-17T17:24:23.000Z",
    "descripcio": "Since we recorded our last episode, our biology team’s work with Claude has picked up pace. Our producer caught up with the team ahead of a big announcement. What do you want to know about AI? Send your questions to podcast@anthropic.com. https://anthropic.com/podcast/the-latest-from-our-biology-tea",
-   "miniatura": "/assets/videos/mY9lemOtqmU.jpg"
+   "miniatura": "/assets/videos/mY9lemOtqmU.jpg",
+   "noticia": "anthropic-claude-conjectures-hipotesis-biologia",
+   "noticiaTitol": "Anthropic publica centenars d'hipòtesis de biologia fetes per Claude i ofereix 100 milions per provar-les",
+   "resum": "Vídeo d'Anthropic en què l'equip de biologia de l'empresa presenta la seva feina més recent, publicat el mateix dia que el catàleg Claude Conjectures. Explica el projecte des del punt de vista de l'empresa que l'impulsa. En anglès."
   },
   {
    "id": "G1H8vT13WVM",
@@ -3015,6 +3018,22 @@
    "peca": "tribuna/victor-martinez-gil-uab-per-primera-vegada-sembla-que-algu-ens-respon-i-aixo-es",
    "pecaTitol": "Víctor Martínez-Gil (UAB): «Per primera vegada, sembla que algú ens respon, i això és el que ens espanta»",
    "resum": "Conferència de la investigadora en robòtica i escriptora Carme Torras a l'Institut d'Estudis Catalans sobre com es troben la ciència i la ficció en la robòtica actual. Dona context a la tradició literària catalana que ha imaginat éssers artificials i que l'entrevista ressegueix."
+  },
+  {
+   "id": "MRq5NzBXfXE",
+   "titol": "Lutnick testimony: Shutdown requirement for chips in China coming, predicts Alice Huang indictment",
+   "canal": "USA TODAY",
+   "canalId": "UCP6HGa63sBC7-KHtkme-p-g",
+   "canalUrl": "https://www.youtube.com/@USATODAY",
+   "grup": "relacionat",
+   "categoria": "maquinari",
+   "idioma": "en",
+   "publicat": "2026-12-18T09:16:40.427Z",
+   "descripcio": "Commerce Secretary Howard Lutnick told a Senate committee software requirements for companies could include requirements ...",
+   "miniatura": "/assets/videos/MRq5NzBXfXE.jpg",
+   "noticia": "lutnick-xips-ia-inutilitzar-distancia-xina",
+   "noticiaTitol": "Washington vol que els xips d'IA es desactivin sols si arriben a la Xina",
+   "resum": "Peça d'USA TODAY sobre la compareixença de Howard Lutnick al Senat, en què el secretari de Comerç anuncia que exigirà apagar els xips que arribin a la Xina i preveu la imputació d'Alice Huang. En anglès."
   }
  ]
 }
