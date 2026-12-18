@@ -1,8 +1,24 @@
 {
  "nota": "GENERAT per automation/scripts/recull-videos.mjs (workflow videos.yml). No l'editis a mà: per treure un vídeo, posa'n l'identificador a \"exclou\" d'automation/video-channels.json.",
- "actualitzat": "2026-12-18T05:57:06.497Z",
+ "actualitzat": "2026-12-18T09:12:57.275Z",
  "canals": 19,
  "videos": [
+  {
+   "id": "410sYc5eDY4",
+   "titol": "Mistral 5 Nano and Flash, aka the NemoChonks are Here",
+   "canal": "Fahd Mirza",
+   "canalId": "UCPix8N6PMRI4KzgyjuZeF0g",
+   "canalUrl": "https://www.youtube.com/@fahdmirza",
+   "grup": "relacionat",
+   "categoria": "altres",
+   "idioma": "en",
+   "publicat": "2026-12-18T05:57:06.497Z",
+   "descripcio": "Mistral 5 Flash Preview, NemoChonk family, delivers the balance of frontier intelligence, speed, and cost for production AI ...",
+   "miniatura": "/assets/videos/410sYc5eDY4.jpg",
+   "noticia": "mistral-nano-flash-5-models-oberts",
+   "noticiaTitol": "Mistral presenta dos models oberts per competir amb els xinesos",
+   "resum": "Primera ullada del divulgador Fahd Mirza als dos models oberts que Mistral acaba de publicar, Nano i Flash 5. Segons la descripció, repassa què ofereixen en intel·ligència, velocitat i cost. En anglès."
+  },
   {
    "id": "c0lNaI0BaUM",
    "titol": "Access your dot on Apple Watch",
@@ -2065,6 +2081,22 @@
    "resum": "Vídeo de presentació oficial de Google DeepMind del nou Project Genie, que ara funciona amb Genie 4. Segons la descripció del canal, mostra com es converteixen idees en mons per explorar i compartir directament des del navegador."
   },
   {
+   "id": "XHiIz450Bs8",
+   "titol": "Bringing AI to Phones: Accessible Artificial Intelligence | MIT CSAIL Graduate Student Irene Tenison",
+   "canal": "MIT CSAIL Alliances",
+   "canalId": "UCfplsUBZ2IZitni1qzsjnRQ",
+   "canalUrl": "https://www.youtube.com/@CSAIL_Alliances",
+   "grup": "relacionat",
+   "categoria": "altres",
+   "idioma": "en",
+   "publicat": "2026-11-18T05:57:06.497Z",
+   "descripcio": "Was wäre, wenn leistungsstarke KI-Modelle direkt auf Ihrem Laptop oder Smartphone laufen könnten, anstatt auf riesige, weit ...",
+   "miniatura": "/assets/videos/XHiIz450Bs8.jpg",
+   "noticia": "mit-lars-ajustar-models-ia-dispositius-petits",
+   "noticiaTitol": "Un mètode del MIT redueix la memòria necessària per ajustar models d'IA en aparells petits",
+   "resum": "Vídeo del laboratori CSAIL del MIT en què la doctoranda Irene Tenison, primera autora del mètode LARS, explica la seva recerca per fer funcionar models d'IA potents directament en ordinadors portàtils i mòbils. Dona context a l'objectiu del treball."
+  },
+  {
    "id": "ZR4v1c4CClc",
    "titol": "Microsoft Ignite: Opening Keynote 2026",
    "canal": "Microsoft",
@@ -2983,38 +3015,6 @@
    "peca": "tribuna/victor-martinez-gil-uab-per-primera-vegada-sembla-que-algu-ens-respon-i-aixo-es",
    "pecaTitol": "Víctor Martínez-Gil (UAB): «Per primera vegada, sembla que algú ens respon, i això és el que ens espanta»",
    "resum": "Conferència de la investigadora en robòtica i escriptora Carme Torras a l'Institut d'Estudis Catalans sobre com es troben la ciència i la ficció en la robòtica actual. Dona context a la tradició literària catalana que ha imaginat éssers artificials i que l'entrevista ressegueix."
-  },
-  {
-   "id": "410sYc5eDY4",
-   "titol": "Mistral 5 Nano and Flash, aka the NemoChonks are Here",
-   "canal": "Fahd Mirza",
-   "canalId": "UCPix8N6PMRI4KzgyjuZeF0g",
-   "canalUrl": "https://www.youtube.com/@fahdmirza",
-   "grup": "relacionat",
-   "categoria": "altres",
-   "idioma": "en",
-   "publicat": "2026-12-18T05:57:06.497Z",
-   "descripcio": "Mistral 5 Flash Preview, NemoChonk family, delivers the balance of frontier intelligence, speed, and cost for production AI ...",
-   "miniatura": "/assets/videos/410sYc5eDY4.jpg",
-   "noticia": "mistral-nano-flash-5-models-oberts",
-   "noticiaTitol": "Mistral presenta dos models oberts per competir amb els xinesos",
-   "resum": "Primera ullada del divulgador Fahd Mirza als dos models oberts que Mistral acaba de publicar, Nano i Flash 5. Segons la descripció, repassa què ofereixen en intel·ligència, velocitat i cost. En anglès."
-  },
-  {
-   "id": "XHiIz450Bs8",
-   "titol": "Bringing AI to Phones: Accessible Artificial Intelligence | MIT CSAIL Graduate Student Irene Tenison",
-   "canal": "MIT CSAIL Alliances",
-   "canalId": "UCfplsUBZ2IZitni1qzsjnRQ",
-   "canalUrl": "https://www.youtube.com/@CSAIL_Alliances",
-   "grup": "relacionat",
-   "categoria": "altres",
-   "idioma": "en",
-   "publicat": "2026-11-18T05:57:06.497Z",
-   "descripcio": "Was wäre, wenn leistungsstarke KI-Modelle direkt auf Ihrem Laptop oder Smartphone laufen könnten, anstatt auf riesige, weit ...",
-   "miniatura": "/assets/videos/XHiIz450Bs8.jpg",
-   "noticia": "mit-lars-ajustar-models-ia-dispositius-petits",
-   "noticiaTitol": "Un mètode del MIT redueix la memòria necessària per ajustar models d'IA en aparells petits",
-   "resum": "Vídeo del laboratori CSAIL del MIT en què la doctoranda Irene Tenison, primera autora del mètode LARS, explica la seva recerca per fer funcionar models d'IA potents directament en ordinadors portàtils i mòbils. Dona context a l'objectiu del treball."
   }
  ]
 }
