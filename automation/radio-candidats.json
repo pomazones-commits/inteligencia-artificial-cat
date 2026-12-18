@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-18T09:57:09.781Z",
+  "generat": "2026-12-18T13:12:45.002Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -120,7 +120,7 @@
       "programa": "El món a RAC1",
       "estat": "ok",
       "audios": 928,
-      "sobre_ia": 1
+      "sobre_ia": 2
     },
     {
       "font": "apunt",
@@ -155,7 +155,7 @@
       "nom_web": "Ràdio Capital. La ràdio de l'Empordà",
       "icona_web": "https://i0.wp.com/www.radiocapital.cat/wp-content/uploads/2014/09/cropped-logo_tune_in.png?fit=512%2C512&ssl=1",
       "estat": "ok",
-      "audios": 20,
+      "audios": 19,
       "sobre_ia": 2
     },
     {
@@ -179,20 +179,20 @@
   ],
   "candidats": [
     {
-      "id": "3cat-1301335",
-      "emissora": "Catalunya Ràdio",
-      "programa": "El matí de Catalunya Ràdio",
-      "programa_url": "https://www.3cat.cat/3cat/el-mati-de-catalunya-radio/",
+      "id": "rac1-20261218-arnau-font-creador-de-contingut",
+      "emissora": "RAC1",
+      "programa": "El món a RAC1",
+      "programa_url": "https://www.rac1.cat/a-la-carta/programes/el-mon-a-rac1",
       "data": "2026-12-18",
-      "durada": "6 min",
-      "titol_original": "Puigdemont al Parlament, escorcoll a la seu de Vox i ciberatacs amb IA",
-      "descripcio_original": "Els titulars per arrencar el dia.",
+      "durada": "14 min",
+      "titol_original": "Arnau Font, creador de contingut especialitzat en intel·ligència artificial",
+      "descripcio_original": "Li preguntem pel sistema de conducció autònoma que ell ja ha pogut provar.",
       "descripcio_curta": true,
       "ia_al_titol": true,
-      "url": "https://www.3cat.cat/3cat/puigdemont-al-parlament-escorcoll-a-la-seu-de-vox-i-ciberatacs-amb-ia/audio/1301335/",
+      "url": "https://omny.fm/shows/el-mon-entrevista/arnau-font-creador-de-contingut-especialitzat-en-intel-lig-ncia-artificial",
       "reproductor": {
-        "tipus": "3cat",
-        "id": "1301335"
+        "tipus": "omny",
+        "id": "el-mon-entrevista/arnau-font-creador-de-contingut-especialitzat-en-intel-lig-ncia-artificial"
       }
     }
   ]
