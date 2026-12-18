@@ -16,7 +16,7 @@ window.IA_TRIBUNA_ARXIU = [
     "eix": "ment-etica-i-humanisme",
     "title": "Víctor Martínez-Gil (UAB): «Per primera vegada, sembla que algú ens respon, i això és el que ens espanta»",
     "excerpt": "Dels Homes artificials de Frederic Pujulà a la ciència-ficció catalana d'avui, la literatura ha imaginat la consciència artificial com una utopia, una amenaça o un company. Víctor Martínez-Gil, catedràtic de la UAB i director del Projecte TRACES, explica què ens diu aquesta tradició pròpia del moment que vivim amb la IA.",
-    "quote": "Per primera vegada, sembla que algú ens respon, i això és el que ens espanta.",
+    "quote": "Més que oportunitats o riscos, el que veig és una reordenació total de la nostra realitat.",
     "photo": "./assets/tribuna-victor-martinez-gil-20261218.jpg",
     "photoAlt": "Retrat de Víctor Martínez-Gil, catedràtic de Literatura Catalana Contemporània de la UAB",
     "origin": "Entrevista per escrit per a inteligencia-artificial.cat. Respostes originals en català, amb correccions menors d'estil.",
