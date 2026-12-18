@@ -1,8 +1,30 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-18T09:13:55.216Z",
+ "actualitzat": "2026-12-18T10:50:42.671Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "d3f1bc94f970",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "OpenAI busca la igualdad en el sector de la IA: la firma de Sam Altman reclama una regulación de los modelos generativos desde el primer día",
+   "url": "https://www.lavanguardia.com/neo/ia/20261218/11711845/openai-busca-igualdad-sector-ia-firma-sam-altman-reclama-regulacion-modelos-generativos-primer-dia.html",
+   "publicat": "2026-12-18T09:52:45.000Z"
+  },
+  {
+   "id": "e649e6a77d29",
+   "mitja": "Información",
+   "font": "informacion-totes",
+   "icona": "/assets/premsa/informacion.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Un exbanquero de Alcoy crea una serie de dibujos animados con IA para explicar los problemas de comprar una vivienda",
+   "url": "https://www.informacion.es/alcoy/2026/12/18/exbanquero-alcoy-crea-serie-dibujos-137627657.html",
+   "publicat": "2026-12-18T09:25:53.000Z"
+  },
   {
    "id": "c5b575fb63ec",
    "mitja": "Valencia Plaza",
@@ -244,6 +266,17 @@
    "titol": "El secretario de Comercio de Trump da por segura la imputación de la amante de Huang por la venta de chips de Nvidia a China",
    "url": "https://www.elperiodico.com/es/internacional/20261217/congreso-eeuu-cuestiona-gobierno-trump-permitir-venta-chips-nvidia-china-137609794",
    "publicat": "2026-12-17T17:18:09.000Z"
+  },
+  {
+   "id": "fdca519d8fbf",
+   "mitja": "El Periódico",
+   "font": "elperiodico",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Alerta europea per ciberatacs de la IA: s'aconsella desconnectar equips d'internet",
+   "url": "https://www.elperiodico.cat/economia/20261217/alerta-europea-per-ciberatacs-de-137612337",
+   "publicat": "2026-12-17T17:10:22.000Z"
   },
   {
    "id": "aac9c325dc65",
@@ -1070,7 +1103,7 @@
   {
    "id": "7932df5841ce",
    "mitja": "El Nacional",
-   "font": "elnacional-totes",
+   "font": "elnacional",
    "icona": "/assets/premsa/el-nacional.webp",
    "llengua": "ca",
    "ambit": "catala",
@@ -2739,41 +2772,6 @@
    "titol": "Iberdrola llança Energy AI Marketplace, una plataforma d'IA per al sector elèctric",
    "url": "https://www.elnacional.cat/oneconomia/ca/empreses/iberdrola-llanca-energy-ai-marketplace-plataforma-ia-sector-electric_1738893_102.html",
    "publicat": "2026-12-11T11:32:54.000Z"
-  },
-  {
-   "id": "75a49f187d80",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "ERC aprueba un protocolo interno sobre la IA para garantizar un buen uso entre sus miembros",
-   "url": "https://www.elperiodico.com/es/politica/20261211/inteligencia-artificial-ia-protocolo-buen-uso-erc-oriol-junqueras-137320516",
-   "publicat": "2026-12-11T11:10:34.000Z"
-  },
-  {
-   "id": "39cdcb19eddd",
-   "mitja": "El Periódico",
-   "font": "elperiodico",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Espanya, a la cua de l’OCDE en l’ús de la IA amb finalitats professionals, tot i que el 72% dels adults la utilitzen",
-   "url": "https://www.elperiodico.cat/economia/20261211/espanya-cua-ocde-fins-professionals-137388456",
-   "publicat": "2026-12-11T10:30:04.000Z"
-  },
-  {
-   "id": "7de7f355feea",
-   "mitja": "El Nacional",
-   "font": "elnacional-totes",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Siri ja no està sola: el HomeView d'Apple obre la porta a ChatGPT, Claude i Gemini",
-   "url": "https://www.elnacional.cat/ca/tecnologia/siri-ja-no-esta-sola-homeview-apple-obre-porta-chatgpt-claude-gemini_1738764_102.html",
-   "publicat": "2026-12-11T10:30:00.000Z",
-   "noticia": "apple-homeview-chatgpt-claude-gemini",
-   "noticiaTitol": "La pantalla domèstica d'Apple ja deixa parlar amb ChatGPT, Claude i Gemini"
   }
  ]
 }
