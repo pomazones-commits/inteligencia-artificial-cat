@@ -1,6 +1,6 @@
 {
  "nota": "GENERAT per automation/scripts/recull-videos.mjs (workflow videos.yml). No l'editis a mà: per treure un vídeo, posa'n l'identificador a \"exclou\" d'automation/video-channels.json.",
- "actualitzat": "2026-12-18T05:17:43.177Z",
+ "actualitzat": "2026-12-18T05:28:55.294Z",
  "canals": 19,
  "videos": [
   {
@@ -2682,6 +2682,22 @@
    "resum": "Taula rodona d'unes jornades del Ministeri de Treball i Economia Social, en castellà, dedicada a l'ús de la IA en la gestió algorítmica de la feina, el tema central de l'entrevista amb la UGT de Catalunya."
   },
   {
+   "id": "A12AVongNN4",
+   "titol": "Introducing interaction models | Thinking Machines Lab",
+   "canal": "Thinking Machines Lab",
+   "canalId": "UCzqvNA2Dh6PvU1_kfOH6vmQ",
+   "canalUrl": "https://www.youtube.com/@thinkymachines",
+   "grup": "relacionat",
+   "categoria": "ciencia",
+   "idioma": "en",
+   "publicat": "2026-05-22T05:17:43.177Z",
+   "descripcio": "For AI to collaborate with people the way we do with each other, it should listen, talk, watch, show, and think at the same time ...",
+   "miniatura": "/assets/videos/A12AVongNN4.jpg",
+   "noticia": "thinking-machines-inkling-interaction-temps-real",
+   "noticiaTitol": "Thinking Machines obre la prova d'una IA que escolta, mira i parla alhora",
+   "resum": "Vídeo de presentació de Thinking Machines Lab, del maig, en què l'empresa explica la idea dels seus models d'interacció: una IA que escolta, parla, mira i pensa alhora. És la primera demostració del model que ara obre en prova. En anglès."
+  },
+  {
    "id": "AtOpZ1L9egU",
    "titol": "Inside Goodfire: Building safer AI systems with interpretability",
    "canal": "BlueDot Impact",
@@ -2935,22 +2951,6 @@
    "peca": "tribuna/andres-pedreno-universitat-d-alacant-la-cursa-de-la-ia-ja-es-cosa-de-dos-i",
    "pecaTitol": "Andrés Pedreño (Universitat d’Alacant): «La cursa de la IA ja és cosa de dos, i Europa la comenta des de la grada»",
    "resum": "Presentació a la Fundación LAB Mediterráneo del llibre d'Andrés Pedreño i Luis Moreno «Europa frente a EEUU y China», sobre l'aposta per la IA que Europa havia de fer per no quedar enrere davant dels Estats Units i la Xina."
-  },
-  {
-   "id": "A12AVongNN4",
-   "titol": "Introducing interaction models | Thinking Machines Lab",
-   "canal": "Thinking Machines Lab",
-   "canalId": "UCzqvNA2Dh6PvU1_kfOH6vmQ",
-   "canalUrl": "https://www.youtube.com/@thinkymachines",
-   "grup": "relacionat",
-   "categoria": "ciencia",
-   "idioma": "en",
-   "publicat": "2026-05-22T05:17:43.177Z",
-   "descripcio": "For AI to collaborate with people the way we do with each other, it should listen, talk, watch, show, and think at the same time ...",
-   "miniatura": "/assets/videos/A12AVongNN4.jpg",
-   "noticia": "thinking-machines-inkling-interaction-temps-real",
-   "noticiaTitol": "Thinking Machines obre la prova d'una IA que escolta, mira i parla alhora",
-   "resum": "Vídeo de presentació de Thinking Machines Lab, del maig, en què l'empresa explica la idea dels seus models d'interacció: una IA que escolta, parla, mira i pensa alhora. És la primera demostració del model que ara obre en prova. En anglès."
   }
  ]
 }
