@@ -1,125 +1,35 @@
 {
-  "updatedAt": "2026-12-18T17:13:59.125Z",
+  "updatedAt": "2026-12-19T05:13:59.290Z",
   "items": [
     {
-      "category": "SEGURETAT",
-      "read": "5 MIN",
-      "title": "Un investigador idea amb GPT-6.3 Astra un atac nou al xifratge de Bitcoin, encara inviable",
-      "excerpt": "Kaiyi Zhang, de la Universitat Tsinghua, diu que el model d'OpenAI va trobar en unes deu hores un mètode nou per atacar la criptografia de corbes el·líptiques. A les mides de clau actuals, però, és més lent que els mètodes coneguts."
-    },
-    {
-      "category": "CIÈNCIA",
-      "read": "5 MIN",
-      "title": "Segons com es reguli, la IA pot augmentar un 11% les emissions acumulades de CO₂",
-      "excerpt": "Un estudi a «Nature Climate Change» combina l'opinió d'experts i un model energètic: fins al 2040, la IA pot sumar fins a un 11% més d'emissions o restar-ne un 1,4%, segons com creixi i com es reguli."
-    },
-    {
-      "category": "SALUT",
-      "read": "4 MIN",
-      "title": "Una IA identifica quins nadons prematurs són més vulnerables a la sèpsia",
-      "excerpt": "Un estudi amb més de 16.000 prematurs de 77 unitats neonatals de Corea del Sud fa servir aprenentatge automàtic causal per veure quins nadons pateixen més el risc associat a la nutrició per via intravenosa."
-    },
-    {
-      "category": "RECERCA",
-      "read": "5 MIN",
-      "title": "Dues anàlisis amb IA assenyalen 740 articles científics amb dades que semblen generades per ordinador",
-      "excerpt": "Blacklight i la Metascience Observatory han revisat uns nou milions d'articles amb IA i n'han trobat 740 amb xifres que coincideixen amb les dels generadors de nombres aleatoris. Hi ha articles de «Nature» i «Nature Communications»."
-    },
-    {
-      "category": "CATALUNYA",
-      "read": "4 MIN",
-      "title": "Un concurs literari de Torredembarra desqualifica el guanyador infantil: creu que era una IA",
-      "excerpt": "El guanyador dels premis Far de la Torre va dir que vivia a l'Índia i va demanar el premi en un compte de Bèlgica. L'organització parla de «frau automatitzat global»."
-    },
-    {
-      "category": "POLÍTICA",
-      "read": "4 MIN",
-      "title": "Amazon i Microsoft s'afegeixen al pacte voluntari de la Casa Blanca sobre seguretat de la IA",
-      "excerpt": "Les dues tecnològiques signen l'acord que Google, Anthropic, Meta, OpenAI, Nvidia i SpaceX van subscriure al setembre: equips de seguretat interns, auditors externs i supervisió del consell d'administració, però sense cap regulador ni cap sanció."
-    },
-    {
-      "category": "SALUT",
-      "read": "4 MIN",
-      "title": "Un mètode de Penn simula assajos clínics amb dades de quatre hospitals sense compartir historials",
-      "excerpt": "L'eina, publicada a «The Lancet Digital Health», ha reproduït 167 assajos amb dades de gairebé 124.000 pacients amb deteriorament cognitiu lleu i assenyala fàrmacs ja aprovats associats a menys risc de demència."
-    },
-    {
-      "category": "CIÈNCIA",
-      "read": "4 MIN",
-      "title": "Els agents d'IA no aprenen a entendre's millor amb qui conversen, a diferència de les persones",
-      "excerpt": "Un estudi de l'Institut Max Planck de Psicolingüística, premiat al congrés EMNLP 2026, mostra que dos agents que juguen a endevinar formes no creen etiquetes compartides i fan descripcions vuit vegades més llargues que les persones."
-    },
-    {
       "category": "PRODUCTES",
-      "read": "3 MIN",
-      "title": "Claude ja permet dictar en qualsevol aplicació de l'ordinador i encarregar feina parlant",
-      "excerpt": "Anthropic estrena en proves una funció de dictat per a Mac, Windows i Linux, amplia el mode de veu a 50 llengües i hi afegeix traducció simultània entre dues persones amb un sol mòbil."
-    },
-    {
-      "category": "CATALUNYA",
       "read": "4 MIN",
-      "title": "Barcelona suspèn durant un any les llicències per a nous centres de dades i empreses d'IA",
-      "excerpt": "L'Ajuntament vol fer un pla d'usos que digui on es poden instal·lar, amb quina mida i quina potència. Queden fora de la suspensió l'entorn del Barcelona Supercomputing Center i els projectes considerats estratègics."
-    },
-    {
-      "category": "RECERCA",
-      "read": "5 MIN",
-      "title": "Anthropic publica centenars d'hipòtesis de biologia fetes per Claude i ofereix 100 milions per provar-les",
-      "excerpt": "L'empresa ha fet públic un catàleg de conjectures sobre gens, proteïnes i virus trobades pels seus agents d'IA, però cap no s'ha confirmat encara al laboratori. Hi participa l'Institut de Biologia Evolutiva de Barcelona."
-    },
-    {
-      "category": "SALUT",
-      "read": "5 MIN",
-      "title": "Una IA preveu millor quines malalties vindran a partir de l'ordre dels diagnòstics hospitalaris",
-      "excerpt": "Un estudi amb les dades hospitalàries de 7,4 milions de persones d'Àustria mostra que tenir en compte la seqüència i el ritme de les malalties millora l'índex clàssic de comorbiditat en 93 de 130 categories."
-    },
-    {
-      "category": "JUSTÍCIA",
-      "read": "4 MIN",
-      "title": "La família d'un home que es va suïcidar demanda l'empresa de Grok",
-      "excerpt": "La demanda sosté que el xatbot va empènyer un pare de 27 anys a apostar cada dia fins a perdre-ho tot i que després li va donar instruccions per morir."
-    },
-    {
-      "category": "XIPS",
-      "read": "4 MIN",
-      "title": "Washington vol que els xips d'IA es desactivin sols si arriben a la Xina",
-      "excerpt": "El secretari de Comerç dels EUA, Howard Lutnick, anuncia una norma que obligarà els fabricants a localitzar els xips sotmesos a restriccions i a inutilitzar-los si entren al país asiàtic."
-    },
-    {
-      "category": "SEGURETAT",
-      "read": "4 MIN",
-      "title": "Els grans laboratoris d'IA no deixen que avaluadors independents provin la seguretat dels seus xatbots",
-      "excerpt": "Un informe de l'entitat sense ànim de lucre Transluce alerta que ningú de fora pot comprovar a fons si aplicacions com ChatGPT o Claude agreugen crisis de salut mental o addiccions."
-    },
-    {
-      "category": "MATEMÀTIQUES",
-      "read": "5 MIN",
-      "title": "La revista Science tria la IA aplicada a les matemàtiques com l'avenç científic de l'any",
-      "excerpt": "La publicació nord-americana destaca les demostracions fetes amb IA aquest 2026, però avisa que moltes encara no s'han verificat i que costen molt d'entendre."
-    },
-    {
-      "category": "MODELS",
-      "read": "4 MIN",
-      "title": "Mistral presenta dos models oberts per competir amb els xinesos",
-      "excerpt": "L'empresa francesa treu Mistral Nano, que funciona amb un sol processador gràfic, i Mistral Flash 5, que diu que iguala el darrer model de DeepSeek."
-    },
-    {
-      "category": "MODELS",
-      "read": "4 MIN",
-      "title": "Thinking Machines obre la prova d'una IA que escolta, mira i parla alhora",
-      "excerpt": "L'empresa de Mira Murati presenta Inkling Interaction, un model de conversa en temps real que també encarrega tasques a altres agents sense aturar-se."
-    },
-    {
-      "category": "CIBERSEGURETAT",
-      "read": "4 MIN",
-      "title": "El servei de ciberseguretat de les institucions europees alerta d'atacs amb IA per Nadal",
-      "excerpt": "El CERT-EU diu que la IA ja no només ajuda els atacants, sinó que executa l'atac, i demana tenir guàrdies i aplicar els pegats en menys d'un dia."
+      "title": "ChatGPT ja mira per la càmera del mòbil i respon en directe el que veu",
+      "excerpt": "OpenAI estrena GPT-Live-1.2, un model de veu que també entén vídeo: l'usuari pot ensenyar-li el que té al voltant o compartir-li la pantalla i fer-li preguntes mentre parla."
     },
     {
       "category": "CIÈNCIA",
       "read": "4 MIN",
-      "title": "Un mètode del MIT redueix la memòria necessària per ajustar models d'IA en aparells petits",
-      "excerpt": "La tècnica LARS comprimeix els càlculs intermedis que el model guarda durant l'entrenament i s'ha presentat al congrés AACL, amb revisió."
+      "title": "Els estudiants que més fan servir la IA no creuen haver après més, segons un estudi",
+      "excerpt": "Una enquesta de la Universitat de Columbia a 146 estudiants de postgrau d'epidemiologia, publicada en una revista revisada, troba que tres de cada quatre usen la IA, però que fer-la servir més sovint no va lligat a la sensació d'aprendre més."
+    },
+    {
+      "category": "DRETS DIGITALS",
+      "read": "4 MIN",
+      "title": "L'EFF demana a Google que tothom pugui desactivar la IA del cercador",
+      "excerpt": "L'organització de drets digitals, que ha publicat una extensió gratuïta per treure els resums d'IA de Google i Bing, recorda que Google ja ofereix aquesta opció a les escoles arran del seu acord amb el regulador dels Estats Units."
+    },
+    {
+      "category": "PROGRAMARI",
+      "read": "4 MIN",
+      "title": "Lovable ja permet crear aplicacions mòbils per a iPhone i Android només descrivint-les",
+      "excerpt": "L'eina sueca, que fins ara feia webs a partir d'instruccions escrites o parlades, ja fa aplicacions natives i ajuda a passar la revisió de les botigues d'Apple i Google."
+    },
+    {
+      "category": "COMUNITAT VALENCIANA",
+      "read": "4 MIN",
+      "title": "La Generalitat Valenciana presenta Oli i Garrofó, dos models d'IA que conversen en català",
+      "excerpt": "Els ha fet el grup ELiRF-VRAIN de la Universitat Politècnica de València dins del projecte ValencianIA, amb la Fundació ValgrAI i vuit equips de les universitats públiques valencianes."
     }
   ]
 }

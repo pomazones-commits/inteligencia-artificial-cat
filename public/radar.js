@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "València",
+    "category": "IA I SOCIETAT",
+    "date": "19.12.2026",
+    "title": "La Generalitat Valenciana presenta Oli i Garrofó, dos models d'IA que conversen en català",
+    "summary": "Els ha fet el grup ELiRF-VRAIN de la Universitat Politècnica de València dins del projecte ValencianIA, amb la Fundació ValgrAI i vuit equips de les universitats públiques valencianes.",
+    "detail": "Les llengües amb menys parlants i menys textos a internet corren el risc de quedar en segon pla en els grans models d'IA, entrenats sobretot en anglès. A la Comunitat Valenciana, la Fundació ValgrAI, que formen la Generalitat Valenciana i les cinc universitats públiques valencianes, treballa des de fa mesos en el projecte ValencianIA perquè el català en la seva variant valenciana tingui eines d'IA pròpies. El 15 de desembre, la Universitat d'Alacant i la Universitat Miguel Hernández d'Elx ja hi havien presentat traductors, correctors i un connector per fer més entenedors els textos.\n\nAquest divendres, 18 de desembre, el vicepresident segon i conseller de Presidència, José Díez, i el secretari autonòmic de Política Institucional i Cohesió Territorial, Carlos Gil, han presentat el projecte al Centre del Carme Cultura Contemporània de València. Hi han mostrat dos models d'IA, Oli i Garrofó, desenvolupats pel grup ELiRF de l'institut VRAIN de la Universitat Politècnica de València. Oli és més lleuger i ràpid i necessita menys capacitat de càlcul; Garrofó resol millor les tasques complexes. Tots dos poden conversar, respondre preguntes, redactar i resumir textos. Al projecte hi participen vuit equips de recerca: tres de la UPV (MLLP, ELiRF-VRAIN i PRHLT), dos de la Universitat d'Alacant (Transducens i CENID/GPLSI), dos de la Universitat Jaume I i un de la Universitat Miguel Hernández. El grup Transducens hi ha presentat també models de traducció automàtica compactes per al valencià estàndard.\n\nDíez ha dit que l'objectiu és que la llengua «ocupi un lloc útil i reconeixible en les tecnologies que estan transformant la societat». És un projecte públic i obert de les universitats, que s'afegeix a iniciatives com ALIA, la família de models públics per al castellà i les llengües cooficials, i a les eines del Projecte Aina a Catalunya. La Universitat Miguel Hernández hi ha aportat una conclusió pràctica: les indicacions i els criteris dels especialistes en llengua milloren clarament la qualitat de les traduccions.\n\nLa informació publicada no diu quin pressupost té el projecte, quan es podran fer servir els models ni amb quines condicions, ni com s'han avaluat davant d'altres models. Carlos Gil ha insistit que calen la participació d'experts en llengua, la validació humana i la transparència sobre què poden fer i què no poden fer aquests sistemes.",
+    "source": "Valencia Plaza",
+    "url": "https://valenciaplaza.com/valenciaplaza/comunitat-valenciana1/presentan-valenciania-un-proyecto-que-impulsa-el-futuro-digital-del-valenciano-con-la-ia",
+    "image": "./assets/generalitat-valenciana-oli-garrofo-models-ia-valenciania-20261219.jpg",
+    "slug": "generalitat-valenciana-oli-garrofo-models-ia-valenciania"
+  },
+  {
     "place": "Barcelona",
     "category": "IA I SOCIETAT",
     "date": "18.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.arabalears.cat/societat/govern-demana-parlar-castella-consell-balear-clima-perque-seva-ia-no-enten-catala_1_5945191.html",
     "image": "./assets/govern-balear-demana-castella-consell-clima-ia-no-enten-catala-20261216.jpg",
     "slug": "govern-balear-demana-castella-consell-clima-ia-no-enten-catala"
-  },
-  {
-    "place": "Barcelona",
-    "category": "SEGURETAT",
-    "date": "15.12.2026",
-    "title": "Uns estafadors clonen amb IA la veu d'un advocat de Barcelona per enganyar immigrants",
-    "summary": "La Guàrdia Civil desarticula des de Lleida i Navarra una xarxa que es feia passar per un bufet barceloní per cobrar falsos tràmits de la regularització extraordinària.",
-    "detail": "La regularització extraordinària d'immigrants que es va obrir a principis del 2026 ha atret també els estafadors, que s'aprofiten de persones que necessiten papers i sovint no saben com funcionen els tràmits. La Guàrdia Civil ha desarticulat una d'aquestes xarxes amb una operació, batejada «@espejismos26», que han portat les seves unitats de Navarra i de Lleida. La investigació va començar amb dues denúncies a Cintruénigo, a Navarra.\n\nSegons informa el diari Segre, el grup tenia la base sobretot a Barcelona i a Colòmbia, amb ramificacions a Madrid, Alacant i Sevilla, i es feia passar per un conegut bufet d'advocats barceloní. Amb eines d'intel·ligència artificial copiaven la imatge i la veu del cap del despatx i feien trucades i videotrucades en nom seu, a més de fer servir perfils falsos a les xarxes socials i contactar les víctimes per WhatsApp. Els cobraven d'entrada 49 euros i una mitjana de 299 euros per sol·licitud, i de vegades els demanaven més diners per suposats problemes tècnics.\n\nEls investigadors han comptat 18 denúncies, però creuen que els afectats podrien ser més de 300, també a Lleida, i han rastrejat transferències per més de 70.000 euros. Les víctimes, a més, van lliurar documents personals com el passaport, el certificat d'antecedents penals o el de residència. Als implicats se'ls atribueixen delictes d'estafa continuada, blanqueig de capitals, pertinença a grup criminal, falsedat documental i usurpació d'identitat.\n\nEl cas mostra com la clonació de veu i d'imatge ja no és cosa de grans fraus financers: aquí s'ha fet servir per guanyar la confiança de persones vulnerables en un tràmit administratiu. Hi ha detalls que encara no són clars: la informació publicada parla d'un detingut i vuit investigats en un punt i de nou detinguts en un altre, i no s'ha difós quines eines concretes es van fer servir. La recomanació de sempre continua valent: els tràmits de la regularització es fan pels canals oficials i cap advocat de debò cobra per videotrucada a través de WhatsApp.",
-    "source": "Segre",
-    "url": "https://www.segre.com/ca/lleida/261215/desarticulada-des-lleida-i-navarra-trama-d-estafes-mitjancant-ia-serveis-regularitzacio-d-estrangers_1429933.html",
-    "image": "./assets/estafadors-clonen-amb-ia-veu-advocat-barcelona-immigrants-20261215.jpg",
-    "slug": "estafadors-clonen-amb-ia-veu-advocat-barcelona-immigrants"
   }
 ];
