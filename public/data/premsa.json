@@ -1,8 +1,19 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-19T19:58:47.727Z",
+ "actualitzat": "2026-12-19T23:36:20.954Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "19877f89902d",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La IA no espera a los políticos",
+   "url": "https://www.lavanguardia.com/economia/20261219/11713009/ia-espera-politicos.html",
+   "publicat": "2026-12-19T22:16:57.000Z"
+  },
   {
    "id": "fd13d7a26218",
    "mitja": "elDiario.es",
@@ -2765,17 +2776,6 @@
    "titol": "La Crónica analiza el poder de los algoritmos y los nuevos agentes de inteligencia artificial",
    "url": "https://www.levante-emv.com/videos/levante-tv/2026/12/13/cronica-analiza-algoritmos-nuevos-agentes-137382280.html",
    "publicat": "2026-12-13T07:00:17.000Z"
-  },
-  {
-   "id": "fe226b79aabb",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Crónica desde Pekín, la capital de los microdramas realizados con IA",
-   "url": "https://www.elperiodico.com/es/internacional/20261213/cronica-pekin-capital-microdramas-realizados-ia-inteligencia-artificial-137435142",
-   "publicat": "2026-12-13T07:00:15.000Z"
   }
  ]
 }
