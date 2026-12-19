@@ -1,8 +1,24 @@
 {
  "nota": "GENERAT per automation/scripts/recull-videos.mjs (workflow videos.yml). No l'editis a mà: per treure un vídeo, posa'n l'identificador a \"exclou\" d'automation/video-channels.json.",
- "actualitzat": "2026-12-19T09:19:50.373Z",
+ "actualitzat": "2026-12-19T09:39:18.421Z",
  "canals": 19,
  "videos": [
+  {
+   "id": "dqvnZj0SdKo",
+   "titol": "Google launches Gemini Helium AI model that can cut coding costs",
+   "canal": "CNBC Television",
+   "canalId": "UCrp_UI8XtuYfpiqluWLD7Lw",
+   "canalUrl": "https://www.youtube.com/@CNBCtelevision",
+   "grup": "relacionat",
+   "categoria": "programacio",
+   "idioma": "en",
+   "publicat": "2026-12-19T09:19:50.373Z",
+   "descripcio": "Google released Gemini Helium on Friday, two days after introducing a cybersecurity model called Gemini Titanium that is limited ...",
+   "miniatura": "/assets/videos/dqvnZj0SdKo.jpg",
+   "noticia": "google-gemini-helium-model-economic",
+   "noticiaTitol": "Google presenta Gemini Helium, un model més barat per programar i fer feina d'oficina",
+   "resum": "Peça informativa de CNBC Television sobre el llançament de Gemini Helium, el model de Google pensat per abaratir tasques de programació, presentat dos dies després del model de ciberseguretat Gemini Titanium."
+  },
   {
    "id": "2Lx_Bgd7ILo",
    "titol": "What’s new with GPT-6.3 Astra?",
@@ -3087,6 +3103,22 @@
    "resum": "Peça informativa de DW en castellà sobre el Reglament europeu d'IA i les pràctiques que prohibeix, el marc legal de què parlen Antoni Abat i José María de Dios en aquesta entrevista."
   },
   {
+   "id": "9nUgP0qRrBk",
+   "titol": "III Encuentro UMI ValgrAI - VIVES y Tecnologías del Lenguaje",
+   "canal": "valgrAI",
+   "canalId": "UCijgvGcBYdSiUWV3rSjpXxg",
+   "canalUrl": "https://www.youtube.com/@valgrai",
+   "grup": "relacionat",
+   "categoria": "altres",
+   "idioma": "es",
+   "publicat": "2024-12-19T09:19:50.373Z",
+   "descripcio": "La Universidad Miguel Hernández de Elche ha acogido esta mañana, 14 de mayo de 2024, el III Encuentro de la Unidad Mixta de ...",
+   "miniatura": "/assets/videos/9nUgP0qRrBk.jpg",
+   "peca": "tribuna/vives-quan-la-intelligencia-artificial-apren-a-parlar-valencia",
+   "pecaTitol": "VIVES: quan la intel·ligència artificial aprén a parlar valencià",
+   "resum": "Vídeo de ValgrAI sobre la tercera trobada de la seva unitat mixta de recerca a la Universitat Miguel Hernández d'Elx, el maig del 2024, dedicada al projecte VIVES i a les tecnologies del llenguatge per al valencià."
+  },
+  {
    "id": "PbBGVZFqgws",
    "titol": "Projecte Aplica «El valor de la diversitat - IA Aplicada a l'aula»",
    "canal": "Institut d’Estudis Catalans",
@@ -3228,38 +3260,6 @@
    "peca": "tribuna/victor-martinez-gil-uab-per-primera-vegada-sembla-que-algu-ens-respon-i-aixo-es",
    "pecaTitol": "Víctor Martínez-Gil (UAB): «Per primera vegada, sembla que algú ens respon, i això és el que ens espanta»",
    "resum": "Conferència de la investigadora en robòtica i escriptora Carme Torras a l'Institut d'Estudis Catalans sobre com es troben la ciència i la ficció en la robòtica actual. Dona context a la tradició literària catalana que ha imaginat éssers artificials i que l'entrevista ressegueix."
-  },
-  {
-   "id": "dqvnZj0SdKo",
-   "titol": "Google launches Gemini Helium AI model that can cut coding costs",
-   "canal": "CNBC Television",
-   "canalId": "UCrp_UI8XtuYfpiqluWLD7Lw",
-   "canalUrl": "https://www.youtube.com/@CNBCtelevision",
-   "grup": "relacionat",
-   "categoria": "programacio",
-   "idioma": "en",
-   "publicat": "2026-12-19T09:19:50.373Z",
-   "descripcio": "Google released Gemini Helium on Friday, two days after introducing a cybersecurity model called Gemini Titanium that is limited ...",
-   "miniatura": "/assets/videos/dqvnZj0SdKo.jpg",
-   "noticia": "google-gemini-helium-model-economic",
-   "noticiaTitol": "Google presenta Gemini Helium, un model més barat per programar i fer feina d'oficina",
-   "resum": "Peça informativa de CNBC Television sobre el llançament de Gemini Helium, el model de Google pensat per abaratir tasques de programació, presentat dos dies després del model de ciberseguretat Gemini Titanium."
-  },
-  {
-   "id": "9nUgP0qRrBk",
-   "titol": "III Encuentro UMI ValgrAI - VIVES y Tecnologías del Lenguaje",
-   "canal": "valgrAI",
-   "canalId": "UCijgvGcBYdSiUWV3rSjpXxg",
-   "canalUrl": "https://www.youtube.com/@valgrai",
-   "grup": "relacionat",
-   "categoria": "altres",
-   "idioma": "es",
-   "publicat": "2024-12-19T09:19:50.373Z",
-   "descripcio": "La Universidad Miguel Hernández de Elche ha acogido esta mañana, 14 de mayo de 2024, el III Encuentro de la Unidad Mixta de ...",
-   "miniatura": "/assets/videos/9nUgP0qRrBk.jpg",
-   "peca": "tribuna/vives-quan-la-intelligencia-artificial-apren-a-parlar-valencia",
-   "pecaTitol": "VIVES: quan la intel·ligència artificial aprén a parlar valencià",
-   "resum": "Vídeo de ValgrAI sobre la tercera trobada de la seva unitat mixta de recerca a la Universitat Miguel Hernández d'Elx, el maig del 2024, dedicada al projecte VIVES i a les tecnologies del llenguatge per al valencià."
   }
  ]
 }
