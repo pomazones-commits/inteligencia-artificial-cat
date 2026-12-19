@@ -1,8 +1,19 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-19T13:14:58.265Z",
+ "actualitzat": "2026-12-19T15:37:28.473Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "45e7557f6c83",
+   "mitja": "3CatInfo",
+   "font": "3catinfo",
+   "icona": "/assets/premsa/3catinfo.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Dimiteix un dels caps de la intel·ligència artificial de Google: \"Hi pot haver un Txernòbil de la IA\"",
+   "url": "https://www.3cat.cat/3catinfo/dimiteix-un-dels-caps-de-la-intelligencia-artificial-de-google-hi-pot-haver-un-txernobil-de-la-ia/noticia/3446202",
+   "publicat": "2026-12-19T13:15:26.000Z"
+  },
   {
    "id": "a6e528799fe5",
    "mitja": "Información",
@@ -793,7 +804,7 @@
   {
    "id": "dfead5735d06",
    "mitja": "El Nacional",
-   "font": "elnacional-totes",
+   "font": "elnacional",
    "icona": "/assets/premsa/el-nacional.webp",
    "llengua": "ca",
    "ambit": "catala",
@@ -2765,17 +2776,6 @@
    "titol": "La estética de la inteligencia artificial invade Alicante: por qué todos los carteles empiezan a parecerse",
    "url": "https://www.informacion.es/alicante/2026/12/13/estetica-inteligencia-artificial-invade-alicante-137376833.html",
    "publicat": "2026-12-13T05:00:36.000Z"
-  },
-  {
-   "id": "3e672171b041",
-   "mitja": "El Nacional",
-   "font": "elnacional-oneconomia",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "OpenAI contrataca GPT 6.3 i Nano Banana 3",
-   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/claude-app-store-nano-banana-3-gemini-minis_1738977_102.html",
-   "publicat": "2026-12-13T04:30:00.000Z"
   }
  ]
 }
