@@ -1,8 +1,19 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-19T15:37:28.473Z",
+ "actualitzat": "2026-12-19T17:14:57.299Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "c358664c4977",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-tec",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Un investigador de Google advierte del riesgo de “un Chernóbil de la IA” si no se pone un control",
+   "url": "https://www.lavanguardia.com/vida/20261219/11712879/investigador-google-advierte-riesgo-chernobil-ia-pone-control.html",
+   "publicat": "2026-12-19T17:05:08.000Z"
+  },
   {
    "id": "45e7557f6c83",
    "mitja": "3CatInfo",
@@ -771,7 +782,7 @@
   {
    "id": "e79a069c1b6b",
    "mitja": "El Nacional",
-   "font": "elnacional-totes",
+   "font": "elnacional",
    "icona": "/assets/premsa/el-nacional.webp",
    "llengua": "ca",
    "ambit": "catala",
@@ -2765,17 +2776,6 @@
    "titol": "¿Acabará la IA con tu trabajo? Entramos en la reunión privada de expertos que estudian ese y otros escenarios",
    "url": "https://www.elperiodico.com/es/tecnologia/20261213/ia-economia-trabajo-137303035",
    "publicat": "2026-12-13T05:00:47.000Z"
-  },
-  {
-   "id": "d0d235d7fce3",
-   "mitja": "Información",
-   "font": "informacion-totes",
-   "icona": "/assets/premsa/informacion.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La estética de la inteligencia artificial invade Alicante: por qué todos los carteles empiezan a parecerse",
-   "url": "https://www.informacion.es/alicante/2026/12/13/estetica-inteligencia-artificial-invade-alicante-137376833.html",
-   "publicat": "2026-12-13T05:00:36.000Z"
   }
  ]
 }
