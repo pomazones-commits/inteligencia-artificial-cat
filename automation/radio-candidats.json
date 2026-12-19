@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-18T17:14:05.222Z",
+  "generat": "2026-12-19T05:13:58.372Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -8,7 +8,7 @@
       "programa": "Revolució 4.0",
       "estat": "ok",
       "audios": 60,
-      "sobre_ia": 6
+      "sobre_ia": 9
     },
     {
       "font": "3cat",
@@ -72,7 +72,7 @@
       "programa": "La tarda de Ràdio 4",
       "estat": "ok",
       "audios": 60,
-      "sobre_ia": 2
+      "sobre_ia": 3
     },
     {
       "font": "rtve",
@@ -136,7 +136,7 @@
       "emissora": "RAB Ràdio",
       "programa": "Món Digital",
       "estat": "ok",
-      "audios": 32,
+      "audios": 29,
       "sobre_ia": 2
     },
     {
@@ -173,9 +173,78 @@
       "emissora": "Ràdio Nacional d'Andorra",
       "programa": "",
       "estat": "ok",
-      "audios": 400,
-      "sobre_ia": 4
+      "audios": 300,
+      "sobre_ia": 3
     }
   ],
-  "candidats": []
+  "candidats": [
+    {
+      "id": "3cat-1301262",
+      "emissora": "Catalunya Ràdio",
+      "programa": "Revolució 4.0",
+      "programa_url": "https://www.3cat.cat/3cat/revolucio/",
+      "data": "2026-12-19",
+      "durada": "11 min",
+      "titol_original": "Antonio Lozano: \"L'univers ja era intel·ligent molt abans de l'existència humana\"",
+      "descripcio_original": "Parlem de com la intel·ligència és present a l'univers i en l'evolució de la vida, i de com la intel·ligència artificial és una extensió del coneixement col·lectiu humà. Xantal Llavina conversa amb Antonio Lozano, autor de \"Los algoritmos de la vida\", sobre el futur de la humanitat, els riscos de la IA i els límits de la tecnologia.",
+      "descripcio_curta": false,
+      "ia_al_titol": false,
+      "url": "https://www.3cat.cat/3cat/antonio-lozano-lunivers-ja-era-intelligent-molt-abans-de-lexistencia-humana/audio/1301262/",
+      "reproductor": {
+        "tipus": "3cat",
+        "id": "1301262"
+      }
+    },
+    {
+      "id": "3cat-1301264",
+      "emissora": "Catalunya Ràdio",
+      "programa": "Revolució 4.0",
+      "programa_url": "https://www.3cat.cat/3cat/revolucio/",
+      "data": "2026-12-19",
+      "durada": "56 min",
+      "titol_original": "De Rosalía a Joan Laporta: dos emprenedors de 35 anys triomfen amb el Bar Bocata a Barcelona",
+      "descripcio_original": "El \"Revolució 4.0\", presentat i dirigit per Xantal Llavina, conversa amb Quim Crespo i Oriol Fernández, emprenedors i fundadors del Bar Bocata, sobre el seu èxit a Barcelona i la seva aposta per la innovació i l'emprenedoria. El programa també explora, amb Antonio Lozano, autor de \"Los algoritmos de la vida\", la relació entre la intel·ligència de l'univers, l'evolució de la vida i la intel·ligència artificial. A més, Joaquim Tosas, director general de Bodegues Sumarroca, analitza els reptes del sector del vi i el cava, els nous hàbits de consum i l'impacte de la tecnologia i el canvi climàtic. Finalment, Albert Tort, secretari de Telecomunicacions i Transformació Digital de la Generalitat, alerta sobre l'augment dels ciberatacs i les ciberestafes i explica com protegir-nos dels nous fraus digitals.",
+      "descripcio_curta": false,
+      "ia_al_titol": false,
+      "url": "https://www.3cat.cat/3cat/de-rosalia-a-joan-laporta-dos-emprenedors-de-35-anys-triomfen-amb-el-bar-bocata/audio/1301264/",
+      "reproductor": {
+        "tipus": "3cat",
+        "id": "1301264"
+      }
+    },
+    {
+      "id": "3cat-1301265",
+      "emissora": "Catalunya Ràdio",
+      "programa": "Revolució 4.0",
+      "programa_url": "https://www.3cat.cat/3cat/revolucio/",
+      "data": "2026-12-19",
+      "durada": "10 min",
+      "titol_original": "La nova estafa digital: una trucada amb la veu clonada d'un familiar",
+      "descripcio_original": "Parlem de l'augment dels ciberatacs i les ciberestafes, del paper de la intel·ligència artificial en els nous fraus digitals i de com protegir les nostres dades. Xantal Llavina conversa amb Albert Tort, secretari de Telecomunicacions i Transformació Digital de la Generalitat, sobre ciberseguretat i prevenció.",
+      "descripcio_curta": false,
+      "ia_al_titol": false,
+      "url": "https://www.3cat.cat/3cat/la-nova-estafa-digital-una-trucada-amb-la-veu-clonada-dun-familiar/audio/1301265/",
+      "reproductor": {
+        "tipus": "3cat",
+        "id": "1301265"
+      }
+    },
+    {
+      "id": "rtve-17366764",
+      "emissora": "Ràdio 4",
+      "programa": "La tarda de Ràdio 4",
+      "programa_url": "https://www.rtve.es/play/audios/la-tarda-de-radio-4/",
+      "data": "2026-12-18",
+      "durada": "23 min",
+      "titol_original": "La tecnologia que ens sorprèn: de la intel·ligència artificial a robots que ens fan companyia",
+      "descripcio_original": "Amb el nostre col·laborador expert en tecnologia, Arnau Font, repassem les novetats tecnològiques de la setmana. Parlem d’Anthropic i de com la seva IA, Claude, ha ajudat a detectar 270 noves pistes d’investigació científica que podrien obrir la porta a futurs tractaments mèdics. També viatgem fins al Japó per descobrir un bar on robots permeten treballar a distància a persones amb dificultats per sortir de casa, i fins a la Xina, on es plantegen regular els robots humanoides per evitar la dependència emocional. A més, coneixem el cas d’un home a qui ChatGPT va alertar d’un possible ictus a partir dels seus errors en escriure. I per acabar, dues creacions de l’Arnau: el Correu Reial, per enviar cartes als Reis d’Orient, i Les Catalan Rooms, un videojoc de terror en català ambientat la nit de Nadal a casa de l’àvia.",
+      "descripcio_curta": false,
+      "ia_al_titol": true,
+      "url": "https://www.rtve.es/play/audios/la-tarda-de-radio-4/tarda-radio-4-tecnologia-ens-sorpren-intel-ligencia-artificial-robots-ens-fan-companyia/17366764/",
+      "reproductor": {
+        "tipus": "rtve",
+        "id": "17366764"
+      }
+    }
+  ]
 }
