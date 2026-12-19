@@ -1,9 +1,69 @@
 {
   "editionDate": "2026-12-19",
-  "updatedAt": "2026-12-19T14:23:41.912Z",
-  "batches": 4,
+  "updatedAt": "2026-12-19T17:14:09.943Z",
+  "batches": 5,
   "target": 20,
   "items": [
+    {
+      "category": "MERCATS",
+      "read": "4 MIN",
+      "slug": "anthropic-supera-2-bilions-dolars-borsa",
+      "title": "ACTUALITZACIÓ: Anthropic supera per primera vegada els 2 bilions de dòlars de valor a la borsa",
+      "excerpt": "Les accions de l'empresa de Claude van pujar un 12% divendres, en la sisena jornada seguida d'alces, a les portes d'entrar al Nasdaq-100.",
+      "sourceName": "CNBC",
+      "sourceUrl": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+      "sourceDate": "18 de desembre de 2026",
+      "body": "Anthropic, l'empresa que fa el model Claude, va sortir a la borsa de Nova York el 19 de novembre amb una valoració d'1,8 bilions de dòlars, en la sortida més gran de la història. Els primers dies van ser moguts: les accions van caure per sota del preu de sortida enmig dels dubtes dels inversors sobre si es podran pagar els milers de milions que la indústria gasta en centres de dades.\n\nSegons CNBC, divendres les accions van tancar amb una pujada del 12% i el valor de l'empresa va passar per primera vegada dels 2 bilions de dòlars. Era la sisena sessió seguida d'alces, i des del 25 de novembre l'acció només ha baixat dos dies. Hi han ajudat l'entrada d'Anthropic al Nasdaq-100, que es fa efectiva dilluns, i la recomanació de compra de Piper Sandler, que dimecres li va posar un preu objectiu de 170 dòlars per acció i va escriure que «la major part dels ingressos encara han d'arribar».\n\nEl canvi de to és notable: fa menys d'un mes la borsa castigava Anthropic juntament amb Nvidia i Micron. Ara els inversors premien la seva posició entre les grans empreses, que fan servir Claude per programar i treballar, i la demanda d'eines per defensar-se dels ciberatacs fets amb IA. Tot plegat passa la mateixa setmana que Anthropic anuncia més restriccions de seguretat per al seu proper model.\n\nUna valoració de borsa no és un benefici: reflecteix les expectatives dels inversors i pot girar-se tan de pressa com ha pujat, tal com es va veure a finals de novembre. CNBC no detalla el preu de l'acció al tancament, i la xifra de 2 bilions depèn de com evolucioni la cotització a partir de dilluns, quan l'acció ja formi part de l'índex.",
+      "image": "./assets/anthropic-supera-2-bilions-dolars-borsa-20261219.jpg"
+    },
+    {
+      "category": "ECONOMIA",
+      "read": "4 MIN",
+      "slug": "reserva-federal-ia-inflacio-tipus-williams",
+      "title": "La Reserva Federal de Nova York avisa que la IA empeny la inflació i els tipus",
+      "excerpt": "John Williams, president de la Fed de Nova York, creu que la despesa en IA afegirà pressió als preus durant un parell d'anys i farà necessaris tipus «una mica més alts».",
+      "sourceName": "CNBC",
+      "sourceUrl": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+      "sourceDate": "18 de desembre de 2026",
+      "body": "La inversió en intel·ligència artificial s'ha convertit en un dels motors de l'economia dels Estats Units: centres de dades, xips i electricitat. Fins ara se'n parlava sobretot com una font de creixement i, a llarg termini, de productivitat. Ara la Reserva Federal hi comença a veure un altre efecte: més demanda que fa pujar els preus.\n\nJohn Williams, president de la Reserva Federal de Nova York i vicepresident del comitè que fixa els tipus d'interès, va dir divendres a CNBC que la inversió i la despesa lligades a la IA afegeixen demanda a l'economia i que això «portarà més pressions inflacionistes en els propers dos anys». No va dir quant, però sí que implica «tipus d'interès una mica més alts». Fa una setmana el comitè va apujar els tipus un quart de punt, la segona pujada des del setembre, i el mercat dona un 85% de probabilitats a una altra pujada al gener. El president de la Fed de Chicago, Austan Goolsbee, havia dit una cosa semblant el dia abans.\n\nLa declaració té pes perquè ve d'un dels responsables de la política monetària i no d'un analista. Si la febre de la IA encareix el crèdit, ho notaran les hipoteques i les empreses de fora del sector, i també les mateixes tecnològiques, que financen bona part dels centres de dades amb deute. La inflació fa gairebé sis anys que és per sobre de l'objectiu del 2%.\n\nNo tothom ho veu igual. La Casa Blanca creu que les pressions de preus venen de la guerra de l'Iran i dels aranzels i que s'estan esvaint: Kevin Hassett, director del Consell Econòmic Nacional, diu que la Fed pensa d'una manera «antiquada» i recorda que la inflació dels últims sis mesos, anualitzada, és de l'1,9%. Williams, a més, no va quantificar quina part de la inflació atribueix a la IA.",
+      "image": "./assets/reserva-federal-ia-inflacio-tipus-williams-20261219.jpg"
+    },
+    {
+      "category": "SALUT",
+      "read": "5 MIN",
+      "slug": "ia-calcula-absorcio-ferro-dosi-dones-lancet",
+      "title": "Una IA d'Oxford i Zúric calcula quant ferro absorbirà cada dona per ajustar-ne la dosi",
+      "excerpt": "El model, publicat a «The Lancet Haematology», explica el 76% de les diferències d'absorció entre dones; les dues primeres proves clíniques són petites i encara no demostren beneficis.",
+      "sourceName": "The Lancet Haematology / Universitat d'Oxford",
+      "sourceUrl": "https://medicalxpress.com/news/2026-12-tailor-iron-deficiency-treatment-women.html",
+      "sourceDate": "19 de desembre de 2026",
+      "body": "La manca de ferro és la primera causa d'anèmia, que afecta una de cada tres dones del món. El tractament habitual són els suplements orals, però hi ha un problema conegut: dues persones poden prendre exactament la mateixa pastilla i absorbir-ne quantitats molt diferents. Això depèn de les reserves de ferro de cada persona, de la inflamació, del que menja i de la forma química del suplement.\n\nUn equip de l'Institut Weatherall de Medicina Molecular de la Universitat d'Oxford i de l'ETH de Zúric, amb l'Institut de Recerca St John's de Bangalore, ha entrenat un model d'aprenentatge automàtic amb gairebé 5.600 mesures d'absorció de més de 1.700 dones en edat fèrtil, recollides en 55 estudis de més de trenta anys. Amb dades que no havia vist, el model explica el 76% de les diferències d'absorció, davant del 30% d'un model estadístic convencional. El factor que més pesa és la forma química del ferro, seguit de les reserves: qui en té més n'absorbeix menys. La vitamina C l'afavoreix i els cereals, el te i el cafè la frenen. L'article és a «The Lancet Haematology» (DOI 10.1016/s2352-3026(26)00258-9).\n\nDesprés ho van provar en 54 dones suïsses amb manca de ferro però sense anèmia. En un primer estudi, les que el model preveia que absorbirien més van rebre 100 mil·ligrams i les altres 180: tots dos grups en van absorbir uns 12 o 13. És a dir, ajustar la dosi va igualar el resultat. «Obre la porta a personalitzar els suplements de ferro», diu el coautor Simone Riva. Si funciona, es podria evitar donar dosis altes a qui no les necessita, que solen provocar molèsties digestives.\n\nEls mateixos autors ho presenten com una prova de concepte. Les proves clíniques són molt petites i només a Suïssa, i en el segon estudi, de 36 dones durant 74 dies, no hi va haver diferències significatives en l'augment de les reserves entre les dues dosis. Encara no s'ha demostrat que la dosi a mida millori la salut, redueixi els efectes secundaris o faci que les pacients segueixin millor el tractament: calen assajos més grans, i la versió simplificada per a la consulta encara no existeix.",
+      "image": "./assets/ia-calcula-absorcio-ferro-dosi-dones-lancet-20261219.jpg"
+    },
+    {
+      "category": "XIPS",
+      "read": "4 MIN",
+      "slug": "nvidia-proveidors-nuvol-vigilar-clients-xina",
+      "title": "Nvidia demana als proveïdors de núvol que vigilin també els clients dels seus clients",
+      "excerpt": "Els documents interns que ha vist CNBC exigeixen comprovar qui fa servir de debò els xips i avisar l'empresa de qualsevol sospita de desviament a la Xina.",
+      "sourceName": "CNBC",
+      "sourceUrl": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+      "sourceDate": "18 de desembre de 2026",
+      "body": "Els Estats Units fa anys que prohibeixen vendre a la Xina els xips d'IA més avançats, però les empreses xineses podien llogar-ne la potència de càlcul en centres de dades d'altres països. El 19 de novembre van entrar en vigor normes noves que limiten també aquest accés a distància. Alhora, Nvidia viu setmanes de pressió al Congrés per la sospita que milers dels seus xips han acabat a la Xina per vies indirectes.\n\nSegons documents que ha pogut consultar CNBC, Nvidia demana ara als «neonúvols», les empreses que lloguen potència de càlcul amb els seus xips, que comuniquin a l'empresa qualsevol infracció coneguda o sospitada de les normes d'exportació. També els demana que comprovin les empreses que fan servir la capacitat més avall de la cadena, és a dir, els clients dels seus clients, i que guardin registres d'aquestes comprovacions per si Nvidia els els demana. Fins ara, la comprovació es feia sobretot abans d'entregar els xips, sovint amb una trucada de l'equip de compliment normatiu.\n\nEl canvi respon gairebé literalment al que va dir Jensen Huang davant del Senat el 3 de desembre: que era «gairebé impossible» saber qui fa servir els xips uns quants passos més enllà, i que el contraban havia passat «en algun lloc més enllà del client del client del nostre client». Ara Nvidia trasllada aquesta vigilància a qui lloga els xips. Un venedor de Singapur explica a CNBC que els tràmits per conèixer el client s'han fet «llargs, feixucs i imprevisibles» i que el termini per aconseguir uns quants armaris de servidors ha passat de vuit a dotze mesos.\n\nNvidia no ha volgut fer comentaris i el Departament de Comerç no ha respost. Dues fonts creuen que els controls nous endarreriran alguns enviaments. Queda per veure si aquesta cadena de comprovacions privades serà eficaç per aturar els desviaments, ja que depèn que cada intermediari informi de bona fe sobre els seus propis clients.",
+      "image": "./assets/nvidia-proveidors-nuvol-vigilar-clients-xina-20261219.jpg"
+    },
+    {
+      "category": "TALENT",
+      "read": "4 MIN",
+      "slug": "academics-deixen-universitat-empreses-ia-sf-standard",
+      "title": "Més de 200 acadèmics de primer nivell han deixat la universitat per les empreses d'IA",
+      "excerpt": "Un recompte del San Francisco Standard en troba almenys 211 des del 2022, de la informàtica a la filosofia, atrets per sous que multipliquen per deu o per cent el de professor.",
+      "sourceName": "The San Francisco Standard",
+      "sourceUrl": "https://sfstandard.com/2026/12/17/ai-labs-poaching-university-professors/",
+      "sourceDate": "17 de desembre de 2026",
+      "body": "Durant dècades, la recerca de punta en intel·ligència artificial es feia a les universitats i les empreses en recollien els fruits. Aquest equilibri s'ha anat trencant a mesura que la IA s'ha convertit en un negoci de centenars de milers de milions i que entrenar els models més potents exigeix una potència de càlcul que cap campus no es pot pagar.\n\nUna revisió del diari The San Francisco Standard ha identificat almenys 211 acadèmics destacats que s'han incorporat a empreses d'IA des del 2022, sobretot a OpenAI, Anthropic, Meta i Google DeepMind. No són només informàtics: n'hi ha de biologia, economia, física, matemàtiques i filosofia. Entre els casos citats, el matemàtic Jacob Tsimerman, medalla Fields, que ha deixat la Universitat de Toronto per OpenAI; el cap del departament d'informàtica de Berkeley, que ha marxat a Anthropic, i la filòsofa Atoosa Kasirzadeh, de Carnegie Mellon, que s'ha incorporat a Google DeepMind. Els investigadors més cotitzats poden cobrar entre deu i cent vegades el que cobraven a la universitat.\n\n«Estem veient un èxode de professorat mai vist», diu Maria Klawe, expresidenta del Harvey Mudd College. La politòloga Hahrie Han, de la Johns Hopkins, hi afegeix que és «la primera gran tecnologia que està tota continguda dins de la indústria privada». La preocupació és qui formarà la propera generació d'investigadors i qui podrà estudiar aquests sistemes des de fora, sense dependre de l'empresa que els fa. El diari també apunta a les retallades de les beques federals de recerca com un altre factor que empeny la marxa.\n\nEl recompte és periodístic: l'article no explica amb quin criteri considera «destacat» un acadèmic ni com ha fet la revisió, i alguns professors combinen la feina a l'empresa amb la càtedra o tornen al cap d'un temps. Tampoc no hi ha xifres comparables d'altres anys o d'altres sectors per saber fins a quin punt el fenomen és excepcional.",
+      "image": "./assets/academics-deixen-universitat-empreses-ia-sf-standard-20261219.jpg"
+    },
     {
       "category": "SEGURETAT",
       "read": "5 MIN",
