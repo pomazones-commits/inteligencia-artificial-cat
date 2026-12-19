@@ -1,8 +1,85 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-19T05:29:33.218Z",
+ "actualitzat": "2026-12-19T09:17:34.425Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "281f0470bed7",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La UE alerta de un aumento de los ciberataques con IA estas Navidades: \"Los agentes de inteligencia artificial no se van de vacaciones\"",
+   "url": "https://www.elperiodico.com/es/tecnologia/20261219/ue-alerta-aumento-ciberataques-ia-navidades-137661770",
+   "publicat": "2026-12-19T09:06:59.000Z"
+  },
+  {
+   "id": "7a4993f89459",
+   "mitja": "Regió7",
+   "font": "regio7",
+   "icona": "/assets/premsa/regio7.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "L'Agència de Ciberseguretat estrena un assistent amb IA per ajudar la ciutadania a detectar ciberestafes",
+   "url": "https://www.regio7.cat/arreu-catalunya-espanya-mon/2026/12/19/lagencia-ciberseguretat-estrena-assistent-amb-137660832.html",
+   "publicat": "2026-12-19T07:22:41.000Z"
+  },
+  {
+   "id": "ccd2a9ee6f02",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Última hora de los ciberataques en España: empresas afectadas, robo de datos e inteligencia artificial, en directo",
+   "url": "https://www.elperiodico.com/es/tecnologia/20261219/ciberataques-espana-ultima-hora-directo-137660590",
+   "publicat": "2026-12-19T07:13:53.000Z"
+  },
+  {
+   "id": "c9a11f570edb",
+   "mitja": "3CatInfo",
+   "font": "3catinfo",
+   "icona": "/assets/premsa/3catinfo.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "\"M'estan estafant?\" Ja pots fer consultes per WhatsApp a una IA de l'Agència de Ciberseguretat",
+   "url": "https://www.3cat.cat/3catinfo/mestan-estafant-ja-pots-fer-consultes-per-whatsapp-a-una-ia-de-lagencia-de-ciberseguretat/noticia/3446069",
+   "publicat": "2026-12-19T06:18:36.000Z"
+  },
+  {
+   "id": "6b17fea4138c",
+   "mitja": "Ara",
+   "font": "ara",
+   "icona": "/assets/premsa/ara.svg",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "M’estan estafant? La Generalitat crea un xat amb IA per esvair dubtes",
+   "url": "https://www.ara.cat/economia/tecnologia/m-estafant-generalitat-crea-xat-ia-esvair-dubtes_1_5947395.html",
+   "publicat": "2026-12-19T06:00:44.000Z"
+  },
+  {
+   "id": "c5feb55e3743",
+   "mitja": "VilaWeb",
+   "font": "vilaweb",
+   "icona": "/assets/premsa/vilaweb.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "El nou assistent d’intel·ligència artificial que us ajuda a detectar ciberestafes",
+   "url": "https://www.vilaweb.cat/noticies/nou-assistent-intelligencia-artificial-ajuda-detectar-ciberestafes",
+   "publicat": "2026-12-19T06:00:04.000Z"
+  },
+  {
+   "id": "784907e9ec46",
+   "mitja": "Última Hora",
+   "font": "ultimahora-totes",
+   "icona": "/assets/premsa/ultima-hora.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La Agència de Ciberseguretat lanza un asistente IA para prevenir estafas digitales",
+   "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/19/2773255/agencia-ciberseguretat-lanza-asistente-para-prevenir-estafas-digitales.html",
+   "publicat": "2026-12-19T05:59:54.000Z"
+  },
   {
    "id": "4d99180130f2",
    "mitja": "La Vanguardia",
@@ -10,7 +87,7 @@
    "icona": "/assets/premsa/la-vanguardia.webp",
    "llengua": "es",
    "ambit": "catala",
-   "titol": "La Generalitat crea un bot de IA para ayudar a detectar el fraude informático",
+   "titol": "¿Cómo saber si es una estafa? La Generalitat crea un bot de IA para ayudar a detectar el fraude",
    "url": "https://www.lavanguardia.com/economia/20261219/11712367/generalitat-crea-bot-ia-ayudar-detectar-fraude-informatico.html",
    "publicat": "2026-12-19T05:28:04.000Z"
   },
@@ -67,7 +144,9 @@
    "ambit": "catala",
    "titol": "Un WhatsApp per detectar estafes: envia-li un missatge sospitós i la IA t'ajuda a descobrir si és un frau o no",
    "url": "https://www.elnacional.cat/ca/societat/whatsapp-detectar-estafes-envia-li-missatge-sospitos-ia-ajuda-descobrir-si-es-no-frau_1742562_102.html",
-   "publicat": "2026-12-19T04:30:00.000Z"
+   "publicat": "2026-12-19T04:30:00.000Z",
+   "noticia": "catalunya-assistent-ia-whatsapp-detectar-estafes",
+   "noticiaTitol": "Catalunya ja té un assistent d'IA al WhatsApp que ajuda a detectar estafes"
   },
   {
    "id": "7b61c3a8644b",
@@ -2697,83 +2776,6 @@
    "titol": "La IA, la globalització i Jevons",
    "url": "https://www.diaridegirona.cat/opinio/2026/12/12/ia-globalitzacio-jevons-137410962.html",
    "publicat": "2026-12-12T19:57:04.000Z"
-  },
-  {
-   "id": "42e3ef2ee046",
-   "mitja": "Segre",
-   "font": "segre",
-   "icona": "/assets/premsa/segre.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Muse de WhatsApp: com desconnectar el nou agent d’IA i esborrar-li les teues dades",
-   "url": "https://www.segre.com/ca/societat/261212/muse-whatsapp-com-desconnectar-nou-agent-d-ia-i-esborrar-li-les-teues-dades_1427714.html",
-   "publicat": "2026-12-12T18:58:58.000Z"
-  },
-  {
-   "id": "f25f732edd6e",
-   "mitja": "Ara",
-   "font": "ara",
-   "icona": "/assets/premsa/ara.svg",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "La IA accelera les noves ciberamenaces: “Qui esperi un atac, arriba tard”",
-   "url": "https://empreses.ara.cat/innovacio/ia-accelera-noves-ciberamenaces-esperi-atac-tard_1_5938877.html",
-   "publicat": "2026-12-12T18:00:10.000Z"
-  },
-  {
-   "id": "2f66671b9b1e",
-   "mitja": "Levante-EMV",
-   "font": "levante-totes",
-   "icona": "/assets/premsa/levante-emv.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La inteligencia artificial conquista a los adolescentes: más dependencia emocional y menos espíritu crítico",
-   "url": "https://www.levante-emv.com/comunitat-valenciana/2026/12/12/inteligencia-artificial-adolescentes-chatbots-confidentes-asistentes-companeros-virtuales-estudio-137351164.html",
-   "publicat": "2026-12-12T17:00:34.000Z"
-  },
-  {
-   "id": "7b90e3d1649e",
-   "mitja": "Ara Balears",
-   "font": "arabalears",
-   "icona": "/assets/premsa/ara-balears.svg",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "El negoci ‘rodó’ dels cursos de formació docent: “En deu minuts en pot fer un de 50 hores amb la IA”",
-   "url": "https://www.arabalears.cat/educacio/negoci-rodo-dels-cursos-formacio-docent-deu-minuts-pot-50-hores-ia_1_5938423.html",
-   "publicat": "2026-12-12T16:33:24.000Z"
-  },
-  {
-   "id": "e3603a9bca75",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La IA centrará el debate del G20 entre demandas de regulación y el impulso a la inversión",
-   "url": "https://www.lavanguardia.com/internacional/20261212/11706876/ia-centrara-debate-g20-demandas-regulacion-impulso-inversion.html",
-   "publicat": "2026-12-12T15:47:22.000Z"
-  },
-  {
-   "id": "80ccda89e205",
-   "mitja": "Valencia Plaza",
-   "font": "valenciaplaza",
-   "icona": "/assets/premsa/valencia-plaza.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Comunitat Valenciana | Sanidad ofrece a los profesionales cursos formativos para reforzar sus competencias digitales y uso la IA",
-   "url": "https://valenciaplaza.com/valenciaplaza/comunitat-valenciana1/sanidad-ofrece-a-los-profesionales-cursos-formativos-para-reforzar-sus-competencias-digitales-y-uso-la-ia",
-   "publicat": "2026-12-12T11:21:21.000Z"
-  },
-  {
-   "id": "38a2a9a1f579",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Hikvision se instala en DFactory Barcelona para impulsar la inteligencia artificial y el IoT industrial",
-   "url": "https://www.lavanguardia.com/elllobregat/sociedad/20261212/11706695/hikvision-instala-dfactory-barcelona-impulsar-inteligencia-artificial-iot-industrial.html",
-   "publicat": "2026-12-12T08:00:00.000Z"
   }
  ]
 }
