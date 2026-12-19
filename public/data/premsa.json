@@ -1,8 +1,41 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-19T17:14:57.299Z",
+ "actualitzat": "2026-12-19T19:58:47.727Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "fd13d7a26218",
+   "mitja": "elDiario.es",
+   "font": "eldiario-tec",
+   "icona": "/assets/premsa/eldiario-es.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Red.es sufre un ciberataque, aunque asegura que no se ha detectado filtración de datos personales",
+   "url": "https://www.eldiario.es/tecnologia/red-sufre-ciberataque-asegura-no-detectado-filtracion-datos-personales_1_13748805.html",
+   "publicat": "2026-12-19T18:16:51.000Z"
+  },
+  {
+   "id": "389908330647",
+   "mitja": "Diari de Tarragona",
+   "font": "diaridetarragona",
+   "icona": "/assets/premsa/diari-de-tarragona.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Catalunya crea un asistente con IA para ayudar a los ciudadanos a detectar la ciberestafas",
+   "url": "https://www.diaridetarragona.com/catalunya/278632/catalunya-crea-asistente-ia-ayudar-ciudadanos-detectar-ciberestafas.html",
+   "publicat": "2026-12-19T17:20:05.000Z"
+  },
+  {
+   "id": "79b8e0dbcbdf",
+   "mitja": "elDiario.es",
+   "font": "eldiario-tec",
+   "icona": "/assets/premsa/eldiario-es.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Opacidad y eufemismos para maquillar la ola de ciberataques: \"La IA está exponiendo las vergüenzas de todos\"",
+   "url": "https://www.eldiario.es/tecnologia/opacidad-eufemismos-maquillar-ola-ciberataques-ia-exponiendo-verguenzas_1_13743828.html",
+   "publicat": "2026-12-19T17:15:40.000Z"
+  },
   {
    "id": "c358664c4977",
    "mitja": "La Vanguardia",
@@ -2743,39 +2776,6 @@
    "titol": "Crónica desde Pekín, la capital de los microdramas realizados con IA",
    "url": "https://www.elperiodico.com/es/internacional/20261213/cronica-pekin-capital-microdramas-realizados-ia-inteligencia-artificial-137435142",
    "publicat": "2026-12-13T07:00:15.000Z"
-  },
-  {
-   "id": "7c9991ecde5e",
-   "mitja": "Información",
-   "font": "informacion",
-   "icona": "/assets/premsa/informacion.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La estética de la inteligencia artificial gana terreno en las calles de Alicante",
-   "url": "https://www.informacion.es/videos/alicante/2026/12/13/estetica-inteligencia-artificial-gana-terreno-137379206.html",
-   "publicat": "2026-12-13T05:01:32.000Z"
-  },
-  {
-   "id": "003889f6759f",
-   "mitja": "Levante-EMV",
-   "font": "levante-totes",
-   "icona": "/assets/premsa/levante-emv.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La IA valenciana que detecta si pagas de más por la luz",
-   "url": "https://www.levante-emv.com/economia/2026/12/13/ia-valenciana-detecta-pagas-luz-137407098.html",
-   "publicat": "2026-12-13T05:00:51.000Z"
-  },
-  {
-   "id": "4bbc01f79380",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "¿Acabará la IA con tu trabajo? Entramos en la reunión privada de expertos que estudian ese y otros escenarios",
-   "url": "https://www.elperiodico.com/es/tecnologia/20261213/ia-economia-trabajo-137303035",
-   "publicat": "2026-12-13T05:00:47.000Z"
   }
  ]
 }
