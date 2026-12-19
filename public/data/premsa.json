@@ -1,8 +1,41 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-19T09:17:34.425Z",
+ "actualitzat": "2026-12-19T10:21:41.306Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "97905052fa2a",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Clark Gable resucita con inteligencia artificial: su hijo da el visto bueno a una serie que devuelve al mito de Hollywood a la pantalla",
+   "url": "https://www.lavanguardia.com/gente/20261219/11712749/clark-gable-resucita-inteligencia-artificial-hijo-da-visto-bueno-serie-devuelve-mito-hollywood-pantalla.html",
+   "publicat": "2026-12-19T10:15:53.000Z"
+  },
+  {
+   "id": "9b382783c3b7",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Trump perd el control del seu partit: els republicans es rebel·len pels casos Epstein i Nvidia",
+   "url": "https://www.elnacional.cat/ca/internacional/trump-perd-control-seu-partit-republicans-es-rebellen-casos-epstein-nvidia_1742739_102.html",
+   "publicat": "2026-12-19T10:00:30.000Z"
+  },
+  {
+   "id": "ed47df65a73e",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Auriculares con IA, qué deben ofrecer para transcribir y traducir conversaciones sin problemas",
+   "url": "https://cincodias.elpais.com/smartlife/gadgets/2026-12-19/auriculares-ia-transcribir-traducir.html",
+   "publicat": "2026-12-19T09:30:00.000Z"
+  },
   {
    "id": "281f0470bed7",
    "mitja": "El Periódico",
@@ -2743,39 +2776,6 @@
    "titol": "El sector IA depende de una empresa neerlandesa, la única que hace las máquinas que fabrican chips",
    "url": "https://www.diaridetarragona.com/economia/278085/sector-ia-depende-empresa-neerlandesa-unica-maquinas-fabricar-chips.html",
    "publicat": "2026-12-13T04:00:00.000Z"
-  },
-  {
-   "id": "5a4cc195ca11",
-   "mitja": "El Punt Avui",
-   "font": "elpuntavui-societat",
-   "icona": "/assets/premsa/el-punt-avui.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "El profeta de la IA",
-   "url": "https://www.elpuntavui.cat/societat/article/15-ciencia/2697181-el-profeta-de-la-ia.html",
-   "publicat": "2026-12-13T01:00:00.000Z"
-  },
-  {
-   "id": "a8a1c55699cd",
-   "mitja": "El Punt Avui",
-   "font": "elpuntavui-societat",
-   "icona": "/assets/premsa/el-punt-avui.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Microsoft demana frens per a la IA",
-   "url": "https://www.elpuntavui.cat/societat/article/15-ciencia/2697176-microsoft-demana-frens-per-a-la-ia.html",
-   "publicat": "2026-12-13T01:00:00.000Z"
-  },
-  {
-   "id": "502d0a502df8",
-   "mitja": "Diari de Girona",
-   "font": "diaridegirona",
-   "icona": "/assets/premsa/diari-de-girona.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "La IA, la globalització i Jevons",
-   "url": "https://www.diaridegirona.cat/opinio/2026/12/12/ia-globalitzacio-jevons-137410962.html",
-   "publicat": "2026-12-12T19:57:04.000Z"
   }
  ]
 }
