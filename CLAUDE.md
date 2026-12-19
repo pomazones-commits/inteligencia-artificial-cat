@@ -2,19 +2,6 @@
 
 Aquest repositori publica `inteligencia-artificial.cat`. El directori públic és `public/` i es desplega automàticament a Hostinger per FTP quan hi ha un push a `main` (workflow `desplega.yml`).
 
-## ENCÀRREC PUNTUAL — Neel Nanda deixa Google DeepMind (lot de les 14.05 del 19.12.2026; caduca el 20.12.2026)
-
-Petició d'en Rafael (19.12.2026, 13.41 h): aquesta notícia ha de sortir **avui**. **Al lot de les 14.05 és una de les 5 del feed** (la notícia global gran del lot, prioritat 1; sense `seccio`). Si per algun motiu no surt a les 14.05, ha d'entrar al de les 18.05. Un cop publicada, **la sessió que la publiqui ha d'esborrar aquesta secció** del `CLAUDE.md` al mateix commit o al següent.
-
-- **Comprovat a les 13.45 h:** no s'ha publicat mai (`archive.json` i `news.js` d'avui, cap «Nanda»). És una notícia nova, **no** una ACTUALITZACIÓ.
-- **Fets confirmats (fonts del 19.12):** Neel Nanda dirigia l'equip d'interpretabilitat mecanicista de Google DeepMind, a Londres, des de feia tres anys. El **18.12.2026** va anunciar la dimissió en un fil a X (@NeelNanda5) i en un article d'opinió a «The Guardian», i se'n va a **METR**, l'organització sense ànim de lucre que avalua els riscos dels models de frontera. Hi diu que el desenvolupament de la IA va massa de pressa, que no creu que la recerca en seguretat i interpretabilitat arribi a madurar a temps, que cal frenar el desenvolupament i accelerar la seguretat, i alerta del risc d'«un Txernòbil de la IA» (un accident greu que obligui a reaccionar tard).
-- **Fonts:** primàries el fil de X i l'article del Guardian (busca'l i enllaça'l; posa'l a `sourceUrl` si el trobes). Cobertura: ANI, NewsBytes, i10x (19.12).
-- **Context (un paràgraf, sense convertir-ho en la notícia):** no és la primera sortida d'aquest any per motius de seguretat: al setembre van plegar Bilal Chughtai i Josh Engels (aquest també cap a METR), de l'equip de seguretat d'AGI de DeepMind, i Robert O'Callahan, que treballava en eines de disseny de xips. Enllaça dins del cos alguna peça nostra sobre METR (p. ex. `article.php?slug=metr-anthropic-ritme-doble-desenvolupament-ia`).
-- 🛑 **No hi posis** la suposada «sabotatge de Gemini 4 Argon» que esmenten alguns webs: no està confirmada en cap font primària. Només si surt literalment al fil de Nanda o al Guardian, i atribuïda.
-- 🛑 **Data:** «ho va anunciar el 18 de desembre»; no afirmis quin dia exacte va deixar l'empresa (les fonts no hi coincideixen).
-- **Imatge:** Nanda no és al banc de retrats. **Il·lustració de context sense cap cara** (to sobri, vegeu les normes d'imatge), amb `genera-imatge.mjs`.
-- `"category": "SEGURETAT"`. Català genuí, sense calcs.
-
 ## Flux editorial vigent (des del 17.07.2026)
 
 **Les sessions editorials NO escriuen mai directament `public/news.js`, `public/radar.js`, `public/analysis.js`, `public/reflection.js`, `public/daily-image.js`, `public/reflexio-diaria.js` ni `public/reflexions-arxiu.js`.** Aquests fitxers els genera el Content Hub (GitHub Actions) després de validar el contingut.
