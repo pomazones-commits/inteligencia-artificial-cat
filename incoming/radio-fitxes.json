@@ -1,1 +1,49 @@
-{"fitxes": [], "descartats": []}
+{
+  "fitxes": [
+    {
+      "id": "3cat-1301262",
+      "emissora": "Catalunya Ràdio",
+      "programa": "Revolució 4.0",
+      "programa_url": "https://www.3cat.cat/3cat/revolucio/",
+      "data": "2026-12-19",
+      "durada": "11 min",
+      "url": "https://www.3cat.cat/3cat/antonio-lozano-lunivers-ja-era-intelligent-molt-abans-de-lexistencia-humana/audio/1301262/",
+      "reproductor": {"tipus": "3cat", "id": "1301262"},
+      "titol": "Antonio Lozano presenta la IA com una prolongació del coneixement col·lectiu humà",
+      "convidats": [{"nom": "Antonio Lozano", "rol": "autor de «Los algoritmos de la vida»"}],
+      "resum": "A Revolució 4.0, Xantal Llavina entrevista Antonio Lozano, autor de «Los algoritmos de la vida». La conversa planteja la intel·ligència com una propietat present a l'univers i en l'evolució de la vida, i presenta la intel·ligència artificial com una extensió del coneixement col·lectiu humà. També hi surten el futur de la humanitat, els riscos de la IA i els límits de la tecnologia.",
+      "tema": "societat"
+    },
+    {
+      "id": "3cat-1301265",
+      "emissora": "Catalunya Ràdio",
+      "programa": "Revolució 4.0",
+      "programa_url": "https://www.3cat.cat/3cat/revolucio/",
+      "data": "2026-12-19",
+      "durada": "10 min",
+      "url": "https://www.3cat.cat/3cat/la-nova-estafa-digital-una-trucada-amb-la-veu-clonada-dun-familiar/audio/1301265/",
+      "reproductor": {"tipus": "3cat", "id": "1301265"},
+      "titol": "Albert Tort explica com la IA alimenta les noves ciberestafes i com protegir-se'n",
+      "convidats": [{"nom": "Albert Tort", "rol": "secretari de Telecomunicacions i Transformació Digital de la Generalitat"}],
+      "resum": "Xantal Llavina parla amb Albert Tort, secretari de Telecomunicacions i Transformació Digital de la Generalitat, sobre l'augment dels ciberatacs i de les estafes digitals. L'entrevista se centra en el paper de la intel·ligència artificial en els fraus nous, com les trucades amb la veu clonada d'un familiar, i en les mesures de prevenció per protegir les dades personals.",
+      "tema": "seguretat"
+    },
+    {
+      "id": "rtve-17366764",
+      "emissora": "Ràdio 4",
+      "programa": "La tarda de Ràdio 4",
+      "programa_url": "https://www.rtve.es/play/audios/la-tarda-de-radio-4/",
+      "data": "2026-12-18",
+      "durada": "23 min",
+      "url": "https://www.rtve.es/play/audios/la-tarda-de-radio-4/tarda-radio-4-tecnologia-ens-sorpren-intel-ligencia-artificial-robots-ens-fan-companyia/17366764/",
+      "reproductor": {"tipus": "rtve", "id": "17366764"},
+      "titol": "Les hipòtesis científiques de Claude i els robots de companyia, a la secció de tecnologia de Ràdio 4",
+      "convidats": [{"nom": "Arnau Font", "rol": "col·laborador expert en tecnologia"}],
+      "resum": "L'expert en tecnologia Arnau Font repassa les novetats de la setmana a La tarda de Ràdio 4: les 270 pistes de recerca científica que Claude, la IA d'Anthropic, ha ajudat a detectar, un bar japonès on robots permeten treballar a distància persones que no poden sortir de casa, la intenció xinesa de regular els robots humanoides per evitar la dependència emocional i el cas d'un home que ChatGPT va alertar d'un possible ictus.",
+      "tema": "ciencia"
+    }
+  ],
+  "descartats": [
+    {"id": "3cat-1301264", "motiu": "Programa sencer de Revolució 4.0: la IA només n'ocupa una part i els dos talls que en parlen (Antonio Lozano i Albert Tort) ja tenen fitxa pròpia."}
+  ]
+}
