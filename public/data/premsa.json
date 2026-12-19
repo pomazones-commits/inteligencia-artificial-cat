@@ -1,8 +1,30 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-19T05:15:28.481Z",
+ "actualitzat": "2026-12-19T05:29:33.218Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "4d99180130f2",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La Generalitat crea un bot de IA para ayudar a detectar el fraude informático",
+   "url": "https://www.lavanguardia.com/economia/20261219/11712367/generalitat-crea-bot-ia-ayudar-detectar-fraude-informatico.html",
+   "publicat": "2026-12-19T05:28:04.000Z"
+  },
+  {
+   "id": "8595172caf42",
+   "mitja": "Regió7",
+   "font": "regio7",
+   "icona": "/assets/premsa/regio7.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Berta Bertrans, metgessa de família de l'EAP Navàs-Balsareny: «La IA no ha de fer el diagnòstic perquè s’ha de preservar el criteri clínic humà, però dona suport»",
+   "url": "https://www.regio7.cat/bages/2026/12/19/berta-bertrans-metgessa-familia-leap-137606961.html",
+   "publicat": "2026-12-19T05:26:03.000Z"
+  },
   {
    "id": "48deb78b07bf",
    "mitja": "Alicante Plaza",
@@ -2752,28 +2774,6 @@
    "titol": "Hikvision se instala en DFactory Barcelona para impulsar la inteligencia artificial y el IoT industrial",
    "url": "https://www.lavanguardia.com/elllobregat/sociedad/20261212/11706695/hikvision-instala-dfactory-barcelona-impulsar-inteligencia-artificial-iot-industrial.html",
    "publicat": "2026-12-12T08:00:00.000Z"
-  },
-  {
-   "id": "638663f6ba0d",
-   "mitja": "Regió7",
-   "font": "regio7",
-   "icona": "/assets/premsa/regio7.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Francesc Comas, historiador de Manresa: \"Tinc cert temor a la IA, no sempre diu la veritat\"",
-   "url": "https://www.regio7.cat/manresa/2026/12/12/francesc-comas-historiador-manresa-tinc-137335862.html",
-   "publicat": "2026-12-12T05:25:33.000Z"
-  },
-  {
-   "id": "cb35cb5a6887",
-   "mitja": "Regió7",
-   "font": "regio7",
-   "icona": "/assets/premsa/regio7.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Quina visió té la IA de l'historiador Francesc Comas?",
-   "url": "https://www.regio7.cat/manresa/2026/12/12/quina-visio-ia-lhistoriador-francesc-137335976.html",
-   "publicat": "2026-12-12T05:25:33.000Z"
   }
  ]
 }
