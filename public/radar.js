@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Catalunya",
+    "category": "IA I SOCIETAT",
+    "date": "19.12.2026",
+    "title": "Catalunya ja té un assistent d'IA al WhatsApp que ajuda a detectar estafes",
+    "summary": "L'Agència de Ciberseguretat de Catalunya posa en marxa un servei on es pot enviar un missatge, un enllaç o una captura de pantalla sospitosos perquè la IA en valori el risc i digui què cal fer.",
+    "detail": "Les estafes digitals ja són el segon delicte més denunciat a Catalunya, després dels furts, amb una mitjana d'unes 80.000 denúncies l'any. Entre el gener i l'agost del 2026 se'n van registrar 53.577, amb un impacte econòmic de 103 milions d'euros, i des del començament del 2024 n'hi ha hagut més de 200.000 víctimes. A l'octubre, el Govern va aprovar el Pla estratègic contra les ciberestafes 2026-2028, que preveia aquest assistent, però aleshores encara s'havia de desenvolupar.\n\nAra ja funciona. L'Agència de Ciberseguretat de Catalunya ha posat en marxa un assistent basat en IA al qual es poden enviar missatges de text, enllaços sospitosos o captures de pantalla de correus, xats de WhatsApp o ofertes en línia. El sistema hi busca indicis de frau i respon amb una valoració del risc i els passos recomanats. N'hi ha prou d'obrir una conversa de WhatsApp amb el número 667 175 567, i també s'hi pot accedir des del web de l'Agència. Abans d'analitzar cada consulta, el sistema elimina les dades personals, i quan rep adreces web, dominis, adreces IP o de correu les contrasta amb fonts d'informació sobre amenaces conegudes.\n\nEl servei és rellevant perquè porta el consell de seguretat al lloc i al moment on es produeix l'engany: just quan algú dubta si ha de clicar un enllaç o pagar. Si l'assistent detecta una amenaça que no coneixia, l'Agència la pot compartir amb la resta d'organismes de ciberseguretat, i a les víctimes les orienta perquè presentin denúncia als Mossos d'Esquadra, guardin les proves i n'informin l'Agència. El pla també inclou una comissaria virtual per denunciar les estafes en línia.\n\nL'assistent no substitueix la prudència ni la denúncia: és una ajuda per valorar un risc, no una garantia que un missatge sigui segur, i les estafes fetes amb IA canvien de forma molt de pressa. Ni el web oficial ni la informació publicada no detallen en quines llengües respon, quin model d'IA fa servir ni qui el gestiona tècnicament, i encara no hi ha dades sobre quantes consultes atén ni amb quina precisió encerta els fraus.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.cat/ca/societat/whatsapp-detectar-estafes-envia-li-missatge-sospitos-ia-ajuda-descobrir-si-es-no-frau_1742562_102.html",
+    "image": "./assets/catalunya-assistent-ia-whatsapp-detectar-estafes-20261219.jpg",
+    "slug": "catalunya-assistent-ia-whatsapp-detectar-estafes"
+  },
+  {
     "place": "València",
     "category": "IA I SOCIETAT",
     "date": "19.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.diarideterrassa.com/economia/processadors-dissenyats-a-terrassa-per-acostar-la-ia-a-les-fabriques.html",
     "image": "./assets/aeinnova-terrassa-processador-ia-fabriques-20261217.jpg",
     "slug": "aeinnova-terrassa-processador-ia-fabriques"
-  },
-  {
-    "place": "Illes Balears",
-    "category": "IA I SOCIETAT",
-    "date": "16.12.2026",
-    "title": "El Govern balear demana parlar castellà en una reunió perquè la IA no entén el català",
-    "summary": "La petició es va fer al Consell Balear del Clima, que es gravava i es transcrivia amb un sistema d'IA per redactar-ne l'acta. Alguns membres hi van protestar i els responsables van aclarir que el castellà no era obligatori.",
-    "detail": "Cada vegada més administracions fan servir sistemes d'IA per transcriure reunions i redactar-ne les actes. El problema és que no totes aquestes eines entenen igual de bé totes les llengües, i el català sovint en surt perjudicat. Aquesta setmana n'hi ha hagut un exemple a les Illes Balears, en una reunió oficial del Govern.\n\nSegons explica l'Ara Balears, dilluns es va reunir el Consell Balear del Clima, l'òrgan consultiu creat per la llei balear de canvi climàtic i transició energètica del 2019, presidit pel conseller d'Empresa, Autònoms i Energia, Alejandro Sáenz de San Pedro. Molts membres hi participaven per videoconferència, i la sessió es gravava i es transcrivia automàticament amb un sistema d'IA perquè la transcripció servís d'acta oficial. Una funcionària va transmetre als assistents la petició que parlessin en castellà perquè el sistema tenia dificultats per reconèixer el català. Alguns membres es van sorprendre i es van queixar, i van reivindicar el dret a fer servir la llengua pròpia de les Illes. Els responsables van aclarir llavors que parlar en castellà no era obligatori. Alguns participants van continuar en català, però la major part de la reunió es va fer en castellà.\n\nEl català és la llengua pròpia de les Illes Balears i oficial juntament amb el castellà, segons l'article 4 de l'Estatut d'autonomia, i la llei de normalització lingüística reconeix el dret de parlar-lo en qualsevol reunió i en la relació amb l'administració. El cas mostra com una decisió tècnica, triar una eina de transcripció que no reconeix bé el català, pot acabar condicionant la llengua d'una reunió pública. No és un cas aïllat: fa pocs dies l'assistent d'IA de l'Ajuntament de Castelló va començar a respondre en català després d'una queixa al Síndic de Greuges.\n\nLa reunió va servir per emetre l'informe preceptiu favorable al Pla de transició energètica i canvi climàtic de les Illes, amb 88 actuacions i més de 10.378 milions d'euros d'inversió pública i privada fins al 2035. L'article no recull cap explicació més del Govern sobre quin sistema de transcripció fa servir ni per què no reconeix bé el català, i encara no se sap com quedaran reflectides a l'acta oficial les intervencions que es van fer en català.",
-    "source": "Ara Balears",
-    "url": "https://www.arabalears.cat/societat/govern-demana-parlar-castella-consell-balear-clima-perque-seva-ia-no-enten-catala_1_5945191.html",
-    "image": "./assets/govern-balear-demana-castella-consell-clima-ia-no-enten-catala-20261216.jpg",
-    "slug": "govern-balear-demana-castella-consell-clima-ia-no-enten-catala"
   }
 ];
