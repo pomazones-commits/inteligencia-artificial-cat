@@ -1,8 +1,41 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-19T10:21:41.306Z",
+ "actualitzat": "2026-12-19T13:14:58.265Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "a6e528799fe5",
+   "mitja": "Información",
+   "font": "informacion-totes",
+   "icona": "/assets/premsa/informacion.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "AEPA impulsará la innovación, la ciencia y la ética en la IA en el III Congreso Mujeres y Tecnología",
+   "url": "https://www.informacion.es/alicante/2026/12/19/aepa-impulsara-innovacion-ciencia-etica-137664390.html",
+   "publicat": "2026-12-19T10:55:00.000Z"
+  },
+  {
+   "id": "23280966872e",
+   "mitja": "El Mundo",
+   "font": "elmundo-tec",
+   "icona": "/assets/premsa/el-mundo.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Uno de los investigadores principales de la inteligencia artificial de Google dimite y revela su temor a \"un Chernóbil de IA\"",
+   "url": "https://www.elmundo.es/tecnologia/2026/12/19/6b265e5ce9cf4a2c2b8b4572.html",
+   "publicat": "2026-12-19T10:48:24.000Z"
+  },
+  {
+   "id": "590181ce34cc",
+   "mitja": "À Punt",
+   "font": "apunt",
+   "icona": "/assets/premsa/a-punt.ico",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Les intel·ligències artificials ja es comuniquen entre si en un llenguatge que els humans no entenem",
+   "url": "https://www.apuntmedia.es/noticies/societat/video-intel-ligencies-artificials-ja-comuniquen-un-llenguatge-humans-entenem_1_1916911.html",
+   "publicat": "2026-12-19T10:36:30.000Z"
+  },
   {
    "id": "97905052fa2a",
    "mitja": "La Vanguardia",
@@ -2743,39 +2776,6 @@
    "titol": "OpenAI contrataca GPT 6.3 i Nano Banana 3",
    "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/claude-app-store-nano-banana-3-gemini-minis_1738977_102.html",
    "publicat": "2026-12-13T04:30:00.000Z"
-  },
-  {
-   "id": "f95b60b99980",
-   "mitja": "El Nacional",
-   "font": "elnacional-oneconomia",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Enrique Oriol: \"No som conscients del moment històric que vivim amb la IA\"",
-   "url": "https://www.elnacional.cat/oneconomia/ca/entrevista/enrique-oriol-no-som-conscients-moment-historic-vivim-ia_1736859_102.html",
-   "publicat": "2026-12-13T04:30:00.000Z"
-  },
-  {
-   "id": "b2d61d0e89c4",
-   "mitja": "Segre",
-   "font": "segre",
-   "icona": "/assets/premsa/segre.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Els reptes de la IA per al català",
-   "url": "https://www.segre.com/ca/societat/261213/els-reptes-ia-per-catala_1427793.html",
-   "publicat": "2026-12-13T04:18:05.000Z"
-  },
-  {
-   "id": "e8d7d3648a32",
-   "mitja": "Diari de Tarragona",
-   "font": "diaridetarragona",
-   "icona": "/assets/premsa/diari-de-tarragona.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "El sector IA depende de una empresa neerlandesa, la única que hace las máquinas que fabrican chips",
-   "url": "https://www.diaridetarragona.com/economia/278085/sector-ia-depende-empresa-neerlandesa-unica-maquinas-fabricar-chips.html",
-   "publicat": "2026-12-13T04:00:00.000Z"
   }
  ]
 }
