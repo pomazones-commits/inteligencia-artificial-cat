@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "València",
+    "category": "IA I SOCIETAT",
+    "date": "20.12.2026",
+    "title": "Les valencianes Substrate AI i Nextbit s'alien per vendre capacitat d'IA amb servidors propis",
+    "summary": "Substrate AI, que cotitza a BME Growth, invertirà uns 9 milions d'euros en servidors amb processadors gràfics que explotarà Nextbit, empresa de València vinculada a Lanzadera, durant tres anys.",
+    "detail": "Fer funcionar un model d'IA ja entrenat, el que el sector anomena inferència, s'ha convertit en un negoci en si mateix: cada resposta d'un xatbot consumeix capacitat de càlcul, i les empreses que la venen necessiten servidors amb processadors gràfics, cars i escassos. A la Comunitat Valenciana, dues empreses de València s'hi han posat d'acord per repartir-se el negoci.\n\nSubstrate AI, empresa valenciana que cotitza al mercat BME Growth, ha signat un contracte amb Nextbit, proveïdora valenciana d'inferència vinculada a l'acceleradora Lanzadera. Substrate posarà a disposició de Nextbit, en exclusiva, servidors propis allotjats en un centre de dades d'una altra empresa a l'Estat espanyol: un primer lot de deu servidors RTX PRO 6000, per uns 2 milions d'euros, i un segon de deu servidors B300, per uns 7 milions. Nextbit els explotarà venent l'ús de models d'IA als seus clients. A canvi, Substrate cobrarà una quantitat fixa per cada hora de processador disponible i el 75% del marge mensual d'explotació. El contracte és de 36 mesos per servidor.\n\nL'operació mostra com empreses petites del territori intenten fer-se un lloc en la infraestructura de la IA, un mercat dominat pels grans proveïdors de núvol. Segons el comunicat, Nextbit és un dels principals proveïdors d'inferència d'Europa per volum de processament, una afirmació que fa la mateixa empresa.\n\nL'acord encara té moltes incògnites. Nextbit no es compromet a cap volum mínim de vendes ni garanteix ingressos, de manera que el risc és sobretot de Substrate. El primer lot s'ha de lliurar el primer trimestre del 2027 i el segon depèn d'un finançament que encara es negocia i de la confirmació del proveïdor. Si els servidors no funcionen abans del 31 de juliol del 2027, Nextbit els pot rebutjar sense penalització.",
+    "source": "Valencia Plaza",
+    "url": "https://valenciaplaza.com/valenciaplaza/bolsas/las-valencianas-substrate-ai-cotizada-de-bme-growth-y-nextbit-impulsada-por-lanzadera-se-alian",
+    "image": "./assets/substrate-ai-nextbit-valencia-servidors-ia-20261220.jpg",
+    "slug": "substrate-ai-nextbit-valencia-servidors-ia"
+  },
+  {
     "place": "Catalunya",
     "category": "IA I SOCIETAT",
     "date": "19.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.diaridetarragona.com/economia/278348/gazapo-ia-recurso-empresa-tarragona-te-propongo-redaccion-clara.html",
     "image": "./assets/tribunal-contractes-recurs-empresa-tarragona-frase-ia-20261217.jpg",
     "slug": "tribunal-contractes-recurs-empresa-tarragona-frase-ia"
-  },
-  {
-    "place": "Terrassa",
-    "category": "IA I SOCIETAT",
-    "date": "17.12.2026",
-    "title": "Una empresa de Terrassa dissenya un xip per fer servir la IA a les fàbriques sense el núvol",
-    "summary": "AEInnova, nascuda a la UAB, treballa en una arquitectura experimental que analitzaria dins la planta les dades de motors i bombes per detectar avaries.",
-    "detail": "La majoria d'aplicacions d'IA industrial envien les dades dels sensors a grans centres de dades externs, que les analitzen i retornen el resultat. Per a moltes fàbriques això vol dir dependre de la connexió, pagar per un servei al núvol i deixar sortir informació sensible de la planta. AEInnova, una empresa de Terrassa creada el 2014 com a escissió del departament de Microelectrònica de la Universitat Autònoma de Barcelona (UAB), vol fer aquesta anàlisi a dins, amb equips de baix cost.\n\nEl seu fundador i conseller delegat, Raúl Aragonés, explica al Diari de Terrassa que desenvolupa una arquitectura de processador experimental amb desenes de nuclis que treballen en paral·lel, supervisats per sistemes operatius com Linux o NuttX. No vol fer un superordinador, sinó un xip pensat per executar algorismes d'IA industrial: detectar que un motor comença a fallar, una avaria mecànica en una bomba o pèrdues d'energia en una instal·lació. «La fàbrica no necessita rebre més dades. Necessita rebre coneixement», resumeix. L'empresa ja fabricava sensors sense fil que s'alimenten de la calor residual de les instal·lacions i que fan part del càlcul al mateix sensor.\n\nEl projecte encaixa amb una tendència de fons, la de portar la IA a prop d'on es generen les dades per guanyar rapidesa, privadesa i estalvi energètic. Aragonés defensa que Catalunya pot crear tecnologia pròpia en aquest terreny si busca nínxols concrets en comptes de competir amb gegants com Nvidia, i admet que la IA ja els ajuda a accelerar el disseny i les proves, sempre amb la validació d'un enginyer.\n\nDe moment és una arquitectura en fase experimental. L'article no dona dades de rendiment, calendari de fabricació, clients ni finançament, de manera que encara no es pot saber si el xip arribarà a les plantes ni amb quin cost. És el projecte d'una empresa petita, i el seu valor dependrà de les proves en condicions reals.",
-    "source": "Diari de Terrassa",
-    "url": "https://www.diarideterrassa.com/economia/processadors-dissenyats-a-terrassa-per-acostar-la-ia-a-les-fabriques.html",
-    "image": "./assets/aeinnova-terrassa-processador-ia-fabriques-20261217.jpg",
-    "slug": "aeinnova-terrassa-processador-ia-fabriques"
   }
 ];
