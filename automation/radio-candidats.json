@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-19T16:00:04.536Z",
+  "generat": "2026-12-20T09:13:25.514Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -135,9 +135,8 @@
       "font": "wordpress",
       "emissora": "RAB Ràdio",
       "programa": "Món Digital",
-      "estat": "ok",
-      "audios": 30,
-      "sobre_ia": 2
+      "estat": "error",
+      "error": "fetch failed"
     },
     {
       "font": "wordpress",
@@ -155,7 +154,7 @@
       "nom_web": "Ràdio Capital. La ràdio de l'Empordà",
       "icona_web": "https://i0.wp.com/www.radiocapital.cat/wp-content/uploads/2014/09/cropped-logo_tune_in.png?fit=512%2C512&ssl=1",
       "estat": "ok",
-      "audios": 20,
+      "audios": 21,
       "sobre_ia": 2
     },
     {
