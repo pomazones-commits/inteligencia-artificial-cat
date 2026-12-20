@@ -1,33 +1,33 @@
 window.IA_REFLEXIO_DIARIA = {
-  "date": "2026-12-19",
-  "title": "La IA ja mou els tipus d'interès",
-  "dek": "Avui la IA ha deixat de ser només un sector: pesa a la borsa, a la inflació i a la xarxa de gas, mentre els qui l'han d'estudiar des de fora marxen o demanen frenar.",
+  "date": "2026-12-20",
+  "title": "El control es construeix per fora",
+  "dek": "Avui s'ha vist que no sabem del cert què decideixen els models per dins, i que la resposta que comença a aparèixer és vigilar-los des de fora: amb proves, permisos i comparacions.",
   "body": [
-    "El dia d'avui deixa una imatge molt clara del pes que ha agafat la intel·ligència artificial. Anthropic ha superat per primera vegada els 2 bilions de dòlars de valor a la borsa, un mes després d'una sortida que va començar amb caigudes. OpenAI diu en el seu primer informe d'impacte que ChatGPT ja té 1.200 milions d'usuaris cada setmana. I als Estats Units el regulador de l'energia ha aprovat un gasoducte fet expressament per alimentar el gran centre de dades que Oracle construeix per a OpenAI a Nou Mèxic. Són tres notícies de sectors diferents, però diuen el mateix: la IA ja no és una promesa que es mesura en demostracions.",
-    "La novetat de debò ve d'on menys s'esperava: d'un banc central. John Williams, president de la Reserva Federal de Nova York, ha dit que la inversió i la despesa en IA afegeixen tanta demanda a l'economia que empenyeran la inflació els propers dos anys i faran necessaris uns tipus d'interès una mica més alts. És una afirmació prudent i sense xifres, i la Casa Blanca la discuteix, però marca un canvi de categoria. Fins ara la IA es comptava com una promesa de productivitat a llarg termini; ara un dels responsables de la política monetària la tracta com una força que ja encareix el crèdit de tothom, també de qui no hi té res a veure.",
-    "Al mateix temps, el dia ha anat ple de senyals en sentit contrari, des de dins mateix del sector. Neel Nanda, que dirigia a Google DeepMind l'equip que estudia els models per dins, plega per anar a una entitat que n'avalua els riscos i demana frenar per guanyar temps. Anthropic anuncia que el seu proper model no ajudarà ningú a investigar com s'entrenen les IA i demana una llei que obligui tot el sector a fer el mateix. I un recompte del San Francisco Standard troba més de 200 acadèmics de primer nivell que han deixat la universitat per les grans empreses d'IA. Els diners i el talent corren cap al mateix lloc; els frens, en canvi, depenen de decisions voluntàries.",
-    "La tendència que s'hi veu és la d'una tecnologia que concentra recursos de tota mena: capital, energia, xips i persones. Nvidia, sota pressió del Congrés pels xips desviats a la Xina, demana ara als qui lloguen la seva potència de càlcul que vigilin també els clients dels seus clients, una manera de traslladar la responsabilitat cap avall. Microsoft avança dos anys el canvi de xifratge dels seus productes per por del que els laboratoris d'IA poden arribar a trencar. Fins i tot Google presenta Gemini Helium venent-lo pel preu, un 25% més barat que els rivals, senyal que la competència ja és també de costos.",
-    "No tot és economia. La ciència del dia mostra la IA com una eina que llegeix dades massa grans per als humans: la veu de gairebé 3.000 persones per detectar un envelliment cerebral accelerat, 35 anys de notes clíniques sobre el càncer de còlon en joves, o milers de mesures per calcular quant ferro absorbirà cada dona. I a casa, l'Agència de Ciberseguretat de Catalunya obre un assistent al WhatsApp per detectar estafes i la Generalitat Valenciana presenta dos models que conversen en català. Són usos petits al costat dels bilions, però són els que arriben a la gent, i gairebé tots porten l'advertència que encara cal comprovar-ne l'eficàcia.",
-    "Demà caldrà mirar si l'avís de la Reserva Federal té continuïtat o queda com una opinió aïllada, i com reacciona la borsa quan Anthropic entri dilluns al Nasdaq-100. També caldrà veure si els analistes que avui celebren la pujada mantenen la confiança quan arribin els resultats trimestrals. Però la pregunta de fons és una altra: si la IA ja és prou grossa per moure els tipus d'interès i justificar gasoductes, les eines per vigilar-la no poden continuar depenent de la bona voluntat de les empreses ni de la paciència dels investigadors que, com Nanda, decideixen sortir-ne per dir-ho en veu alta."
+    "Fa dos dies dèiem que la IA ja dona més resultats dels que podem comprovar. Avui el problema ha baixat un esglaó: no és només que no puguem revisar el que produeix, sinó que de vegades no sabem què ha decidit. Un estudi intern d'OpenAI sobre 150.000 sessions de feina amb Codex conclou que els agents ja prenen decisions de disseny dels experiments i que n'expliquen menys de la meitat als investigadors. I un altre treball, destacat entre les novetats de NeurIPS, mostra que els agents que fan recerca donen per bones gairebé sempre millores que en realitat són atzar.",
+    "Al mateix temps, la llista de coses que la IA diu que ha fet continua creixent. OpenAI ha publicat un manuscrit de 896 pàgines, escrit per un model intern, que afirma resoldre la conjectura de Birch i Swinnerton-Dyer, un dels set problemes del mil·lenni, sense que cap matemàtic extern l'hagi validat encara. I als Estats Units, un controlador aeri ha portat al Congrés una denúncia contra una eina d'IA de l'Administració Federal d'Aviació que, segons ell, contradiu el criteri dels experts locals i s'ha implantat amb massa pressa.",
+    "La novetat del dia és que comencen a aparèixer respostes, i totes tenen una cosa en comú: no confien en el model, sinó que el vigilen des de fora. Nvidia ha publicat NOCA, una eina oberta que posa els controls fora de l'agent: no pot actuar sobre una pantalla que ha canviat, cada permís val per a una sola acció i la feina no es dona per acabada sense proves. Anthropic ha fet públic Rattle, un llenguatge de programació que obliga a demostrar, abans de compilar, que el codi fa el que promet, tot i que avisa que és una prova de recerca.",
+    "La mateixa lògica arriba a la competència entre empreses. Epoch AI ha comparat els textos de 131 models per detectar, només mirant el que escriuen, quins s'assemblen sospitosament a quins altres, i ha trobat que Kimi K3 i GLM-5.3 escriuen com Claude Fable 5, amb l'avís que semblança no és prova de còpia. I a Washington, la FTC i el Departament de Justícia tractaran com a compres els fitxatges d'equips sencers de startups d'IA: també aquí es jutja l'operació pel que fa, no pel nom que porta.",
+    "No tot el dia va en aquesta direcció. Meta farà servir el que els usuaris expliquen a Muse per personalitzar Facebook i Instagram, amb l'opció activada de fàbrica per als nous usuaris, i aquí el control extern, de moment, només és un interruptor que no esborra el que ja s'ha recollit. I la ciència del dia recorda que els biaixos també es fabriquen: un estudi presentat a EMNLP troba que els models tiren cap al Japó i els Estats Units davant de preguntes culturals obertes, i que l'ajust per convertir-los en assistents ho accentua.",
+    "La tendència que s'insinua, i que de moment és una hipòtesi, és que la confiança en la IA no vindrà d'entendre-la per dins, sinó d'envoltar-la de proves, permisos i comparacions que es puguin comprovar sense ella. És una resposta pràctica, però té un límit: Jasmine Wang, exinvestigadora d'OpenAI, ha declarat sota jurament que les empreses no estan preparades per alinear una IA més capaç que els humans, i cap control extern no resol això. Caldrà mirar si aquests controls arriben als productes de debò o es queden en eines de recerca, i què diuen els matemàtics quan acabin de llegir les 896 pàgines d'OpenAI."
   ],
   "signals": [
     {
-      "title": "ACTUALITZACIÓ: Anthropic supera per primera vegada els 2 bilions de dòlars de valor a la borsa",
-      "slug": "anthropic-supera-2-bilions-dolars-borsa"
+      "title": "Els investigadors d'OpenAI sovint no saben què ha decidit l'agent d'IA que els ajuda",
+      "slug": "openai-investigadors-no-saben-que-decideix-agent"
     },
     {
-      "title": "La Reserva Federal de Nova York avisa que la IA empeny la inflació i els tipus",
-      "slug": "reserva-federal-ia-inflacio-tipus-williams"
+      "title": "Nvidia publica una eina oberta per mantenir a ratlla els agents d'IA que fan anar l'ordinador",
+      "slug": "nvidia-noca-controls-agents-ia-ordinador"
     },
     {
-      "title": "Neel Nanda, cap d'interpretabilitat de Google DeepMind, plega i alerta d'un «Txernòbil de la IA»",
-      "slug": "neel-nanda-deixa-google-deepmind-metr"
+      "title": "Anthropic publica Rattle, un llenguatge que demostra matemàticament que un programa funciona bé",
+      "slug": "anthropic-rattle-llenguatge-codi-verificat"
     },
     {
-      "title": "Els EUA aproven el gasoducte que alimentarà el gran centre de dades d'OpenAI a Nou Mèxic",
-      "slug": "eua-aproven-gasoducte-green-chile-centre-dades-openai-nou-mexic"
+      "title": "Un estudi troba que dos models xinesos escriuen d'una manera molt semblant a Claude",
+      "slug": "epoch-ai-indicis-destillacio-kimi-glm-claude"
     }
   ],
   "read": "3 MIN",
-  "words": 663
+  "words": 576
 };

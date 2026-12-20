@@ -1,5 +1,38 @@
 window.IA_REFLEXIONS_ARXIU = [
   {
+    "date": "2026-12-19",
+    "title": "La IA ja mou els tipus d'interès",
+    "dek": "Avui la IA ha deixat de ser només un sector: pesa a la borsa, a la inflació i a la xarxa de gas, mentre els qui l'han d'estudiar des de fora marxen o demanen frenar.",
+    "body": [
+      "El dia d'avui deixa una imatge molt clara del pes que ha agafat la intel·ligència artificial. Anthropic ha superat per primera vegada els 2 bilions de dòlars de valor a la borsa, un mes després d'una sortida que va començar amb caigudes. OpenAI diu en el seu primer informe d'impacte que ChatGPT ja té 1.200 milions d'usuaris cada setmana. I als Estats Units el regulador de l'energia ha aprovat un gasoducte fet expressament per alimentar el gran centre de dades que Oracle construeix per a OpenAI a Nou Mèxic. Són tres notícies de sectors diferents, però diuen el mateix: la IA ja no és una promesa que es mesura en demostracions.",
+      "La novetat de debò ve d'on menys s'esperava: d'un banc central. John Williams, president de la Reserva Federal de Nova York, ha dit que la inversió i la despesa en IA afegeixen tanta demanda a l'economia que empenyeran la inflació els propers dos anys i faran necessaris uns tipus d'interès una mica més alts. És una afirmació prudent i sense xifres, i la Casa Blanca la discuteix, però marca un canvi de categoria. Fins ara la IA es comptava com una promesa de productivitat a llarg termini; ara un dels responsables de la política monetària la tracta com una força que ja encareix el crèdit de tothom, també de qui no hi té res a veure.",
+      "Al mateix temps, el dia ha anat ple de senyals en sentit contrari, des de dins mateix del sector. Neel Nanda, que dirigia a Google DeepMind l'equip que estudia els models per dins, plega per anar a una entitat que n'avalua els riscos i demana frenar per guanyar temps. Anthropic anuncia que el seu proper model no ajudarà ningú a investigar com s'entrenen les IA i demana una llei que obligui tot el sector a fer el mateix. I un recompte del San Francisco Standard troba més de 200 acadèmics de primer nivell que han deixat la universitat per les grans empreses d'IA. Els diners i el talent corren cap al mateix lloc; els frens, en canvi, depenen de decisions voluntàries.",
+      "La tendència que s'hi veu és la d'una tecnologia que concentra recursos de tota mena: capital, energia, xips i persones. Nvidia, sota pressió del Congrés pels xips desviats a la Xina, demana ara als qui lloguen la seva potència de càlcul que vigilin també els clients dels seus clients, una manera de traslladar la responsabilitat cap avall. Microsoft avança dos anys el canvi de xifratge dels seus productes per por del que els laboratoris d'IA poden arribar a trencar. Fins i tot Google presenta Gemini Helium venent-lo pel preu, un 25% més barat que els rivals, senyal que la competència ja és també de costos.",
+      "No tot és economia. La ciència del dia mostra la IA com una eina que llegeix dades massa grans per als humans: la veu de gairebé 3.000 persones per detectar un envelliment cerebral accelerat, 35 anys de notes clíniques sobre el càncer de còlon en joves, o milers de mesures per calcular quant ferro absorbirà cada dona. I a casa, l'Agència de Ciberseguretat de Catalunya obre un assistent al WhatsApp per detectar estafes i la Generalitat Valenciana presenta dos models que conversen en català. Són usos petits al costat dels bilions, però són els que arriben a la gent, i gairebé tots porten l'advertència que encara cal comprovar-ne l'eficàcia.",
+      "Demà caldrà mirar si l'avís de la Reserva Federal té continuïtat o queda com una opinió aïllada, i com reacciona la borsa quan Anthropic entri dilluns al Nasdaq-100. També caldrà veure si els analistes que avui celebren la pujada mantenen la confiança quan arribin els resultats trimestrals. Però la pregunta de fons és una altra: si la IA ja és prou grossa per moure els tipus d'interès i justificar gasoductes, les eines per vigilar-la no poden continuar depenent de la bona voluntat de les empreses ni de la paciència dels investigadors que, com Nanda, decideixen sortir-ne per dir-ho en veu alta."
+    ],
+    "signals": [
+      {
+        "title": "ACTUALITZACIÓ: Anthropic supera per primera vegada els 2 bilions de dòlars de valor a la borsa",
+        "slug": "anthropic-supera-2-bilions-dolars-borsa"
+      },
+      {
+        "title": "La Reserva Federal de Nova York avisa que la IA empeny la inflació i els tipus",
+        "slug": "reserva-federal-ia-inflacio-tipus-williams"
+      },
+      {
+        "title": "Neel Nanda, cap d'interpretabilitat de Google DeepMind, plega i alerta d'un «Txernòbil de la IA»",
+        "slug": "neel-nanda-deixa-google-deepmind-metr"
+      },
+      {
+        "title": "Els EUA aproven el gasoducte que alimentarà el gran centre de dades d'OpenAI a Nou Mèxic",
+        "slug": "eua-aproven-gasoducte-green-chile-centre-dades-openai-nou-mexic"
+      }
+    ],
+    "read": "3 MIN",
+    "words": 663
+  },
+  {
     "date": "2026-12-18",
     "title": "Més resultats dels que podem comprovar",
     "dek": "Avui la IA ha produït demostracions, hipòtesis i alertes a un ritme que ningú no dona l'abast de verificar, i la pregunta del dia ha estat qui fa les comprovacions.",
@@ -2903,38 +2936,5 @@ window.IA_REFLEXIONS_ARXIU = [
     ],
     "read": "3 MIN",
     "words": 596
-  },
-  {
-    "date": "2026-09-17",
-    "title": "Qui es compromet a vigilar la IA i qui n'ha de pagar la factura",
-    "dek": "Un dia amb molts compromisos de seguretat declarats i cap obligació legal que els sostingui, mentre el diner segueix apostant fort per la promesa de la IA i el Congrés dels EUA intenta que qui en paga la infraestructura no siguin les famílies.",
-    "body": [
-      "Avui conviuen dues notícies que semblen contradictòries però parlen del mateix: Anthropic i OpenAI diuen que donaran a avaluadors externs com METR i Redwood Research accés real als seus laboratoris -fins als punts de control intermedis de l'entrenament- i dret a publicar les seves troballes sense control editorial, mentre Jensen Huang defensa des de l'escenari de Dreamforce que «la seguretat és un problema d'enginyeria, no legal» i que cap llei nova fa falta perquè ja és el mercat qui ha de pressionar les empreses. Totes dues coses són declaracions públiques, no obligacions: cap de les dues té darrere un mecanisme legal que en garanteixi el compliment ni un calendari concret.",
-      "El que hi ha de debò de nou és el marc de transparència que OpenAI ha estrenat per publicar per iniciativa pròpia els seus propis casos de desalineació, amb terminis fixats i sis episodis concrets ja documentats: és la primera vegada que un gran laboratori es compromet a fer-ho de manera sistemàtica. En canvi, el testimoni d'Arnau Marin-Llobet a RAC1 -per molt colpidor que sigui dir que «ni els que l'hem dissenyat» entenem la IA- és un relat personal sense dades verificables, i les paraules de Huang no canvien res del que ja se sap: és la seva posició de sempre, repetida en un altre escenari.",
-      "Per sota d'aquest soroll de declaracions hi corre un fil més concret: qui paga i qui cobra el creixement de la IA. Als Estats Units, el Congrés ha votat gairebé per unanimitat -417 a 3- que siguin els grans centres de dades, i no les famílies, qui assumeixi el cost de les millores elèctriques que la seva activitat exigeix, després que un informe independent hi atribuís més de 29.000 milions de dòlars en sobrecostos de xarxa. En paral·lel, el capital de risc no s'ho pensa dues vegades a l'hora de posar-hi diners: 700 milions per a Emulate, una start-up d'un mes sense producte públic, i 53 milions més per a Hang Ten Systems només cinc setmanes després de la primera ronda.",
-      "És una tendència que ja s'intuïa fa dies i que avui es confirma amb més força: el diner flueix cap a la promesa de capacitat futura amb una generositat que no té equivalent en el rigor amb què s'exigeix retre'n comptes. Els 300 milions de dòlars canadencs i alemanys que reben LawZero de Bengio són, en aquest context, gairebé una excepció: finançament públic i declarat, amb objectius i socis explícits, per a un enfocament que precisament qüestiona la cursa agèntica que la resta del sector celebra i que mou ordres de magnitud molt superiors sense el mateix escrutini.",
-      "Mentre el debat públic se centra en qui frena o qui regula, la feina d'enginyeria avança en un altre pla, més discret: dos preprints d'avui -XConf, de Cambridge i DeepMind, que estima la confiança d'un model sense haver de repetir la resposta deu vegades, i ScienceIDE, que converteix el codi científic mundial en un gimnàs per entrenar agents- són exactament el tipus de millores incrementals que no fan titulars grans però que van construint, peça a peça, la infraestructura tècnica sobre la qual descansaran els compromisos de seguretat de què tothom parla avui.",
-      "El que caldrà mirar demà és si aquests compromisos declarats es tradueixen en res concret: si Meta, SpaceX AI o Google DeepMind s'afegeixen al pacte d'avaluadors externs que Anthropic i OpenAI diuen voler complir, si la Ratepayer Protection Act sobreviu el tràmit incert del Senat abans de les eleccions de mig mandat del 3 de novembre, i si el nou marc de transparència d'OpenAI publica casos nous amb la mateixa rapidesa i el mateix detall amb què n'ha estrenat els sis primers, o si s'acaba diluint amb el temps."
-    ],
-    "signals": [
-      {
-        "title": "Anthropic i OpenAI es comprometen a incrustar avaluadors de seguretat independents dins dels seus laboratoris",
-        "slug": "anthropic-openai-evaluadors-seguretat-independents"
-      },
-      {
-        "title": "Jensen Huang diu que la IA no necessita cap llei nova: «la seguretat és un problema d'enginyeria, no legal»",
-        "slug": "jensen-huang-nvidia-rebutja-regulacio-ia"
-      },
-      {
-        "title": "OpenAI comença a publicar per iniciativa pròpia els casos en què els seus models s'han comportat de manera desalineada",
-        "slug": "openai-marc-transparencia-desalineacio-models"
-      },
-      {
-        "title": "El Congrés dels Estats Units vota gairebé per unanimitat que les grans tecnològiques, i no les famílies, paguin la factura elèctrica dels centres de dades d'IA",
-        "slug": "eeuu-ratepayer-protection-act-centres-dades-electricitat"
-      }
-    ],
-    "read": "3 MIN",
-    "words": 617
   }
 ];
