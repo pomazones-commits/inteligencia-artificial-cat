@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-20T09:40:06.339Z",
+  "generat": "2026-12-20T11:30:47.653Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -135,9 +135,8 @@
       "font": "wordpress",
       "emissora": "RAB Ràdio",
       "programa": "Món Digital",
-      "estat": "ok",
-      "audios": 30,
-      "sobre_ia": 2
+      "estat": "error",
+      "error": "fetch failed"
     },
     {
       "font": "wordpress",
@@ -165,16 +164,15 @@
       "nom_web": "Tarragona Ràdio - Notícies, programes i podcasts de Tarragona",
       "icona_web": "https://www.tarragonaradio.cat/wp-content/uploads/2021/02/cropped-cropped-logo-tarragona-radio-1.png",
       "estat": "ok",
-      "audios": 2,
+      "audios": 1,
       "sobre_ia": 0
     },
     {
       "font": "rtva",
       "emissora": "Ràdio Nacional d'Andorra",
       "programa": "",
-      "estat": "ok",
-      "audios": 300,
-      "sobre_ia": 3
+      "estat": "error",
+      "error": "HTTP 403"
     }
   ],
   "candidats": []
