@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Catalunya",
+    "category": "IA I SOCIETAT",
+    "date": "20.12.2026",
+    "title": "Un jubilat de Mollerussa crea amb IA una aplicació per protegir els ciclistes que surten sols",
+    "summary": "Juan Manuel Pedrosa, de 69 anys, ha programat RideSafe IA, una aplicació web gratuïta que avisa els contactes d'emergència si el ciclista cau i no es mou.",
+    "detail": "Les eines d'IA per programar han obert la porta a persones sense formació tècnica que volen resoldre un problema concret. És el cas de Juan Manuel Pedrosa, un jubilat de 69 anys de Mollerussa (Pla d'Urgell) que, després de treballar 22 anys de venedor i més tard com a responsable del magatzem del Banc dels Aliments, va aprendre pel seu compte programació i IA en jubilar-se.\n\nSegons explica el diari Segre, Pedrosa ha creat RideSafe IA, una aplicació web gratuïta i sense anuncis, que no cal instal·lar, pensada per a la seguretat dels ciclistes. Fa servir els sensors del mòbil per detectar caigudes: si el ciclista cau i es queda immòbil uns 15 segons, envia un avís als contactes d'emergència. També permet compartir la ubicació, avisar quan s'acaba una ruta o quan se supera un temps fixat, i inclou informació meteorològica, un detector de boira i ordres de veu. «Aquestes dues funcionalitats són imprescindibles si surts sol», diu el creador.\n\nL'aplicació va néixer fa uns sis mesos a petició d'un company de sortides i ha anat incorporant funcions a proposta d'altres ciclistes. Es va publicar fa unes sis setmanes i ja la fan servir més de 60 persones, en una versió senzilla i una altra de més completa.\n\nLa informació publicada no explica quin paper fa la IA dins de l'aplicació, més enllà d'haver estat l'eina amb què Pedrosa l'ha construïda, ni si la detecció de caigudes en depèn. Tampoc no consta que s'hagi validat de manera independent: és un projecte personal, útil com a complement, que no substitueix els sistemes d'emergència.",
+    "source": "Segre",
+    "url": "https://www.segre.com/ca/comarques/261220/aplicacio-lleidatana-amb-ia-per-millorar-seguretat-dels-ciclistes_1435000.html",
+    "image": "./assets/mollerussa-jubilat-aplicacio-ciclistes-ia-20261220.jpg",
+    "slug": "mollerussa-jubilat-aplicacio-ciclistes-ia"
+  },
+  {
     "place": "València",
     "category": "IA I SOCIETAT",
     "date": "20.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://finance.yahoo.com/technology/ai/articles/fpt-enters-spain-establishing-strategic-121500307.html",
     "image": "./assets/fpt-obre-oficina-ia-barcelona-entrada-espanya-20261217.jpg",
     "slug": "fpt-obre-oficina-ia-barcelona-entrada-espanya"
-  },
-  {
-    "place": "Tarragona",
-    "category": "IA I SOCIETAT",
-    "date": "17.12.2026",
-    "title": "Una empresa de Tarragona presenta un recurs amb una frase oblidada d'un assistent d'IA",
-    "summary": "El Tribunal Català de Contractes del Sector Públic va trobar-hi «Te propongo esta redacción, más clara». Desestima el recurs i avisa que fer servir la IA no és cap falta, però que cal revisar-ne el resultat.",
-    "detail": "Els assistents d'IA ja formen part de la feina de molts despatxos i departaments jurídics, que els fan servir per redactar escrits. Però els tribunals d'arreu han començat a trobar-se documents amb errors que delaten que ningú no els ha revisat: cites de sentències que no existeixen o frases de l'assistent copiades tal qual.\n\nSegons explica el Diari de Tarragona, el Tribunal Català de Contractes del Sector Públic, l'òrgan independent que resol els recursos sobre contractes públics a Catalunya, va trobar a la pàgina 21 d'un recurs d'una empresa tarragonina del sector de la salut la frase «Te propongo esta redacción, más clara y con un tono jurídico más sólido», que segons el tribunal sembla copiada de la resposta d'una eina d'IA. L'empresa recorria contra la seva exclusió d'un concurs públic. En una resolució del mes de novembre, el tribunal va desestimar el recurs, tot i que va considerar que s'havia presentat dins del termini i en la forma deguda.\n\nEl més interessant és el criteri del tribunal: diu que fer servir eines d'IA per redactar escrits no és reprovable en si mateix i no ho tracta com una falta greu, però avisa que cal revisar de manera crítica les fonts, els arguments jurídics i la coherència del text final. La frase oblidada, hi afegeix, demostra que el document no s'havia revisat prou, cosa que fa pensar que hi pot haver altres errors, perquè el que genera la IA pot contenir inexactituds o continguts que no venen al cas.\n\nEl diari no identifica l'empresa i la desestimació respon al fons del recurs, no a l'ús de la IA. La notícia no detalla tampoc quina eina es va fer servir ni si el recurs contenia altres errors atribuïbles a l'assistent.",
-    "source": "Diari de Tarragona",
-    "url": "https://www.diaridetarragona.com/economia/278348/gazapo-ia-recurso-empresa-tarragona-te-propongo-redaccion-clara.html",
-    "image": "./assets/tribunal-contractes-recurs-empresa-tarragona-frase-ia-20261217.jpg",
-    "slug": "tribunal-contractes-recurs-empresa-tarragona-frase-ia"
   }
 ];
