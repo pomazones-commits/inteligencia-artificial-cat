@@ -1,8 +1,96 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-19T23:36:20.954Z",
+ "actualitzat": "2026-12-20T05:17:17.416Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "1c27eaf5cdbb",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Precios según tu salario, barrio o sexo: la IA dicta cada vez más el coste de tu próxima compra",
+   "url": "https://www.elperiodico.com/es/tecnologia/20261220/precio-compra-algoritmo-ia-supermercado-salario-pagas-mas-137630851",
+   "publicat": "2026-12-20T05:01:20.000Z"
+  },
+  {
+   "id": "ebf1270b2af6",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Un 'ChatGPT' murciano para las Fuerzas Armadas",
+   "url": "https://www.elperiodico.com/es/economia/20261220/chatgpt-murciano-fuerzas-armadas-137680202",
+   "publicat": "2026-12-20T05:01:20.000Z"
+  },
+  {
+   "id": "f95cfb3c17a7",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Hughes, especialista en desarrollo infantil: “Si un juguete con IA intenta hacerse amigo de mi hijo, hay que prohibirlo”",
+   "url": "https://www.lavanguardia.com/vida/20261220/11709328/hughes-especialista-desarrollo-infantil-juguete-ia-intenta-hacerse-amigo-mi-hijo-hay-prohibirlo.html",
+   "publicat": "2026-12-20T05:00:00.000Z"
+  },
+  {
+   "id": "f86c2850290c",
+   "mitja": "El Nacional",
+   "font": "elnacional-oneconomia",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Skydive, un nou pas per connectar la IA amb el món",
+   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/skydive-nou-pas-connectar-ia-mon_1742145_102.html",
+   "publicat": "2026-12-20T04:30:00.000Z"
+  },
+  {
+   "id": "a94c3a119713",
+   "mitja": "Segre",
+   "font": "segre",
+   "icona": "/assets/premsa/segre.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Una aplicació lleidatana amb IA per millorar la seguretat dels ciclistes",
+   "url": "https://www.segre.com/ca/comarques/261220/aplicacio-lleidatana-amb-ia-per-millorar-seguretat-dels-ciclistes_1435000.html",
+   "publicat": "2026-12-20T04:22:48.000Z"
+  },
+  {
+   "id": "0e9e75cc3112",
+   "mitja": "Diari de Tarragona",
+   "font": "diaridetarragona",
+   "icona": "/assets/premsa/diari-de-tarragona.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Es imprescidible garantizar el buen uso de la IA",
+   "url": "https://www.diaridetarragona.com/opinion/editorial/278644/imprescidible-garantizar-buen-ia.html",
+   "publicat": "2026-12-20T04:00:00.000Z"
+  },
+  {
+   "id": "18a6b7dd1b71",
+   "mitja": "El Punt Avui",
+   "font": "elpuntavui-societat",
+   "icona": "/assets/premsa/el-punt-avui.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "La IA ja no espera",
+   "url": "https://www.elpuntavui.cat/societat/article/15-ciencia/2699325-la-ia-ja-no-espera.html",
+   "publicat": "2026-12-20T01:00:00.000Z"
+  },
+  {
+   "id": "83580c225182",
+   "mitja": "Diari de Girona",
+   "font": "diaridegirona",
+   "icona": "/assets/premsa/diari-de-girona.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "La UE alerta d’un augment dels ciberatacs amb IA aquest Nadal",
+   "url": "https://www.diaridegirona.cat/economia/2026/12/20/ue-alerta-d-augment-dels-137679332.html",
+   "publicat": "2026-12-19T23:36:17.000Z"
+  },
   {
    "id": "19877f89902d",
    "mitja": "La Vanguardia",
@@ -535,7 +623,9 @@
    "ambit": "catala",
    "titol": "Mercados | Las valencianas Substrate AI, cotizada de BME Growth, y Nextbit, impulsada por Lanzadera, se alían",
    "url": "https://valenciaplaza.com/valenciaplaza/bolsas/las-valencianas-substrate-ai-cotizada-de-bme-growth-y-nextbit-impulsada-por-lanzadera-se-alian",
-   "publicat": "2026-12-18T08:58:05.000Z"
+   "publicat": "2026-12-18T08:58:05.000Z",
+   "noticia": "substrate-ai-nextbit-valencia-servidors-ia",
+   "noticiaTitol": "Les valencianes Substrate AI i Nextbit s'alien per vendre capacitat d'IA amb servidors propis"
   },
   {
    "id": "d9fea088e85f",
@@ -2686,96 +2776,6 @@
    "titol": "La IA se resiste, pero finalmente apuesta que Llorca será el candidato del PP para seguir al frente del Consell",
    "url": "https://www.lasprovincias.es/politica/ia-resiste-finalmente-apuesta-llorca-candidato-pp-20261213200142-nt.html",
    "publicat": "2026-12-13T19:33:42.000Z"
-  },
-  {
-   "id": "fcdfa40249d2",
-   "mitja": "El Mundo",
-   "font": "elmundo-tec",
-   "icona": "/assets/premsa/el-mundo.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "El director ejecutivo de Anthropic advierte de que la IA es impredecible y pide priorizar la seguridad",
-   "url": "https://www.elmundo.es/tecnologia/2026/12/13/6b1eccc921efa0a6788b456e.html",
-   "publicat": "2026-12-13T16:51:49.000Z"
-  },
-  {
-   "id": "005d273504d7",
-   "mitja": "À Punt",
-   "font": "apunt",
-   "icona": "/assets/premsa/a-punt.ico",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Muse, la intel·ligència artificial de Meta que pot comprar, reservar viatges i gestionar el correu per nosaltres",
-   "url": "https://www.apuntmedia.es/noticies/societat/video-muse-intel-ligencia-artificial-meta-comprar-reservar-viatges-gestionar-correu_1_1915509.html",
-   "publicat": "2026-12-13T13:41:51.000Z"
-  },
-  {
-   "id": "cc521f4870d0",
-   "mitja": "Nació Digital",
-   "font": "naciodigital-totes",
-   "icona": "/assets/premsa/nacio-digital.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Què és Muse, la nova IA de WhatsApp que pot consultar el teu correu i fer compres per tu",
-   "url": "https://naciodigital.cat/next/tecnologia/que-es-muse-la-nova-ia-de-whatsapp-que-pot-consultar-el-teu-correu-i-fer-compres-per-tu.html",
-   "publicat": "2026-12-13T12:07:38.000Z"
-  },
-  {
-   "id": "0bb626392cde",
-   "mitja": "À Punt",
-   "font": "apunt",
-   "icona": "/assets/premsa/a-punt.ico",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Més de 500 alumnes d'FP de l'Ausiàs March de València s’entrenen amb simuladors d’intel·ligència artificial",
-   "url": "https://www.apuntmedia.es/noticies/societat/500-alumnes-d-fp-l-ausias-march-valencia-s-entrenen-simuladors-d-intel-ligencia-artificial_1_1915466.html",
-   "publicat": "2026-12-13T09:49:25.000Z",
-   "noticia": "ausias-march-valencia-fp-simuladors-ia",
-   "noticiaTitol": "Més de 500 alumnes d'FP d'un institut de València practiquen amb simuladors d'IA"
-  },
-  {
-   "id": "5f4728a464c8",
-   "mitja": "Información",
-   "font": "informacion-totes",
-   "icona": "/assets/premsa/informacion.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Volar sobre el Postiguet o conducir por la Explanada: así es el videojuego de Alicante creado en 12 días con IA",
-   "url": "https://www.informacion.es/alicante/2026/12/13/volar-postiguet-o-conducir-explanada-dv-loc-137436671.html",
-   "publicat": "2026-12-13T09:31:20.000Z"
-  },
-  {
-   "id": "b75c5f9432c3",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La Fiscalía ya elabora con IA las acusaciones por conducir bajo efectos de drogas y alcohol: \"Los hechos nunca los valorará un robot\"",
-   "url": "https://www.elperiodico.com/es/politica/20261213/fiscalia-elabora-ia-acusaciones-conducir-137386399",
-   "publicat": "2026-12-13T09:00:09.000Z"
-  },
-  {
-   "id": "7fbcff659ecf",
-   "mitja": "El Nacional",
-   "font": "elnacional-totes",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "El cap d'IA de Microsoft: la riquesa de la IA no arribarà gota a gota, serà 'un diluvi demencial'",
-   "url": "https://www.elnacional.cat/ca/tecnologia/cap-ia-microsoft-riquesa-ia-no-arribara-gota-gota-sera-diluvi-demencial_1739295_102.html",
-   "publicat": "2026-12-13T09:00:00.000Z"
-  },
-  {
-   "id": "db0270b71001",
-   "mitja": "Levante-EMV",
-   "font": "levante-totes",
-   "icona": "/assets/premsa/levante-emv.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La Crónica analiza el poder de los algoritmos y los nuevos agentes de inteligencia artificial",
-   "url": "https://www.levante-emv.com/videos/levante-tv/2026/12/13/cronica-analiza-algoritmos-nuevos-agentes-137382280.html",
-   "publicat": "2026-12-13T07:00:17.000Z"
   }
  ]
 }
