@@ -1,6 +1,6 @@
 {
  "nota": "GENERAT per automation/scripts/recull-videos.mjs (workflow videos.yml). No l'editis a mà: per treure un vídeo, posa'n l'identificador a \"exclou\" d'automation/video-channels.json.",
- "actualitzat": "2026-12-20T05:55:23.746Z",
+ "actualitzat": "2026-12-20T05:56:54.821Z",
  "canals": 19,
  "videos": [
   {
@@ -3336,6 +3336,38 @@
    "peca": "tribuna/victor-martinez-gil-uab-per-primera-vegada-sembla-que-algu-ens-respon-i-aixo-es",
    "pecaTitol": "Víctor Martínez-Gil (UAB): «Per primera vegada, sembla que algú ens respon, i això és el que ens espanta»",
    "resum": "Conferència de la investigadora en robòtica i escriptora Carme Torras a l'Institut d'Estudis Catalans sobre com es troben la ciència i la ficció en la robòtica actual. Dona context a la tradició literària catalana que ha imaginat éssers artificials i que l'entrevista ressegueix."
+  },
+  {
+   "id": "5hxpctPtQVQ",
+   "titol": "Simplificación automática de textos",
+   "canal": "moocTLH",
+   "canalId": "UCrQ9npuSnjutVPj9V46cXcw",
+   "canalUrl": "https://www.youtube.com/@moocTLH",
+   "grup": "relacionat",
+   "categoria": "altres",
+   "idioma": "es",
+   "publicat": "2014-12-23T05:56:54.821Z",
+   "descripcio": "Horacio Saggion, Universitat Pompeu Fabra, Barcelona. https://mooctlh.uaedf.ua.es/",
+   "miniatura": "/assets/videos/5hxpctPtQVQ.jpg",
+   "peca": "tribuna/horacio-saggion-upf-la-simplificacio-ajuda-a-superar-la-barrera-de-la",
+   "pecaTitol": "Horacio Saggion (UPF): «La simplificació ajuda a superar la barrera de la complexitat lingüística»",
+   "resum": "Lliçó en castellà del curs en línia de tecnologies del llenguatge humà (moocTLH) en què Horacio Saggion, de la Universitat Pompeu Fabra, presenta la simplificació automàtica de textos. És un vídeo de fa uns quants anys, anterior als grans models de llenguatge dels quals parla l'entrevista."
+  },
+  {
+   "id": "KZW4Z11MnuM",
+   "titol": "Anthropic Rattle in 6 Minutes",
+   "canal": "Developers Digest",
+   "canalId": "UCuE6iwZKgGz8s6kznBRI9LQ",
+   "canalUrl": "https://www.youtube.com/@DevelopersDigest",
+   "grup": "relacionat",
+   "categoria": "ciencia",
+   "idioma": "en",
+   "publicat": "2026-12-20T05:56:54.821Z",
+   "descripcio": "Anthropic just open-sourced anthropics/rattle, an Apache-2.0 research preview combining a Rust-like, dependently-typed systems ...",
+   "miniatura": "/assets/videos/KZW4Z11MnuM.jpg",
+   "noticia": "anthropic-rattle-llenguatge-codi-verificat",
+   "noticiaTitol": "Anthropic publica Rattle, un llenguatge que demostra matemàticament que un programa funciona bé",
+   "resum": "Presentació breu en anglès, del canal de divulgació Developers Digest, de Rattle, el llenguatge de recerca que Anthropic ha publicat en obert per verificar formalment el codi. Segons la descripció, en repassa en sis minuts què combina: un llenguatge semblant a Rust amb tipus dependents."
   }
  ]
 }
