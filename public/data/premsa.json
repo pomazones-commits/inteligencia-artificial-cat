@@ -1,8 +1,19 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-20T13:15:43.681Z",
+ "actualitzat": "2026-12-20T17:16:58.580Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "d4ef2839bc33",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "El BBVA avisa a sus clientes para que no faciliten sus claves a la IA",
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-20/el-bbva-avisa-a-sus-clientes-para-que-no-faciliten-sus-claves-a-la-ia.html",
+   "publicat": "2026-12-20T16:35:16.000Z"
+  },
   {
    "id": "eb40908fffd0",
    "mitja": "Información",
@@ -2765,17 +2776,6 @@
    "titol": "Caídas en WhatsApp, Instagram y Facebook por un fallo técnico en Meta",
    "url": "https://www.eldiario.es/tecnologia/fallo-tecnico-meta-provoca-caidas-servicio-whatsapp-facebook-e-instagram_1_13733851.html",
    "publicat": "2026-12-14T06:30:14.000Z"
-  },
-  {
-   "id": "74dfc2aa5b48",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Dario Amodei rebaja el riesgo de extinción humana por la IA: “Es mucho menor al 10%”",
-   "url": "https://www.lavanguardia.com/vida/20261214/11707760/dario-amodei-rebaja-riesgo-extincion-humana-ia-menor-10.html",
-   "publicat": "2026-12-14T06:07:37.000Z"
   }
  ]
 }
