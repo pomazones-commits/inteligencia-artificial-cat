@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-20T13:15:43.412Z",
+  "generat": "2026-12-20T22:39:45.285Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -8,7 +8,7 @@
       "programa": "Revolució 4.0",
       "estat": "ok",
       "audios": 60,
-      "sobre_ia": 9
+      "sobre_ia": 11
     },
     {
       "font": "3cat",
@@ -136,7 +136,7 @@
       "emissora": "RAB Ràdio",
       "programa": "Món Digital",
       "estat": "ok",
-      "audios": 30,
+      "audios": 31,
       "sobre_ia": 2
     },
     {
@@ -177,5 +177,40 @@
       "sobre_ia": 3
     }
   ],
-  "candidats": []
+  "candidats": [
+    {
+      "id": "3cat-1301266",
+      "emissora": "Catalunya Ràdio",
+      "programa": "Revolució 4.0",
+      "programa_url": "https://www.3cat.cat/3cat/revolucio/",
+      "data": "2026-12-20",
+      "durada": "57 min",
+      "titol_original": "Els diaris denuncien que les grans plataformes tecnològiques els roben continguts sense pagar drets",
+      "descripcio_original": "El \"Revolució 4.0\", presentat i dirigit per Xantal Llavina, conversa amb Albert Sáez, director general de Continguts i Relacions Institucionals de Prensa Ibérica i president del Comitè Editorial d'El Periódico, i Esther Vera, directora del diari ARA, sobre el futur del periodisme, la transformació dels mitjans de comunicació, la pèrdua de confiança, la desinformació i els reptes que afronten les empreses periodístiques per adaptar-se als nous hàbits de consum i als models de negoci digitals. El programa també analitza, amb Aleix Valls, com la IA transformarà el món del treball, el coneixement i les professions, i descobreix, a través de la secció \"Joves disruptors\", el projecte de Noa Fernández, una jove emprenedora que ha creat una dessuadora sensorial per ajudar les persones amb hipersensibilitat a regular els estímuls i les emocions, amb l'acompanyament de l'emprenedor Xavier Verdaguer.",
+      "descripcio_curta": false,
+      "ia_al_titol": false,
+      "url": "https://www.3cat.cat/3cat/els-diaris-denuncien-que-les-grans-plataformes-tecnologiques-els-roben-contingut/audio/1301266/",
+      "reproductor": {
+        "tipus": "3cat",
+        "id": "1301266"
+      }
+    },
+    {
+      "id": "3cat-1301391",
+      "emissora": "Catalunya Ràdio",
+      "programa": "Revolució 4.0",
+      "programa_url": "https://www.3cat.cat/3cat/revolucio/",
+      "data": "2026-12-20",
+      "durada": "12 min",
+      "titol_original": "Aleix Valls: \"Amb agents d'IA faig en 8 hores una feina que abans em costava 200 hores\"",
+      "descripcio_original": "Parlem de com la intel·ligència artificial està transformant el coneixement, l'educació i el món laboral, i de com canviarà les professions i les habilitats que necessitarem en el futur. Xantal Llavina conversa amb Aleix Valls, matemàtic, emprenedor tecnològic i autor del llibre \"La darrera invenció\", que analitza l'impacte d'aquesta nova revolució, els riscos de delegar cada vegada més tasques a les màquines i la necessitat de repensar la formació, el talent i el paper de les persones en una nova era tecnològica.",
+      "descripcio_curta": false,
+      "ia_al_titol": true,
+      "url": "https://www.3cat.cat/3cat/aleix-valls-amb-agents-dia-faig-en-8-hores-una-feina-que-abans-em-costava-200-ho/audio/1301391/",
+      "reproductor": {
+        "tipus": "3cat",
+        "id": "1301391"
+      }
+    }
+  ]
 }
