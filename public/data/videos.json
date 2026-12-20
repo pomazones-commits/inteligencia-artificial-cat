@@ -1,8 +1,24 @@
 {
  "nota": "GENERAT per automation/scripts/recull-videos.mjs (workflow videos.yml). No l'editis a mà: per treure un vídeo, posa'n l'identificador a \"exclou\" d'automation/video-channels.json.",
- "actualitzat": "2026-12-20T05:20:06.852Z",
+ "actualitzat": "2026-12-20T05:55:23.746Z",
  "canals": 19,
  "videos": [
+  {
+   "id": "85Xsjv3MQBE",
+   "titol": "FAA whistleblower warns AI rollout is moving too fast",
+   "canal": "NewsNation",
+   "canalId": "UCCjG8NtOig0USdrT5D1FpxQ",
+   "canalUrl": "https://www.youtube.com/@NewsNation",
+   "grup": "relacionat",
+   "categoria": "altres",
+   "idioma": "en",
+   "publicat": "2026-12-20T05:20:06.852Z",
+   "descripcio": "An FAA whistleblower says a new system designed to recommend more efficient flight routes is creating confusion that could ...",
+   "miniatura": "/assets/videos/85Xsjv3MQBE.jpg",
+   "noticia": "controlador-aeri-denuncia-ia-faa-smart",
+   "noticiaTitol": "Un controlador aeri dels EUA denuncia que una eina d'IA implantada de pressa confon els companys",
+   "resum": "Peça informativa de la cadena nord-americana NewsNation sobre la denúncia d'un treballador de l'Administració Federal d'Aviació. Segons la descripció del vídeo, explica que un sistema nou pensat per recomanar rutes de vol més eficients està generant confusió entre els controladors aeris."
+  },
   {
    "id": "rB8zZUoG34g",
    "titol": "Nvidia moves to tighten chip export controls amid national security concerns",
@@ -3320,22 +3336,6 @@
    "peca": "tribuna/victor-martinez-gil-uab-per-primera-vegada-sembla-que-algu-ens-respon-i-aixo-es",
    "pecaTitol": "Víctor Martínez-Gil (UAB): «Per primera vegada, sembla que algú ens respon, i això és el que ens espanta»",
    "resum": "Conferència de la investigadora en robòtica i escriptora Carme Torras a l'Institut d'Estudis Catalans sobre com es troben la ciència i la ficció en la robòtica actual. Dona context a la tradició literària catalana que ha imaginat éssers artificials i que l'entrevista ressegueix."
-  },
-  {
-   "id": "85Xsjv3MQBE",
-   "titol": "FAA whistleblower warns AI rollout is moving too fast",
-   "canal": "NewsNation",
-   "canalId": "UCCjG8NtOig0USdrT5D1FpxQ",
-   "canalUrl": "https://www.youtube.com/@NewsNation",
-   "grup": "relacionat",
-   "categoria": "altres",
-   "idioma": "en",
-   "publicat": "2026-12-20T05:20:06.852Z",
-   "descripcio": "An FAA whistleblower says a new system designed to recommend more efficient flight routes is creating confusion that could ...",
-   "miniatura": "/assets/videos/85Xsjv3MQBE.jpg",
-   "noticia": "controlador-aeri-denuncia-ia-faa-smart",
-   "noticiaTitol": "Un controlador aeri dels EUA denuncia que una eina d'IA implantada de pressa confon els companys",
-   "resum": "Peça informativa de la cadena nord-americana NewsNation sobre la denúncia d'un treballador de l'Administració Federal d'Aviació. Segons la descripció del vídeo, explica que un sistema nou pensat per recomanar rutes de vol més eficients està generant confusió entre els controladors aeris."
   }
  ]
 }
