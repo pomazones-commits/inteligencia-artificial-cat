@@ -1,8 +1,74 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-20T05:17:17.416Z",
+ "actualitzat": "2026-12-20T09:13:12.776Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "dec970068872",
+   "mitja": "Diari de Girona",
+   "font": "diaridegirona",
+   "icona": "/assets/premsa/diari-de-girona.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Girona en 3D de la mà de la intel·ligència artificial",
+   "url": "https://www.diaridegirona.cat/girona/2026/12/20/girona-3d-ma-intelligencia-artificial-137604091.html",
+   "publicat": "2026-12-20T07:30:06.000Z"
+  },
+  {
+   "id": "e462cdff8892",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Un controlador aéreo denuncia riesgos en los vuelos por una nueva herramienta de IA en EEUU",
+   "url": "https://www.elperiodico.com/es/internacional/20261220/controlador-aereo-denuncia-riesgos-vuelos-ia-eeuu-137680736",
+   "publicat": "2026-12-20T07:19:39.000Z"
+  },
+  {
+   "id": "b98dd18ae5c5",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "ChatGPT, Gemini y Claude eligen sus números para el Gordo de la Lotería de Navidad 2026: dos coinciden en ir a por el número 'feo'",
+   "url": "https://www.elperiodico.com/es/loteria-navidad/20261220/chatgpt-gemini-claude-eligen-numeros-gordo-loteria-navidad-ia-dv-137647767",
+   "publicat": "2026-12-20T07:01:06.000Z"
+  },
+  {
+   "id": "30430f9fd7a1",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "\"¿Quién gana con la IA?\"",
+   "url": "https://www.elperiodico.com/es/entre-todos/participacion/ia-inteligencia-artificial-amenazas-carta-lector-alba-valero-137617169",
+   "publicat": "2026-12-20T06:00:17.000Z"
+  },
+  {
+   "id": "47674c22055e",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Avança la \"llei antiburocràcia\" del Govern: Llicències d'obra ràpides, IA pels ajuntaments i silenci positiu",
+   "url": "https://www.elnacional.cat/ca/politica/avanca-llei-antiburocracia-govern-llicencies-obra-rapides-ia-ajuntaments-silenci-positiu_1742823_102.html",
+   "publicat": "2026-12-20T06:00:00.000Z"
+  },
+  {
+   "id": "7ac054b54c9b",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Àlex Llaó, ingeniero informático y cofundador de iOpos Academia: “Crear una plataforma con inteligencia artificial es cada vez más sencillo. Construir una academia es algo muy diferente”",
+   "url": "https://www.lavanguardia.com/empresas-de-vanguardia/historias-de-exito/20261220/11700211/alex-llao-ingeniero-informatico-cofundador-iopos-academia-crear-plataforma-inteligencia-artificial-vez-mas-sencillo-construir-academia-diferente.html",
+   "publicat": "2026-12-20T06:00:00.000Z"
+  },
   {
    "id": "1c27eaf5cdbb",
    "mitja": "El Periódico",
@@ -32,9 +98,20 @@
    "icona": "/assets/premsa/la-vanguardia.webp",
    "llengua": "es",
    "ambit": "catala",
-   "titol": "Hughes, especialista en desarrollo infantil: “Si un juguete con IA intenta hacerse amigo de mi hijo, hay que prohibirlo”",
+   "titol": "Robert Hughes, especialista en desarrollo infantil: “Si intenta hacerse amigo de mi hijo un juguete con IA, hay que prohibirlo”",
    "url": "https://www.lavanguardia.com/vida/20261220/11709328/hughes-especialista-desarrollo-infantil-juguete-ia-intenta-hacerse-amigo-mi-hijo-hay-prohibirlo.html",
    "publicat": "2026-12-20T05:00:00.000Z"
+  },
+  {
+   "id": "8496201746b3",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Anthropic llega al Nasdaq 100 con un alza de casi el 90% y Técnicas Reunidas vuelve al Ibex",
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-20/anthropic-llega-al-nasdaq-100-con-un-alza-de-casi-el-90-y-tecnicas-reunidas-vuelve-al-ibex.html",
+   "publicat": "2026-12-20T04:30:01.000Z"
   },
   {
    "id": "f86c2850290c",
@@ -2699,83 +2776,6 @@
    "titol": "La IA es capaz de inventar lenguajes que los humanos no pueden entender",
    "url": "https://www.lavanguardia.com/vida/20261214/11707464/ia-capaz-inventar-lenguajes-humanos-entender.html",
    "publicat": "2026-12-14T05:00:00.000Z"
-  },
-  {
-   "id": "12a5ab712fea",
-   "mitja": "Diari d'Andorra",
-   "font": "diariandorra",
-   "icona": "/assets/premsa/diari-d-andorra.ico",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Saúl Larrayad: “La IA perd molta informació que va més enllà de les paraules”",
-   "url": "https://www.diariandorra.ad/la-contra/261214/saul-larrayad-ia-perd-molta-informacio-mes-enlla-les-paraules_210991.html",
-   "publicat": "2026-12-14T04:47:37.000Z"
-  },
-  {
-   "id": "f78ee1f39bad",
-   "mitja": "El País",
-   "font": "elpais-tec",
-   "icona": "/assets/premsa/el-pais.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "El mapa de la expansión de los centros de datos en Europa: pueden consumir tanta energía como Alemania y emitir tantos gases como Bélgica",
-   "url": "https://elpais.com/tecnologia/2026-12-14/el-mapa-de-la-expansion-de-los-centros-de-datos-en-europa-pueden-consumir-tanta-energia-como-alemania-y-emitir-tantos-gases-como-belgica.html",
-   "publicat": "2026-12-14T04:30:00.000Z"
-  },
-  {
-   "id": "f8a8731c9396",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Preguntas de IA y vuelta",
-   "url": "https://www.lavanguardia.com/opinion/20261214/11707256/preguntas-ia-vuelta.html",
-   "publicat": "2026-12-13T23:30:00.000Z"
-  },
-  {
-   "id": "c118df3fa6dd",
-   "mitja": "VilaWeb",
-   "font": "vilaweb",
-   "icona": "/assets/premsa/vilaweb.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Militars israelians confessen l’estratègia IA del genocidi de Gaza",
-   "url": "https://www.vilaweb.cat/noticies/militars-israelians-confessen-lestrategia-ia-del-genocidi-de-gaza",
-   "publicat": "2026-12-13T20:40:12.000Z"
-  },
-  {
-   "id": "235d3849275c",
-   "mitja": "Diari La Veu",
-   "font": "diarilaveu",
-   "icona": "/assets/premsa/diari-la-veu.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Quines professions estan amenaçades per la intel·ligència artificial?",
-   "url": "https://www.diarilaveu.cat/societat/quines-professions-estan-amenacades-per-la-intelligencia-artificial-661682",
-   "publicat": "2026-12-13T20:30:00.000Z"
-  },
-  {
-   "id": "4118b6521009",
-   "mitja": "elDiario.es",
-   "font": "eldiario-tec",
-   "icona": "/assets/premsa/eldiario-es.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Silvio Lorusso: \"En LinkedIn se utiliza hasta la muerte de tu abuela para conseguir un trabajo\"",
-   "url": "https://www.eldiario.es/catalunya/silvio-lorusso-linkedin-utiliza-muerte-abuela-trabajo_1_13723945.html",
-   "publicat": "2026-12-13T20:14:20.000Z"
-  },
-  {
-   "id": "93746037e2dc",
-   "mitja": "Las Provincias",
-   "font": "lasprovincias",
-   "icona": "/assets/premsa/las-provincias.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La IA se resiste, pero finalmente apuesta que Llorca será el candidato del PP para seguir al frente del Consell",
-   "url": "https://www.lasprovincias.es/politica/ia-resiste-finalmente-apuesta-llorca-candidato-pp-20261213200142-nt.html",
-   "publicat": "2026-12-13T19:33:42.000Z"
   }
  ]
 }
