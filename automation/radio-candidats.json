@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-20T11:30:47.653Z",
+  "generat": "2026-12-20T13:15:43.412Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -135,8 +135,9 @@
       "font": "wordpress",
       "emissora": "RAB Ràdio",
       "programa": "Món Digital",
-      "estat": "error",
-      "error": "fetch failed"
+      "estat": "ok",
+      "audios": 30,
+      "sobre_ia": 2
     },
     {
       "font": "wordpress",
@@ -171,8 +172,9 @@
       "font": "rtva",
       "emissora": "Ràdio Nacional d'Andorra",
       "programa": "",
-      "estat": "error",
-      "error": "HTTP 403"
+      "estat": "ok",
+      "audios": 300,
+      "sobre_ia": 3
     }
   ],
   "candidats": []
