@@ -1,8 +1,24 @@
 {
  "nota": "GENERAT per automation/scripts/recull-videos.mjs (workflow videos.yml). No l'editis a mà: per treure un vídeo, posa'n l'identificador a \"exclou\" d'automation/video-channels.json.",
- "actualitzat": "2026-12-20T13:16:16.287Z",
+ "actualitzat": "2026-12-20T13:16:48.203Z",
  "canals": 19,
  "videos": [
+  {
+   "id": "4-RioE5w_tM",
+   "titol": "π₁: Expanding the Horizon of Physical Autonomy",
+   "canal": "Physical Intelligence",
+   "canalId": "UCCVlN4Yra0QOz71FeVHbXhA",
+   "canalUrl": "https://www.youtube.com/@PhysicalIntelligence",
+   "grup": "relacionat",
+   "categoria": "robotica",
+   "idioma": "en",
+   "publicat": "2026-12-20T13:16:16.287Z",
+   "descripcio": "With π₁, we're moving beyond robots that perform individual skills toward robots that can carry out entire tasks independently.",
+   "miniatura": "/assets/videos/4-RioE5w_tM.jpg",
+   "noticia": "physical-intelligence-pi1-model-robots",
+   "noticiaTitol": "Physical Intelligence presenta π1, una IA que fa anar robots que no havia vist mai",
+   "resum": "Vídeo de presentació de π1 publicat per la mateixa Physical Intelligence. L'empresa hi mostra com el seu nou model pretén allargar el temps que un robot pot treballar sol en una tasca física."
+  },
   {
    "id": "KZW4Z11MnuM",
    "titol": "Anthropic Rattle in 6 Minutes",
@@ -78,6 +94,22 @@
    "publicat": "2026-12-19T17:04:35.000Z",
    "descripcio": "Romain Huet, Head of Developer Experience at OpenAI, walks you through what’s new in GPT-6.3 Astra and how to use it in Codex and the OpenAI API. See Astra’s frontier coding capabilities in action and learn how the new Persistent mode in Codex helps you tackle ambitious projects like 3D modeling. Ex",
    "miniatura": "/assets/videos/rULRmRt6UT0.jpg"
+  },
+  {
+   "id": "EeZzd6Z6U3w",
+   "titol": "Commerce Department adds more foreign companies to exports blacklist",
+   "canal": "CBS News",
+   "canalId": "UC8p1vwvWtl6T73JiExfWs1g",
+   "canalUrl": "https://www.youtube.com/@CBSNews",
+   "grup": "relacionat",
+   "categoria": "altres",
+   "idioma": "en",
+   "publicat": "2026-12-19T13:16:16.287Z",
+   "descripcio": "The Commerce Department on Friday added 47 entities and individuals to its export blacklist. The move blocks them from getting ...",
+   "miniatura": "/assets/videos/EeZzd6Z6U3w.jpg",
+   "noticia": "eua-llista-negra-47-empreses-xips-ia",
+   "noticiaTitol": "Els Estats Units posen 47 empreses més a la llista negra per desviar xips d'IA",
+   "resum": "Peça informativa de CBS News sobre la decisió del Departament de Comerç dels Estats Units d'afegir 47 empreses i persones a la llista negra d'exportacions, una mesura que les deixa sense accés a la tecnologia nord-americana."
   },
   {
    "id": "dqvnZj0SdKo",
@@ -3099,6 +3131,38 @@
    "resum": "Conversa del pòdcast «Valley of Depth» amb David Tearse, cofundador i conseller delegat de Karman Industries, sobre la tecnologia de bombes de calor de l'empresa. És anterior a la ronda de 320 milions i al gir cap als centres de dades."
   },
   {
+   "id": "42Vuit5axLU",
+   "titol": "IAM 2025, Steffen Rulands, Collective Behavior in Neural Networks and Robotic Matter",
+   "canal": "PhysicsOfLifeLMU",
+   "canalId": "UCHmyEORrwtf9Rn4vbVWLoUQ",
+   "canalUrl": "https://www.youtube.com/@PhysicsOfLifeLMU",
+   "grup": "relacionat",
+   "categoria": "robotica",
+   "idioma": "en",
+   "publicat": "2025-12-20T13:16:16.287Z",
+   "descripcio": "Intelligent Active Matter Conference 2025 Kloster Seeon, near Munich, Germany, July 31 - August 2 2025 The conference aims to ...",
+   "miniatura": "/assets/videos/42Vuit5axLU.jpg",
+   "noticia": "xarxes-neuronals-s-organitzen-soles-entrenament",
+   "noticiaTitol": "Les xarxes neuronals s'organitzen soles durant l'entrenament, segons un estudi de física",
+   "resum": "Conferència de Steffen Rulands, autor principal de l'estudi, en un congrés del 2025 sobre matèria activa intel·ligent a prop de Múnic. Hi parla del comportament col·lectiu a les xarxes neuronals i a la matèria robòtica, la línia de recerca d'on surt aquest treball."
+  },
+  {
+   "id": "KTnjfV_Srs8",
+   "titol": "Aïda Valls, presidenta de l'Associació Catalana de Intel·ligència Artificial",
+   "canal": "TAC12",
+   "canalId": "UCZsjqc-ue4XUXwckuIopKmg",
+   "canalUrl": "https://www.youtube.com/@TAC12oficial",
+   "grup": "relacionat",
+   "categoria": "altres",
+   "idioma": "ca",
+   "publicat": "2025-12-20T13:16:16.287Z",
+   "descripcio": "L'In Situ entra avui al Campus Sescelades de la URV per parlar d'intel·ligència artificial. Un concepte que està de moda, tot i que ...",
+   "miniatura": "/assets/videos/KTnjfV_Srs8.jpg",
+   "peca": "estudis/descobreix-l-acia-30-anys-d-historia-de-recerca-en-ia-als-paisos-catalans",
+   "pecaTitol": "Descobreix l’ACIA: 30 anys d’història de recerca en IA als Països Catalans",
+   "resum": "Entrevista de TAC12 a Aïda Valls, investigadora de la URV i presidenta de l'Associació Catalana d'Intel·ligència Artificial, l'entitat la història de la qual repassa aquest estudi."
+  },
+  {
    "id": "Pka3NixwYmA",
    "titol": "La IA en la educación: ¿mejora o perjudica el aprendizaje?",
    "canal": "DW Tecnología y mundo digital",
@@ -3384,70 +3448,6 @@
    "peca": "tribuna/horacio-saggion-upf-la-simplificacio-ajuda-a-superar-la-barrera-de-la",
    "pecaTitol": "Horacio Saggion (UPF): «La simplificació ajuda a superar la barrera de la complexitat lingüística»",
    "resum": "Lliçó en castellà del curs en línia de tecnologies del llenguatge humà (moocTLH) en què Horacio Saggion, de la Universitat Pompeu Fabra, presenta la simplificació automàtica de textos. És un vídeo de fa uns quants anys, anterior als grans models de llenguatge dels quals parla l'entrevista."
-  },
-  {
-   "id": "EeZzd6Z6U3w",
-   "titol": "Commerce Department adds more foreign companies to exports blacklist",
-   "canal": "CBS News",
-   "canalId": "UC8p1vwvWtl6T73JiExfWs1g",
-   "canalUrl": "https://www.youtube.com/@CBSNews",
-   "grup": "relacionat",
-   "categoria": "altres",
-   "idioma": "en",
-   "publicat": "2026-12-19T13:16:16.287Z",
-   "descripcio": "The Commerce Department on Friday added 47 entities and individuals to its export blacklist. The move blocks them from getting ...",
-   "miniatura": "/assets/videos/EeZzd6Z6U3w.jpg",
-   "noticia": "eua-llista-negra-47-empreses-xips-ia",
-   "noticiaTitol": "Els Estats Units posen 47 empreses més a la llista negra per desviar xips d'IA",
-   "resum": "Peça informativa de CBS News sobre la decisió del Departament de Comerç dels Estats Units d'afegir 47 empreses i persones a la llista negra d'exportacions, una mesura que les deixa sense accés a la tecnologia nord-americana."
-  },
-  {
-   "id": "42Vuit5axLU",
-   "titol": "IAM 2025, Steffen Rulands, Collective Behavior in Neural Networks and Robotic Matter",
-   "canal": "PhysicsOfLifeLMU",
-   "canalId": "UCHmyEORrwtf9Rn4vbVWLoUQ",
-   "canalUrl": "https://www.youtube.com/@PhysicsOfLifeLMU",
-   "grup": "relacionat",
-   "categoria": "robotica",
-   "idioma": "en",
-   "publicat": "2025-12-20T13:16:16.287Z",
-   "descripcio": "Intelligent Active Matter Conference 2025 Kloster Seeon, near Munich, Germany, July 31 - August 2 2025 The conference aims to ...",
-   "miniatura": "/assets/videos/42Vuit5axLU.jpg",
-   "noticia": "xarxes-neuronals-s-organitzen-soles-entrenament",
-   "noticiaTitol": "Les xarxes neuronals s'organitzen soles durant l'entrenament, segons un estudi de física",
-   "resum": "Conferència de Steffen Rulands, autor principal de l'estudi, en un congrés del 2025 sobre matèria activa intel·ligent a prop de Múnic. Hi parla del comportament col·lectiu a les xarxes neuronals i a la matèria robòtica, la línia de recerca d'on surt aquest treball."
-  },
-  {
-   "id": "4-RioE5w_tM",
-   "titol": "π₁: Expanding the Horizon of Physical Autonomy",
-   "canal": "Physical Intelligence",
-   "canalId": "UCCVlN4Yra0QOz71FeVHbXhA",
-   "canalUrl": "https://www.youtube.com/@PhysicalIntelligence",
-   "grup": "relacionat",
-   "categoria": "robotica",
-   "idioma": "en",
-   "publicat": "2026-12-20T13:16:16.287Z",
-   "descripcio": "With π₁, we're moving beyond robots that perform individual skills toward robots that can carry out entire tasks independently.",
-   "miniatura": "/assets/videos/4-RioE5w_tM.jpg",
-   "noticia": "physical-intelligence-pi1-model-robots",
-   "noticiaTitol": "Physical Intelligence presenta π1, una IA que fa anar robots que no havia vist mai",
-   "resum": "Vídeo de presentació de π1 publicat per la mateixa Physical Intelligence. L'empresa hi mostra com el seu nou model pretén allargar el temps que un robot pot treballar sol en una tasca física."
-  },
-  {
-   "id": "KTnjfV_Srs8",
-   "titol": "Aïda Valls, presidenta de l'Associació Catalana de Intel·ligència Artificial",
-   "canal": "TAC12",
-   "canalId": "UCZsjqc-ue4XUXwckuIopKmg",
-   "canalUrl": "https://www.youtube.com/@TAC12oficial",
-   "grup": "relacionat",
-   "categoria": "altres",
-   "idioma": "ca",
-   "publicat": "2025-12-20T13:16:16.287Z",
-   "descripcio": "L'In Situ entra avui al Campus Sescelades de la URV per parlar d'intel·ligència artificial. Un concepte que està de moda, tot i que ...",
-   "miniatura": "/assets/videos/KTnjfV_Srs8.jpg",
-   "peca": "estudis/descobreix-l-acia-30-anys-d-historia-de-recerca-en-ia-als-paisos-catalans",
-   "pecaTitol": "Descobreix l’ACIA: 30 anys d’història de recerca en IA als Països Catalans",
-   "resum": "Entrevista de TAC12 a Aïda Valls, investigadora de la URV i presidenta de l'Associació Catalana d'Intel·ligència Artificial, l'entitat la història de la qual repassa aquest estudi."
   }
  ]
 }
