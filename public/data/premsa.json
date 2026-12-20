@@ -1,8 +1,30 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-20T17:16:58.580Z",
+ "actualitzat": "2026-12-20T20:19:59.935Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "4d74415add0e",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "La Viquipèdia té un problema seriós i és per culpa de la IA, però no pel que creus",
+   "url": "https://www.elnacional.cat/ca/tecnologia/viquipedia-te-problema-serios-es-culpa-ia-pero-no-creus_1743126_102.html",
+   "publicat": "2026-12-20T20:05:00.000Z"
+  },
+  {
+   "id": "d29972f8451b",
+   "mitja": "Ara",
+   "font": "ara",
+   "icona": "/assets/premsa/ara.svg",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "OpenAI afirma que la seva IA ha resolt un altre dels problemes matemàtics del mil·lenni",
+   "url": "https://www.ara.cat/economia/tecnologia/openai-afirma-seva-ia-resolt-dels-problemes-matematics-mil-lenni_25_5949538.html",
+   "publicat": "2026-12-20T16:39:54.000Z"
+  },
   {
    "id": "d4ef2839bc33",
    "mitja": "Cinco Días",
@@ -2754,28 +2776,6 @@
    "titol": "“Como se usen los ordenadores cuánticos para hackear con IA, se va a liar parda”: el programador y empresario Fran Villalba alerta de las amenazas de la era poscuántica",
    "url": "https://www.lavanguardia.com/neo/seguridad/20261214/11707397/usen-ordenadores-cuanticos-hackear-ia-liar-parda-programador-empresario-fran-villalba-alerta-amenazas-poscuantica.html",
    "publicat": "2026-12-14T07:33:24.000Z"
-  },
-  {
-   "id": "6801668efe43",
-   "mitja": "Las Provincias",
-   "font": "lasprovincias",
-   "icona": "/assets/premsa/las-provincias.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La inteligencia artificial tropieza con la electrónica: un nuevo test revela sus límites al interpretar circuitos",
-   "url": "https://www.lasprovincias.es/tecnologia/inteligencia-artificial-tropieza-electronica-rlt_arx-20261214071222-nt.html",
-   "publicat": "2026-12-14T07:25:22.000Z"
-  },
-  {
-   "id": "3422ca1b947b",
-   "mitja": "elDiario.es",
-   "font": "eldiario-tec",
-   "icona": "/assets/premsa/eldiario-es.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Caídas en WhatsApp, Instagram y Facebook por un fallo técnico en Meta",
-   "url": "https://www.eldiario.es/tecnologia/fallo-tecnico-meta-provoca-caidas-servicio-whatsapp-facebook-e-instagram_1_13733851.html",
-   "publicat": "2026-12-14T06:30:14.000Z"
   }
  ]
 }
