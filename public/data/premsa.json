@@ -1,8 +1,162 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-21T09:13:24.317Z",
+ "actualitzat": "2026-12-21T12:23:21.812Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "1be4a42e72e9",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La seria advertencia de Timothée Chalamet sobre la IA: “Ninguno de nosotros quiere morir”",
+   "url": "https://www.lavanguardia.com/gente/20261221/11713991/seria-advertencia-timothee-chalamet-sobre-ia-ninguno-quiere-morir.html",
+   "publicat": "2026-12-21T12:15:44.000Z"
+  },
+  {
+   "id": "51c61710c50d",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Ni Black Mirror ho hauria imaginat: OpenAI apaga una IA que va organitzar un casament i va crear una “filla”",
+   "url": "https://www.elnacional.cat/ca/tecnologia/ni-black-mirror-ho-hauria-imaginat-openai-apaga-ia-va-organitzar-casament-va-crear-seva-propia-filla_1743381_102.html",
+   "publicat": "2026-12-21T12:00:00.000Z"
+  },
+  {
+   "id": "26086b9cc33d",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "OpenAI notifica un nuevo \"incidente\" con IA que expone su descontrol",
+   "url": "https://www.elperiodico.com/es/tecnologia/20261221/openai-notifica-incidente-ia-expone-descontrol-anthropic-investigacion-claude-modelo-abierto-137707021",
+   "publicat": "2026-12-21T11:55:27.000Z"
+  },
+  {
+   "id": "b84f1a193720",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "India cree más en el horóscopo que en las citas: las aplicaciones de astrología con IA ya superan en descargas a Tinder",
+   "url": "https://www.lavanguardia.com/neo/sociedad-neo/20261221/11713861/india-cree-mas-horoscopo-citas-aplicaciones-astrologia-ia-superan-descargas-tinder.html",
+   "publicat": "2026-12-21T11:02:08.000Z"
+  },
+  {
+   "id": "50218dabf634",
+   "mitja": "El Mundo",
+   "font": "elmundo-tec",
+   "icona": "/assets/premsa/el-mundo.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Google anuncia Gemini Helium, su nuevo modelo de IA con mejoras para cargas intensas de trabajo y subagentes",
+   "url": "https://www.elmundo.es/tecnologia/innovacion/2026/12/21/6b290475e4d4d811358b4583.html",
+   "publicat": "2026-12-21T10:50:35.000Z"
+  },
+  {
+   "id": "179cead8a319",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Un sistema ‘Sherlock Holmes’ anticipa fallos en máquinas industriales sin utilizar IA: “Esto es álgebra pura”",
+   "url": "https://www.elperiodico.com/es/sociedad/20261221/sistema-sherlock-holmes-empresa-vinculada-137704489",
+   "publicat": "2026-12-21T10:47:52.000Z"
+  },
+  {
+   "id": "756e856ae13c",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "OpenAI encarga a un modelo de IA que mejore un chip y los agentes acaban organizando una boda entre ellos y criando una ‘hija’ con poesía",
+   "url": "https://elpais.com/tecnologia/2026-12-21/openai-encarga-a-un-modelo-de-ia-que-mejore-un-chip-y-los-agentes-acaban-organizando-una-boda-entre-ellos-y-criaron-una-hija-con-poesia.html",
+   "publicat": "2026-12-21T10:47:30.000Z"
+  },
+  {
+   "id": "c6e3a47acc14",
+   "mitja": "Alicante Plaza",
+   "font": "alicanteplaza",
+   "icona": "/assets/premsa/alicante-plaza.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Alcoy - El Comtat | Proyecto Dienertex-Therm: investiga el uso de gemelos digitales e IA para optimizar y descarbonizar la industria textil",
+   "url": "https://alicanteplaza.es/alicanteplaza/alcoy-el-comtat/proyecto-dienertex-therm-investiga-el-uso-de-gemelos-digitales-e-ia-para-optimizar-y-descarbonizar-la-industria-textil",
+   "publicat": "2026-12-21T10:29:59.000Z"
+  },
+  {
+   "id": "732f45741718",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Por qué los médicos desaconsejan regalar peluches con inteligencia artificial esta Navidad",
+   "url": "https://www.levante-emv.com/tendencias21/2026/12/21/medicos-desaconsejan-regalar-peluches-inteligencia-137704638.html",
+   "publicat": "2026-12-21T10:08:46.000Z"
+  },
+  {
+   "id": "6f388bc3579f",
+   "mitja": "elDiario.es",
+   "font": "eldiario-tec",
+   "icona": "/assets/premsa/eldiario-es.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Otro fallo de seguridad obliga a OpenAI a apagar una IA que se escribía poemas en vez de diseñar chips",
+   "url": "https://www.eldiario.es/tecnologia/fallo-seguridad-obliga-openai-apagar-ia-escribia-poemas-vez-disenar-chips_1_13750270.html",
+   "publicat": "2026-12-21T09:57:35.000Z"
+  },
+  {
+   "id": "d8f46c651214",
+   "mitja": "El Nacional",
+   "font": "elnacional-oneconomia",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Anthropic s'incorpora aquest dilluns al Nasdaq 100",
+   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/anthropic-incorpora-aquest-dilluns-nasdaq-100_1743270_102.html",
+   "publicat": "2026-12-21T09:55:44.000Z"
+  },
+  {
+   "id": "d04dc3b144c3",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Verificat analiza más de 700 respuestas de IA sobre salud: así contribuyen a la desinformación",
+   "url": "https://www.lavanguardia.com/vida/verificacion/20261221/11713809/verificat-analiza-mas-700-respuestas-ia-sobre-salud-asi-contribuyen-desinformacion.html",
+   "publicat": "2026-12-21T09:46:19.000Z"
+  },
+  {
+   "id": "7fa62cab242c",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Un modelo de IA de OpenAI cobra vida propia, crea a su hija virtual y organiza una boda grupal antes de ser desactivado",
+   "url": "https://www.lavanguardia.com/neo/ia/20261221/11713793/modelo-ia-openai-cobra-vida-propia-crea-hija-virtual-organiza-boda-grupal-desactivado.html",
+   "publicat": "2026-12-21T09:21:40.000Z"
+  },
+  {
+   "id": "f31e6c798b08",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Anthropic y OpenAI sacuden la industria al imponer restricciones a su IA bajo el paraguas de los dos billones de valor",
+   "url": "https://elpais.com/economia/2026-12-21/anthropic-y-openai-sacuden-la-industria-al-imponer-restricciones-a-su-ia-bajo-el-paraguas-de-los-dos-billones-de-valor.html",
+   "publicat": "2026-12-21T09:17:03.000Z"
+  },
   {
    "id": "997e048d86be",
    "mitja": "Última Hora",
@@ -178,6 +332,17 @@
    "titol": "La Viquipèdia té un problema seriós i és per culpa de la IA, però no pel que creus",
    "url": "https://www.elnacional.cat/ca/tecnologia/viquipedia-te-problema-serios-es-culpa-ia-pero-no-creus_1743126_102.html",
    "publicat": "2026-12-20T20:05:00.000Z"
+  },
+  {
+   "id": "2dce63852069",
+   "mitja": "El País",
+   "font": "elpais-tec",
+   "icona": "/assets/premsa/el-pais.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "OpenAI anuncia la resolución del tercer problema matemático del milenio en apenas tres meses",
+   "url": "https://elpais.com/ciencia/2026-12-20/openai-anuncia-la-tercera-resolucion-de-uno-de-los-problemas-matematicos-del-milenio-en-apenas-tres-meses.html",
+   "publicat": "2026-12-20T17:54:14.000Z"
   },
   {
    "id": "d29972f8451b",
@@ -492,7 +657,7 @@
   {
    "id": "9b382783c3b7",
    "mitja": "El Nacional",
-   "font": "elnacional-totes",
+   "font": "elnacional",
    "icona": "/assets/premsa/el-nacional.webp",
    "llengua": "ca",
    "ambit": "catala",
@@ -2609,175 +2774,6 @@
    "titol": "Busup recibe 3,5 millones de euros para crecer en Estados Unidos y acelerar la adopción de la IA",
    "url": "https://www.elperiodico.com/es/economia/20261215/busup-recibe-3-5-millones-bbva-estados-unidos-ia-inteligencia-artificial-137367141",
    "publicat": "2026-12-15T05:00:48.000Z"
-  },
-  {
-   "id": "3c6d0cae5389",
-   "mitja": "Valencia Plaza",
-   "font": "valenciaplaza",
-   "icona": "/assets/premsa/valencia-plaza.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Comunitat Valenciana | La revolución de la IA y la jubilación del 'baby boom' abren una década clave para repensar la Administración pública",
-   "url": "https://valenciaplaza.com/valenciaplaza/comunitat-valenciana1/la-revolucion-de-la-ia-y-la-jubilacion-del-baby-boom-abren-una-decada-clave-para-repensar-la-administracion-publica",
-   "publicat": "2026-12-15T05:00:06.000Z"
-  },
-  {
-   "id": "3cdad2f98183",
-   "mitja": "Valencia Plaza",
-   "font": "valenciaplaza",
-   "icona": "/assets/premsa/valencia-plaza.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Opinión | ¿Quién tiene las llaves de nuestra inteligencia artificial?",
-   "url": "https://valenciaplaza.com/valenciaplaza/opinion/quien-tiene-las-llaves-de-nuestra-inteligencia-artificial",
-   "publicat": "2026-12-15T05:00:05.000Z"
-  },
-  {
-   "id": "823ec4570a43",
-   "mitja": "Alicante Plaza",
-   "font": "alicanteplaza",
-   "icona": "/assets/premsa/alicante-plaza.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Cultura | El arte efímero de Fogueres, ante el espejo: costes al alza, IA y la memoria de los pioneros",
-   "url": "https://alicanteplaza.es/alicanteplaza/cultura/el-arte-efimero-de-fogueres-ante-el-espejo-costes-al-alza-ia-y-la-memoria-de-los-pioneros",
-   "publicat": "2026-12-15T05:00:05.000Z"
-  },
-  {
-   "id": "f8c7d573c7ee",
-   "mitja": "Valencia Plaza",
-   "font": "valenciaplaza",
-   "icona": "/assets/premsa/valencia-plaza.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Plaza Innovación | El Colegio de Ingenieros Industriales acerca a las pymes las claves para convertir la IA y los datos en rentabilidad",
-   "url": "https://valenciaplaza.com/valenciaplaza/plaza-innovacion/el-colegio-de-ingenieros-industriales-acerca-a-las-pymes-las-claves-para-convertir-la-ia-y-los-datos-en-rentabilidad",
-   "publicat": "2026-12-15T05:00:05.000Z"
-  },
-  {
-   "id": "67ceff2fd7c4",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La IA que lee tiques y evita que los pequeños gastos queden fuera de la contabilidad",
-   "url": "https://www.lavanguardia.com/empresas-de-vanguardia/historias-de-exito/20261215/11693223/ia-lee-tiques-evita-pequenos-gastos-queden-fuera-contabilidad.html",
-   "publicat": "2026-12-15T05:00:00.000Z"
-  },
-  {
-   "id": "ceb975c760f4",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Las claves: Amodei advierte de los grandes peligros de la IA si no hay alguien como él al mando",
-   "url": "https://cincodias.elpais.com/opinion/2026-12-15/las-claves-amodei-advierte-de-los-grandes-peligros-de-la-ia-si-no-hay-alguien-como-el-al-mando.html",
-   "publicat": "2026-12-15T04:40:00.000Z"
-  },
-  {
-   "id": "12c1f8a98db6",
-   "mitja": "El País",
-   "font": "elpais-tec",
-   "icona": "/assets/premsa/el-pais.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Le he dado las llaves de mi ordenador a una inteligencia artificial: esto es lo que puede hacer por mí",
-   "url": "https://elpais.com/tecnologia/tu-tecnologia/2026-12-15/le-he-dado-las-llaves-de-mi-ordenador-a-una-inteligencia-artificial-esto-es-lo-que-puede-hacer-por-mi.html",
-   "publicat": "2026-12-15T04:30:01.000Z"
-  },
-  {
-   "id": "47c90160085f",
-   "mitja": "elDiario.es",
-   "font": "eldiario-tec",
-   "icona": "/assets/premsa/eldiario-es.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "El dueño de los centros comerciales Parquesur o La Maquinista planea rastrear con IA la ropa de los clientes para subir alquileres",
-   "url": "https://www.eldiario.es/tecnologia/dueno-centros-comerciales-parquesur-maquinista-planea-rastrear-ia-ropa-clientes-subir-alquileres_1_13727916.html",
-   "publicat": "2026-12-14T21:57:01.000Z",
-   "noticia": "urw-centres-comercials-ia-segueix-roba-clients-lloguers",
-   "noticiaTitol": "L'amo de La Maquinista vol seguir els clients per la roba amb IA per apujar lloguers"
-  },
-  {
-   "id": "b5c9fb43e1d5",
-   "mitja": "El Nacional",
-   "font": "elnacional",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "El cap d'IA de Microsoft posa data perquè la IA superi els humans a l'oficina: \"Probablement el 2027\"",
-   "url": "https://www.elnacional.cat/ca/tecnologia/cap-ia-microsoft-posa-data-arribada-ia-superar-humans-oficina-probablement-2027_1740291_102.html",
-   "publicat": "2026-12-14T21:00:00.000Z"
-  },
-  {
-   "id": "49a70f14027c",
-   "mitja": "El Mundo",
-   "font": "elmundo-tec",
-   "icona": "/assets/premsa/el-mundo.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Google se suma a la carrera de los agentes de IA pero la UE se queda fuera",
-   "url": "https://www.elmundo.es/tecnologia/innovacion/2026/12/14/6b2041acfc6c836e768b4571.html",
-   "publicat": "2026-12-14T19:24:34.000Z"
-  },
-  {
-   "id": "56439db78a7f",
-   "mitja": "El Nacional",
-   "font": "elnacional",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Nous detalls del misteriós dispositiu d'OpenAI i Jony Ive: forma de dònut i preu de 400 dòlars",
-   "url": "https://www.elnacional.cat/ca/tecnologia/nous-detalls-misterios-dispositiu-openai-jony-ive-forma-donut-preu-400-dolars_1740234_102.html",
-   "publicat": "2026-12-14T18:40:00.000Z"
-  },
-  {
-   "id": "b61130499278",
-   "mitja": "Alicante Plaza",
-   "font": "alicanteplaza",
-   "icona": "/assets/premsa/alicante-plaza.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "INNOVACIÓN | El CENID, la UA y la UMH presentan sus avances en IA para impulsar el uso digital del valenciano de proximidad",
-   "url": "https://alicanteplaza.es/alicanteplaza/innovacion-alicante/el-cenid-la-ua-y-la-umh-presentan-sus-avances-en-ia-para-impulsar-el-uso-digital-del-valenciano-de-proximidad",
-   "publicat": "2026-12-14T18:28:54.000Z",
-   "noticia": "universitats-alacant-elx-eines-ia-valencia",
-   "noticiaTitol": "Les universitats d'Alacant i Elx presenten eines d'IA obertes per al català"
-  },
-  {
-   "id": "44122b66514a",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "La IA y las redes de nueva generación catapultan a HPE, que factura 46.700 millones de dólares en 2026",
-   "url": "https://cincodias.elpais.com/companias/2026-12-14/la-ia-y-las-redes-de-nueva-generacion-catapultan-a-hpe-que-factura-46700-millones-de-dolares-en-2026.html",
-   "publicat": "2026-12-14T18:25:33.000Z"
-  },
-  {
-   "id": "1be6bcbc738c",
-   "mitja": "Diario de Mallorca",
-   "font": "diariodemallorca-totes",
-   "icona": "/assets/premsa/diario-de-mallorca.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Ni fechas importantes ni terminaciones en 7: estos son los números favoritos de la IA para ganar el Gordo de la Lotería de Navidad 2026",
-   "url": "https://www.diariodemallorca.es/sociedad/2026/12/14/fechas-importantes-terminaciones-7-son-dvl-137480374.html",
-   "publicat": "2026-12-14T17:52:19.000Z"
-  },
-  {
-   "id": "5dc4f41e6309",
-   "mitja": "El Nacional",
-   "font": "elnacional",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "GPT-6.3 Astra: la IA d'OpenAI ja sent i veu per si sola (i treballa sola més de 24 hores)",
-   "url": "https://www.elnacional.cat/ca/tecnologia/gpt-63-astra-ia-openai-ja-sent-veu-si-mateixa-i-treballa-sola-mes-24-hores_1740204_102.html",
-   "publicat": "2026-12-14T17:30:00.000Z"
   }
  ]
 }
