@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Barcelona",
+    "category": "IA I SOCIETAT",
+    "date": "21.12.2026",
+    "title": "El BSC bat el seu rècord amb 567 publicacions en un any i 15 empreses derivades",
+    "summary": "La producció del Barcelona Supercomputing Center ha crescut un 30% en sis anys, segons les dades que el centre ha avançat a El Periódico, i ja té 15 empreses derivades en marxa.",
+    "detail": "El Barcelona Supercomputing Center (BSC-CNS), amb seu a la capella de Torre Girona, al campus Nord de la UPC, fa més de vint anys que posa el càlcul dels seus superordinadors al servei de disciplines tan diverses com la informàtica, la climatologia, l'astrofísica, la genètica i la medicina. Aplega gairebé un centenar de grups de recerca i participa en 165 projectes científics europeus.\n\nSegons les dades que el mateix centre ha avançat a [El Periódico](https://www.elperiodico.cat/societat/20261221/567-publicacions-any-15-spin-137696750), el 2026 el BSC ha arribat a 567 publicacions científiques, entre articles, ponències de congressos, llibres i altres treballs especialitzats, la xifra més alta de la seva història. El 2020 n'havia fet 436 i el 2024 i el 2025 se'n va quedar a prop de 500, de manera que en sis anys la producció ha crescut un 30%. Entre els treballs de l'any hi ha un estudi sobre com l'escalfament dels oceans va intensificar la dana de València, les rèpliques digitals del clima de la Terra per anticipar fenòmens extrems i models virtuals d'òrgans humans, com un simulador que permet veure com la contaminació afecta els pulmons. A més, el centre té almenys 15 empreses derivades (*spin-offs*) que intenten convertir la recerca en productes, una més que l'any passat.\n\nLes xifres confirmen el pes del BSC en l'ecosistema de recerca català i europeu, també en IA: el centre combina el càlcul massiu, la simulació científica i el desenvolupament de models, i les seves empreses derivades són una de les vies per les quals la recerca pública arriba al mercat. Al juliol, el BSC ja va [xifrar](https://sciencebusiness.net/network-updates/decade-bsc-spin-offs-generate-more-eu100m-private-investment-and-600-jobs) en més de 100 milions d'euros la inversió privada que havien captat aquestes empreses en una dècada i en més de 600 els llocs de feina creats.\n\nÉs un balanç del mateix centre, encara no tancat a final d'any, i no pas una avaluació externa. El nombre de publicacions diu quanta recerca es fa, però no quin impacte té, i barreja articles de revista amb ponències i llibres. Tampoc no s'han detallat els resultats econòmics de cada empresa derivada.",
+    "source": "El Periódico",
+    "url": "https://www.elperiodico.cat/societat/20261221/567-publicacions-any-15-spin-137696750",
+    "image": "./assets/bsc-record-567-publicacions-15-spin-offs-20261221.jpg",
+    "slug": "bsc-record-567-publicacions-15-spin-offs"
+  },
+  {
     "place": "Catalunya",
     "category": "IA I SOCIETAT",
     "date": "21.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://valenciaplaza.com/valenciaplaza/comunitat-valenciana1/presentan-valenciania-un-proyecto-que-impulsa-el-futuro-digital-del-valenciano-con-la-ia",
     "image": "./assets/generalitat-valenciana-oli-garrofo-models-ia-valenciania-20261219.jpg",
     "slug": "generalitat-valenciana-oli-garrofo-models-ia-valenciania"
-  },
-  {
-    "place": "Barcelona",
-    "category": "IA I SOCIETAT",
-    "date": "18.12.2026",
-    "title": "Un concurs literari de Torredembarra desqualifica el guanyador infantil: creu que era una IA",
-    "summary": "El guanyador dels premis Far de la Torre va dir que vivia a l'Índia i va demanar el premi en un compte de Bèlgica. L'organització parla de «frau automatitzat global».",
-    "detail": "Els premis de narrativa curta Far de la Torre, que organitza el mitjà local Torredembarra Actualitat, han arribat a la setena edició amb una sorpresa. Des de l'any passat, les bases prohibeixen fer servir la intel·ligència artificial, però el relat guanyador de la categoria infantil, premiat amb 150 euros, va aixecar sospites poc després del veredicte.\n\nSegons ha explicat a 3CatInfo el director del mitjà, Jordi Salvat, quan van comunicar el premi al guanyador, aquest va respondre de seguida que no podia anar a l'entrega perquè vivia a l'Índia i els va donar un número de compte per fer-li l'ingrés, que era de Bèlgica. Amb l'ajuda de l'experta en innovació Àurea Rodríguez, l'organització li va fer preguntes: va dir que sabia català perquè havia estudiat en una escola internacional de Barcelona, però l'escola va negar haver tingut mai cap alumne amb aquell nom. Els detectors de textos fets amb IA van donar al relat una probabilitat d'entre el 70% i el 80%, molt més que als altres premiats, i les respostes arribaven sempre al cap de 40 o 50 minuts, fins i tot de matinada. L'organització el va desqualificar i va donar el premi al relat finalista.\n\nSalvat i Rodríguez creuen que al darrere hi ha una persona o una organització que fa servir un agent d'IA per presentar-se a concursos de tot el món i cobrar premis petits: «És el frau automatitzat global», resumeix Salvat. El cas il·lustra un risc que va més enllà de la literatura: un sistema automàtic pot escriure en qualsevol llengua, buscar convocatòries i respondre correus sense descans, i els concursos petits, amb pocs mitjans per comprovar res, són un blanc fàcil. Per a les properes edicions, les bases obligaran a recollir el premi en persona.\n\nLa conclusió que el relat i les respostes eren obra d'una IA és de l'organització i no s'ha pogut confirmar de manera independent. Els detectors de textos generats amb IA no són fiables al cent per cent i donen falsos positius, de manera que la desqualificació es basa sobretot en la suma d'indicis. No se sap qui hi ha darrere del compte ni si ha actuat en altres concursos.",
-    "source": "3CatInfo",
-    "url": "https://www.3cat.cat/3catinfo/una-ia-guanya-un-concurs-literari-de-torredembarra-es-el-frau-automatitzat-global/noticia/3445638/",
-    "image": "./assets/concurs-literari-torredembarra-desqualifica-guanyador-ia-20261218.jpg",
-    "slug": "concurs-literari-torredembarra-desqualifica-guanyador-ia"
   }
 ];
