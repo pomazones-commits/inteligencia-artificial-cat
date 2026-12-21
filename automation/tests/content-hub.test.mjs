@@ -1725,7 +1725,7 @@ test('Converses: banda pròpia sota la tribuna, àudio propi i fora de la tribun
   const seccions = llegeix('seccions-portada.php');
   assert.match(seccions, /\['veus-de-civicai', 'veus-de-l-administracio', 'converses'\]/);
   assert.match(seccions, /'converses' => \[static fn/);
-  assert.match(seccions, /\['', 'converses'\]/);
+  assert.match(seccions, /\['', 'converses', 'veus-de-l-acia'\]/);
   // Sèrie, pàgina i ruta.
   assert.match(llegeix('series.js'), /"converses": \{\s*"nom": "Converses",\s*"cami": "\/converses"/);
   assert.match(llegeix('.htaccess'), /RewriteRule \^converses\/\?\$ converses\.php/);

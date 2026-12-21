@@ -52,8 +52,9 @@ function seccions_dies(array $peca): float
 function seccions_es_convidat(array $peca): bool
 {
     // 22.11.2026: les entrevistes de «Converses» també són peces dels convidats.
+    // 21.12.2026: i les de «Veus de l'ACIA», que també passen per «La tribuna».
     return in_array($peca['tipus'], ['tribuna', 'estudis'], true)
-        && in_array((string) ($peca['item']['serie'] ?? ''), ['', 'converses'], true);
+        && in_array((string) ($peca['item']['serie'] ?? ''), ['', 'converses', 'veus-de-l-acia'], true);
 }
 
 // 03.11.2026 (decisió d'en Rafael): una peça es pot FIXAR a la targeta de la seva
