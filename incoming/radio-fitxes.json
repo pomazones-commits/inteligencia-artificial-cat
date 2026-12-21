@@ -1,1 +1,33 @@
-{"fitxes": [], "descartats": []}
+{
+  "fitxes": [
+    {
+      "id": "3cat-1301632",
+      "emissora": "Catalunya Ràdio",
+      "programa": "El matí de Catalunya Ràdio",
+      "programa_url": "https://www.3cat.cat/3cat/el-mati-de-catalunya-radio/",
+      "data": "2026-12-21",
+      "durada": "24 min",
+      "url": "https://www.3cat.cat/3cat/com-ens-podem-protegir-dels-ciberatacs-i-les-estafes-virtuals/audio/1301632/",
+      "reproductor": {"tipus": "3cat", "id": "1301632"},
+      "titol": "Albert Tort explica com protegir-se dels ciberatacs i les estafes que ja es fan amb IA",
+      "convidats": [{"nom": "Albert Tort", "rol": "secretari de Telecomunicacions i Transformació Digital de la Generalitat"}],
+      "resum": "Amb l'onada de ciberatacs que fan servir la intel·ligència artificial com a teló de fons, el programa entrevista Albert Tort sobre com podem protegir-nos de les estafes a internet. La conversa parteix de l'assistent d'IA que l'Agència de Ciberseguretat de Catalunya ha posat en marxa al WhatsApp i al seu web per aconsellar la ciutadania i ajudar-la a prevenir els atacs.",
+      "tema": "seguretat"
+    },
+    {
+      "id": "rna-1954859",
+      "emissora": "Ràdio Nacional d'Andorra",
+      "programa": "Avui serà un bon dia",
+      "programa_url": "https://www.rtva.ad/programes/2",
+      "data": "2026-12-21",
+      "durada": "",
+      "url": "https://www.rtva.ad/programes/trucada-d-actualitat-amb-eric-risco-avui-sera-un-bon-dia-211-12-2026",
+      "reproductor": {"tipus": "enllac"},
+      "titol": "Eric Risco analitza els ciberatacs que ha patit Andorra i els que poden venir",
+      "convidats": [{"nom": "Eric Risco", "rol": "expert en IA"}],
+      "resum": "En una trucada d'actualitat, l'expert en intel·ligència artificial Eric Risco ajuda a entendre els ciberatacs que ha patit Andorra, i també els que s'han produït a la resta del món, i comenta què es pot esperar d'aquest tipus d'atacs en el futur.",
+      "tema": "seguretat"
+    }
+  ],
+  "descartats": []
+}
