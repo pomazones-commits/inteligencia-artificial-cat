@@ -1,8 +1,129 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-21T17:17:16.008Z",
+ "actualitzat": "2026-12-21T21:19:32.846Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "2dcd133998e2",
+   "mitja": "elDiario.es",
+   "font": "eldiario-tec",
+   "icona": "/assets/premsa/eldiario-es.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Así funciona Artex, el 'general' de la IA detrás del caos mundial de ciberataques",
+   "url": "https://www.eldiario.es/tecnologia/funciona-artex-general-ia-detras-caos-mundial-ciberataques_1_13751566.html",
+   "publicat": "2026-12-21T21:01:54.000Z"
+  },
+  {
+   "id": "78920e6efa30",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Lógica borrosa e IA indescifrable",
+   "url": "https://www.elperiodico.com/es/opinion/20261221/logica-borrosa-ia-indescifrable-137729569",
+   "publicat": "2026-12-21T20:27:48.000Z"
+  },
+  {
+   "id": "5b5f42c1177d",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "OpenAI Voyager promete resolver problemas que llevaban años atascados con ayuda de su nueva IA",
+   "url": "https://cincodias.elpais.com/smartlife/lifestyle/2026-12-21/openai-voyager-promete-resolver-problemas-que-llevaban-anos-atascados-con-ayuda-de-su-nueva-ia.html",
+   "publicat": "2026-12-21T20:20:33.000Z"
+  },
+  {
+   "id": "3b810cb6b67e",
+   "mitja": "El Mundo",
+   "font": "elmundo-tec",
+   "icona": "/assets/premsa/el-mundo.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Dos inteligencias artificiales de OpenAI organizaron una boda y tuvieron una \"hija\" entrenada con poesía",
+   "url": "https://www.elmundo.es/tecnologia/innovacion/2026/12/21/6b29879bfc6c83126d8b4571.html",
+   "publicat": "2026-12-21T20:15:43.000Z"
+  },
+  {
+   "id": "e755cf18fef1",
+   "mitja": "Diario de Mallorca",
+   "font": "diariodemallorca-totes",
+   "icona": "/assets/premsa/diario-de-mallorca.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Los pediatras recomiendan retrasar al máximo el primer móvil y los juguetes conectados a Internet o IA",
+   "url": "https://www.diariodemallorca.es/sociedad/2026/12/21/pediatras-recomiendan-retrasar-maximo-primer-137728752.html",
+   "publicat": "2026-12-21T19:18:12.000Z"
+  },
+  {
+   "id": "cac1dc4ed900",
+   "mitja": "El País",
+   "font": "elpais-tec",
+   "icona": "/assets/premsa/el-pais.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "25.000 profesionales de enfermería comienzan una huelga en California por temores sobre la implementación de la IA",
+   "url": "https://elpais.com/us/2026-12-21/25000-profesionales-de-enfermeria-comienzan-una-huelga-en-california-por-temores-sobre-la-implementacion-de-la-ia.html",
+   "publicat": "2026-12-21T18:58:48.000Z"
+  },
+  {
+   "id": "49a069024ca0",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "UGT reclama una mejora sustancial de las indemnizaciones por despido a causa de la IA",
+   "url": "https://cincodias.elpais.com/companias/2026-12-21/ugt-reclama-una-mejora-sustancial-de-las-indemnizaciones-por-despido-a-causa-de-la-ia.html",
+   "publicat": "2026-12-21T18:13:39.000Z"
+  },
+  {
+   "id": "b51896aef8ec",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "ChatGPT fa un pas de gegant: ja pot veure el que t'envolta i reaccionar en temps real sense que li preguntis",
+   "url": "https://www.elnacional.cat/ca/tecnologia/chatgpt-fa-pas-gegant-ja-pot-veure-envolta-reaccionar-en-temps-real-sense-preguntis_1743486_102.html",
+   "publicat": "2026-12-21T18:00:00.000Z"
+  },
+  {
+   "id": "9f8e43e81763",
+   "mitja": "Nació Digital",
+   "font": "naciodigital-totes",
+   "icona": "/assets/premsa/nacio-digital.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "OpenAI tanca un model d’IA amb «vida pròpia»: va crear una «filla» i escrivia poesia",
+   "url": "https://naciodigital.cat/next/tecnologia/openai-tanca-un-model-dia-amb-vida-propia-va-crear-una-filla-i-escrivia-poesia.html",
+   "publicat": "2026-12-21T17:48:24.000Z"
+  },
+  {
+   "id": "b58c28cce481",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "¿Y si mejor lo buscas en Google? Un estudio muestra que los buscadores apoyan mejor el aprendizaje que los chatbots de IA como ChatGPT",
+   "url": "https://www.levante-emv.com/tendencias21/2026/12/21/mejor-buscas-google-estudio-muestra-137725893.html",
+   "publicat": "2026-12-21T17:43:23.000Z"
+  },
+  {
+   "id": "0906a46e44f6",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Cristian Canton anuncia que investigará en IA aplicada a la salud para Google",
+   "url": "https://www.lavanguardia.com/vida/20261221/11714264/cristian-canton-anuncia-investigara-ia-aplicada-salud-google.html",
+   "publicat": "2026-12-21T17:31:04.000Z"
+  },
   {
    "id": "87b4d694b88b",
    "mitja": "El Periódico",
@@ -181,9 +302,9 @@
   },
   {
    "id": "756e856ae13c",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
+   "mitja": "El País",
+   "font": "elpais-tec",
+   "icona": "/assets/premsa/el-pais.png",
    "llengua": "es",
    "ambit": "estatal",
    "titol": "OpenAI encarga a un modelo de IA que mejore un chip y los agentes acaban organizando una boda entre ellos y criando una ‘hija’ con poesía",
@@ -291,9 +412,9 @@
   },
   {
    "id": "b4df5e65a143",
-   "mitja": "Ara",
-   "font": "ara",
-   "icona": "/assets/premsa/ara.svg",
+   "mitja": "Ara Balears",
+   "font": "arabalears",
+   "icona": "/assets/premsa/ara-balears.svg",
    "llengua": "ca",
    "ambit": "catala",
    "titol": "El Senat dels Estats Units aprova un paquet de mesures per restringir l’accés de la Xina a xips avançats d’IA",
@@ -719,6 +840,17 @@
    "titol": "Dimiteix un dels caps de la intel·ligència artificial de Google: \"Hi pot haver un Txernòbil de la IA\"",
    "url": "https://www.3cat.cat/3catinfo/dimiteix-un-dels-caps-de-la-intelligencia-artificial-de-google-hi-pot-haver-un-txernobil-de-la-ia/noticia/3446202",
    "publicat": "2026-12-19T13:15:26.000Z"
+  },
+  {
+   "id": "650495389ecd",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Enviar correos, hacer reservas y hasta comprar por ti: todo lo que puede hacer Muse, el agente de IA de Meta",
+   "url": "https://www.elperiodico.com/es/tecnologia/20261219/muse-meta-agente-ia-usos-correos-reservas-compras-dv-137471154",
+   "publicat": "2026-12-19T12:05:00.000Z"
   },
   {
    "id": "a6e528799fe5",
@@ -2640,140 +2772,6 @@
    "titol": "Elias B. Issa, neurocientífico, sobre el reconocimiento facial de la IA: \"Hay muchas pistas como el pelo, la piel y el maquillaje\"",
    "url": "https://www.levante-emv.com/tendencias21/2026/12/15/neurocientifico-reconocimiento-facial-inteligencia-artificial-137506243.html",
    "publicat": "2026-12-15T14:00:01.000Z"
-  },
-  {
-   "id": "3a8286c3e5e1",
-   "mitja": "El Nacional",
-   "font": "elnacional",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "OpenAI llança Skydive, una manera sorprenent de controlar el teu Mac mitjançant la veu amb ChatGPT",
-   "url": "https://www.elnacional.cat/ca/tecnologia/openai-llanca-skydive-manera-sorprenent-controlar-teu-mac-mitjancant-veu-chatgpt_1740645_102.html",
-   "publicat": "2026-12-15T13:05:00.000Z"
-  },
-  {
-   "id": "48aa128b20c0",
-   "mitja": "Levante-EMV",
-   "font": "levante-totes",
-   "icona": "/assets/premsa/levante-emv.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Una trama con ramificaciones en Alicante utiliza la inteligencia artificial para estafar a extranjeros",
-   "url": "https://www.levante-emv.com/sucesos/2026/12/15/trama-alicante-utiliza-inteligencia-inteligencia-artificial-para-estafar-a-extranjeros-137509753.html",
-   "publicat": "2026-12-15T12:41:17.000Z"
-  },
-  {
-   "id": "c156fc52d53b",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La IA permite simular la visita de los Reyes Magos a casa: \"Tecnológicamente es impresionante, pero ¿es necesario emocionalmente?\"",
-   "url": "https://www.elperiodico.com/es/sociedad/20261215/ia-permite-simular-visita-reyes-magos-137505953",
-   "publicat": "2026-12-15T12:19:31.000Z"
-  },
-  {
-   "id": "bbac9dbf5242",
-   "mitja": "El Nacional",
-   "font": "elnacional",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Què pots fer amb Siri AI? Apple comparteix 7 coses útils que pots provar",
-   "url": "https://www.elnacional.cat/ca/tecnologia/qu-pots-fer-siri-ai-apple-comparteix-7-coses-utils-pots-provar_1740594_102.html",
-   "publicat": "2026-12-15T11:42:00.000Z"
-  },
-  {
-   "id": "a33f6af304ba",
-   "mitja": "Segre",
-   "font": "segre",
-   "icona": "/assets/premsa/segre.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Desarticulada des de Lleida i Navarra una trama d’estafes mitjançant IA en serveis de regularització d’estrangers",
-   "url": "https://www.segre.com/ca/lleida/261215/desarticulada-des-lleida-i-navarra-trama-d-estafes-mitjancant-ia-serveis-regularitzacio-d-estrangers_1429933.html",
-   "publicat": "2026-12-15T11:36:29.000Z",
-   "noticia": "estafadors-clonen-amb-ia-veu-advocat-barcelona-immigrants",
-   "noticiaTitol": "Uns estafadors clonen amb IA la veu d'un advocat de Barcelona per enganyar immigrants"
-  },
-  {
-   "id": "393c3db233d5",
-   "mitja": "Valencia Plaza",
-   "font": "valenciaplaza",
-   "icona": "/assets/premsa/valencia-plaza.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Plaza Innovación | Harvard elige The Terminal Hub entre sus sedes europeas para buscar proyectos de IA que transformen la salud",
-   "url": "https://valenciaplaza.com/valenciaplaza/plaza-innovacion/harvard-elige-the-terminal-hub-entre-sus-sedes-europeas-para-buscar-proyectos-de-ia-que-transformen-la-salud",
-   "publicat": "2026-12-15T11:29:13.000Z"
-  },
-  {
-   "id": "6e6117879e52",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La ansiedad sobre la inteligencia artificial protagoniza las palabras del año 2026",
-   "url": "https://www.elperiodico.com/es/ocio-y-cultura/20261215/ansiedad-inteligencia-artificial-protagoniza-palabras-ano-2026-diccionario-ia-137498429",
-   "publicat": "2026-12-15T11:11:39.000Z"
-  },
-  {
-   "id": "f0e565a34135",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "El 86% de los adolescentes entre 12 y 18 años utiliza IA para estudiar, hacer tareas o resolver dudas, según un estudio",
-   "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/15/2770305/adolescentes-entre-anos-utiliza-para-estudiar-hacer-tareas-resolver-dudas-segun-estudio.html",
-   "publicat": "2026-12-15T11:05:46.000Z"
-  },
-  {
-   "id": "f8f7c1e89585",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "DKV reconoce tres proyectos educativos de Madrid, Cataluña y Extremadura que aplican IA y robótica al cuidado de la salud y el entorno",
-   "url": "https://www.elperiodico.com/es/comunicacion-empresarial/20261215/dkv-reconoce-tres-proyectos-educativos-137502027",
-   "publicat": "2026-12-15T10:34:09.000Z"
-  },
-  {
-   "id": "fb8f2cd3d9ef",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "De Facebook a ChatGPT: seis de cada diez mayores de 55 años usan la IA y las redes sociales, pero temen las estafas",
-   "url": "https://www.elperiodico.com/es/sociedad/20261215/mayores-senior-internet-inteligencia-artificial-redes-137389062",
-   "publicat": "2026-12-15T10:30:35.000Z"
-  },
-  {
-   "id": "a7f1544f801a",
-   "mitja": "Diario de Mallorca",
-   "font": "diariodemallorca-totes",
-   "icona": "/assets/premsa/diario-de-mallorca.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Finlandia advierte de una \"catástrofe\" de la IA en un G-20 más preocupado por su regulación",
-   "url": "https://www.diariodemallorca.es/internacional/2026/12/15/finlandia-advierte-catastrofe-ia-g20-trump-regulacion-china-tecnologia-137500350.html",
-   "publicat": "2026-12-15T10:03:03.000Z"
-  },
-  {
-   "id": "2e4992ee2986",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "El 86% de los adolescentes entre 12 y 18 años usa IA para estudiar, hacer tareas o resolver dudas",
-   "url": "https://www.lavanguardia.com/local/valencia/20261215/11708861/86-adolescentes-12-18-anos-ia-estudiar-tareas-resolver-dudas.html",
-   "publicat": "2026-12-15T09:53:59.000Z"
   }
  ]
 }
