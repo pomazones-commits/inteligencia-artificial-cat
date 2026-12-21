@@ -1,1 +1,32 @@
-{"fitxes": [], "descartats": []}
+{
+  "fitxes": [
+    {
+      "id": "3cat-1301391",
+      "emissora": "Catalunya Ràdio",
+      "programa": "Revolució 4.0",
+      "programa_url": "https://www.3cat.cat/3cat/revolucio/",
+      "data": "2026-12-20",
+      "durada": "12 min",
+      "url": "https://www.3cat.cat/3cat/aleix-valls-amb-agents-dia-faig-en-8-hores-una-feina-que-abans-em-costava-200-ho/audio/1301391/",
+      "reproductor": {
+        "tipus": "3cat",
+        "id": "1301391"
+      },
+      "titol": "Aleix Valls explica com els agents d'IA li estalvien centenars d'hores de feina",
+      "convidats": [
+        {
+          "nom": "Aleix Valls",
+          "rol": "matemàtic, emprenedor tecnològic i autor del llibre «La darrera invenció»"
+        }
+      ],
+      "resum": "Xantal Llavina parla amb Aleix Valls, que acaba de publicar «La darrera invenció», sobre com la intel·ligència artificial està canviant el coneixement, l'educació i la feina. L'entrevista aborda quines professions i habilitats caldran en el futur, els riscos de delegar cada vegada més tasques a les màquines i la necessitat de repensar la formació i el paper de les persones.",
+      "tema": "feina"
+    }
+  ],
+  "descartats": [
+    {
+      "id": "3cat-1301266",
+      "motiu": "Programa sencer centrat en el futur del periodisme i els mitjans; la part sobre IA és l'entrevista a Aleix Valls, que ja té fitxa pròpia (3cat-1301391)."
+    }
+  ]
+}
