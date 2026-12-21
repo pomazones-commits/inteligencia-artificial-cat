@@ -1,8 +1,48 @@
 {
  "nota": "GENERAT per automation/scripts/recull-videos.mjs (workflow videos.yml). No l'editis a mà: per treure un vídeo, posa'n l'identificador a \"exclou\" d'automation/video-channels.json.",
- "actualitzat": "2026-12-21T17:20:01.784Z",
+ "actualitzat": "2026-12-21T19:49:33.358Z",
  "canals": 19,
  "videos": [
+  {
+   "id": "Q1ZCj4CJ8-o",
+   "titol": "How Qodo uses GPT-6 to improve AI code review",
+   "canal": "OpenAI",
+   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
+   "grup": "empreses",
+   "categoria": "empreses",
+   "idioma": "en",
+   "publicat": "2026-12-21T19:00:34.000Z",
+   "descripcio": "Qodo reviews millions of pull requests a month. One way the team measures success is by tracking the share of flagged bugs developers act on. When the team moved from GPT-5.6 Sol to GPT-6 Sol, the share of flagged bugs that developers acted on rose by about 20%. In this Startup Spotlight, Qodo co-fo",
+   "miniatura": "/assets/videos/Q1ZCj4CJ8-o.jpg"
+  },
+  {
+   "id": "xEXg5UPsouw",
+   "titol": "Last One Out | A Skydive Holiday Short",
+   "canal": "OpenAI",
+   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
+   "grup": "empreses",
+   "categoria": "altres",
+   "idioma": "en",
+   "publicat": "2026-12-21T17:25:22.000Z",
+   "descripcio": "Everyone’s ready to dive into 2027. Almost everyone. Happy holidays from OpenAI. Meet Skydive: https://openai.com/index/meet-skydive/",
+   "miniatura": "/assets/videos/xEXg5UPsouw.jpg"
+  },
+  {
+   "id": "GQ8jRJUtbFc",
+   "titol": "Kaiser nurses strike over 'unsafe use of AI' | KTVU",
+   "canal": "KTVU FOX 2 San Francisco",
+   "canalId": "UCVhtkN7-c8mA8GXEoxS4YQw",
+   "canalUrl": "https://www.youtube.com/@KTVUFox2",
+   "grup": "relacionat",
+   "categoria": "altres",
+   "idioma": "en",
+   "publicat": "2026-12-21T17:20:01.784Z",
+   "descripcio": "About 25000 Kaiser nurses are going on strike for the next two days, with picket lines set to form Monday morning across the Bay ...",
+   "miniatura": "/assets/videos/GQ8jRJUtbFc.jpg",
+   "noticia": "kaiser-infermeres-vaga-us-ia-california",
+   "noticiaTitol": "Vint-i-cinc mil infermeres de Kaiser fan vaga a Califòrnia per l'ús de la IA",
+   "resum": "La televisió KTVU de San Francisco informa, en anglès, de l'inici de la vaga de dos dies de prop de 25.000 infermeres de Kaiser Permanente a Califòrnia, convocada pel que el sindicat considera un ús insegur de la IA."
+  },
   {
    "id": "53M1MRb08bw",
    "titol": "Building Gen Jam: Testing musical reasoning with Gemini",
@@ -2470,17 +2510,6 @@
    "miniatura": "/assets/videos/R6NGpXDSfIQ.jpg"
   },
   {
-   "id": "S01Brt-Svdw",
-   "titol": "4 years of ChatGPT",
-   "canal": "OpenAI",
-   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
-   "grup": "empreses",
-   "categoria": "models",
-   "idioma": "en",
-   "publicat": "2026-11-30T18:46:13.000Z",
-   "miniatura": "/assets/videos/S01Brt-Svdw.jpg"
-  },
-  {
    "id": "06uhmzB7mAE",
    "titol": "Anthropic surt a borsa batent tots els rècords",
    "canal": "3CatInfo",
@@ -3668,22 +3697,6 @@
    "peca": "tribuna/horacio-saggion-upf-la-simplificacio-ajuda-a-superar-la-barrera-de-la",
    "pecaTitol": "Horacio Saggion (UPF): «La simplificació ajuda a superar la barrera de la complexitat lingüística»",
    "resum": "Lliçó en castellà del curs en línia de tecnologies del llenguatge humà (moocTLH) en què Horacio Saggion, de la Universitat Pompeu Fabra, presenta la simplificació automàtica de textos. És un vídeo de fa uns quants anys, anterior als grans models de llenguatge dels quals parla l'entrevista."
-  },
-  {
-   "id": "GQ8jRJUtbFc",
-   "titol": "Kaiser nurses strike over 'unsafe use of AI' | KTVU",
-   "canal": "KTVU FOX 2 San Francisco",
-   "canalId": "UCVhtkN7-c8mA8GXEoxS4YQw",
-   "canalUrl": "https://www.youtube.com/@KTVUFox2",
-   "grup": "relacionat",
-   "categoria": "altres",
-   "idioma": "en",
-   "publicat": "2026-12-21T17:20:01.784Z",
-   "descripcio": "About 25000 Kaiser nurses are going on strike for the next two days, with picket lines set to form Monday morning across the Bay ...",
-   "miniatura": "/assets/videos/GQ8jRJUtbFc.jpg",
-   "noticia": "kaiser-infermeres-vaga-us-ia-california",
-   "noticiaTitol": "Vint-i-cinc mil infermeres de Kaiser fan vaga a Califòrnia per l'ús de la IA",
-   "resum": "La televisió KTVU de San Francisco informa, en anglès, de l'inici de la vaga de dos dies de prop de 25.000 infermeres de Kaiser Permanente a Califòrnia, convocada pel que el sindicat considera un ús insegur de la IA."
   }
  ]
 }
