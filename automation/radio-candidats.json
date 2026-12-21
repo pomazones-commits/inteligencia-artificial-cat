@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-21T17:15:45.725Z",
+  "generat": "2026-12-21T20:23:01.676Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -155,7 +155,7 @@
       "nom_web": "Ràdio Capital. La ràdio de l'Empordà",
       "icona_web": "https://i0.wp.com/www.radiocapital.cat/wp-content/uploads/2014/09/cropped-logo_tune_in.png?fit=512%2C512&ssl=1",
       "estat": "ok",
-      "audios": 19,
+      "audios": 18,
       "sobre_ia": 2
     },
     {
@@ -172,9 +172,8 @@
       "font": "rtva",
       "emissora": "Ràdio Nacional d'Andorra",
       "programa": "",
-      "estat": "ok",
-      "audios": 300,
-      "sobre_ia": 4
+      "estat": "error",
+      "error": "HTTP 403"
     }
   ],
   "candidats": []
