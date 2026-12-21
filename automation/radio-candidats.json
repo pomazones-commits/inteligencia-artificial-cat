@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-21T05:15:45.730Z",
+  "generat": "2026-12-21T09:12:35.245Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -24,7 +24,7 @@
       "programa": "El matí de Catalunya Ràdio",
       "estat": "ok",
       "audios": 60,
-      "sobre_ia": 1
+      "sobre_ia": 2
     },
     {
       "font": "3cat",
@@ -143,8 +143,10 @@
       "font": "wordpress",
       "emissora": "Ràdio Sant Andreu",
       "programa": "Actualitat",
-      "estat": "error",
-      "error": "HTTP 403"
+      "nom_web": "Ràdio Sant Andreu",
+      "estat": "ok",
+      "audios": 3,
+      "sobre_ia": 0
     },
     {
       "font": "wordpress",
@@ -175,5 +177,23 @@
       "sobre_ia": 3
     }
   ],
-  "candidats": []
+  "candidats": [
+    {
+      "id": "3cat-1301632",
+      "emissora": "Catalunya Ràdio",
+      "programa": "El matí de Catalunya Ràdio",
+      "programa_url": "https://www.3cat.cat/3cat/el-mati-de-catalunya-radio/",
+      "data": "2026-12-21",
+      "durada": "24 min",
+      "titol_original": "Com ens podem protegir dels ciberatacs i les estafes virtuals?",
+      "descripcio_original": "Davant l'onada de ciberatacs fets amb intel·ligència artificial, entrevistem el secretari de Telecomunicacions i Transformació Digital de la Generalitat, Albert Tort. L'Agència de Ciberseguretat de Catalunya ha estrenat un agent d'IA a través de WhatsApp que assessora els usuaris per prevenir els ciberatacs. L'assistent està disponible a la pàgina web de l'agència i també a través de WhatsApp (obrint conversa amb el número 667175567).",
+      "descripcio_curta": false,
+      "ia_al_titol": false,
+      "url": "https://www.3cat.cat/3cat/com-ens-podem-protegir-dels-ciberatacs-i-les-estafes-virtuals/audio/1301632/",
+      "reproductor": {
+        "tipus": "3cat",
+        "id": "1301632"
+      }
+    }
+  ]
 }
