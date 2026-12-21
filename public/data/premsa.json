@@ -1,8 +1,96 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-20T23:57:16.599Z",
+ "actualitzat": "2026-12-21T05:15:11.059Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "bedc9363ad63",
+   "mitja": "Diari de Girona",
+   "font": "diaridegirona",
+   "icona": "/assets/premsa/diari-de-girona.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "La IA aterra en l’economia real: de les grans promeses als grans reptes",
+   "url": "https://www.diaridegirona.cat/economia/2026/12/21/ia-aterra-l-economia-real-137698756.html",
+   "publicat": "2026-12-21T05:04:05.000Z"
+  },
+  {
+   "id": "2e041698f48c",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La IA oscurece el horizonte",
+   "url": "https://www.lavanguardia.com/internacional/20261221/11713436/ia-oscurece-horizonte.html",
+   "publicat": "2026-12-21T05:00:00.000Z"
+  },
+  {
+   "id": "56b3086a06d3",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Comprar IA para defenderse de la IA",
+   "url": "https://www.lavanguardia.com/economia/20261221/11713470/comprar-ia-defenderse-ia.html",
+   "publicat": "2026-12-21T05:00:00.000Z"
+  },
+  {
+   "id": "6f17f2acd2ca",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Gary Marcus, científico cognitivo: “Lo que debe preocuparnos ahora no es una IA maliciosa, sino una IA que no es lo bastante inteligente para obedecer nuestras instrucciones”",
+   "url": "https://www.lavanguardia.com/vivo/tendencias/20261221/11708213/gary-marcus-cientifico-cognitivo-debe-preocuparnos-ia-maliciosa-ia-inteligente-obedecer-instrucciones.html",
+   "publicat": "2026-12-21T05:00:00.000Z"
+  },
+  {
+   "id": "207418d2d0d6",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "La IA no se queda sin chips, el desafío es la electrificación",
+   "url": "https://cincodias.elpais.com/fondos-y-planes/2026-12-21/la-ia-no-se-queda-sin-chips-el-desafio-es-la-electrificacion.html",
+   "publicat": "2026-12-21T04:25:00.000Z"
+  },
+  {
+   "id": "68f2bdedb225",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Noxus, respaldada por Seaya y Santander, acelera la expansión en España con su IA empresarial",
+   "url": "https://cincodias.elpais.com/companias/2026-12-21/noxus-respaldada-por-seaya-y-santander-acelera-la-expansion-en-espana-con-su-ia-empresarial.html",
+   "publicat": "2026-12-21T04:15:00.000Z"
+  },
+  {
+   "id": "86ba10d7565d",
+   "mitja": "Información",
+   "font": "informacion-totes",
+   "icona": "/assets/premsa/informacion.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La IA aterriza en la economía real: de las grandes promesas a los grandes retos",
+   "url": "https://www.informacion.es/economia/2026/12/21/ia-aterriza-economia-real-grandes-137698019.html",
+   "publicat": "2026-12-21T04:10:06.000Z"
+  },
+  {
+   "id": "29759b971fff",
+   "mitja": "Última Hora",
+   "font": "ultimahora-totes",
+   "icona": "/assets/premsa/ultima-hora.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "María Aperador, experta en ciberseguridad: «Mucho cuidado si te has descargado Muse, la nueva inteligencia artificial de Meta»",
+   "url": "https://www.ultimahora.es/xaloc/dudas-respuestas/2026/12/21/2771299/maria-aperador-experta-ciberseguridad-mucho-cuidado-has-descargado-muse-nueva-inteligencia-artificial-meta.html",
+   "publicat": "2026-12-21T02:59:01.000Z"
+  },
   {
    "id": "573c5d66992d",
    "mitja": "La Vanguardia",
@@ -490,7 +578,7 @@
   {
    "id": "a41e0c44e0b2",
    "mitja": "El Nacional",
-   "font": "elnacional-totes",
+   "font": "elnacional",
    "icona": "/assets/premsa/el-nacional.webp",
    "llengua": "ca",
    "ambit": "catala",
@@ -2688,94 +2776,6 @@
    "titol": "Un agente de IA logra saltarse la protección anticopia del HDMI con claves expuestas en monitores de 31 marcas",
    "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/14/2769697/agente-logra-saltarse-proteccion-anticopia-del-hdmi-claves-expuestas-monitores-marcas.html",
    "publicat": "2026-12-14T13:13:00.000Z"
-  },
-  {
-   "id": "f8ea1fcf335e",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "El guionista de 'Bad Boys 5' recurre a la inteligencia artificial para completar la película en menos de un mes",
-   "url": "https://www.lavanguardia.com/cultura/cine/20261214/11708065/guionista-bad-boys-5-recurre-inteligencia-artificial-completar-pelicula-mes.html",
-   "publicat": "2026-12-14T12:04:59.000Z"
-  },
-  {
-   "id": "89b5cd2fad15",
-   "mitja": "El Nacional",
-   "font": "elnacional",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Elon Musk assegura que la IA ja és capaç de millorar-se a si mateixa: \"Cada cicle de millora és més curt\"",
-   "url": "https://www.elnacional.cat/ca/tecnologia/elon-musk-assegura-ia-ja-es-capac-millorar-se-si-mateixa-cada-cicle-millora-es-mes-curt_1739862_102.html",
-   "publicat": "2026-12-14T11:00:00.000Z"
-  },
-  {
-   "id": "67c92655e9cc",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La inteligencia artificial y la falta de comprensión lectora: los retos editoriales de 2027",
-   "url": "https://www.lavanguardia.com/cultura/20261214/11707976/inteligencia-artificial-falta-comprension-lectora-retos-editoriales-2027.html",
-   "publicat": "2026-12-14T10:50:52.000Z"
-  },
-  {
-   "id": "cc3a4de01311",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Anthropic se dispara a máximos históricos en Bolsa tras recibir unas previsiones de sus bancos de más de 900.000 millones en ingresos",
-   "url": "https://elpais.com/economia/2026-12-14/anthropic-reclama-el-liderazgo-de-la-ia-para-ee-uu-y-respalda-la-iniciativa-de-limitar-a-china.html",
-   "publicat": "2026-12-14T10:23:21.000Z"
-  },
-  {
-   "id": "ce701f42f0a9",
-   "mitja": "Levante-EMV",
-   "font": "levante-totes",
-   "icona": "/assets/premsa/levante-emv.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "¿Se nos está escapando la IA de las manos? Los ciberataques inteligentes ya pueden paralizar bancos y tecnológicas",
-   "url": "https://www.levante-emv.com/tendencias21/2026/12/14/escapando-ia-manos-ciberataques-inteligentes-137462818.html",
-   "publicat": "2026-12-14T10:17:20.000Z"
-  },
-  {
-   "id": "4a080a9923d8",
-   "mitja": "El País",
-   "font": "elpais-tec",
-   "icona": "/assets/premsa/el-pais.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "La inteligencia artificial da impulso en la industria",
-   "url": "https://elpais.com/tecnologia/branded/la-red-que-lo-hace-posible/2026-12-14/la-inteligencia-artificial-da-impulso-en-la-industria.html",
-   "publicat": "2026-12-14T09:00:29.000Z"
-  },
-  {
-   "id": "aedb7584b4ac",
-   "mitja": "El País",
-   "font": "elpais-tec",
-   "icona": "/assets/premsa/el-pais.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Lanzar un ciberataque sin saber programar: así permite la IA a cualquiera convertirse en ciberdelincuente",
-   "url": "https://elpais.com/tecnologia/2026-12-14/lanzar-un-ciberataque-sin-saber-programar-asi-permite-la-ia-a-cualquiera-convertirse-en-ciberdelincuente.html",
-   "publicat": "2026-12-14T08:00:00.000Z"
-  },
-  {
-   "id": "d7938bdd62c1",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Euribor en 2027, según ChatGPT: tres escenarios y cómo cambiaría la cuota de tu hipoteca",
-   "url": "https://www.lavanguardia.com/comprar/finanzas/20261214/11703736/prevision-euribor-2027-chatgpt-hipotecas-mkt-witm.html",
-   "publicat": "2026-12-14T07:54:12.000Z"
   }
  ]
 }
