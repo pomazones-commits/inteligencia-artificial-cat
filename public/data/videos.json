@@ -1,6 +1,6 @@
 {
  "nota": "GENERAT per automation/scripts/recull-videos.mjs (workflow videos.yml). No l'editis a mà: per treure un vídeo, posa'n l'identificador a \"exclou\" d'automation/video-channels.json.",
- "actualitzat": "2026-12-21T05:15:03.397Z",
+ "actualitzat": "2026-12-21T05:15:46.319Z",
  "canals": 19,
  "videos": [
   {
@@ -3095,6 +3095,22 @@
    "resum": "Xerrada organitzada per BlueDot Impact, una entitat de formació en seguretat de la IA, sobre la feina de Goodfire: com fa servir la interpretabilitat, l'estudi de l'interior dels models, per fer sistemes d'IA més segurs. És d'abans de la ronda de finançament."
   },
   {
+   "id": "Y5V_3B4wKCI",
+   "titol": "TILOS Seminar: Neuromorphic LLMs",
+   "canal": "TILOS AI",
+   "canalId": "UCeAgvJlP21kw432IxQyeF6Q",
+   "canalUrl": "https://www.youtube.com/@tilosai9025",
+   "grup": "relacionat",
+   "categoria": "altres",
+   "idioma": "en",
+   "publicat": "2026-03-26T05:15:03.397Z",
+   "descripcio": "TITLE: Neuromorphic LLMs SPEAKER: Jason Eshraghian (UC Santa Cruz) ABSTRACT: This talk will show you what ...",
+   "miniatura": "/assets/videos/Y5V_3B4wKCI.jpg",
+   "noticia": "ucsc-model-llenguatge-xip-neuromorfic-pocs-watts",
+   "noticiaTitol": "Un model de llenguatge funciona en xips inspirats en el cervell amb només 2,5 watts",
+   "resum": "Seminari de TILOS AI en què Jason Eshraghian, professor de la Universitat de Califòrnia a Santa Cruz i director de l'estudi, explica la seva recerca sobre models de llenguatge neuromòrfics, que s'inspiren en el funcionament del cervell per gastar molta menys energia."
+  },
+  {
    "id": "sE-SLAVNXzc",
    "titol": "OBJETIVO PLANETA | Los CENTROS DE DATOS y su CONSUMO DE ENERGÍA Y AGUA | RTVE Noticias",
    "canal": "RTVE Noticias",
@@ -3476,22 +3492,6 @@
    "peca": "tribuna/horacio-saggion-upf-la-simplificacio-ajuda-a-superar-la-barrera-de-la",
    "pecaTitol": "Horacio Saggion (UPF): «La simplificació ajuda a superar la barrera de la complexitat lingüística»",
    "resum": "Lliçó en castellà del curs en línia de tecnologies del llenguatge humà (moocTLH) en què Horacio Saggion, de la Universitat Pompeu Fabra, presenta la simplificació automàtica de textos. És un vídeo de fa uns quants anys, anterior als grans models de llenguatge dels quals parla l'entrevista."
-  },
-  {
-   "id": "Y5V_3B4wKCI",
-   "titol": "TILOS Seminar: Neuromorphic LLMs",
-   "canal": "TILOS AI",
-   "canalId": "UCeAgvJlP21kw432IxQyeF6Q",
-   "canalUrl": "https://www.youtube.com/@tilosai9025",
-   "grup": "relacionat",
-   "categoria": "altres",
-   "idioma": "en",
-   "publicat": "2026-03-26T05:15:03.397Z",
-   "descripcio": "TITLE: Neuromorphic LLMs SPEAKER: Jason Eshraghian (UC Santa Cruz) ABSTRACT: This talk will show you what ...",
-   "miniatura": "/assets/videos/Y5V_3B4wKCI.jpg",
-   "noticia": "ucsc-model-llenguatge-xip-neuromorfic-pocs-watts",
-   "noticiaTitol": "Un model de llenguatge funciona en xips inspirats en el cervell amb només 2,5 watts",
-   "resum": "Seminari de TILOS AI en què Jason Eshraghian, professor de la Universitat de Califòrnia a Santa Cruz i director de l'estudi, explica la seva recerca sobre models de llenguatge neuromòrfics, que s'inspiren en el funcionament del cervell per gastar molta menys energia."
   }
  ]
 }
