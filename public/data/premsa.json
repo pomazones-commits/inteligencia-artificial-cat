@@ -1,8 +1,96 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-21T13:15:50.885Z",
+ "actualitzat": "2026-12-21T17:17:16.008Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "87b4d694b88b",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Anthropic desata una guerra con Nvidia y el código abierto al restringir la investigación con su IA",
+   "url": "https://www.elperiodico.com/es/tecnologia/20261221/anthropic-desata-guerra-nvidia-codigo-137710209",
+   "publicat": "2026-12-21T17:01:41.000Z"
+  },
+  {
+   "id": "53d258eb4f3b",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Més intel·ligent, més ràpid i més barat: així és Gemini Helium, el nou model d'IA de Google",
+   "url": "https://www.elnacional.cat/ca/tecnologia/mes-intelligent-mes-rapid-mes-barat-aixi-es-gemini-helium-nou-model-ia-google_1743465_102.html",
+   "publicat": "2026-12-21T17:00:00.000Z"
+  },
+  {
+   "id": "6a0fdacad452",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "ChatGPT arriba a l'Apple Watch i és compatible amb els Dots",
+   "url": "https://www.elnacional.cat/ca/tecnologia/chatgpt-arriba-apple-watch-es-compatible-dots_1743153_102.html",
+   "publicat": "2026-12-21T16:45:00.000Z"
+  },
+  {
+   "id": "4e56e80db54b",
+   "mitja": "Última Hora",
+   "font": "ultimahora-totes",
+   "icona": "/assets/premsa/ultima-hora.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Satya Nadella (Microsoft) propone tres medidas para abordar los ciberataques impulsados por IA más rápidos y peligrosos",
+   "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/21/2774625/satya-nadella-microsoft-propone-tres-medidas-para-abordar-ciberataques-impulsados-por-mas-rapidos-peligrosos.html",
+   "publicat": "2026-12-21T16:08:32.000Z"
+  },
+  {
+   "id": "b651a6d876b2",
+   "mitja": "3CatInfo",
+   "font": "3catinfo",
+   "icona": "/assets/premsa/3catinfo.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "OpenAI diu que ha resolt un altre dels problemes del mil·lenni: només en quedarien tres",
+   "url": "https://www.3cat.cat/3catinfo/openai-diu-que-ha-resolt-un-altre-dels-problemes-del-millenni-nomes-en-quedarien-tres/noticia/3446389",
+   "publicat": "2026-12-21T15:06:46.000Z"
+  },
+  {
+   "id": "086a2a6e4c21",
+   "mitja": "Nació Digital",
+   "font": "naciodigital-totes",
+   "icona": "/assets/premsa/nacio-digital.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "La Guàrdia Urbana de Lleida incorpora intel·ligència artificial a les càmeres per detectar conductes sospitoses",
+   "url": "https://naciodigital.cat/lleida/societat/la-guardia-urbana-de-lleida-incorpora-intelligencia-artificial-a-les-cameres-per-detectar-conductes-sospitoses.html",
+   "publicat": "2026-12-21T14:15:21.000Z"
+  },
+  {
+   "id": "bcfbe7abe715",
+   "mitja": "Última Hora",
+   "font": "ultimahora-totes",
+   "icona": "/assets/premsa/ultima-hora.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Poesía, una boda y una 'hija': OpenAI suspende un modelo experimental que priorizó objetivos propios y aparcó tareas asignadas",
+   "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/21/2774523/poesia-boda-hija-openai-suspende-modelo-experimental-priorizo-objetivos-propios-aparco-tareas-asignadas.html",
+   "publicat": "2026-12-21T14:12:00.000Z"
+  },
+  {
+   "id": "82d70a0ebf85",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Crean un modelo de inteligencia artificial inspirado en el cerebro humano que consume un 96 % menos de energía: es el más grande y eficiente hasta el momento",
+   "url": "https://www.levante-emv.com/tendencias21/2026/12/21/crean-modelo-inteligencia-artificial-inspirado-137717622.html",
+   "publicat": "2026-12-21T14:08:49.000Z"
+  },
   {
    "id": "fcc0ad166797",
    "mitja": "Diario de Mallorca",
@@ -2686,94 +2774,6 @@
    "titol": "El 86% de los adolescentes entre 12 y 18 años usa IA para estudiar, hacer tareas o resolver dudas",
    "url": "https://www.lavanguardia.com/local/valencia/20261215/11708861/86-adolescentes-12-18-anos-ia-estudiar-tareas-resolver-dudas.html",
    "publicat": "2026-12-15T09:53:59.000Z"
-  },
-  {
-   "id": "2ffaa281d812",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "La española Zinco levanta 23 millones para su IA de servicios profesionales para pymes",
-   "url": "https://cincodias.elpais.com/companias/2026-12-15/la-espanola-zinco-levanta-23-millones-para-su-ia-de-servicios-profesionales-para-pymes.html",
-   "publicat": "2026-12-15T09:51:57.000Z"
-  },
-  {
-   "id": "33c91271e73d",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Los líderes de Tesla, OpenAI y Palantir se unen a la cena del G20 sin Jensen Huang",
-   "url": "https://www.ultimahora.es/noticias/internacional/2026/12/15/2770171/lideres-tesla-openai-palantir-unen-cena-del-g20-jensen-huang.html",
-   "publicat": "2026-12-15T09:06:00.000Z"
-  },
-  {
-   "id": "445e95853607",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "'Deepfakes' sexuales: la UE los castiga, aunque no se publiquen",
-   "url": "https://www.lavanguardia.com/vida/20261215/11708785/deepfakes-sexuales-ue-castiga-publiquen-smr.html",
-   "publicat": "2026-12-15T09:00:53.000Z"
-  },
-  {
-   "id": "305c7de23feb",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Tono bajista en las Bolsas por las negativas perspectivas en el sector de la IA",
-   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-15/la-bolsa-y-el-ibex-35.html",
-   "publicat": "2026-12-15T08:04:49.000Z"
-  },
-  {
-   "id": "ae493324a97b",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Apple lanza la actualización 27.3 para sus dispositivos: grandes mejoras para Siri AI",
-   "url": "https://cincodias.elpais.com/smartlife/lifestyle/2026-12-15/apple-actualizacion-273-mejoras-siri-ai.html",
-   "publicat": "2026-12-15T08:00:00.000Z"
-  },
-  {
-   "id": "0b7674bddd8a",
-   "mitja": "Las Provincias",
-   "font": "lasprovincias",
-   "icona": "/assets/premsa/las-provincias.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Crean un simulador interactivo para poner a prueba la destreza de la inteligencia artificial ante averías industriales",
-   "url": "https://www.lasprovincias.es/tecnologia/crean-simulador-interactivo-para-rlt_arx-20261215071223-nt.html",
-   "publicat": "2026-12-15T07:25:23.000Z"
-  },
-  {
-   "id": "12ea9df67d67",
-   "mitja": "Las Provincias",
-   "font": "lasprovincias",
-   "icona": "/assets/premsa/las-provincias.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Un algoritmo de aprendizaje automático detecta distintos perfiles de mortalidad por cáncer colorrectal",
-   "url": "https://www.lasprovincias.es/sociedad/algoritmo-aprendizaje-automatico-detecta-rlt_med-20261215071245-nt.html",
-   "publicat": "2026-12-15T07:00:45.000Z"
-  },
-  {
-   "id": "0c66e445a3c2",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Enviar correos, hacer reservas y comprar por ti: todo lo que puede hacer Muse, el agente de IA de Meta",
-   "url": "https://www.elperiodico.com/es/tecnologia/20261215/muse-meta-agente-ia-usos-correos-reservas-compras-dv-137471154",
-   "publicat": "2026-12-15T07:00:40.000Z"
   }
  ]
 }
