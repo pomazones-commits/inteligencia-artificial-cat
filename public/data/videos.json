@@ -1,8 +1,40 @@
 {
  "nota": "GENERAT per automation/scripts/recull-videos.mjs (workflow videos.yml). No l'editis a mà: per treure un vídeo, posa'n l'identificador a \"exclou\" d'automation/video-channels.json.",
- "actualitzat": "2026-12-21T05:18:12.574Z",
+ "actualitzat": "2026-12-21T05:56:00.397Z",
  "canals": 19,
  "videos": [
+  {
+   "id": "HgRTy572JU0",
+   "titol": "Senate Passes Bill to Tighten AI Chip Export Controls",
+   "canal": "Bloomberg Podcasts",
+   "canalId": "UChF5O40UBqAc82I7-i5ig6A",
+   "canalUrl": "https://www.youtube.com/@BloombergPodcasts",
+   "grup": "relacionat",
+   "categoria": "maquinari",
+   "idioma": "en",
+   "publicat": "2026-12-21T05:18:12.574Z",
+   "descripcio": "Bloomberg News Senior Editor Mike Shepard joins Bloomberg This Weekend to discuss the Senate's passage of legislation that ...",
+   "miniatura": "/assets/videos/HgRTy572JU0.jpg",
+   "noticia": "senat-eua-aprova-llei-exportacio-xips-ia",
+   "noticiaTitol": "El Senat dels EUA aprova per unanimitat vetar els xips d'IA més potents a la Xina",
+   "resum": "Un editor de Bloomberg News comenta al programa Bloomberg This Weekend l'aprovació al Senat de la llei que endureix els controls a l'exportació de xips d'IA, i què pot suposar per a la indústria i per a la relació amb la Xina."
+  },
+  {
+   "id": "b4BeMnQIXoE",
+   "titol": "Timothée Chalamet calls for AI guardrails on SNL | 9 News Australia",
+   "canal": "9 News Australia",
+   "canalId": "UCIYLOcEUX6TbBo7HQVF2PKA",
+   "canalUrl": "https://www.youtube.com/@9NewsAUS",
+   "grup": "relacionat",
+   "categoria": "altres",
+   "idioma": "en",
+   "publicat": "2026-12-21T05:18:12.574Z",
+   "descripcio": "Timothée Chalamet has dropped an F-Bomb on Saturday Night Live to make a point about the dangers of artificial intelligence.",
+   "miniatura": "/assets/videos/b4BeMnQIXoE.jpg",
+   "noticia": "timothee-chalamet-snl-limits-ia",
+   "noticiaTitol": "Timothée Chalamet tanca Saturday Night Live demanant límits per a la IA",
+   "resum": "Breu notícia de 9 News Australia sobre la crida de Timothée Chalamet a posar salvaguardes a la intel·ligència artificial, al final del Saturday Night Live que va presentar."
+  },
   {
    "id": "OA4coY6IbQ4",
    "titol": "Introducing Skydive",
@@ -78,6 +110,22 @@
    "noticia": "controlador-aeri-denuncia-ia-faa-smart",
    "noticiaTitol": "Un controlador aeri dels EUA denuncia que una eina d'IA implantada de pressa confon els companys",
    "resum": "Peça informativa de la cadena nord-americana NewsNation sobre la denúncia d'un treballador de l'Administració Federal d'Aviació. Segons la descripció del vídeo, explica que un sistema nou pensat per recomanar rutes de vol més eficients està generant confusió entre els controladors aeris."
+  },
+  {
+   "id": "eEsa54Ux4qo",
+   "titol": "Global AI cooperation: China-led WAICO officially begins operations in Shanghai",
+   "canal": "CNA",
+   "canalId": "UC83jt4dlz1Gjl58fzQrrKZg",
+   "canalUrl": "https://www.youtube.com/@channelnewsasia",
+   "grup": "relacionat",
+   "categoria": "altres",
+   "idioma": "es",
+   "publicat": "2026-12-20T05:18:12.574Z",
+   "descripcio": "China está intensificando sus esfuerzos para dar forma al futuro de la inteligencia artificial (IA), coincidiendo con el ...",
+   "miniatura": "/assets/videos/eEsa54Ux4qo.jpg",
+   "noticia": "organitzacio-mundial-cooperacio-ia-xina-xangai",
+   "noticiaTitol": "L'organització mundial de la IA que impulsa la Xina comença a funcionar a Xangai",
+   "resum": "Peça informativa de la cadena CNA sobre la posada en marxa oficial, a Xangai, de l'Organització Mundial de Cooperació en IA impulsada per la Xina, dins de l'esforç de Pequín per influir en el futur de la intel·ligència artificial."
   },
   {
    "id": "rB8zZUoG34g",
@@ -3175,6 +3223,22 @@
    "resum": "Conversa del pòdcast «Valley of Depth» amb David Tearse, cofundador i conseller delegat de Karman Industries, sobre la tecnologia de bombes de calor de l'empresa. És anterior a la ronda de 320 milions i al gir cap als centres de dades."
   },
   {
+   "id": "jb95vFtGVro",
+   "titol": "MindCORE Seminar - Leyla Isik",
+   "canal": "Penn MindCORE",
+   "canalId": "UC4vPc2FJ1A_Ax7F36Jf5gMA",
+   "canalUrl": "https://www.youtube.com/@pennmindcore540",
+   "grup": "relacionat",
+   "categoria": "ciencia",
+   "idioma": "en",
+   "publicat": "2025-12-21T05:18:12.574Z",
+   "descripcio": "Leyla Isik, Department of Cognitive Science, Johns Hopkins University \"Seeing social interactions\" September 26, 2025.",
+   "miniatura": "/assets/videos/jb95vFtGVro.jpg",
+   "noticia": "postura-3d-cossos-ia-interaccions-socials",
+   "noticiaTitol": "La IA entén millor les interaccions socials si es fixa en la postura 3D dels cossos",
+   "resum": "Seminari de Leyla Isik, de la Universitat Johns Hopkins i coautora de l'estudi, titulat «Seeing social interactions», en què presenta la seva línia de recerca sobre com el cervell humà i els sistemes de visió artificial perceben les interaccions socials."
+  },
+  {
    "id": "42Vuit5axLU",
    "titol": "IAM 2025, Steffen Rulands, Collective Behavior in Neural Networks and Robotic Matter",
    "canal": "PhysicsOfLifeLMU",
@@ -3492,70 +3556,6 @@
    "peca": "tribuna/horacio-saggion-upf-la-simplificacio-ajuda-a-superar-la-barrera-de-la",
    "pecaTitol": "Horacio Saggion (UPF): «La simplificació ajuda a superar la barrera de la complexitat lingüística»",
    "resum": "Lliçó en castellà del curs en línia de tecnologies del llenguatge humà (moocTLH) en què Horacio Saggion, de la Universitat Pompeu Fabra, presenta la simplificació automàtica de textos. És un vídeo de fa uns quants anys, anterior als grans models de llenguatge dels quals parla l'entrevista."
-  },
-  {
-   "id": "HgRTy572JU0",
-   "titol": "Senate Passes Bill to Tighten AI Chip Export Controls",
-   "canal": "Bloomberg Podcasts",
-   "canalId": "UChF5O40UBqAc82I7-i5ig6A",
-   "canalUrl": "https://www.youtube.com/@BloombergPodcasts",
-   "grup": "relacionat",
-   "categoria": "maquinari",
-   "idioma": "en",
-   "publicat": "2026-12-21T05:18:12.574Z",
-   "descripcio": "Bloomberg News Senior Editor Mike Shepard joins Bloomberg This Weekend to discuss the Senate's passage of legislation that ...",
-   "miniatura": "/assets/videos/HgRTy572JU0.jpg",
-   "noticia": "senat-eua-aprova-llei-exportacio-xips-ia",
-   "noticiaTitol": "El Senat dels EUA aprova per unanimitat vetar els xips d'IA més potents a la Xina",
-   "resum": "Un editor de Bloomberg News comenta al programa Bloomberg This Weekend l'aprovació al Senat de la llei que endureix els controls a l'exportació de xips d'IA, i què pot suposar per a la indústria i per a la relació amb la Xina."
-  },
-  {
-   "id": "eEsa54Ux4qo",
-   "titol": "Global AI cooperation: China-led WAICO officially begins operations in Shanghai",
-   "canal": "CNA",
-   "canalId": "UC83jt4dlz1Gjl58fzQrrKZg",
-   "canalUrl": "https://www.youtube.com/@channelnewsasia",
-   "grup": "relacionat",
-   "categoria": "altres",
-   "idioma": "es",
-   "publicat": "2026-12-20T05:18:12.574Z",
-   "descripcio": "China está intensificando sus esfuerzos para dar forma al futuro de la inteligencia artificial (IA), coincidiendo con el ...",
-   "miniatura": "/assets/videos/eEsa54Ux4qo.jpg",
-   "noticia": "organitzacio-mundial-cooperacio-ia-xina-xangai",
-   "noticiaTitol": "L'organització mundial de la IA que impulsa la Xina comença a funcionar a Xangai",
-   "resum": "Peça informativa de la cadena CNA sobre la posada en marxa oficial, a Xangai, de l'Organització Mundial de Cooperació en IA impulsada per la Xina, dins de l'esforç de Pequín per influir en el futur de la intel·ligència artificial."
-  },
-  {
-   "id": "b4BeMnQIXoE",
-   "titol": "Timothée Chalamet calls for AI guardrails on SNL | 9 News Australia",
-   "canal": "9 News Australia",
-   "canalId": "UCIYLOcEUX6TbBo7HQVF2PKA",
-   "canalUrl": "https://www.youtube.com/@9NewsAUS",
-   "grup": "relacionat",
-   "categoria": "altres",
-   "idioma": "en",
-   "publicat": "2026-12-21T05:18:12.574Z",
-   "descripcio": "Timothée Chalamet has dropped an F-Bomb on Saturday Night Live to make a point about the dangers of artificial intelligence.",
-   "miniatura": "/assets/videos/b4BeMnQIXoE.jpg",
-   "noticia": "timothee-chalamet-snl-limits-ia",
-   "noticiaTitol": "Timothée Chalamet tanca Saturday Night Live demanant límits per a la IA",
-   "resum": "Breu notícia de 9 News Australia sobre la crida de Timothée Chalamet a posar salvaguardes a la intel·ligència artificial, al final del Saturday Night Live que va presentar."
-  },
-  {
-   "id": "jb95vFtGVro",
-   "titol": "MindCORE Seminar - Leyla Isik",
-   "canal": "Penn MindCORE",
-   "canalId": "UC4vPc2FJ1A_Ax7F36Jf5gMA",
-   "canalUrl": "https://www.youtube.com/@pennmindcore540",
-   "grup": "relacionat",
-   "categoria": "ciencia",
-   "idioma": "en",
-   "publicat": "2025-12-21T05:18:12.574Z",
-   "descripcio": "Leyla Isik, Department of Cognitive Science, Johns Hopkins University \"Seeing social interactions\" September 26, 2025.",
-   "miniatura": "/assets/videos/jb95vFtGVro.jpg",
-   "noticia": "postura-3d-cossos-ia-interaccions-socials",
-   "noticiaTitol": "La IA entén millor les interaccions socials si es fixa en la postura 3D dels cossos",
-   "resum": "Seminari de Leyla Isik, de la Universitat Johns Hopkins i coautora de l'estudi, titulat «Seeing social interactions», en què presenta la seva línia de recerca sobre com el cervell humà i els sistemes de visió artificial perceben les interaccions socials."
   }
  ]
 }
