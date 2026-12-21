@@ -1,8 +1,30 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-21T12:23:21.812Z",
+ "actualitzat": "2026-12-21T13:15:50.885Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "fcc0ad166797",
+   "mitja": "Diario de Mallorca",
+   "font": "diariodemallorca-totes",
+   "icona": "/assets/premsa/diario-de-mallorca.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "OpenAI notifica un nuevo \"incidente\" con IA que expone su descontrol",
+   "url": "https://www.diariodemallorca.es/vida-y-estilo/tecnologia/2026/12/21/openai-incidente-ia-descontrol-anthropic-investigacion-claude-modelo-abierto-137713065.html",
+   "publicat": "2026-12-21T12:37:21.000Z"
+  },
+  {
+   "id": "e106c0ef6968",
+   "mitja": "Segre",
+   "font": "segre",
+   "icona": "/assets/premsa/segre.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "La Guàrdia Urbana de Lleida comença a utilitzar l’IA per detectar comportaments sospitosos i prevenir delictes",
+   "url": "https://www.segre.com/ca/lleida/261221/guardia-urbana-lleida-comenca-utilitzar-l-ia-per-detectar-comportaments-sospitosos-i-prevenir-delictes_1435876.html",
+   "publicat": "2026-12-21T12:33:23.000Z"
+  },
   {
    "id": "1be4a42e72e9",
    "mitja": "La Vanguardia",
@@ -26,17 +48,6 @@
    "publicat": "2026-12-21T12:00:00.000Z"
   },
   {
-   "id": "26086b9cc33d",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "OpenAI notifica un nuevo \"incidente\" con IA que expone su descontrol",
-   "url": "https://www.elperiodico.com/es/tecnologia/20261221/openai-notifica-incidente-ia-expone-descontrol-anthropic-investigacion-claude-modelo-abierto-137707021",
-   "publicat": "2026-12-21T11:55:27.000Z"
-  },
-  {
    "id": "b84f1a193720",
    "mitja": "La Vanguardia",
    "font": "lavanguardia-totes",
@@ -46,6 +57,17 @@
    "titol": "India cree más en el horóscopo que en las citas: las aplicaciones de astrología con IA ya superan en descargas a Tinder",
    "url": "https://www.lavanguardia.com/neo/sociedad-neo/20261221/11713861/india-cree-mas-horoscopo-citas-aplicaciones-astrologia-ia-superan-descargas-tinder.html",
    "publicat": "2026-12-21T11:02:08.000Z"
+  },
+  {
+   "id": "194f039f2603",
+   "mitja": "El Periódico",
+   "font": "elperiodico-tec",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "OpenAI notifica un nou «incident» amb IA que posa de manifest el seu descontrol",
+   "url": "https://www.elperiodico.cat/tecnologia/20261221/openai-notifica-un-nou-incident-137707021",
+   "publicat": "2026-12-21T10:55:27.000Z"
   },
   {
    "id": "50218dabf634",
@@ -142,7 +164,7 @@
    "icona": "/assets/premsa/la-vanguardia.webp",
    "llengua": "es",
    "ambit": "catala",
-   "titol": "Un modelo de IA de OpenAI cobra vida propia, crea a su hija virtual y organiza una boda grupal antes de ser desactivado",
+   "titol": "Un experimento fallido hace que un modelo de OpenAI cobre vida propia, cree a su hija y se case",
    "url": "https://www.lavanguardia.com/neo/ia/20261221/11713793/modelo-ia-openai-cobra-vida-propia-crea-hija-virtual-organiza-boda-grupal-desactivado.html",
    "publicat": "2026-12-21T09:21:40.000Z"
   },
@@ -2752,28 +2774,6 @@
    "titol": "Enviar correos, hacer reservas y comprar por ti: todo lo que puede hacer Muse, el agente de IA de Meta",
    "url": "https://www.elperiodico.com/es/tecnologia/20261215/muse-meta-agente-ia-usos-correos-reservas-compras-dv-137471154",
    "publicat": "2026-12-15T07:00:40.000Z"
-  },
-  {
-   "id": "1cd399c485bf",
-   "mitja": "3CatInfo",
-   "font": "3catinfo",
-   "icona": "/assets/premsa/3catinfo.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Què està passant amb l'encriptació a internet: pot comportar un fre a la IA per primer cop?",
-   "url": "https://www.3cat.cat/3catinfo/que-esta-passant-amb-lencriptacio-a-internet-pot-comportar-un-fre-a-la-ia-per-primer-cop/noticia/3444539",
-   "publicat": "2026-12-15T06:18:11.000Z"
-  },
-  {
-   "id": "c1cac65d0702",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Busup recibe 3,5 millones de euros para crecer en Estados Unidos y acelerar la adopción de la IA",
-   "url": "https://www.elperiodico.com/es/economia/20261215/busup-recibe-3-5-millones-bbva-estados-unidos-ia-inteligencia-artificial-137367141",
-   "publicat": "2026-12-15T05:00:48.000Z"
   }
  ]
 }
