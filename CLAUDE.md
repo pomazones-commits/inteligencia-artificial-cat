@@ -2,15 +2,6 @@
 
 Aquest repositori publica `inteligencia-artificial.cat`. El directori públic és `public/` i es desplega automàticament a Hostinger per FTP quan hi ha un push a `main` (workflow `desplega.yml`).
 
-## ENCÀRREC PUNTUAL — Rècord científic del BSC (lot de les 18.05 del 21.12.2026)
-
-**Petició d'en Rafael (21.12.2026, 14.29 h):** el lot de les **18.05 d'avui, dl 21.12.2026**, ha de portar la notícia «El Barcelona Supercomputing Center bate su récord científico: 567 publicaciones en un año y 15 empresas nacidas de la investigación».
-- Comprovat a les 14.40 h: no s'ha publicat mai (a `public/data/archive.json` només hi ha `ari-bsc-programa-supercomputacio-ia-empreses-andorra`, que és una altra notícia).
-- Busca la font original (nota del BSC-CNS o premsa del dia) i verifica-hi les xifres abans d'escriure. Si alguna xifra no s'hi troba, no la posis. Escriu en català: titular propi, no traduït (p. ex. «El BSC bat el seu rècord: 567 publicacions científiques en un any i 15 empreses nascudes de la recerca»), amb l'enllaç a la font dins del cos.
-- Ocupa **una de les dues places catalanes** (no compta per a la quota de ciència: és un balanç institucional). Les altres quatre places, com sempre.
-- Imatge: el MareNostrum 5 o l'edifici del BSC, apaïsada; sense cares inventades.
-- **La sessió que la publiqui ha de treure aquesta secció** del `CLAUDE.md` en el mateix commit. Si el lot de les 18.05 no la pot publicar, la recull el de les 06.05 del 22.12. Caduca el 23.12.2026.
-
 ## Flux editorial vigent (des del 17.07.2026)
 
 **Les sessions editorials NO escriuen mai directament `public/news.js`, `public/radar.js`, `public/analysis.js`, `public/reflection.js`, `public/daily-image.js`, `public/reflexio-diaria.js` ni `public/reflexions-arxiu.js`.** Aquests fitxers els genera el Content Hub (GitHub Actions) després de validar el contingut.
