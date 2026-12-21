@@ -1,9 +1,69 @@
 {
   "editionDate": "2026-12-21",
-  "updatedAt": "2026-12-21T05:14:23.931Z",
-  "batches": 1,
+  "updatedAt": "2026-12-21T09:12:40.129Z",
+  "batches": 2,
   "target": 20,
   "items": [
+    {
+      "category": "MERCATS",
+      "read": "4 MIN",
+      "slug": "anthropic-entra-nasdaq-100",
+      "title": "Anthropic entra avui al Nasdaq-100, només un mes després de sortir a borsa",
+      "excerpt": "Els fons que repliquen l'índex hauran de comprar-ne accions: JPMorgan calcula una demanda de més de 12.000 milions de dòlars. L'S&P 500, en canvi, encara no l'hi deixa entrar.",
+      "sourceName": "Bloomberg (via Financial Advisor)",
+      "sourceUrl": "https://www.fa-mag.com/news/anthropic-to-join-nasdaq-100--paving-way-for-passive-fund-buying-89451.html?section=121",
+      "sourceDate": "4 de desembre de 2026",
+      "body": "Anthropic, l'empresa que fa Claude, va debutar al Nasdaq el 19 de novembre amb la sortida a borsa més gran de la història i un valor d'uns 1,5 bilions de dòlars. Les normes clàssiques dels índexs borsaris obliguen una empresa acabada d'arribar a esperar mesos abans d'entrar-hi, però el Nasdaq les va canviar aquest any amb una via ràpida per a les empreses nouvingudes que ja són prou grans per situar-se entre les quaranta primeres de l'índex. Abans que Anthropic, l'havia feta servir SpaceX.\n\nAquest dilluns 21 de desembre, abans de l'obertura del mercat, Anthropic passa a formar part del Nasdaq-100, l'índex de les cent empreses no financeres més grans d'aquesta borsa. L'entrada, anunciada per l'operador de l'índex a primers de desembre, coincideix amb la revisió anual de l'índex. Segons l'analista de JPMorgan Min Moon, els fons que en repliquen la composició hauran de comprar accions d'Anthropic per valor de més de 12.000 milions de dòlars. FTSE Russell també l'afegeix en la seva revisió de desembre i MSCI la va incloure ja al tancament del 30 de novembre.\n\nÉs la primera vegada que una empresa d'IA d'aquesta mida entra a l'índex, segons Nirgunan Tiruchelvam, d'Aletheia Capital. Per a Kyle Rodda, analista de Capital.com, l'entrada vol dir més liquiditat i un terra més sòlid per a la cotització. Per als petits estalviadors, té una conseqüència directa: qui tingui un fons indexat al Nasdaq-100 passarà a ser, sense haver-ho decidit, accionista d'Anthropic.\n\nLa cotització ha estat molt volàtil: pocs dies després del debut, el 24 de novembre, l'acció va caure fins als 81,91 dòlars, per sota del preu de sortida, i després va remuntar més d'un 45%. Les compres obligades dels fons no garanteixen que l'acció pugi, i el cas de SpaceX ho recorda: segons Reuters, va perdre gairebé un 7% el dia que va entrar a l'índex, al juliol. L'S&P 500 continua exigint dotze mesos de cotització, així que Anthropic no hi podrà entrar fins al 2027.",
+      "image": "./assets/anthropic-entra-nasdaq-100-20261221.jpg"
+    },
+    {
+      "category": "EMPRESES",
+      "read": "4 MIN",
+      "slug": "openai-prestadors-credits-tres-anys",
+      "title": "Els prestadors volen que OpenAI torni els crèdits en tres anys i no en cinc",
+      "excerpt": "Segons el Financial Times, els bancs i fons que negocien nous préstecs amb OpenAI dubten de la seva solvència i li demanen terminis més curts.",
+      "sourceName": "The Decoder / Financial Times",
+      "sourceUrl": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
+      "sourceDate": "20 de desembre de 2026",
+      "body": "OpenAI necessita quantitats enormes de diners per pagar centres de dades i xips, i encara no ingressa prou per cobrir-les. Segons The Information, l'empresa cremarà uns 45.000 milions de dòlars aquest 2026 i uns 40.000 milions el 2027. Com que no té qualificació creditícia de cap de les grans agències, no pot emetre bons corporatius i ha de recórrer a préstecs, que són més cars.\n\nEl Financial Times explica, citant persones coneixedores de les converses, que els prestadors que negocien nous crèdits amb OpenAI volen que els venciments siguin de tres anys en comptes dels cinc habituals. Els prestadors privats també demanen que l'empresa hagi tornat tot el deute quan s'acabin els contractes de lloguer dels equips. Un inversor citat pel diari resumeix la situació així: o OpenAI fa créixer els ingressos molt més de pressa o haurà de vendre part de la capacitat de càlcul, perquè «l'estat actual no pot continuar».\n\nLa notícia s'afegeix a altres senyals de desconfiança dels mercats aquesta tardor: a l'octubre OpenAI només va aconseguir 11.000 dels 30.000 milions de dòlars que buscava en una ronda, i a primers de desembre es va saber que s'havia quedat gairebé un 20% per sota de les seves pròpies previsions d'ingressos. Segons el mateix diari, Broadcom aporta la major part del finançament, de desenes de milers de milions, del xip propi d'OpenAI. L'empresa vol sortir a borsa la primavera del 2027, mentre que la rival Anthropic ja cotitza des del novembre.\n\nCal tenir present que la informació prové de fonts anònimes i que les negociacions continuen obertes: no se sap quines condicions s'acabaran pactant ni amb quins prestadors. OpenAI no ha fet cap comentari públic sobre aquesta informació.",
+      "image": "./assets/openai-prestadors-credits-tres-anys-20261221.jpg"
+    },
+    {
+      "category": "XIPS",
+      "read": "4 MIN",
+      "slug": "openai-etched-models-programen-xip",
+      "title": "Els models d'OpenAI aprenen a programar en 28 hores un xip que desconeixien",
+      "excerpt": "OpenAI i Etched expliquen que els models de l'empresa van escriure i accelerar el codi que fa funcionar models d'IA en un xip nou, a partir només de la documentació.",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/faster-inference-with-etched/",
+      "sourceDate": "18 de desembre de 2026",
+      "body": "Perquè un model d'IA funcioni ràpid en un xip, cal escriure unes peces de codi molt especialitzades, els nuclis de càlcul (*kernels*), que aprofiten fins a l'últim detall del maquinari. És una feina lenta i reservada a pocs enginyers. Etched és una empresa nord-americana que fa Sohu, un xip dissenyat només per als models de tipus *transformer*, la família a què pertanyen els grans models de llenguatge.\n\nOpenAI va publicar el 18 de desembre els primers resultats d'una col·laboració amb Etched. Segons l'empresa, els seus models, a partir només de la documentació del xip, que no formava part de les dades d'entrenament, van escriure de zero en 28 hores un nucli de càlcul per al model xinès Kimi K3 que arriba al 97% del rendiment màxim teòric estimat del xip. En 30 hores més, van augmentar un 14,2% la velocitat amb què el xip processa les peticions, partint d'una versió que ja havien optimitzat enginyers experts amb ajuda d'agents. Amb DeepSeek-V3.1, la generació de text es va accelerar entre un 27% i un 116%, segons quantes peticions s'atenen alhora, sense que les respostes canviessin de manera apreciable.\n\nEl resultat interessa per dos motius. Un és econòmic: si els models poden adaptar el programari a un xip nou en dies, l'avantatge que dona a Nvidia el seu ecosistema de programari s'erosiona, una idea que Anthropic ja havia defensat al novembre amb els xips d'AMD. L'altre té a veure amb la seguretat: és un exemple d'IA que fa més eficient la infraestructura en què funciona la mateixa IA, un dels camins d'automillora que Anthropic va descriure com a risc fa unes setmanes.\n\nTotes les xifres les dona OpenAI i ningú no les ha verificat de manera independent. L'empresa mateixa en parla com de resultats inicials en un sistema de primera generació, compara el rendiment amb un sostre estimat i amb unes bases concretes, i no explica amb detall com es va comprovar el codi generat ni quina intervenció humana hi va haver.",
+      "image": "./assets/openai-etched-models-programen-xip-20261221.jpg"
+    },
+    {
+      "category": "CIÈNCIA",
+      "read": "4 MIN",
+      "slug": "ia-evolucio-visio-color-cameres-neurips",
+      "title": "Una IA simula 500 milions d'anys d'evolució de la visió del color per dissenyar càmeres",
+      "excerpt": "Un equip de la Universitat de Tohoku reprodueix amb aprenentatge automàtic com han canviat els ulls dels vertebrats i en treu filtres per a càmeres especialitzades. El treball s'ha presentat al congrés NeurIPS 2026.",
+      "sourceName": "Tech Xplore / NeurIPS 2026",
+      "sourceUrl": "https://techxplore.com/news/2026-12-ai-recreates-million-years-vision.html",
+      "sourceDate": "18 de desembre de 2026",
+      "body": "Els vertebrats veuen el color gràcies a les opsines, unes proteïnes dels fotoreceptors de la retina que responen a longituds d'ona diferents. Al llarg de l'evolució, els llinatges n'han guanyat i n'han perdut: els primers mamífers, que vivien de nit, es van quedar amb menys tipus de receptors, i els primats van recuperar després la visió de tres colors. Reconstruir per què va passar és difícil perquè no es pot repetir l'experiment.\n\nUn equip dirigit per Lin Gu, de l'Institut de Recerca en Comunicació Elèctrica de la Universitat de Tohoku (Japó), amb investigadors de la Universitat de Pequín, l'Acadèmia Xinesa de Ciències, la Universitat Vanderbilt i la Universitat de Tòquio, ha creat un mètode d'aprenentatge automàtic, que anomenen optimització amb conservació evolutiva, amb una capa de càlcul que imita la sensibilitat de les opsines i limita com pot canviar d'una generació a l'altra. Així han simulat uns 500 milions d'anys d'evolució. En llum molt tènue, un sistema amb dos tipus de receptors va funcionar millor en una tasca visual que un amb quatre, cosa que dona suport a la hipòtesi que els primers mamífers van perdre colors en adaptar-se a la nit. També han estudiat l'aparició de la visió de tres colors dels primats i els canvis de sensibilitat dels animals de les profunditats marines.\n\nEl treball, el primer autor del qual és Yijie Lu, s'ha presentat al congrés NeurIPS 2026, a Sydney, un dels principals congressos d'IA amb revisió d'experts, i se'n pot consultar la versió prèvia a arXiv. A més de la biologia, té una aplicació pràctica: el mateix mètode serveix per dissenyar els filtres de color d'una càmera pensada per a una feina concreta. En proves per ordinador, aquests filtres van superar els filtres comercials convencionals en la conducció autònoma en un paisatge marcià simulat i en la classificació d'imatges de teixit de càncer oral i de vies biliars.\n\nTots els resultats sobre càmeres són simulacions: no s'ha construït cap prototip físic, l'escenari de Mart és hipotètic i les comparacions amb animals marins es basen en part en mesures publicades per altres equips. La simulació tampoc no demostra com va anar l'evolució real; mostra que la hipòtesi és coherent amb un model computacional.",
+      "image": "./assets/ia-evolucio-visio-color-cameres-neurips-20261221.jpg"
+    },
+    {
+      "category": "CATALUNYA",
+      "read": "4 MIN",
+      "slug": "govern-llei-antiburocracia-ia-ajuntaments-llicencies",
+      "title": "El Govern vol eines d'IA perquè els ajuntaments donin les llicències d'obra més de pressa",
+      "excerpt": "La llei antiburocràcia que el Govern preveu aprovar dimarts inclou impulsar eines d'intel·ligència artificial perquè els municipis tramitin les llicències urbanístiques, que ara triguen de nou a dotze mesos.",
+      "sourceName": "El Nacional",
+      "sourceUrl": "https://www.elnacional.cat/ca/politica/avanca-llei-antiburocracia-govern-llicencies-obra-rapides-ia-ajuntaments-silenci-positiu_1742823_102.html",
+      "sourceDate": "20 de desembre de 2026",
+      "body": "Obtenir una llicència d'obra a Catalunya costa ara de mitjana entre nou i dotze mesos, segons les dades que fa servir el Govern. El conseller de la Presidència, Albert Dalmau, ha preparat el que anomena «la primera llei antiburocràcia de Catalunya», un projecte per simplificar els tràmits urbanístics i ambientals que, segons El Nacional, el Govern preveu aprovar aquest dimarts 22 de desembre i enviar al Parlament perquè el tramiti per la via d'urgència.\n\nEntre les mesures, la Generalitat impulsarà eines basades en intel·ligència artificial perquè els ajuntaments tramitin les llicències urbanístiques amb més rapidesa i eficiència, i ajudes tecnològiques perquè els municipis s'adaptin a les noves normes. El projecte preveu també que els promotors puguin presentar un certificat de conformitat d'una entitat col·laboradora autoritzada (ECAU) i que, en aquest cas, l'ajuntament hagi de donar la llicència en un mes. Els informes sectorials que no arribin a temps es donaran per favorables, i el tràmit de suficiència i idoneïtat de les autoritzacions ambientals se substituirà per un formulari estàndard.\n\nEl cas interessa perquè la tramitació urbanística és una de les feines administratives on més es parla de la IA: revisar si un projecte compleix el planejament exigeix creuar molts documents i normes, i molts ajuntaments petits no tenen prou tècnics. Les patronals hi donen suport: Xavier Panés, de la Cecot, diu que escurçarà terminis, i Josep Santacreu, de la Cambra de Comerç de Barcelona, ho veu com «un pas endavant molt important». Els sectors ecologistes i de defensa del patrimoni, en canvi, han alertat dels canvis en l'avaluació ambiental.\n\nDe moment, la IA és només una intenció: la informació no diu quin organisme farà les eines, quan estaran a punt ni quant costaran, i l'última paraula sobre cada llicència continuarà sent dels ajuntaments. A més, el text encara ha de passar pel Consell Executiu i pel Parlament, on pot canviar. La llei preveu que, tres anys després d'entrar en vigor, l'Institut Català d'Avaluació de Polítiques Públiques (Ivàlua) n'avaluï els efectes.",
+      "image": "./assets/govern-llei-antiburocracia-ia-ajuntaments-llicencies-20261221.jpg"
+    },
     {
       "category": "XIPS",
       "read": "4 MIN",

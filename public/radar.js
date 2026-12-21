@@ -1,15 +1,27 @@
 window.IA_RADAR = [
   {
+    "place": "Barcelona",
+    "category": "IA I SOCIETAT",
+    "date": "21.12.2026",
+    "title": "El Govern vol eines d'IA perquè els ajuntaments donin les llicències d'obra més de pressa",
+    "summary": "La llei antiburocràcia que el Govern preveu aprovar dimarts inclou impulsar eines d'intel·ligència artificial perquè els municipis tramitin les llicències urbanístiques, que ara triguen de nou a dotze mesos.",
+    "detail": "Obtenir una llicència d'obra a Catalunya costa ara de mitjana entre nou i dotze mesos, segons les dades que fa servir el Govern. El conseller de la Presidència, Albert Dalmau, ha preparat el que anomena «la primera llei antiburocràcia de Catalunya», un projecte per simplificar els tràmits urbanístics i ambientals que, segons El Nacional, el Govern preveu aprovar aquest dimarts 22 de desembre i enviar al Parlament perquè el tramiti per la via d'urgència.\n\nEntre les mesures, la Generalitat impulsarà eines basades en intel·ligència artificial perquè els ajuntaments tramitin les llicències urbanístiques amb més rapidesa i eficiència, i ajudes tecnològiques perquè els municipis s'adaptin a les noves normes. El projecte preveu també que els promotors puguin presentar un certificat de conformitat d'una entitat col·laboradora autoritzada (ECAU) i que, en aquest cas, l'ajuntament hagi de donar la llicència en un mes. Els informes sectorials que no arribin a temps es donaran per favorables, i el tràmit de suficiència i idoneïtat de les autoritzacions ambientals se substituirà per un formulari estàndard.\n\nEl cas interessa perquè la tramitació urbanística és una de les feines administratives on més es parla de la IA: revisar si un projecte compleix el planejament exigeix creuar molts documents i normes, i molts ajuntaments petits no tenen prou tècnics. Les patronals hi donen suport: Xavier Panés, de la Cecot, diu que escurçarà terminis, i Josep Santacreu, de la Cambra de Comerç de Barcelona, ho veu com «un pas endavant molt important». Els sectors ecologistes i de defensa del patrimoni, en canvi, han alertat dels canvis en l'avaluació ambiental.\n\nDe moment, la IA és només una intenció: la informació no diu quin organisme farà les eines, quan estaran a punt ni quant costaran, i l'última paraula sobre cada llicència continuarà sent dels ajuntaments. A més, el text encara ha de passar pel Consell Executiu i pel Parlament, on pot canviar. La llei preveu que, tres anys després d'entrar en vigor, l'Institut Català d'Avaluació de Polítiques Públiques (Ivàlua) n'avaluï els efectes.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.cat/ca/politica/avanca-llei-antiburocracia-govern-llicencies-obra-rapides-ia-ajuntaments-silenci-positiu_1742823_102.html",
+    "image": "./assets/govern-llei-antiburocracia-ia-ajuntaments-llicencies-20261221.jpg",
+    "slug": "govern-llei-antiburocracia-ia-ajuntaments-llicencies"
+  },
+  {
     "place": "Catalunya",
     "category": "IA I SOCIETAT",
-    "date": "20.12.2026",
-    "title": "Un jubilat de Mollerussa crea amb IA una aplicació per protegir els ciclistes que surten sols",
-    "summary": "Juan Manuel Pedrosa, de 69 anys, ha programat RideSafe IA, una aplicació web gratuïta que avisa els contactes d'emergència si el ciclista cau i no es mou.",
-    "detail": "Les eines d'IA per programar han obert la porta a persones sense formació tècnica que volen resoldre un problema concret. És el cas de Juan Manuel Pedrosa, un jubilat de 69 anys de Mollerussa (Pla d'Urgell) que, després de treballar 22 anys de venedor i més tard com a responsable del magatzem del Banc dels Aliments, va aprendre pel seu compte programació i IA en jubilar-se.\n\nSegons explica el diari Segre, Pedrosa ha creat RideSafe IA, una aplicació web gratuïta i sense anuncis, que no cal instal·lar, pensada per a la seguretat dels ciclistes. Fa servir els sensors del mòbil per detectar caigudes: si el ciclista cau i es queda immòbil uns 15 segons, envia un avís als contactes d'emergència. També permet compartir la ubicació, avisar quan s'acaba una ruta o quan se supera un temps fixat, i inclou informació meteorològica, un detector de boira i ordres de veu. «Aquestes dues funcionalitats són imprescindibles si surts sol», diu el creador.\n\nL'aplicació va néixer fa uns sis mesos a petició d'un company de sortides i ha anat incorporant funcions a proposta d'altres ciclistes. Es va publicar fa unes sis setmanes i ja la fan servir més de 60 persones, en una versió senzilla i una altra de més completa.\n\nLa informació publicada no explica quin paper fa la IA dins de l'aplicació, més enllà d'haver estat l'eina amb què Pedrosa l'ha construïda, ni si la detecció de caigudes en depèn. Tampoc no consta que s'hagi validat de manera independent: és un projecte personal, útil com a complement, que no substitueix els sistemes d'emergència.",
+    "date": "21.12.2026",
+    "title": "Un ciclista jubilat de Mollerussa crea una aplicació gratuïta que avisa la família si caus",
+    "summary": "Juan Manuel Pedrosa, de 69 anys, va aprendre a programar després de jubilar-se i ha fet RideSafe IA, una aplicació web per anar en bicicleta amb més seguretat.",
+    "detail": "Sortir sol amb bicicleta per carreteres secundàries té un risc evident: si caus i et fas mal, potser ningú no se n'assabenta. Juan Manuel Pedrosa, un ciclista de Mollerussa de 69 anys que va treballar 22 anys de comercial i després de responsable de magatzem al Banc dels Aliments, va aprendre pel seu compte programació i intel·ligència artificial un cop jubilat.\n\nFa uns sis mesos, a petició d'un conegut que també va amb bicicleta, va començar a fer RideSafe IA, una aplicació web que funciona al navegador, sense instal·lar res. Fa servir els sensors del mòbil per detectar caigudes: si el ciclista cau i es queda immòbil uns quinze segons, envia un avís als contactes d'emergència. També permet compartir la ubicació amb la família, que rep un avís quan s'acaba la ruta o quan se supera l'hora prevista, i dona informació del temps, té un detector de boira, admet ordres de veu i recull recomanacions de bars i restaurants fetes pels usuaris.\n\nL'aplicació és gratuïta i sense publicitat, té una versió senzilla i una de més completa, i segons el Segre la fan servir ja més de 60 persones des que es va estrenar, fa unes sis setmanes. Pedrosa considera imprescindibles l'avís de caiguda i la ubicació compartida per a qui surt sol.\n\nÉs un projecte personal i petit: l'article presenta l'aplicació com a basada en la IA, però no explica quines funcions la fan servir ni com, i no hi ha cap avaluació independent de la fiabilitat de la detecció de caigudes.",
     "source": "Segre",
     "url": "https://www.segre.com/ca/comarques/261220/aplicacio-lleidatana-amb-ia-per-millorar-seguretat-dels-ciclistes_1435000.html",
-    "image": "./assets/mollerussa-jubilat-aplicacio-ciclistes-ia-20261220.jpg",
-    "slug": "mollerussa-jubilat-aplicacio-ciclistes-ia"
+    "image": "./assets/ridesafe-ia-mollerussa-aplicacio-ciclistes-20261221.jpg",
+    "slug": "ridesafe-ia-mollerussa-aplicacio-ciclistes"
   },
   {
     "place": "València",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.vilaweb.cat/noticies/collegi-advocacia-us-excessiu-ia-advocats",
     "image": "./assets/icab-alerta-abus-ia-advocats-recursos-20261217.jpg",
     "slug": "icab-alerta-abus-ia-advocats-recursos"
-  },
-  {
-    "place": "Barcelona",
-    "category": "IA I SOCIETAT",
-    "date": "17.12.2026",
-    "title": "La tecnològica vietnamita FPT obrirà al gener una oficina d'IA a Barcelona",
-    "summary": "FPT Ibérica oferirà a les empreses serveis d'intel·ligència artificial, dades i núvol des de la capital catalana, amb el suport d'un equip de més de 500 professionals que treballaran des de fora.",
-    "detail": "FPT és el grup tecnològic més gran del Vietnam i treballa a Europa des del 2008, on ja és present en deu països. Diu que té més de 37.000 enginyers que treballen amb eines d'IA arreu del món i s'ha especialitzat a fer de soci tecnològic de grans empreses en la modernització dels seus sistemes.\n\nAquest 17 de desembre, en un comunicat datat a Barcelona, el grup ha anunciat que entra a l'Estat espanyol amb una filial, FPT Ibérica, i que la seva oficina de Barcelona començarà a funcionar el gener del 2027. Des d'aquí oferirà serveis d'intel·ligència artificial, dades, núvol, SAP i modernització de sistemes, amb tres sectors prioritaris: energia i serveis, indústria i automoció, i comerç i turisme. El comunicat explica que l'oficina tindrà el suport d'un equip dedicat de més de 500 professionals que treballaran des de fora del país, a més d'especialistes castellanoparlants a l'Amèrica Llatina. El conseller delegat de FPT Software, Pham Minh Tuan, diu que l'Estat espanyol és «el següent pas estratègic» del grup i que vol ser «un soci de confiança en la transformació amb IA».\n\nPer a Barcelona, l'arribada suma un altre nom a la llista d'empreses estrangeres que hi instal·len centres d'IA i tecnologia. FPT diu que vol aprofundir l'aliança que ja té amb multinacionals presents a l'Estat, com Airbus, i establir lligams amb empreses, universitats i centres d'innovació locals, i presenta l'oficina com l'embrió d'un nucli de talent propi.\n\nEl comunicat no diu quantes persones contractarà a Barcelona ni quina inversió hi farà: els més de 500 professionals són un equip que treballarà a distància, no una plantilla local. Tampoc no detalla l'adreça de l'oficina ni el calendari de contractacions, i caldrà veure quins clients d'aquí acaba aconseguint.",
-    "source": "FPT (Business Wire, via Yahoo Finance)",
-    "url": "https://finance.yahoo.com/technology/ai/articles/fpt-enters-spain-establishing-strategic-121500307.html",
-    "image": "./assets/fpt-obre-oficina-ia-barcelona-entrada-espanya-20261217.jpg",
-    "slug": "fpt-obre-oficina-ia-barcelona-entrada-espanya"
   }
 ];
