@@ -1,8 +1,63 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-21T05:15:11.059Z",
+ "actualitzat": "2026-12-21T09:13:24.317Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "997e048d86be",
+   "mitja": "Última Hora",
+   "font": "ultimahora-totes",
+   "icona": "/assets/premsa/ultima-hora.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "El Senado de EEUU aprueba un paquete de medidas para restringir el acceso de China a chips avanzados de IA",
+   "url": "https://www.ultimahora.es/noticias/internacional/2026/12/21/2774139/senado-eeuu-aprueba-paquete-medidas-para-restringir-acceso-china-chips-avanzados-ia.html",
+   "publicat": "2026-12-21T07:48:00.000Z"
+  },
+  {
+   "id": "c113172d72a7",
+   "mitja": "Las Provincias",
+   "font": "lasprovincias",
+   "icona": "/assets/premsa/las-provincias.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Un nuevo método destapa la falsa seguridad de la inteligencia artificial al digitalizar documentos",
+   "url": "https://www.lasprovincias.es/tecnologia/nuevo-metodo-destapa-falsa-rlt_arx-20261221071228-nt.html",
+   "publicat": "2026-12-21T07:25:28.000Z"
+  },
+  {
+   "id": "b4df5e65a143",
+   "mitja": "Ara",
+   "font": "ara",
+   "icona": "/assets/premsa/ara.svg",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "El Senat dels Estats Units aprova un paquet de mesures per restringir l’accés de la Xina a xips avançats d’IA",
+   "url": "https://www.ara.cat/economia/tecnologia/senat-dels-estats-units-aprova-paquet-mesures-restringir-l-acces-xina-xips-avancats-ia_1_5949897.html",
+   "publicat": "2026-12-21T07:05:46.000Z"
+  },
+  {
+   "id": "76f25b599b3d",
+   "mitja": "El Nacional",
+   "font": "elnacional-oneconomia",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "El Banc Sabadell nomena Esteve Mitjavila com a responsable d'una nova àrea d'IA",
+   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/banc-sabadell-nomena-esteve-mitjavila-com-responsable-nova-area-ia_1743129_102.html",
+   "publicat": "2026-12-21T07:00:12.000Z"
+  },
+  {
+   "id": "89290fe63e44",
+   "mitja": "El Mundo",
+   "font": "elmundo-tec",
+   "icona": "/assets/premsa/el-mundo.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "OpenAI apaga un modelo experimental tras descubrir que agentes de IA actuaban por su cuenta",
+   "url": "https://www.elmundo.es/tecnologia/innovacion/2026/12/21/6b28c996e85ecee9488b457f.html",
+   "publicat": "2026-12-21T06:39:33.000Z"
+  },
   {
    "id": "bedc9363ad63",
    "mitja": "Diari de Girona",
@@ -45,6 +100,17 @@
    "ambit": "catala",
    "titol": "Gary Marcus, científico cognitivo: “Lo que debe preocuparnos ahora no es una IA maliciosa, sino una IA que no es lo bastante inteligente para obedecer nuestras instrucciones”",
    "url": "https://www.lavanguardia.com/vivo/tendencias/20261221/11708213/gary-marcus-cientifico-cognitivo-debe-preocuparnos-ia-maliciosa-ia-inteligente-obedecer-instrucciones.html",
+   "publicat": "2026-12-21T05:00:00.000Z"
+  },
+  {
+   "id": "90c7469ce344",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "¿De qué viviremos cuando la Inteligencia Artificial haga nuestro trabajo?",
+   "url": "https://www.lavanguardia.com/participacion/red-lectores/20261221/11710828/que-viviremos-inteligencia-artificial-haga-nuestro-trabajo.html",
    "publicat": "2026-12-21T05:00:00.000Z"
   },
   {
@@ -199,7 +265,9 @@
    "ambit": "catala",
    "titol": "Avança la \"llei antiburocràcia\" del Govern: Llicències d'obra ràpides, IA pels ajuntaments i silenci positiu",
    "url": "https://www.elnacional.cat/ca/politica/avanca-llei-antiburocracia-govern-llicencies-obra-rapides-ia-ajuntaments-silenci-positiu_1742823_102.html",
-   "publicat": "2026-12-20T06:00:00.000Z"
+   "publicat": "2026-12-20T06:00:00.000Z",
+   "noticia": "govern-llei-antiburocracia-ia-ajuntaments-llicencies",
+   "noticiaTitol": "El Govern vol eines d'IA perquè els ajuntaments donin les llicències d'obra més de pressa"
   },
   {
    "id": "7ac054b54c9b",
@@ -2710,72 +2778,6 @@
    "titol": "GPT-6.3 Astra: la IA d'OpenAI ja sent i veu per si sola (i treballa sola més de 24 hores)",
    "url": "https://www.elnacional.cat/ca/tecnologia/gpt-63-astra-ia-openai-ja-sent-veu-si-mateixa-i-treballa-sola-mes-24-hores_1740204_102.html",
    "publicat": "2026-12-14T17:30:00.000Z"
-  },
-  {
-   "id": "693155554ca4",
-   "mitja": "elDiario.es",
-   "font": "eldiario-tec",
-   "icona": "/assets/premsa/eldiario-es.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Trump recibe reproches por su inacción ante la IA y los aranceles mientras da voz a Putin para defender la invasión de Ucrania en el G20",
-   "url": "https://www.eldiario.es/internacional/trump-recibe-reproches-inaccion-ia-aranceles-regala-tribuna-putin-defender-invasion-ucrania_1_13735909.html",
-   "publicat": "2026-12-14T17:10:52.000Z"
-  },
-  {
-   "id": "519f5fc06737",
-   "mitja": "El Nacional",
-   "font": "elnacional-oneconomia",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Alec Baldwin proposa que els Oscar tinguin categoria per a pel·lícules amb IA",
-   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/alec-baldwin-proposa-oscar-tinguin-categoria-pellicules-ia_1740129_102.html",
-   "publicat": "2026-12-14T15:23:33.000Z"
-  },
-  {
-   "id": "0f7cacfc5816",
-   "mitja": "Levante-EMV",
-   "font": "levante-totes",
-   "icona": "/assets/premsa/levante-emv.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Una IA detecta construcciones en todo el planeta analizando datos de satélites: hasta puede predecir cuándo estarán terminadas",
-   "url": "https://www.levante-emv.com/tendencias21/2026/12/14/ia-detecta-construcciones-planeta-analizando-137475291.html",
-   "publicat": "2026-12-14T14:22:54.000Z"
-  },
-  {
-   "id": "e2b61b51ced7",
-   "mitja": "Nació Digital",
-   "font": "naciodigital-totes",
-   "icona": "/assets/premsa/nacio-digital.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "El Gremi d'Editors preveu tancar el 2026 amb un creixement del 3% i reclama regular l'ús de la IA",
-   "url": "https://naciodigital.cat/cultura-i-mitjans/el-gremi-deditors-preveu-tancar-el-2026-amb-un-creixement-del-3-i-reclama-regular-lus-de-la-ia.html",
-   "publicat": "2026-12-14T13:56:06.000Z"
-  },
-  {
-   "id": "16e0cb59b0c8",
-   "mitja": "El Nacional",
-   "font": "elnacional-oneconomia",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "La IA supera TikTok en influència sobre les decisions de compra",
-   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/ia-supera-tiktok-en-influencia-sobre-decisions-compra_1740066_102.html",
-   "publicat": "2026-12-14T13:43:02.000Z"
-  },
-  {
-   "id": "94012bf7c779",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Un agente de IA logra saltarse la protección anticopia del HDMI con claves expuestas en monitores de 31 marcas",
-   "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/14/2769697/agente-logra-saltarse-proteccion-anticopia-del-hdmi-claves-expuestas-monitores-marcas.html",
-   "publicat": "2026-12-14T13:13:00.000Z"
   }
  ]
 }
