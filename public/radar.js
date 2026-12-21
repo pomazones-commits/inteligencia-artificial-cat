@@ -1,5 +1,29 @@
 window.IA_RADAR = [
   {
+    "place": "Catalunya",
+    "category": "IA I SOCIETAT",
+    "date": "21.12.2026",
+    "title": "Verificat troba errors i fonts febles en 703 respostes de la IA sobre salut",
+    "summary": "La verificadora catalana ha analitzat amb 385 voluntaris què responen els resums de Google, ChatGPT i Meta AI sobre vacunes, l'Ozempic o la calor: sovint no remeten al metge i en més de la meitat demanen continuar la conversa.",
+    "detail": "Cada vegada més gent pregunta a la IA per la seva salut, i la verificadora catalana Verificat ha volgut saber què hi troba. Entre el juliol i el desembre de 2026, 385 voluntaris reclutats a través dels seus canals i de tallers a escoles i universitats van fer preguntes sobre cinc temes —els efectes de les onades de calor, les suposades alternatives «naturals» a l'Ozempic, les vacunes, l'impacte de les xarxes socials en els menors i els anticonceptius i la menstruació— i en van recollir les respostes. El resultat són 703 respostes: 273 dels resums d'IA de Google, 284 de ChatGPT i 146 de Meta AI, i 1.998 enllaços analitzats.\n\nL'anàlisi hi troba imprecisions i omissions: per exemple, només el 47% de les respostes sobre l'Ozempic esmentaven la diabetis de tipus 2, que és per a la qual està indicat. En almenys 337 casos les eines parlaven de qüestions que requereixen recepta sense dir que calia consultar un metge. En 260 respostes de ChatGPT i Meta AI no hi havia cap enllaç, i quan se'ls preguntava d'on treien la informació responien que era «coneixement general». Entre les fonts citades hi havia el Canal Salut, l'OMS i webs d'hospitals, però també webs d'empreses, aplicacions de seguiment de la menstruació i vídeos de xarxes socials.\n\nL'estudi també posa el focus en el disseny de les converses: més de la meitat de les respostes (437) acabaven amb una pregunta o un ganxo per continuar parlant, algunes s'oferien a fer un treball escolar sobre xarxes socials i menors i d'altres demanaven dades personals per personalitzar la resposta. Verificat ho relaciona amb el que el Center for Democracy and Technology anomena patrons enganyosos dels xatbots, que poden «soscavar l'autonomia de l'usuari», i recull l'advertència d'Alfonso Valencia, del BSC-CNS, sobre el risc que la informació confidencial surti de l'entorn segur dels sistemes de salut.\n\nEs tracta d'una investigació periodística, no d'un estudi científic revisat: les preguntes les van fer voluntaris amb paraules clau concretes i la mostra no representa totes les maneres com la gent consulta aquestes eines. Les tres plataformes avisen que el contingut l'ha generat una IA i pot tenir errors, i Google afegeix que és només informatiu. El projecte l'ha cofinançat la Xarxa Europea d'Estàndards de Verificació (EFCSN), amb fons de la Unió Europea.",
+    "source": "Verificat",
+    "url": "https://www.verificat.cat/verificat-analitza-700-respostes-ia-salut-desinformacio/",
+    "image": "./assets/verificat-703-respostes-ia-salut-desinformacio-20261221.jpg",
+    "slug": "verificat-703-respostes-ia-salut-desinformacio"
+  },
+  {
+    "place": "Sabadell",
+    "category": "IA I SOCIETAT",
+    "date": "21.12.2026",
+    "title": "El Banc Sabadell crea una direcció d'IA i hi posa Esteve Mitjavila",
+    "summary": "La nova àrea, AI Capabilities, decidirà quines eines d'IA necessita l'entitat, en controlarà la inversió i vigilarà que les decisions continuïn en mans de persones.",
+    "detail": "El Banc Sabadell ha creat una direcció dedicada a la intel·ligència artificial, anomenada AI Capabilities, i n'ha posat al capdavant Esteve Mitjavila, segons ha informat El Nacional aquest dilluns. És un pas més en l'aposta de l'entitat per la IA: a l'octubre ja havia anunciat una aliança amb T-Systems per estendre l'ús d'agents d'IA als seus processos.\n\nMitjavila, enginyer informàtic per la Universitat Autònoma de Barcelona, treballa al banc des del 2008 i hi ha dirigit els departaments d'infraestructura tecnològica, de tecnologia i producció i de dades i analítica. La nova àrea haurà d'identificar quines capacitats d'IA necessita el banc i fixar criteris per adoptar-les amb seguretat i control; definir amb les àrees de negoci un catàleg de capacitats i un full de ruta comú per prioritzar els casos d'ús; supervisar la inversió tecnològica; ajudar els departaments a avaluar eines d'IA de tercers pel que fa a la normativa, la seguretat i els contractes, i mantenir un observatori de nous models, proveïdors i canvis regulatoris.\n\nEl banc subratlla que la IA s'ha d'adoptar amb principis d'ús segur i ètic i mantenint les persones en la presa de decisions, sense delegar aquesta responsabilitat en els sistemes automatitzats. Crear una direcció específica, en comptes de repartir els projectes entre departaments, és una fórmula que estan seguint altres grans entitats financeres per ordenar la despesa i el risc de la IA.\n\nLa informació no concreta el pressupost de la nova àrea, quants professionals hi treballaran ni a qui reportarà Mitjavila, ni detalla quins projectes d'IA té en marxa ara mateix el banc.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/banc-sabadell-nomena-esteve-mitjavila-com-responsable-nova-area-ia_1743129_102.html",
+    "image": "./assets/banc-sabadell-esteve-mitjavila-area-capacitats-ia-20261221.jpg",
+    "slug": "banc-sabadell-esteve-mitjavila-area-capacitats-ia"
+  },
+  {
     "place": "Barcelona",
     "category": "IA I SOCIETAT",
     "date": "21.12.2026",
@@ -70,29 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.3cat.cat/3catinfo/una-ia-guanya-un-concurs-literari-de-torredembarra-es-el-frau-automatitzat-global/noticia/3445638/",
     "image": "./assets/concurs-literari-torredembarra-desqualifica-guanyador-ia-20261218.jpg",
     "slug": "concurs-literari-torredembarra-desqualifica-guanyador-ia"
-  },
-  {
-    "place": "Barcelona",
-    "category": "IA I SOCIETAT",
-    "date": "18.12.2026",
-    "title": "Barcelona suspèn durant un any les llicències per a nous centres de dades i empreses d'IA",
-    "summary": "L'Ajuntament vol fer un pla d'usos que digui on es poden instal·lar, amb quina mida i quina potència. Queden fora de la suspensió l'entorn del Barcelona Supercomputing Center i els projectes considerats estratègics.",
-    "detail": "Els centres de dades i les instal·lacions que fan funcionar la intel·ligència artificial necessiten molta electricitat i aigua i edificis molt grans. A Barcelona, fins ara, l'Ajuntament no tenia cap eina urbanística específica per decidir on es podien instal·lar i en quines condicions: havia de tramitar cada projecte que li arribava.\n\nSegons informa betevé, el govern de Jaume Collboni ha aprovat per decret una suspensió de llicències, publicada al Butlletí Oficial de la Província de Barcelona, que impedeix durant un any obrir a tota la ciutat noves empreses de processament i allotjament de dades i instal·lacions que acullin infraestructura tecnològica per processar i emmagatzemar informació. La mesura no afecta només les empreses d'IA, sinó tots els centres de dades. Hi ha tres excepcions: l'àmbit on hi ha el Barcelona Supercomputing Center, la Rambla, on ja hi havia una suspensió general d'activitats, i els projectes que una taula institucional de foment dels centres de dades consideri estratègics. La tinenta d'alcaldia d'Urbanisme, Laia Bonet, ha dit que l'objectiu és «evitar la barra lliure» i que «no és anar en contra de la tecnologia».\n\nDurant aquest any, l'Ajuntament ha de redactar un pla d'usos que fixi on es poden ubicar aquestes instal·lacions, quina mida i quina potència poden tenir i en quines condicions, perquè siguin compatibles amb els habitatges del voltant. El consistori argumenta que un creixement sense control podria perjudicar els veïns. La decisió arriba en un moment de molt interès inversor pel sector a Catalunya i pocs dies després que la tecnològica vietnamita FPT anunciés que obrirà un centre d'IA a la ciutat.\n\nLa informació de betevé no aclareix si el projecte d'FPT, que és una oficina i no pas un centre de dades, queda afectat per la suspensió, ni quins projectes en tràmit hi poden quedar aturats. Tampoc no se sap encara quins criteris farà servir la taula institucional per decidir quins projectes són estratègics i poden tirar endavant durant aquest any.",
-    "source": "betevé",
-    "url": "https://beteve.cat/politica/barcelona-veta-noves-empreses-ia-elabora-pla-usos",
-    "image": "./assets/barcelona-suspen-llicencies-centres-dades-empreses-ia-20261218.jpg",
-    "slug": "barcelona-suspen-llicencies-centres-dades-empreses-ia"
-  },
-  {
-    "place": "Barcelona",
-    "category": "IA I SOCIETAT",
-    "date": "17.12.2026",
-    "title": "El Col·legi de l'Advocacia de Barcelona alerta de recursos de 150 pàgines fets amb IA",
-    "summary": "La degana, Cristina Vallejo, diu que l'abús de la IA ha disparat les queixes i que el col·legi aprovarà una guia de bones pràctiques el primer trimestre del 2027.",
-    "detail": "El Col·legi de l'Advocacia de Barcelona (ICAB) considera la intel·ligència artificial una eina clau per a la professió, però creu que cal posar-hi ordre. Ho van explicar aquest dijous la degana, Cristina Vallejo, i el vicedegà, Jorge Navarro, en la roda de premsa de balanç del 2026.\n\nSegons el col·legi, alguns advocats fan un ús excessiu de la IA, i això es nota als jutjats: escrits que citen sentències que no existeixen, recursos de 150 pàgines que sense la IA n'haurien fet deu o vint, i recursos amb fins a cinquanta motius, que obliguen el tribunal a respondre'ls un per un i n'alenteixen la resolució. «Això també és responsabilitat nostra», va dir Navarro, que ho considera una falta de respecte als tribunals. Vallejo va afegir que ja s'han imposat sancions per un mal ús d'aquesta tecnologia i que les queixes a la comissió de deontologia i honoraris del col·legi han crescut de manera exponencial.\n\nPer frenar-ho, l'ICAB prepara una guia de bones pràctiques, que preveu aprovar el primer trimestre del 2027. La guia demanarà als advocats un ús adequat de la IA i insistirà que la supervisió humana és imprescindible per evitar errors i cites falses, les anomenades al·lucinacions. Vallejo va advertir que cap advocat pot deixar un escrit sense revisar i que la IA no pot servir d'excusa per a la mala fe processal.\n\nEl col·legi no va donar xifres concretes de queixes ni de sancions, i la guia encara s'ha de redactar. Casos semblants de sentències inventades per assistents d'IA ja han acabat amb multes a advocats als Estats Units i en altres països.",
-    "source": "VilaWeb (EFE)",
-    "url": "https://www.vilaweb.cat/noticies/collegi-advocacia-us-excessiu-ia-advocats",
-    "image": "./assets/icab-alerta-abus-ia-advocats-recursos-20261217.jpg",
-    "slug": "icab-alerta-abus-ia-advocats-recursos"
   }
 ];
