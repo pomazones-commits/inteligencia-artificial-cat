@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-21T11:01:39.301Z",
+  "generat": "2026-12-21T13:14:56.596Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -136,7 +136,7 @@
       "emissora": "RAB Ràdio",
       "programa": "Món Digital",
       "estat": "ok",
-      "audios": 30,
+      "audios": 31,
       "sobre_ia": 2
     },
     {
@@ -177,39 +177,5 @@
       "sobre_ia": 4
     }
   ],
-  "candidats": [
-    {
-      "id": "3cat-1301632",
-      "emissora": "Catalunya Ràdio",
-      "programa": "El matí de Catalunya Ràdio",
-      "programa_url": "https://www.3cat.cat/3cat/el-mati-de-catalunya-radio/",
-      "data": "2026-12-21",
-      "durada": "24 min",
-      "titol_original": "Com ens podem protegir dels ciberatacs i les estafes virtuals?",
-      "descripcio_original": "Davant l'onada de ciberatacs fets amb intel·ligència artificial, entrevistem el secretari de Telecomunicacions i Transformació Digital de la Generalitat, Albert Tort. L'Agència de Ciberseguretat de Catalunya ha estrenat un agent d'IA a través de WhatsApp que assessora els usuaris per prevenir els ciberatacs. L'assistent està disponible a la pàgina web de l'agència i també a través de WhatsApp (obrint conversa amb el número 667175567).",
-      "descripcio_curta": false,
-      "ia_al_titol": false,
-      "url": "https://www.3cat.cat/3cat/com-ens-podem-protegir-dels-ciberatacs-i-les-estafes-virtuals/audio/1301632/",
-      "reproductor": {
-        "tipus": "3cat",
-        "id": "1301632"
-      }
-    },
-    {
-      "id": "rna-1954859",
-      "emissora": "Ràdio Nacional d'Andorra",
-      "programa": "2",
-      "programa_url": "https://www.rtva.ad/programes/2",
-      "data": "2026-12-21",
-      "durada": "",
-      "titol_original": "Trucada d'actualitat amb Eric Risco - Avui serà un bon dia - 211/12/2026",
-      "descripcio_original": "L'expert en IA ens posa llum a la foscor en els ciberatacs que ha patit Andorra i també la resta del món i el què ha de venir en un futur.",
-      "descripcio_curta": false,
-      "ia_al_titol": false,
-      "url": "https://www.rtva.ad/programes/trucada-d-actualitat-amb-eric-risco-avui-sera-un-bon-dia-211-12-2026",
-      "reproductor": {
-        "tipus": "enllac"
-      }
-    }
-  ]
+  "candidats": []
 }
