@@ -1,6 +1,6 @@
 {
- "actualitzat": "2026-12-14",
- "propera_revisio": "2026-12-21",
+ "actualitzat": "2026-12-21",
+ "propera_revisio": "2026-12-28",
  "nota": "Centres de dades i supercomputació als territoris de parla catalana. Manual: revisió setmanal a la tasca «Edicions» (vegeu CLAUDE.md). Pàgina: /centres-de-dades (public/centres-de-dades.php). Estats: en funcionament | en construcció | en tramitació | aturat | descartat. origen de cada xifra: promotor (ho diu l’empresa) | administració (ho anuncia un govern o un ajuntament) | oficial (consta en un tràmit o document públic: Miteco, DOGC, DOGV, BOIB, BOPA, BOE, llicència, contracte) | premsa (xifra publicada sense font primària). llocs = [[lat, lon], …] aproximades. polemica: sempre amb la resposta de l’empresa o de l’administració, o una nota que digui que no n’hem trobat. Contractacions: només amb document públic o comunicat de totes dues parts. Cap camp inventat.",
  "xifres": [
   {
@@ -1793,6 +1793,11 @@
      "data": "2026-03-18",
      "fet": "Ark anuncia més de 600 M€ i fins a 45 MW d'IT en uns 30.000 m² al costat de la Maquinista",
      "font": "https://www.idealista.com/news/inmobiliario/activos-alternativos/2026/03/18/889374-ark-data-centres-invertira-mas-de-600-millones-de-euros-en-un-centro-de"
+    },
+    {
+     "data": "2026-12-18",
+     "fet": "L’Ajuntament de Barcelona suspèn durant un any (anunci al BOPB del 18.12.2026) les llicències per a nous centres de dades i empreses d’allotjament i tractament de dades, mentre fa un pla d’usos; en queden fora l’àrea del BSC i els projectes que la taula institucional consideri estratègics. Les cròniques no diuen com afecta els projectes que ja eren en tràmit",
+     "font": "https://beteve.cat/politica/barcelona-veta-noves-empreses-ia-elabora-pla-usos"
     }
    ],
    "fonts": [
@@ -1992,6 +1997,11 @@
      "data": "2024-07-19",
      "fet": "AtlasEdge anuncia el segon centre a Barcelona",
      "font": "https://www.datacenterdynamics.com/en/news/atlasedge-plans-second-barcelona-data-center/"
+    },
+    {
+     "data": "2026-12-18",
+     "fet": "L’Ajuntament de Barcelona suspèn durant un any (anunci al BOPB del 18.12.2026) les llicències per a nous centres de dades i empreses d’allotjament i tractament de dades, mentre fa un pla d’usos; en queden fora l’àrea del BSC i els projectes que la taula institucional consideri estratègics. Les cròniques no diuen com afecta els projectes que ja eren en tràmit",
+     "font": "https://beteve.cat/politica/barcelona-veta-noves-empreses-ia-elabora-pla-usos"
     }
    ],
    "fonts": [
@@ -2953,6 +2963,16 @@
    "data": "2026-11-30",
    "id": "gigafactoria-mora-la-nova",
    "fet": "L'EuroHPC allarga fins al 30.12.2026 el termini de la convocatòria de gigafactories de gran escala (anunci del 25.11); la candidatura ja no s'ha de presentar abans del 3 de desembre"
+  },
+  {
+   "data": "2026-12-18",
+   "id": "ark-maquinista",
+   "fet": "L’Ajuntament de Barcelona suspèn durant un any (anunci al BOPB del 18.12.2026) les llicències per a nous centres de dades i empreses d’allotjament i tractament de dades, mentre fa un pla d’usos; en queden fora l’àrea del BSC i els projectes que la taula institucional consideri estratègics. Les cròniques no diuen com afecta els projectes que ja eren en tràmit"
+  },
+  {
+   "data": "2026-12-18",
+   "id": "atlasedge-barcelona-2",
+   "fet": "L’Ajuntament de Barcelona suspèn durant un any (anunci al BOPB del 18.12.2026) les llicències per a nous centres de dades i empreses d’allotjament i tractament de dades, mentre fa un pla d’usos; en queden fora l’àrea del BSC i els projectes que la taula institucional consideri estratègics. Les cròniques no diuen com afecta els projectes que ja eren en tràmit"
   }
  ]
 }
