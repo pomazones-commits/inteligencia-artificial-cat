@@ -1,8 +1,74 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-22T17:16:45.064Z",
+ "actualitzat": "2026-12-22T19:40:22.081Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "ca13fb8e9bd0",
+   "mitja": "El Nacional",
+   "font": "elnacional-oneconomia",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Anthropic ofereix 100 milions de dòlars per provar hipòtesis científiques de la seva IA",
+   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/anthropic-ofereix-100-milions-dolars-provar-hipotesis-cientifiques-ia_1744152_102.html",
+   "publicat": "2026-12-22T19:02:33.000Z"
+  },
+  {
+   "id": "9cea2d0b0a53",
+   "mitja": "3CatInfo",
+   "font": "3catinfo",
+   "icona": "/assets/premsa/3catinfo.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Es viralitza una imatge falsa, feta amb IA, de les nenes de Sant Ildefons amb vel",
+   "url": "https://www.3cat.cat/3catinfo/es-viralitza-una-imatge-falsa-feta-amb-ia-de-les-nenes-de-sant-ildefons-amb-vel/noticia/3446728",
+   "publicat": "2026-12-22T18:41:35.000Z"
+  },
+  {
+   "id": "a22fefa4b680",
+   "mitja": "Información",
+   "font": "informacion-totes",
+   "icona": "/assets/premsa/informacion.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Tres jóvenes de Elche crean un proyecto con IA capaz de cambiar la vida de las personas ciegas",
+   "url": "https://www.informacion.es/elche/2026/12/22/tres-jovenes-elche-crean-proyecto-137737940.html",
+   "publicat": "2026-12-22T17:51:16.000Z"
+  },
+  {
+   "id": "7bcd3bbd705c",
+   "mitja": "elDiario.es",
+   "font": "eldiario-tec",
+   "icona": "/assets/premsa/eldiario-es.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Anthropic lanza un catálogo de hipótesis de Claude y ofrece 100 millones para que los científicos las prueben",
+   "url": "https://www.eldiario.es/tecnologia/anthropic-lanza-catalogo-hipotesis-claude-ofrece-100-millones-cientificos-prueben_1_13754642.html",
+   "publicat": "2026-12-22T17:44:42.000Z"
+  },
+  {
+   "id": "367ba65682d3",
+   "mitja": "3CatInfo",
+   "font": "3catinfo",
+   "icona": "/assets/premsa/3catinfo.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "El Congrés dels EUA aprova restringir l'exportació de xips d'IA a la Xina en ple escàndol per Nvidia",
+   "url": "https://www.3cat.cat/3catinfo/el-congres-dels-eua-aprova-restringir-lexportacio-de-xips-dia-a-la-xina-en-ple-escandol-per-nvidia/noticia/3446712",
+   "publicat": "2026-12-22T17:31:20.000Z"
+  },
+  {
+   "id": "5c4392b0754f",
+   "mitja": "Información",
+   "font": "informacion-totes",
+   "icona": "/assets/premsa/informacion.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Cuando la transparencia no llega ni por el grifo: consulte a su inteligencia artificial",
+   "url": "https://www.informacion.es/opinion/2026/12/22/transparencia-llega-grifo-consulte-inteligencia-137762961.html",
+   "publicat": "2026-12-22T17:23:58.000Z"
+  },
   {
    "id": "ac1166320435",
    "mitja": "Cinco Días",
@@ -10,7 +76,7 @@
    "icona": "/assets/premsa/cinco-dias.png",
    "llengua": "es",
    "ambit": "estatal",
-   "titol": "Jensen Huang confirma que Nvidia ha creado un plan de sucesión para situaciones de emergencia",
+   "titol": "S&P rebaja el rating de Nvidia por el impacto de las posibles infracciones en los controles de exportación",
    "url": "https://elpais.com/economia/2026-12-22/jensen-huang-confirma-que-nvidia-ha-creado-un-plan-de-sucesion-para-situaciones-de-emergencia.html",
    "publicat": "2026-12-22T16:50:42.000Z"
   },
@@ -2708,72 +2774,6 @@
    "titol": "BlackRock identifica (pero no revela) a las 26 cotizadas que disparan su rentabilidad con la IA",
    "url": "https://cincodias.elpais.com/fondos-y-planes/2026-12-16/blackrock-identifica-pero-no-revela-a-las-26-cotizadas-que-disparan-su-rentabilidad-con-la-ia.html",
    "publicat": "2026-12-16T11:58:11.000Z"
-  },
-  {
-   "id": "a12756e6b179",
-   "mitja": "Alicante Plaza",
-   "font": "alicanteplaza",
-   "icona": "/assets/premsa/alicante-plaza.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "INNOVACIÓN | Genion da forma a más de 100 modelos de negocio en 2026 con su asistente de IA Eugenia",
-   "url": "https://alicanteplaza.es/alicanteplaza/innovacion-alicante/genion-da-forma-a-mas-de-100-modelos-de-negocio-en-2026-con-su-asistente-de-ia-eugenia",
-   "publicat": "2026-12-16T11:57:21.000Z"
-  },
-  {
-   "id": "05a54601d2fb",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "El director ejecutivo de Nvidia Jensen Huang reconoció más relaciones con mujeres extranjeras",
-   "url": "https://www.ultimahora.es/noticias/internacional/2026/12/16/2771055/director-ejecutivo-nvidia-jensen-huang-reconocio-mas-relaciones-mujeres-extranjeras.html",
-   "publicat": "2026-12-16T11:00:00.000Z"
-  },
-  {
-   "id": "41813a444577",
-   "mitja": "El Nacional",
-   "font": "elnacional",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "La IA pot esbrinar la contrasenya del teu mòbil sense necessitat de veure el que escrius a la pantalla",
-   "url": "https://www.elnacional.cat/ca/tecnologia/ia-pot-esbrinar-contrasenya-teu-mobil-sense-necessitat-veure-escrius-pantalla_1740993_102.html",
-   "publicat": "2026-12-16T11:00:00.000Z"
-  },
-  {
-   "id": "414edf119946",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Nvidia pierde casi 3 billones de dólares de capitalización desde su máximo de octubre",
-   "url": "https://www.lavanguardia.com/economia/20261216/11709928/nvidia-pierde-3-billones-dolares-capitalizacion-maximo-octubre.html",
-   "publicat": "2026-12-16T10:51:22.000Z"
-  },
-  {
-   "id": "31780e466ec2",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Josep Tabernero (Vall d'Hebron) y Shafi Ahmed (Surgeon AI) se unen al programa 'Connect Health'",
-   "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/16/2771027/josep-tabernero-vall-hebron-shafi-ahmed-surgeon-unen-programa-connect-health.html",
-   "publicat": "2026-12-16T10:39:03.000Z"
-  },
-  {
-   "id": "882919baa46d",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Mettis AI y Myneral Labs, premios de la Cámara de Barcelona en el Vallès Oriental",
-   "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/16/2771033/mettis-myneral-labs-premios-camara-barcelona-valles-oriental.html",
-   "publicat": "2026-12-16T10:21:16.000Z"
   }
  ]
 }
