@@ -1,8 +1,151 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-21T21:19:32.846Z",
+ "actualitzat": "2026-12-22T05:12:49.174Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "3aea785c989a",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Un panel de expertos exige a la IA que, ante ideas suicidas, recomiende contactar con profesionales",
+   "url": "https://www.elperiodico.com/es/ser-feliz/20261222/panel-expertos-exige-ia-ideas-137587739",
+   "publicat": "2026-12-22T05:00:32.000Z"
+  },
+  {
+   "id": "42df4e682371",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Las seis preguntas que debes hacerte antes de regalar un móvil o un juguete con IA a tu hijo",
+   "url": "https://www.lavanguardia.com/vivo/20261222/11713832/seis-preguntas-debes-hacerte-regalar-movil-juguete-ia-hijo.html",
+   "publicat": "2026-12-22T05:00:00.000Z"
+  },
+  {
+   "id": "52d98e2e43d1",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "De las facturas a las averías: la IA que transforma la atención al cliente de las operadoras de internet",
+   "url": "https://www.lavanguardia.com/empresas-de-vanguardia/historias-de-exito/20261222/11712064/facturas-averias-ia-transforma-atencion-cliente-operadoras-internet.html",
+   "publicat": "2026-12-22T05:00:00.000Z"
+  },
+  {
+   "id": "5b67c9bc7ea0",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Artex, el 'arma' de IA que puede utilizar cualquiera para los ciberataques",
+   "url": "https://www.lavanguardia.com/vida/20261222/11714298/artex-arma-ia-utilizar-ciberataques.html",
+   "publicat": "2026-12-22T05:00:00.000Z"
+  },
+  {
+   "id": "93f71b0dd6be",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "ARAG pone en marcha un asistente de IA para atender consultas sobre asuntos inmobiliarios",
+   "url": "https://www.lavanguardia.com/seguros/20261222/11714019/arag-pone-marcha-asistente-ia-atender-consultas-sobre-asuntos-inmobiliarios.html",
+   "publicat": "2026-12-22T05:00:00.000Z"
+  },
+  {
+   "id": "2ff4512ecb69",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Los nuevos emprendedores: del autoempleo tradicional a la era de la IA",
+   "url": "https://www.lavanguardia.com/vida/20261222/11709887/nuevos-emprendedores-autoempleo-tradicional-ia-brl.html",
+   "publicat": "2026-12-22T04:55:00.000Z"
+  },
+  {
+   "id": "4d335a590494",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Vibe coding: qué es y por qué todo el mundo habla de crear software “pidiéndoselo” a la IA",
+   "url": "https://www.lavanguardia.com/economia/20261222/11710836/vibe-coding-que-mundo-habla-crear-software-pidiendoselo-ia-brl.html",
+   "publicat": "2026-12-22T04:55:00.000Z"
+  },
+  {
+   "id": "f7ec0e7aeb7c",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "¿Qué debe saber hoy un profesional del marketing sobre IA generativa? La respuesta, en la formación en IA de ESIC Barcelona",
+   "url": "https://www.lavanguardia.com/vida/formacion/20261222/11709941/que-debe-hoy-profesional-marketing-sobre-ia-generativa-respuesta-formacion-ia-esic-barcelona-mkt-esic.html",
+   "publicat": "2026-12-22T04:50:00.000Z"
+  },
+  {
+   "id": "fbb44e678b63",
+   "mitja": "El País",
+   "font": "elpais-tec",
+   "icona": "/assets/premsa/el-pais.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "La IA pone a trabajar a los científicos: 100 millones de dólares para investigar sus ideas",
+   "url": "https://elpais.com/ciencia/2026-12-22/la-ia-pone-a-trabajar-a-los-cientificos-100-millones-de-dolares-para-investigar-sus-ideas.html",
+   "publicat": "2026-12-22T04:30:01.000Z"
+  },
+  {
+   "id": "0a48a139898a",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "La intel·ligència artificial pot ajudar a reduir el consum energètic de la climatització dels hospitals",
+   "url": "https://www.elnacional.cat/ca/societat/intelligencia-artificial-pot-ajudar-reduir-consum-energetic-climatitzacio-hospitals_1743342_102.html",
+   "publicat": "2026-12-22T04:30:00.000Z"
+  },
+  {
+   "id": "d3810b53c184",
+   "mitja": "Segre",
+   "font": "segre",
+   "icona": "/assets/premsa/segre.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "La Urbana comença a utilitzar la IA per detectar conductes sospitoses i prevenir delictes",
+   "url": "https://www.segre.com/ca/lleida/261222/urbana-comenca-utilitzar-ia-per-detectar-conductes-sospitoses-i-prevenir-delictes_1436543.html",
+   "publicat": "2026-12-22T04:20:16.000Z"
+  },
+  {
+   "id": "874c7ea17900",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Recta final para la candidatura española de la gigafactoría de IA con la incorporación de un centro de Merlin",
+   "url": "https://cincodias.elpais.com/companias/2026-12-22/recta-final-para-la-candidatura-espanola-de-la-gigafactoria-de-ia-con-la-incorporacion-de-un-centro-de-merlin.html",
+   "publicat": "2026-12-22T04:15:00.000Z"
+  },
+  {
+   "id": "b9157aa790a6",
+   "mitja": "Diari de Tarragona",
+   "font": "diaridetarragona",
+   "icona": "/assets/premsa/diari-de-tarragona.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Els Goigs i la IA",
+   "url": "https://www.diaridetarragona.com/opinion/el-voraviu/278739/els-goigs-i-ia.html",
+   "publicat": "2026-12-22T04:00:00.000Z"
+  },
   {
    "id": "2dcd133998e2",
    "mitja": "elDiario.es",
@@ -13,6 +156,17 @@
    "titol": "Así funciona Artex, el 'general' de la IA detrás del caos mundial de ciberataques",
    "url": "https://www.eldiario.es/tecnologia/funciona-artex-general-ia-detras-caos-mundial-ciberataques_1_13751566.html",
    "publicat": "2026-12-21T21:01:54.000Z"
+  },
+  {
+   "id": "6fea2e94774f",
+   "mitja": "VilaWeb",
+   "font": "vilaweb",
+   "icona": "/assets/premsa/vilaweb.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Neel Nanda, l’investigador que ha dimitit de Google per alertar del perill de la IA: “Hauríem d’estar morts de por”",
+   "url": "https://www.vilaweb.cat/noticies/neel-nanda-ia-perills-seguretat-google-entrevista",
+   "publicat": "2026-12-21T20:40:29.000Z"
   },
   {
    "id": "78920e6efa30",
@@ -232,7 +386,9 @@
    "ambit": "catala",
    "titol": "La Guàrdia Urbana de Lleida comença a utilitzar l’IA per detectar comportaments sospitosos i prevenir delictes",
    "url": "https://www.segre.com/ca/lleida/261221/guardia-urbana-lleida-comenca-utilitzar-l-ia-per-detectar-comportaments-sospitosos-i-prevenir-delictes_1435876.html",
-   "publicat": "2026-12-21T12:33:23.000Z"
+   "publicat": "2026-12-21T12:33:23.000Z",
+   "noticia": "guardia-urbana-lleida-ia-cameres-conductes-sospitoses",
+   "noticiaTitol": "La Guàrdia Urbana de Lleida fa servir la IA a les càmeres per detectar conductes sospitoses"
   },
   {
    "id": "1be4a42e72e9",
@@ -2616,162 +2772,6 @@
    "titol": "Jensen Huang, consejero delegado de Nvidia, admite haber mantenido relaciones sexuales con más mujeres extranjeras",
    "url": "https://elpais.com/us/2026-12-16/jensen-huang-consejero-delegado-de-nvidia-admite-haber-mantenido-relaciones-sexuales-con-mas-mujeres-extranjeras.html",
    "publicat": "2026-12-16T02:25:43.000Z"
-  },
-  {
-   "id": "2ee7a1b6a895",
-   "mitja": "Las Provincias",
-   "font": "lasprovincias",
-   "icona": "/assets/premsa/las-provincias.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Brad Pitt, sobre el uso de la inteligencia artificial en Hollywood: «Va a ser un experimento muy interesante»",
-   "url": "https://www.lasprovincias.es/sociedad/brad-pitt-pronuncia-sobre-uso-inteligencia-artificial-20261214174457-nt.html",
-   "publicat": "2026-12-15T23:20:22.000Z"
-  },
-  {
-   "id": "6fee3e6d66f1",
-   "mitja": "El Mundo",
-   "font": "elmundo-tec",
-   "icona": "/assets/premsa/el-mundo.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Los agentes de IA tropiezan con los jardines vallados",
-   "url": "https://www.elmundo.es/tecnologia/innovacion/2026/12/15/6b21b6cee9cf4a46308b45a9.html",
-   "publicat": "2026-12-15T21:58:42.000Z"
-  },
-  {
-   "id": "8202bd8aa114",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Xavier Gabarrell, catedrático de la UAB, advierte de los riesgos de confiar a la IA el desarrollo de la economía circular",
-   "url": "https://www.elperiodico.com/es/economia/20261215/xavier-gabarrell-catedratico-uab-foro-flip-137530765",
-   "publicat": "2026-12-15T21:35:55.000Z"
-  },
-  {
-   "id": "a6ee771d9d53",
-   "mitja": "Información",
-   "font": "informacion-totes",
-   "icona": "/assets/premsa/informacion.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Inteligencia artificial: ¿una amenaza o una oportunidad para el ser humano?",
-   "url": "https://www.informacion.es/elche/2026/12/15/inteligencia-artificial-amenaza-o-oportunidad-bc-137515879.html",
-   "publicat": "2026-12-15T21:30:42.000Z"
-  },
-  {
-   "id": "ba1174625860",
-   "mitja": "Diari d'Andorra",
-   "font": "diariandorra",
-   "icona": "/assets/premsa/diari-d-andorra.ico",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "\"Haurem d'aprendre a fallar ràpid i barat\": Pep Casas analitza els nous models de negoci amb IA",
-   "url": "https://www.diariandorra.ad/nacional/261215/haurem-d-aprendre-fallar-rapid-i-barat-pep-casas-analitza-els-nous-models-negoci-amb-ia_211130.html",
-   "publicat": "2026-12-15T20:18:01.000Z"
-  },
-  {
-   "id": "1ae881565cb7",
-   "mitja": "El Nacional",
-   "font": "elnacional-oneconomia",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Brussel·les intenta impedir que la IA pugui acomiadar treballadors sense intervenció humana",
-   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/brusselles-impedir-ia-acomiadar-treballadors-sense-intervencio-humana_1740912_102.html",
-   "publicat": "2026-12-15T19:28:34.000Z",
-   "noticia": "brusselles-prohibir-algorisme-decideixi-acomiadar-treballador",
-   "noticiaTitol": "Brussel·les proposa prohibir que un algorisme decideixi acomiadar un treballador"
-  },
-  {
-   "id": "ed1924a5d071",
-   "mitja": "El Nacional",
-   "font": "elnacional",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Dimiteix un enginyer de Google per l'acord amb el Pentàgon i el temor a les armes autònomes amb IA",
-   "url": "https://www.elnacional.cat/ca/tecnologia/dimet-enginyer-google-acord-pentagon-temor-armes-autonomes-ia_1740882_102.html",
-   "publicat": "2026-12-15T18:30:00.000Z"
-  },
-  {
-   "id": "30a5ccdee8f8",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "La UE prohibirá que la inteligencia artificial decida el despido o la sanción de los trabajadores",
-   "url": "https://elpais.com/economia/2026-12-15/la-ue-prohibira-que-la-inteligencia-artificial-decida-el-despido-o-la-sancion-de-los-trabajadores.html",
-   "publicat": "2026-12-15T18:14:36.000Z"
-  },
-  {
-   "id": "ea2ad80346f8",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "OpenAI lanza Skydive, una apuesta para llevar ChatGPT más allá de los chats",
-   "url": "https://cincodias.elpais.com/smartlife/lifestyle/2026-12-15/openai-lanza-skydive.html",
-   "publicat": "2026-12-15T18:00:00.000Z"
-  },
-  {
-   "id": "19f935aa6602",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Candam, la empresa catalana que instala inteligencia artificial en los contenedores para mejorar el reciclaje",
-   "url": "https://www.elperiodico.com/es/economia/20261215/candam-empresa-catalana-instala-inteligencia-artificial-contenedores-reciclaje-foro-flip-137523415",
-   "publicat": "2026-12-15T17:52:03.000Z"
-  },
-  {
-   "id": "b3ebbeb2821a",
-   "mitja": "Información",
-   "font": "informacion-totes",
-   "icona": "/assets/premsa/informacion.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Así digieren los innovadores alicantinos la inteligencia artificial",
-   "url": "https://www.informacion.es/economia/2026/12/15/asi-digieren-innovadores-alicantinos-inteligencia-artificial-137507320.html",
-   "publicat": "2026-12-15T17:21:55.000Z"
-  },
-  {
-   "id": "e17b0cc106a6",
-   "mitja": "El Nacional",
-   "font": "elnacional",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Gemini deixa de ser un simple xatbot: la nova IA de Google treballa per tu fins i tot quan no l'uses",
-   "url": "https://www.elnacional.cat/ca/tecnologia/gemini-deixa-ser-simple-chatbot-nova-ia-google-treballa-tu-fins-tot-quan-no-estas-usant_1740783_102.html",
-   "publicat": "2026-12-15T16:00:00.000Z"
-  },
-  {
-   "id": "3abee60a35c7",
-   "mitja": "Levante-EMV",
-   "font": "levante-totes",
-   "icona": "/assets/premsa/levante-emv.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "L'ansietat sobre la intel·ligència artificial protagonitza les paraules de l'any 2026",
-   "url": "https://www.levante-emv.com/en-valencia/2026/12/15/lansietat-intelligencia-artificial-protagonitza-les-137515714.html",
-   "publicat": "2026-12-15T14:33:57.000Z"
-  },
-  {
-   "id": "64fbb6e041c1",
-   "mitja": "Levante-EMV",
-   "font": "levante-totes",
-   "icona": "/assets/premsa/levante-emv.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Elias B. Issa, neurocientífico, sobre el reconocimiento facial de la IA: \"Hay muchas pistas como el pelo, la piel y el maquillaje\"",
-   "url": "https://www.levante-emv.com/tendencias21/2026/12/15/neurocientifico-reconocimiento-facial-inteligencia-artificial-137506243.html",
-   "publicat": "2026-12-15T14:00:01.000Z"
   }
  ]
 }
