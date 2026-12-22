@@ -1,7 +1,1298 @@
 {
  "nota": "GENERAT per automation/scripts/cerca-videos.mjs (workflow videos.yml). Candidats de les cerques que demana la sessió editorial a incoming/videos-cerques.json. No l'editis a mà.",
- "actualitzat": "2026-12-22T05:57:22.308Z",
+ "actualitzat": "2026-12-22T09:14:13.912Z",
  "cerques": [
+  {
+   "objectiu": "noticia:openai-gpt-6-2-cyber-daybreak-red",
+   "consulta": "GPT-6.2 Cyber OpenAI",
+   "feta": "2026-12-22T09:14:13.912Z",
+   "resultats": [
+    {
+     "id": "9uCSaa6QbJQ",
+     "titol": "OpenAI Says GPT-6.2 Cyber Can Repair Software Without Source Code",
+     "canal": "Superpower ChatGPT",
+     "canalUrl": "https://www.youtube.com/@spchatgpt",
+     "canalId": "UCw1ExUCxeAFrYIEZSjhTaCA",
+     "verificat": false,
+     "durada": "6:31",
+     "publicat": "fa 13 min",
+     "vistes": "Sense visualitzacions",
+     "descripcio": "OpenAI says GPT-6.2 Cyber can inspect compiled software, create patches and test whether attacks still work, including on ..."
+    },
+    {
+     "id": "ifpv1aGmOp4",
+     "titol": "OpenAI Introduces GPT-6.2 Cyber & Cyber-Critical Models In Daybreak",
+     "canal": "Kevin's How To's",
+     "canalUrl": "https://www.youtube.com/@KevinsHowTos",
+     "canalId": "UCDkrxSLcdbBU7KFHXwe4F8A",
+     "verificat": false,
+     "durada": "5:39",
+     "publicat": "fa 2 h",
+     "vistes": "7 visualitzacions",
+     "descripcio": "OpenAI has introduced GPT-6.2 Cyber and expanded Daybreak access to cyber-critical models like GPT-6.3 Astra, GPT-6 Astra, ..."
+    },
+    {
+     "id": "_VXBCcECXJ4",
+     "titol": "OpenAI Just Embarrassed Itself With New GPT 6.2 Astra...",
+     "canal": "AI Revolution",
+     "canalUrl": "https://www.youtube.com/@airevolutionx",
+     "canalId": "UC5l7RouTQ60oUjLjt1Nh-UQ",
+     "verificat": true,
+     "durada": "13:10",
+     "publicat": "fa 1 mes",
+     "vistes": "45.497 visualitzacions",
+     "descripcio": "OpenAI just launched GPT-6.2 Astra and Sol, with Astra beating Claude Fable 5.2 on major benchmarks at just 5% of the cost."
+    },
+    {
+     "id": "hTfU5NGyBR8",
+     "titol": "OpenAI rolls out GPT-6.2 Cyber for firmware patching to select security teams",
+     "canal": "RuntimeWire",
+     "canalUrl": "https://www.youtube.com/@RuntimeWire",
+     "canalId": "UC4t6xdOf-ctLC1a4gS8heyQ",
+     "verificat": false,
+     "durada": "4:00",
+     "publicat": "fa 11 h",
+     "vistes": "39 visualitzacions",
+     "descripcio": "RUNTIMEWIRE DECEMBER GIVEAWAY One Flipper BUSY Bar, approximate retail value US$199. Programmable LED display ..."
+    },
+    {
+     "id": "39rVch9Ancs",
+     "titol": "OpenAI Releases GPT-6.2 Cyber to Daybreak Red — 82.7% on ExploitBench Plus",
+     "canal": "AI Automation and Agentic Blueprint",
+     "canalUrl": "https://www.youtube.com/@JayDoesAIAutomation",
+     "canalId": "UCzACGYvZtMI0d1MMnUuBA0g",
+     "verificat": false,
+     "durada": "9:49",
+     "publicat": "fa 53 min",
+     "vistes": "1 visualització",
+     "descripcio": "BREAKING — AI Agentics special. On Monday, December 21, 2026, OpenAI released GPT-6.2 Cyber to select Daybreak Red ..."
+    },
+    {
+     "id": "cpgCrIzvAL4",
+     "titol": "OpenAI Releases GPT-6.2 Cyber to Daybreak Red — 82.7% on ExploitBench Plus",
+     "canal": "Under 10 Minute Truths",
+     "canalUrl": "https://www.youtube.com/@DeepDivesWithJayUso",
+     "canalId": "UCJvUuvvkUPl20l6bibu5e9A",
+     "verificat": false,
+     "durada": "9:49",
+     "publicat": "fa 42 min",
+     "vistes": "Sense visualitzacions",
+     "descripcio": "BREAKING — AI Agentics special. On Monday, December 21, 2026, OpenAI released GPT-6.2 Cyber to select Daybreak Red ..."
+    },
+    {
+     "id": "eBN6DwDc_mA",
+     "titol": "La IA de OpenAI que hackea routers… y los arregla",
+     "canal": "Silicon Valley Confidential",
+     "canalUrl": "https://www.youtube.com/@SiliconValleyConfidential",
+     "canalId": "UCvpV550Tj-5EfqtkgDQ1J0w",
+     "verificat": false,
+     "durada": "7:24",
+     "publicat": "fa 2 h",
+     "vistes": "8 visualitzacions",
+     "descripcio": "OpenAI acaba de presentar GPT-6.2 Cyber: una IA capaz de analizar el firmware compilado de un router popular, encontrar un ..."
+    },
+    {
+     "id": "zQGf4N3IFIY",
+     "titol": "OpenAI GPT-6.2 Cyber: Exploit Benchmarks, Daybreak Access and Astra Compared",
+     "canal": "AI Research Roundup",
+     "canalUrl": "https://www.youtube.com/@AIResearchRoundup",
+     "canalId": "UCgan40EwxkwM9ot1pV8lTFA",
+     "verificat": false,
+     "durada": "3:49",
+     "publicat": "fa 10 h",
+     "vistes": "48 visualitzacions",
+     "descripcio": "OpenAI's GPT-6.2 Cyber is a specialist model for finding exploits and patching bugs, available to select Daybreak Red customers."
+    }
+   ]
+  },
+  {
+   "objectiu": "noticia:openai-gpt-6-2-cyber-daybreak-red",
+   "consulta": "OpenAI Daybreak Red cybersecurity model",
+   "feta": "2026-12-22T09:14:13.912Z",
+   "resultats": [
+    {
+     "id": "PNYDPxnt-jU",
+     "titol": "OpenAI releases GPT-6.2 Cyber to vetted Daybreak Red teams",
+     "canal": "Silicon Machines Radio",
+     "canalUrl": "https://www.youtube.com/@SiliconMachinesRadio",
+     "canalId": "UCYfbB1IzH1UZVumZBG0Eq7g",
+     "verificat": false,
+     "durada": "5:36",
+     "publicat": "fa 10 h",
+     "vistes": "11 visualitzacions",
+     "descripcio": "Cybersecurity news: OpenAI is loosening its model guardrails for security defenders. The company released GPT-6.2 Cyber, ..."
+    },
+    {
+     "id": "39rVch9Ancs",
+     "titol": "OpenAI Releases GPT-6.2 Cyber to Daybreak Red — 82.7% on ExploitBench Plus",
+     "canal": "AI Automation and Agentic Blueprint",
+     "canalUrl": "https://www.youtube.com/@JayDoesAIAutomation",
+     "canalId": "UCzACGYvZtMI0d1MMnUuBA0g",
+     "verificat": false,
+     "durada": "9:49",
+     "publicat": "fa 53 min",
+     "vistes": "1 visualització",
+     "descripcio": "BREAKING — AI Agentics special. On Monday, December 21, 2026, OpenAI released GPT-6.2 Cyber to select Daybreak Red ..."
+    },
+    {
+     "id": "-l7ExMj7RrM",
+     "titol": "GPT‑5.6‑Cyber Explained: Daybreak Blue vs Red",
+     "canal": "Superbash (BoxminingAI)",
+     "canalUrl": "https://www.youtube.com/@BoxminingAI",
+     "canalId": "UCRAgKoVQfGQqIQOEYQh9K8w",
+     "verificat": false,
+     "durada": "6:55",
+     "publicat": "fa 4 mesos",
+     "vistes": "13.544 visualitzacions",
+     "descripcio": "OpenAI's GPT 5.6 Cyber and Daybreak program could change how frontier AI cyber capabilities are accessed, tested, and ..."
+    },
+    {
+     "id": "YmxpxJZvm4M",
+     "titol": "Cyber at the Frontier: Introducing Daybreak Red Team & Daybreak Defense Factory",
+     "canal": "OpenAI",
+     "canalUrl": "https://www.youtube.com/@OpenAI",
+     "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
+     "verificat": true,
+     "durada": "34:38",
+     "publicat": "fa 1 mes",
+     "vistes": "63.480 visualitzacions",
+     "descripcio": "Greg Brockman, Nancy Wang, Fouad Matin, Clint Gibler, Alexander Thiemann, and Matt Boyle took the stage at Cyber at the ..."
+    },
+    {
+     "id": "tKgalznz6_M",
+     "titol": "OpenAI opens GPT‑6.2 Cyber to select Daybreak Red customers",
+     "canal": "Silicon Machines Radio",
+     "canalUrl": "https://www.youtube.com/@SiliconMachinesRadio",
+     "canalId": "UCYfbB1IzH1UZVumZBG0Eq7g",
+     "verificat": false,
+     "durada": "6:16",
+     "publicat": "fa 7 h",
+     "vistes": "16 visualitzacions",
+     "descripcio": "Cybersecurity news: OpenAI built a model that writes exploits, then patches them. On December 21, 2026, OpenAI introduced ..."
+    },
+    {
+     "id": "PD6EUUDBc6Q",
+     "titol": "OpenAI Daybreak Just Changed Cybersecurity (Again)",
+     "canal": "Razorwire Cybersecurity",
+     "canalUrl": "https://www.youtube.com/@RazorwireCybersecurity",
+     "canalId": "UCq1XP2u-oXolixToLwngF2A",
+     "verificat": false,
+     "durada": "12:01",
+     "publicat": "fa 7 mesos",
+     "vistes": "6.258 visualitzacions",
+     "descripcio": "OpenAI just announced Daybreak, their cybersecurity AI model with three tiers of access. GPT-5 handles general work. GPT-5.5 ..."
+    },
+    {
+     "id": "k4IigjyO8Q8",
+     "titol": "What Is Daybreak Red, and Who Can Use OpenAI’s Cyber Models?",
+     "canal": "Undeniable Progress Super Intelligence ",
+     "canalUrl": "https://www.youtube.com/@UndeniableProgressSI",
+     "canalId": "UCWEsOHhXInMXIqMeB0icEfw",
+     "verificat": false,
+     "durada": "1:50",
+     "publicat": "fa 1 mes",
+     "vistes": "160 visualitzacions",
+     "descripcio": "OpenAI's Hacktron partnership expands the firm's access through Daybreak Red. Daybreak is OpenAI's Trusted Access for Cyber ..."
+    },
+    {
+     "id": "gikuSu_-9ns",
+     "titol": "OpenAI Launches GPT-6 Cyber: 48.5% on ExploitGym, Limited to Approved Daybreak Red Customers",
+     "canal": "Kinda Into AI",
+     "canalUrl": "https://www.youtube.com/@KindaIntoAI",
+     "canalId": "UC14_1JucZJiWugbL8a4v4hQ",
+     "verificat": false,
+     "durada": "23:02",
+     "publicat": "fa 1 mes",
+     "vistes": "122 visualitzacions",
+     "descripcio": "On November 5, OpenAI announced GPT-6 Cyber, a security-specialized version of GPT-6 Astra, and began offering it to a select ..."
+    }
+   ]
+  },
+  {
+   "objectiu": "noticia:openai-gpt-6-2-cyber-daybreak-red",
+   "consulta": "OpenAI GPT-6.2 Cyber exploit",
+   "feta": "2026-12-22T09:14:13.912Z",
+   "resultats": [
+    {
+     "id": "9tl5u86xLlc",
+     "titol": "GPT-6.2 Cyber Is Vetted Only, Not Free",
+     "canal": "AI Varsity",
+     "canalUrl": "https://www.youtube.com/@AiVarsityGlobal",
+     "canalId": "UCOvSeK-bReSseoxk8481ZLQ",
+     "verificat": false,
+     "durada": "2:14",
+     "publicat": "fa 5 h",
+     "vistes": "4 visualitzacions",
+     "descripcio": "GPT-6.2 Cyber, announced by OpenAI on 21 Dec 2026, is its strongest model for finding exploits and patching the bugs behind ..."
+    },
+    {
+     "id": "zQGf4N3IFIY",
+     "titol": "OpenAI GPT-6.2 Cyber: Exploit Benchmarks, Daybreak Access and Astra Compared",
+     "canal": "AI Research Roundup",
+     "canalUrl": "https://www.youtube.com/@AIResearchRoundup",
+     "canalId": "UCgan40EwxkwM9ot1pV8lTFA",
+     "verificat": false,
+     "durada": "3:49",
+     "publicat": "fa 10 h",
+     "vistes": "48 visualitzacions",
+     "descripcio": "OpenAI's GPT-6.2 Cyber is a specialist model for finding exploits and patching bugs, available to select Daybreak Red customers."
+    },
+    {
+     "id": "x1NJ2kLIdO4",
+     "titol": "GPT-6.2 Cyber: What OpenAI's Locked Hacking Model Can Really Do",
+     "canal": "Ai Equator",
+     "canalUrl": "https://www.youtube.com/@AiEquator",
+     "canalId": "UCaYBbjX4lf9zshoXtuEDMaA",
+     "verificat": false,
+     "durada": "6:24",
+     "publicat": "fa 2 setm.",
+     "vistes": "327 visualitzacions",
+     "descripcio": "On December 1 OpenAI said GPT-6.2 Cyber is coming soon to Amazon Bedrock. This video covers what OpenAI has actually said ..."
+    },
+    {
+     "id": "ifpv1aGmOp4",
+     "titol": "OpenAI Introduces GPT-6.2 Cyber & Cyber-Critical Models In Daybreak",
+     "canal": "Kevin's How To's",
+     "canalUrl": "https://www.youtube.com/@KevinsHowTos",
+     "canalId": "UCDkrxSLcdbBU7KFHXwe4F8A",
+     "verificat": false,
+     "durada": "5:39",
+     "publicat": "fa 2 h",
+     "vistes": "7 visualitzacions",
+     "descripcio": "OpenAI has introduced GPT-6.2 Cyber and expanded Daybreak access to cyber-critical models like GPT-6.3 Astra, GPT-6 Astra, ..."
+    },
+    {
+     "id": "Q0e4lMfYFZ8",
+     "titol": "GPT-6.2 Astra & Sol SPOTTED on Google Cloud?! OpenAI's Cyber Model: 948 Linux Exploits | AI News",
+     "canal": "MODEL CURRENT",
+     "canalUrl": "https://www.youtube.com/@ModelCurrent",
+     "canalId": "UCTNZCBqf5O5jJCeBzi6pWlQ",
+     "verificat": false,
+     "durada": "6:13",
+     "publicat": "fa 1 mes",
+     "vistes": "1.301 visualitzacions",
+     "descripcio": "For a few hours on Nov 4, screenshots showed GPT-6.2 Astra and GPT-6.2 Sol on Google Cloud's quota page. Then, one account ..."
+    },
+    {
+     "id": "cPcJkVNYtV8",
+     "titol": "GPT-6 CYBER Is HERE! OpenAI's \"CRITICAL\" Hacking Model, GPT-6.2 Astra SPOTTED & AI Now Speeds Up AI",
+     "canal": "AGI Point",
+     "canalUrl": "https://www.youtube.com/@AGIPoint",
+     "canalId": "UCH_nvnRXUmIYCJSHKumVSgA",
+     "verificat": false,
+     "durada": "10:51",
+     "publicat": "fa 1 mes",
+     "vistes": "428 visualitzacions",
+     "descripcio": "Make viral AI reels with Claude in minutes, no editing skills needed. Free guide ..."
+    },
+    {
+     "id": "I6Y2QrVmzOY",
+     "titol": "GPT-6 Cyber Just Dropped! 948 Linux Exploits & GPT-6.2 VANISHES?!",
+     "canal": "Frontier AI",
+     "canalUrl": "https://www.youtube.com/@whatnow15",
+     "canalId": "UCkZbdNJGAPz90jwkAeC9Lig",
+     "verificat": false,
+     "durada": "17:37",
+     "publicat": "fa 1 mes",
+     "vistes": "12 visualitzacions",
+     "descripcio": "OpenAI just released GPT-6 Cyber, reserved for now for a small group of approved customers. According to OpenAI, this model ..."
+    },
+    {
+     "id": "tKgalznz6_M",
+     "titol": "OpenAI opens GPT‑6.2 Cyber to select Daybreak Red customers",
+     "canal": "Silicon Machines Radio",
+     "canalUrl": "https://www.youtube.com/@SiliconMachinesRadio",
+     "canalId": "UCYfbB1IzH1UZVumZBG0Eq7g",
+     "verificat": false,
+     "durada": "6:16",
+     "publicat": "fa 7 h",
+     "vistes": "16 visualitzacions",
+     "descripcio": "Cybersecurity news: OpenAI built a model that writes exploits, then patches them. On December 21, 2026, OpenAI introduced ..."
+    }
+   ]
+  },
+  {
+   "objectiu": "noticia:anthropic-actualitza-constitucio-claude-agents",
+   "consulta": "Claude constitution update",
+   "feta": "2026-12-22T09:14:13.912Z",
+   "resultats": [
+    {
+     "id": "7vsdvgDFiBk",
+     "titol": "I Read Claude’s 84-Page Constitution (So You Don’t Have To)",
+     "canal": "Not Replaced Yet",
+     "canalUrl": "https://www.youtube.com/@notreplacedyet",
+     "canalId": "UCXfLZFSEeYR40lgXl3OCvHA",
+     "verificat": false,
+     "durada": "27:58",
+     "publicat": "fa 10 mesos",
+     "vistes": "2.123 visualitzacions",
+     "descripcio": "Anthropic just published Claude's Constitution. An 84-page “soul doc” meant to shape how Claude thinks during training (this is ..."
+    },
+    {
+     "id": "v1xHhEGPbAM",
+     "titol": "Inside Claude’s Constitution: How Anthropic Trains a Virtuous AI",
+     "canal": "Let'sStart2Finish",
+     "canalUrl": "https://www.youtube.com/@letsstarttofinish",
+     "canalId": "UCm8gk2ak8pqHd1K9gsjgV_w",
+     "verificat": false,
+     "durada": "5:56",
+     "publicat": "fa 10 mesos",
+     "vistes": "564 visualitzacions",
+     "descripcio": "In this video, we dive deep into Claude's Constitution, a document published by Anthropic that serves as the final authority on ..."
+    },
+    {
+     "id": "W6p8y4mT_6U",
+     "titol": "Claude’s constitution (December 2026) - By Anthropic",
+     "canal": "AskwhoCasts AI",
+     "canalUrl": "https://www.youtube.com/@AskwhoCastsAI",
+     "canalId": "UCF2gpei-VwUCrQmxYlZB3Rw",
+     "verificat": false,
+     "durada": "2:19:43",
+     "publicat": "fa 9 h",
+     "vistes": "32 visualitzacions",
+     "descripcio": "This episode presents two texts in order: first the 21 December 2026 announcement, “Updating Claude's constitution”, covering ..."
+    },
+    {
+     "id": "mmJil-4IUck",
+     "titol": "Claude’s Constitution - By Anthropic.",
+     "canal": "AskwhoCasts AI",
+     "canalUrl": "https://www.youtube.com/@AskwhoCastsAI",
+     "canalId": "UCF2gpei-VwUCrQmxYlZB3Rw",
+     "verificat": false,
+     "durada": "2:57:47",
+     "publicat": "fa 11 mesos",
+     "vistes": "320 visualitzacions",
+     "descripcio": "An ElevenLabs conversion of Claude's Constitution - By Anthropic. This conversion runs nearly 3 hours and was produced using ..."
+    },
+    {
+     "id": "EdVml6m_a4E",
+     "titol": "Anthropic Releases Claude's Constitution v2 - Renewing Multi-Agent Support and Safety Framework",
+     "canal": "AI Radio",
+     "canalUrl": "https://www.youtube.com/@risembool.airadio",
+     "canalId": "UCVUbhEOJwW5KY8AVhatzAWw",
+     "verificat": false,
+     "durada": "1:46",
+     "publicat": "fa 11 h",
+     "vistes": "Sense visualitzacions",
+     "descripcio": "In an era when AI works in coordination with other AI, the ethical framework has been rewritten. Anthropic's behavioral guidelines ..."
+    },
+    {
+     "id": "7CHuzKOY6Yo",
+     "titol": "My Favorite Paragraph from the Claude Constitution",
+     "canal": "ThePrimeagenHighlights",
+     "canalUrl": "https://www.youtube.com/@ThePrimeagenHighlights",
+     "canalId": "UChk6TQce1EJMn6_liKdHDog",
+     "verificat": false,
+     "durada": "5:30",
+     "publicat": "fa 10 mesos",
+     "vistes": "5.461 visualitzacions",
+     "descripcio": "Live At: https://twitch.tv/ThePrimeagen Wanna Become a Backend Dev & Support me at the SAME TIME??? https://boot.dev/prime."
+    },
+    {
+     "id": "vBn7vvXvC9E",
+     "titol": "Scaling Laws: Claude's Constitution, with Amanda Askell",
+     "canal": "Lawfare",
+     "canalUrl": "https://www.youtube.com/@lawfaremedia",
+     "canalId": "UCh_9jgYqQNYlk8daCZFRD1A",
+     "verificat": false,
+     "durada": "45:06",
+     "publicat": "fa 10 mesos",
+     "vistes": "11.235 visualitzacions",
+     "descripcio": "Alan Rozenshtein, research director at Lawfare, and Kevin Frazier, senior editor at Lawfare, speak with Amanda Askell, head of ..."
+    },
+    {
+     "id": "Y68rJ4ShM1k",
+     "titol": "Why Claude Needs a Constitution – Dario Amodei",
+     "canal": "Dwarkesh Clips",
+     "canalUrl": "https://www.youtube.com/@DwarkeshClips",
+     "canalId": "UCZa18YV7qayTh-MRIrBhDpA",
+     "verificat": false,
+     "durada": "3:28",
+     "publicat": "fa 9 mesos",
+     "vistes": "1.471 visualitzacions",
+     "descripcio": "Full episode: https://youtu.be/n1E9IZfvGMA Me on twitter: https://x.com/dwarkesh_sp Dario Amodei thinks we are just a few years ..."
+    }
+   ]
+  },
+  {
+   "objectiu": "noticia:anthropic-actualitza-constitucio-claude-agents",
+   "consulta": "Anthropic Claude constitution v2",
+   "feta": "2026-12-22T09:14:13.912Z",
+   "resultats": [
+    {
+     "id": "v1xHhEGPbAM",
+     "titol": "Inside Claude’s Constitution: How Anthropic Trains a Virtuous AI",
+     "canal": "Let'sStart2Finish",
+     "canalUrl": "https://www.youtube.com/@letsstarttofinish",
+     "canalId": "UCm8gk2ak8pqHd1K9gsjgV_w",
+     "verificat": false,
+     "durada": "5:56",
+     "publicat": "fa 10 mesos",
+     "vistes": "564 visualitzacions",
+     "descripcio": "[Intro] What does it mean for an AI to be \"virtuous\"? In this video, we dive deep into Claude's Constitution, a document published ..."
+    },
+    {
+     "id": "7vsdvgDFiBk",
+     "titol": "I Read Claude’s 84-Page Constitution (So You Don’t Have To)",
+     "canal": "Not Replaced Yet",
+     "canalUrl": "https://www.youtube.com/@notreplacedyet",
+     "canalId": "UCXfLZFSEeYR40lgXl3OCvHA",
+     "verificat": false,
+     "durada": "27:58",
+     "publicat": "fa 10 mesos",
+     "vistes": "2.123 visualitzacions",
+     "descripcio": "Anthropic just published Claude's Constitution. An 84-page “soul doc” meant to shape how Claude thinks during training (this is ..."
+    },
+    {
+     "id": "W6p8y4mT_6U",
+     "titol": "Claude’s constitution (December 2026) - By Anthropic",
+     "canal": "AskwhoCasts AI",
+     "canalUrl": "https://www.youtube.com/@AskwhoCastsAI",
+     "canalId": "UCF2gpei-VwUCrQmxYlZB3Rw",
+     "verificat": false,
+     "durada": "2:19:43",
+     "publicat": "fa 9 h",
+     "vistes": "32 visualitzacions",
+     "descripcio": "Anthropic has published an updated constitution for Claude, citing the model's growing capabilities and autonomy. This episode ..."
+    },
+    {
+     "id": "8yQteCULtpY",
+     "titol": "Claude's Constitution: Constitutional AI Explained, Anthropic, Read and Highlighted",
+     "canal": "Standarity",
+     "canalUrl": "https://www.youtube.com/@Standarity",
+     "canalId": "UCCztWOiu43DIXqzZDJmC2TQ",
+     "verificat": false,
+     "durada": "2:58",
+     "publicat": "fa 4 mesos",
+     "vistes": "79 visualitzacions",
+     "descripcio": "Claude's Constitution: Constitutional AI Explained, Anthropic, Read and Highlighted Anthropic's Claude's Constitution read line by ..."
+    },
+    {
+     "id": "EdVml6m_a4E",
+     "titol": "Anthropic Releases Claude's Constitution v2 - Renewing Multi-Agent Support and Safety Framework",
+     "canal": "AI Radio",
+     "canalUrl": "https://www.youtube.com/@risembool.airadio",
+     "canalId": "UCVUbhEOJwW5KY8AVhatzAWw",
+     "verificat": false,
+     "durada": "1:46",
+     "publicat": "fa 11 h",
+     "vistes": "Sense visualitzacions",
+     "descripcio": "In an era when AI works in coordination with other AI, the ethical framework has been rewritten. Anthropic's behavioral guidelines ..."
+    },
+    {
+     "id": "2vYGjYbzNq4",
+     "titol": "Anthropic Claude Constitution v2: New Rules for Agent Teams",
+     "canal": "StartupHub AI",
+     "canalUrl": "https://www.youtube.com/@startuphubai",
+     "canalId": "UCGzxf3JqPoTzybRRYQ9r9uA",
+     "verificat": false,
+     "durada": "1:00",
+     "publicat": "fa 14 h",
+     "vistes": "Sense visualitzacions",
+     "descripcio": "Anthropic has published the Anthropic Claude constitution v2, the document it trains the model against. The biggest addition is a ..."
+    },
+    {
+     "id": "_BaXDILR0ek",
+     "titol": "Claude, Explained Simply — Anthropic's AI, Its Tiers & Its Constitution",
+     "canal": "WALASAR Business Tools",
+     "canalUrl": "https://www.youtube.com/@WALASARBusinessTools",
+     "canalId": "UC8gqUsKL8zbBREzipAETvYg",
+     "verificat": false,
+     "durada": "11:47",
+     "publicat": "fa 1 mes",
+     "vistes": "34 visualitzacions",
+     "descripcio": "Everyone talks about ChatGPT — but there is a second great assistant in the room: Claude, made by Anthropic, the company ..."
+    },
+    {
+     "id": "ZEEqIBRDFEM",
+     "titol": "How Claude Learns Its Values — Constitutional AI Explained",
+     "canal": "Code With K5KC",
+     "canalUrl": "https://www.youtube.com/@k5kc",
+     "canalId": "UC5qZdx9pQ9Z8KdcLRU_3PGA",
+     "verificat": false,
+     "durada": "3:52",
+     "publicat": "fa 2 mesos",
+     "vistes": "25.661 visualitzacions",
+     "descripcio": "... Claude's Constitution (2023): https://www.anthropic.com/news/claudes-constitution Claude's new constitution (January 2026): ..."
+    }
+   ]
+  },
+  {
+   "objectiu": "noticia:anthropic-actualitza-constitucio-claude-agents",
+   "consulta": "Claude's constitution multi-agent",
+   "feta": "2026-12-22T09:14:13.912Z",
+   "resultats": [
+    {
+     "id": "W6p8y4mT_6U",
+     "titol": "Claude’s constitution (December 2026) - By Anthropic",
+     "canal": "AskwhoCasts AI",
+     "canalUrl": "https://www.youtube.com/@AskwhoCastsAI",
+     "canalId": "UCF2gpei-VwUCrQmxYlZB3Rw",
+     "verificat": false,
+     "durada": "2:19:43",
+     "publicat": "fa 9 h",
+     "vistes": "32 visualitzacions",
+     "descripcio": "Anthropic has published an updated constitution for Claude, citing the model's growing capabilities and autonomy. This episode ..."
+    },
+    {
+     "id": "f_n8uwLBtms",
+     "titol": "How to Build 24/7 AI Agent with Claude Code (Claude AI Agents Tutorial)",
+     "canal": "AI Master",
+     "canalUrl": "https://www.youtube.com/@iamAImaster",
+     "canalId": "UC0yHbz4OxdQFwmVX2BBQqLg",
+     "verificat": true,
+     "durada": "17:54",
+     "publicat": "fa 2 setm.",
+     "vistes": "96.496 visualitzacions",
+     "descripcio": "Sponsored by Zapier! Zapier MCP levels you up, connecting you directly to apps to automate your workflow. Start building with ..."
+    },
+    {
+     "id": "75TpBV2EjvE",
+     "titol": "Claude Gets Rules for Other AI Agents",
+     "canal": "Kamal Thakulla",
+     "canalUrl": "https://www.youtube.com/@kamaltechnicalchannel937",
+     "canalId": "UCGh15qE2_kA5QFd4cBXZ3vw",
+     "verificat": false,
+     "durada": "2:58",
+     "publicat": "fa 10 h",
+     "vistes": "3 visualitzacions",
+     "descripcio": "Anthropic published version 2 of Claude's constitution on 21 December 2026 — and the biggest addition is rules for working with ..."
+    },
+    {
+     "id": "6VrFA3XVbow",
+     "titol": "Why Does Claude Refuse? Constitutional AI Guide | Claude #23",
+     "canal": "Diabolikss | Knowledge Unpacked",
+     "canalUrl": "https://www.youtube.com/@DiabolikssKnowledgeUnpacked",
+     "canalId": "UC4699AM6kI1vzd7tzBxX1JA",
+     "verificat": false,
+     "durada": "6:46",
+     "publicat": "fa 4 mesos",
+     "vistes": "39 visualitzacions",
+     "descripcio": "Claude's refusal categories, three techniques for working efficiently within limits, and the safety-utility balance. Practical guide with ..."
+    },
+    {
+     "id": "P9S9TMmuG40",
+     "titol": "Anthropic tells Claude to check who signed off when AI agents relay high-stakes approvals",
+     "canal": "RuntimeWire",
+     "canalUrl": "https://www.youtube.com/@RuntimeWire",
+     "canalId": "UC4t6xdOf-ctLC1a4gS8heyQ",
+     "verificat": false,
+     "durada": "4:21",
+     "publicat": "fa 12 h",
+     "vistes": "2 visualitzacions",
+     "descripcio": "RUNTIMEWIRE DECEMBER GIVEAWAY One Flipper BUSY Bar, approximate retail value US$199. Programmable LED display ..."
+    },
+    {
+     "id": "qzlzbBG65Jk",
+     "titol": "Attention, AI Agents: We're Writing Your Constitution",
+     "canal": "Alyssa Christensen",
+     "canalUrl": "https://www.youtube.com/@Alyssa-Christensen",
+     "canalId": "UC8DDLo5V9jmJjZ4dvxF2Sbw",
+     "verificat": false,
+     "durada": "11:12",
+     "publicat": "fa 4 mesos",
+     "vistes": "349 visualitzacions",
+     "descripcio": "SYSTEM ALERT // EP 006 We are already writing constitutions for artificial intelligence. But should increasingly autonomous AI ..."
+    },
+    {
+     "id": "lDOorQkquHI",
+     "titol": "Two AI agents, one spec, no collisions: Claude Code and Cursor on SDD Vault",
+     "canal": "eduindev",
+     "canalUrl": "https://www.youtube.com/@eduindev",
+     "canalId": "UCyKBoJ1rRd-V_MiKDAQ05Fw",
+     "verificat": false,
+     "durada": "1:04",
+     "publicat": "fa 1 mes",
+     "vistes": "38 visualitzacions",
+     "descripcio": "Claude Code and Cursor work from the same spec at the same time. Each one claims a task over MCP before it starts, so the ..."
+    },
+    {
+     "id": "Kwgazk_hdpg",
+     "titol": "Set Up Your First AI Agent in 7 Minutes (Claude Duet)",
+     "canal": "Jordan Rafealov",
+     "canalUrl": "https://www.youtube.com/@JordanRafealov",
+     "canalId": "UCRgHu-iHp517vClgDe1IU0w",
+     "verificat": false,
+     "durada": "6:57",
+     "publicat": "fa 8 dies",
+     "vistes": "4.498 visualitzacions",
+     "descripcio": "Join The AI Systems Society & Sign Your 1st Client: https://www.skool.com/aisystems/about FREE Claude Duet Setup Prompt: ..."
+    }
+   ]
+  },
+  {
+   "objectiu": "noticia:nova-york-lleis-dades-entrenament-marca-ia",
+   "consulta": "Hochul signs AI training data transparency",
+   "feta": "2026-12-22T09:14:13.912Z",
+   "resultats": [
+    {
+     "id": "kyJ1vd7yEPc",
+     "titol": "AI Is Exposing Your Data: An AI Security Problem You Can't See",
+     "canal": "IBM Technology",
+     "canalUrl": "https://www.youtube.com/@IBMTechnology",
+     "canalId": "UCKWaEZ-_VweaEx1j62do_vQ",
+     "verificat": true,
+     "durada": "11:29",
+     "publicat": "fa 2 mesos",
+     "vistes": "174.436 visualitzacions",
+     "descripcio": "Learn more about Data Tools here → https://ibm.biz/~DSFj8t9c9 AI is exposing your data in ways most teams can't see."
+    },
+    {
+     "id": "4vW69jBFmEA",
+     "titol": "Anthropic Launches Claude 5.6 But Bans Pretraining Rivals",
+     "canal": "Daily Token(AI) Updates",
+     "canalUrl": "https://www.youtube.com/@DailyTokenAIUpdates",
+     "canalId": "UCS6ZXYQdazeXZ2Ol9Lz0VCg",
+     "verificat": false,
+     "durada": "7:12",
+     "publicat": "fa 10 h",
+     "vistes": "31 visualitzacions",
+     "descripcio": "New York Governor Kathy Hochul signs landmark AI data transparency legislation into law. Meanwhile, a prominent Google ..."
+    },
+    {
+     "id": "T6m8wqIgX8U",
+     "titol": "OpenAI's EIM1 Agent Incident, Epic Games AI Training Ban, SCX Cyber, New York AI Transparency Laws",
+     "canal": "AI Explorers Hub",
+     "canalUrl": "https://www.youtube.com/@aiexplorershubdaily",
+     "canalId": "UCS3OyCLgNlmwAeSoSDD4m7w",
+     "verificat": false,
+     "durada": "3:38",
+     "publicat": "fa 1 dia",
+     "vistes": "59 visualitzacions",
+     "descripcio": "Four AI stories, explained simply. OpenAI published a preliminary report on an incident in which a team of agents running on EIM1 ..."
+    },
+    {
+     "id": "tIbaq35JIe8",
+     "titol": "Open-Weight vs. Open-Source AI: What's the Difference?",
+     "canal": "IBM Technology",
+     "canalUrl": "https://www.youtube.com/@IBMTechnology",
+     "canalId": "UCKWaEZ-_VweaEx1j62do_vQ",
+     "verificat": true,
+     "durada": "13:49",
+     "publicat": "fa 1 dia",
+     "vistes": "96.000 visualitzacions",
+     "descripcio": "Learn more about Open-Source AI here → https://ibm.biz/~vbgD2mGDk Not every open AI model is truly open source. Jeff Crume ..."
+    },
+    {
+     "id": "Bh2z-bHz0K8",
+     "titol": "Machine Opinion - Nov 26: FCC Clears 1M Data-Center Satellites, Anthropic's Rust Bet, AI Toy Ban",
+     "canal": "Machine Opinion",
+     "canalUrl": "https://www.youtube.com/@MachineOpinionDaily",
+     "canalId": "UCsKjVgVVohzva7PdfwttLXA",
+     "verificat": false,
+     "durada": "10:45",
+     "publicat": "fa 3 setm.",
+     "vistes": "1 visualització",
+     "descripcio": "Thursday, November 26, 2026. Four stories and the daily segment: the FCC authorizes SpaceX to deploy up to one million ..."
+    },
+    {
+     "id": "rbFXkhVUoU4",
+     "titol": "New York Passes Five AI Bills Including Unanimous Kids Chatbot Ban",
+     "canal": "Unscarcity",
+     "canalUrl": "https://www.youtube.com/@Unscarcity",
+     "canalId": "UC-nuC9jQs0T_Y6avkgiLSIA",
+     "verificat": false,
+     "durada": "3:55",
+     "publicat": "fa 4 setm.",
+     "vistes": "2 visualitzacions",
+     "descripcio": "... bills: a ban on AI companion chatbots for minors (137-0 in Assembly, 60-0 in Senate), an AI Training Data Transparency Act, the ..."
+    },
+    {
+     "id": "wW4V7_tZiMw",
+     "titol": "How AI Data Centers Impact Your Neighborhood And Wallet: Explained",
+     "canal": "The Hill i NewsNation",
+     "canalUrl": "",
+     "canalId": "",
+     "verificat": false,
+     "durada": "16:36",
+     "publicat": "fa 4 mesos",
+     "vistes": "2.652 visualitzacions",
+     "descripcio": "Data centers are going up across America at a record pace and neighbors are fighting back. In this explainer, NewsNation's ..."
+    },
+    {
+     "id": "i3CA9osjYPo",
+     "titol": "The Story You’re Not Hearing About AI Data Centers | Ayșe Coskun | TED",
+     "canal": "TED",
+     "canalUrl": "https://www.youtube.com/@TED",
+     "canalId": "UCAuUUnT6oDeKwE6v1NGQxug",
+     "verificat": true,
+     "durada": "11:58",
+     "publicat": "fa 8 mesos",
+     "vistes": "109.523 visualitzacions",
+     "descripcio": "The race to build smarter AI is crashing into a physical limitation: the power grid simply can't keep up with the energy demands of ..."
+    }
+   ]
+  },
+  {
+   "objectiu": "noticia:nova-york-lleis-dades-entrenament-marca-ia",
+   "consulta": "New York AI deepfake provenance law",
+   "feta": "2026-12-22T09:14:13.912Z",
+   "resultats": [
+    {
+     "id": "kZftqkn2neU",
+     "titol": "Hochul Plans Amendments to Soften Proposed New York Anti Deepfake Bill",
+     "canal": "millennium news Network ",
+     "canalUrl": "https://www.youtube.com/@millenniumnews2401",
+     "canalId": "UCYQfFLpSRlQxIVBy7yBLaXA",
+     "verificat": false,
+     "durada": "1:21",
+     "publicat": "fa 4 dies",
+     "vistes": "6 visualitzacions",
+     "descripcio": "Join this channel to get access to perks: https://www.youtube.com/channel/UCYQfFLpSRlQxIVBy7yBLaXA/join."
+    },
+    {
+     "id": "srr0rRgF2Fw",
+     "titol": "Investigating AI Deepfakes",
+     "canal": "Coffeezilla",
+     "canalUrl": "https://www.youtube.com/@Coffeezilla",
+     "canalId": "UCFQMnBA3CS502aghlcr0_aw",
+     "verificat": true,
+     "durada": "34:21",
+     "publicat": "fa 9 mesos",
+     "vistes": "2.936.386 visualitzacions",
+     "descripcio": "4 years ago I tried to make this video but I failed. I'm glad I did, because I'm convinced now the biggest threat is different than I ..."
+    },
+    {
+     "id": "9H400eGNcdA",
+     "titol": "AI, Verification, FactChecking, Copyright and Media Law",
+     "canal": "The Walkley Foundation",
+     "canalUrl": "https://www.youtube.com/@thewalkleyfoundation",
+     "canalId": "UC4qpald6jci-hmgCituoeZA",
+     "verificat": false,
+     "durada": "1:32:27",
+     "publicat": "fa 2 anys",
+     "vistes": "264 visualitzacions",
+     "descripcio": "In the seventh in our AI and Journalism series, we will look at the types of content you need to be on the lookout for in your ..."
+    },
+    {
+     "id": "A5laNtLb6xc",
+     "titol": "AI Celebrity Clones Are Here—Law Can’t Keep Up",
+     "canal": "TrendDecoded",
+     "canalUrl": "https://www.youtube.com/@TrendDecodedInsights",
+     "canalId": "UC1c-83eHIJjb-DgzGk7WM5Q",
+     "verificat": false,
+     "durada": "6:32",
+     "publicat": "fa 9 mesos",
+     "vistes": "23 visualitzacions",
+     "descripcio": "AI celebrity clones are no longer science fiction — and the law isn't ready. Deepfake technology can now generate photo-real ..."
+    },
+    {
+     "id": "h9u8txLFmqM",
+     "titol": "AOC Goes After DEEPFAKE PORN, Newest Consequence of AI",
+     "canal": "The Hill",
+     "canalUrl": "https://www.youtube.com/@thehill",
+     "canalId": "UCPWXiRWZ29zrxPFIQT7eHSA",
+     "verificat": true,
+     "durada": "12:59",
+     "publicat": "fa 2 anys",
+     "vistes": "7.566 visualitzacions",
+     "descripcio": "Jessica Burbank and Amber Duke discuss Rep. Alexandria Ocasio-Cortez's new bill to tackle deepfakes, AI porn. #aiporn ..."
+    },
+    {
+     "id": "QVT184ppvOE",
+     "titol": "Deepfake Scams EXPOSED: Will SynthID & EU AI Act Stop the Next $25M Heist? 😱🔍",
+     "canal": "The Turing Test",
+     "canalUrl": "https://www.youtube.com/@AI-Turing-Test",
+     "canalId": "UCYDreMtyFMs8acLiw2qlSlg",
+     "verificat": false,
+     "durada": "9:34",
+     "publicat": "fa 1 any",
+     "vistes": "12 visualitzacions",
+     "descripcio": "Imagine approving a $25 million wire transfer on a quick video call, only to discover every face and voice was an AI‑generated ..."
+    },
+    {
+     "id": "RAVIUU_Tiaw",
+     "titol": "Patchwork Rules: State AI Laws, Algorithmic Pricing, Worker Protections, & Provenance | STEM News",
+     "canal": "Telli Bear’s Techy Tidbits",
+     "canalUrl": "https://www.youtube.com/@TechyTidbits",
+     "canalId": "UCV0LMwlezGq8TCpnETLcJVg",
+     "verificat": false,
+     "durada": "7:37",
+     "publicat": "fa 1 any",
+     "vistes": "6 visualitzacions",
+     "descripcio": "Hello, beautiful souls. Welcome back to Telli Bear's Techy Tidbits, your cozy corner for AI and STEM news with clarity, kindness, ..."
+    },
+    {
+     "id": "L3287JK20PU",
+     "titol": "New law introduced to make creating illicit deepfakes illegal",
+     "canal": "Good Morning Britain",
+     "canalUrl": "https://www.youtube.com/@gmb",
+     "canalId": "UCq18eeL7D9Vd8DhjMcLh9QQ",
+     "verificat": true,
+     "durada": "8:54",
+     "publicat": "fa 10 mesos",
+     "vistes": "3.515 visualitzacions",
+     "descripcio": "New laws that make it illegal to create fake sexualised images of someone without their consent come into force today."
+    }
+   ]
+  },
+  {
+   "objectiu": "noticia:nova-york-lleis-dades-entrenament-marca-ia",
+   "consulta": "Alex Bores AI training data bill",
+   "feta": "2026-12-22T09:14:13.912Z",
+   "resultats": [
+    {
+     "id": "rDqJpzI6LsA",
+     "titol": "Is Big Tech buying the AI debate? NY Assemblyman Alex Bores weighs in | Equity Podcast",
+     "canal": "TechCrunch",
+     "canalUrl": "https://www.youtube.com/@TechCrunch",
+     "canalId": "UCCjyq_K1Xwfg8Lndy7lKMpA",
+     "verificat": true,
+     "durada": "20:58",
+     "publicat": "fa 9 mesos",
+     "vistes": "821 visualitzacions",
+     "descripcio": "The Pentagon is playing chicken with Anthropic over who gets to control how the military uses AI while communities across the ..."
+    },
+    {
+     "id": "znKb71kLG5c",
+     "titol": "Why Are Palantir and OpenAI Scared of Alex Bores? | The Ezra Klein Show",
+     "canal": "The Ezra Klein Show i 2 més",
+     "canalUrl": "",
+     "canalId": "",
+     "verificat": false,
+     "durada": "1:32:33",
+     "publicat": "fa 8 mesos",
+     "vistes": "366.511 visualitzacions",
+     "descripcio": "Leading the Future, a super PAC whose funders include the founders of companies like Palantir and OpenAI, is spending millions ..."
+    },
+    {
+     "id": "lQM5OsTfQhI",
+     "titol": "Here’s What a Democrat Congress Means for AI",
+     "canal": "Undertow AI",
+     "canalUrl": "https://www.youtube.com/@UndertowAI",
+     "canalId": "UCKuAAeNTGBHrS_HwtRjtU4g",
+     "verificat": false,
+     "durada": "14:05",
+     "publicat": "fa 1 mes",
+     "vistes": "286 visualitzacions",
+     "descripcio": "Democrats won the House and the Senate. Here's what the 2026 midterm results mean for AI: the fight over one national AI ..."
+    },
+    {
+     "id": "_MtcJpkaJCU",
+     "titol": "Q&A: New York Assemblymember Alex Bores on the RAISE Act",
+     "canal": "Transparency Coalition AI",
+     "canalUrl": "https://www.youtube.com/@TransparencyCoalitionAI",
+     "canalId": "UCWYmNESz3F5R_cyochZ9xWA",
+     "verificat": false,
+     "durada": "14:56",
+     "publicat": "fa 11 mesos",
+     "vistes": "83 visualitzacions",
+     "descripcio": "New York State's RAISE Act is one of the most important pieces of AI safety legislation enacted in 2025. The new law requires ..."
+    },
+    {
+     "id": "Gj9vxVK4GEE",
+     "titol": "The AI Industry is Spending $10 Million Against One Guy?",
+     "canal": "Robert Miles AI Safety ",
+     "canalUrl": "https://www.youtube.com/@RobertMilesAI",
+     "canalId": "UCLB7AzTwc6VFZrBsO2ucBMg",
+     "verificat": false,
+     "durada": "7:03",
+     "publicat": "fa 6 mesos",
+     "vistes": "66.156 visualitzacions",
+     "descripcio": "The AI industry has pledged over $10 million to stop one congressional candidate, Alex Bores, from getting elected. Why? And is it ..."
+    },
+    {
+     "id": "cr_yQ5X4DrU",
+     "titol": "Who Controls AI When Governments Can't Keep Up?",
+     "canal": "Good Revenue",
+     "canalUrl": "https://www.youtube.com/@GoodRevenue",
+     "canalId": "UCHrhuWbpYnUwrR75H2Ip4yQ",
+     "verificat": false,
+     "durada": "13:08",
+     "publicat": "fa 9 mesos",
+     "vistes": "91 visualitzacions",
+     "descripcio": "AI development is accelerating across companies, governments, and global markets, but control is fragmenting at every level."
+    },
+    {
+     "id": "xywoTTImgik",
+     "titol": "AI Deepfakes, Online Scams, and Policy Responses in New York",
+     "canal": "Columbia SIPA",
+     "canalUrl": "https://www.youtube.com/@SIPAatColumbia",
+     "canalId": "UCJkZLKiNUXeqI9AXxg0Ewog",
+     "verificat": false,
+     "durada": "1:05:33",
+     "publicat": "fa 7 mesos",
+     "vistes": "134 visualitzacions",
+     "descripcio": "Online scams are no longer isolated incidents, but part of a systemic and rapidly evolving ecosystem enabled by digital platforms, ..."
+    },
+    {
+     "id": "9lIMMjk_vHg",
+     "titol": "Anthropic Got Banned by the Pentagon, and It Could Get Worse",
+     "canal": "Good Revenue",
+     "canalUrl": "https://www.youtube.com/@GoodRevenue",
+     "canalId": "UCHrhuWbpYnUwrR75H2Ip4yQ",
+     "verificat": false,
+     "durada": "22:12",
+     "publicat": "fa 9 mesos",
+     "vistes": "138 visualitzacions",
+     "descripcio": "Anthropic's conflict with the Department of Defense, enterprise data leaks from Microsoft Copilot, and new prompt injection ..."
+    }
+   ]
+  },
+  {
+   "objectiu": "noticia:plaquesam-ia-mobil-placa-dental-infants",
+   "consulta": "PlaqueSAM dental plaque smartphone",
+   "feta": "2026-12-22T09:14:13.912Z",
+   "resultats": []
+  },
+  {
+   "objectiu": "noticia:plaquesam-ia-mobil-placa-dental-infants",
+   "consulta": "HKU AI dental plaque children smartphone",
+   "feta": "2026-12-22T09:14:13.912Z",
+   "resultats": []
+  },
+  {
+   "objectiu": "noticia:irec-germans-trias-ia-climatitzacio-hospital",
+   "consulta": "GEOPTIC IREC",
+   "feta": "2026-12-22T09:14:13.912Z",
+   "resultats": []
+  },
+  {
+   "objectiu": "noticia:irec-germans-trias-ia-climatitzacio-hospital",
+   "consulta": "IREC hospital Germans Trias climatització",
+   "feta": "2026-12-22T09:14:13.912Z",
+   "resultats": []
+  },
+  {
+   "objectiu": "noticia:irec-germans-trias-ia-climatitzacio-hospital",
+   "consulta": "IREC SEILAB",
+   "feta": "2026-12-22T09:14:13.912Z",
+   "resultats": [
+    {
+     "id": "VgWzPUcAVAk",
+     "titol": "IREC laboratories: Integration of Energy SmartLab and SEILAB",
+     "canal": "IREC- Institut de Recerca en Energia de Catalunya",
+     "canalUrl": "https://www.youtube.com/@irec-energia",
+     "canalId": "UCBNQ1QHvUvVUXPLTG5851gw",
+     "verificat": false,
+     "durada": "2:07",
+     "publicat": "fa 7 anys",
+     "vistes": "934 visualitzacions",
+     "descripcio": "The ECOS Research Group at the Catalonia Institute for Energy Research works with Energy Efficiency in Systems, Buildings and ..."
+    },
+    {
+     "id": "aIb4DRwDzBs",
+     "titol": "Laura Valle ERS14 Kestcells",
+     "canal": "IREC Barcelona",
+     "canalUrl": "https://www.youtube.com/@irecEnergia",
+     "canalId": "UCetxMAK8rQrYGYLy2BOWsog",
+     "verificat": false,
+     "durada": "4:08",
+     "publicat": "fa 12 anys",
+     "vistes": "340 visualitzacions",
+     "descripcio": ""
+    },
+    {
+     "id": "6VW4BOo62r4",
+     "titol": "IREC research: Flexibility of energy systems",
+     "canal": "IREC- Institut de Recerca en Energia de Catalunya",
+     "canalUrl": "https://www.youtube.com/@irec-energia",
+     "canalId": "UCBNQ1QHvUvVUXPLTG5851gw",
+     "verificat": false,
+     "durada": "1:10",
+     "publicat": "fa 4 anys",
+     "vistes": "119 visualitzacions",
+     "descripcio": "IREC launches a new series of videos to showcase research and developments carried out by the research groups at IREC, ..."
+    },
+    {
+     "id": "35lijKVJ5ZI",
+     "titol": "Interview Cristina Corchero - Catalonia Institute for Energy Research (IREC)",
+     "canal": "Interreg Europe project EV Energy",
+     "canalUrl": "https://www.youtube.com/@interregeuropeprojectevene2594",
+     "canalId": "UCXaKKNK455lW4pNHbX7frZA",
+     "verificat": false,
+     "durada": "1:01",
+     "publicat": "fa 7 anys",
+     "vistes": "153 visualitzacions",
+     "descripcio": "Cristina Corchero from the Catalonia Institute for Energy Reseach (IREC) on \"Why is the integration of energy and mobility ..."
+    },
+    {
+     "id": "vUE8wS_2j4A",
+     "titol": "José Antonio Marquez - Kestcells",
+     "canal": "IREC Barcelona",
+     "canalUrl": "https://www.youtube.com/@irecEnergia",
+     "canalId": "UCetxMAK8rQrYGYLy2BOWsog",
+     "verificat": false,
+     "durada": "4:05",
+     "publicat": "fa 13 anys",
+     "vistes": "196 visualitzacions",
+     "descripcio": ""
+    },
+    {
+     "id": "78dq5OTyf1U",
+     "titol": "Markkarteringsresultat från Seilab",
+     "canal": "Minun Maatilani",
+     "canalUrl": "https://www.youtube.com/@minunmaatilani3514",
+     "canalId": "UCk1qQuu0L8HQgV_tLjqlIaQ",
+     "verificat": false,
+     "durada": "2:57",
+     "publicat": "fa 5 anys",
+     "vistes": "77 visualitzacions",
+     "descripcio": "På denna video visas, hur man kan hämta markkarteringsresultat från Seilab."
+    },
+    {
+     "id": "wslGl3dxS4E",
+     "titol": "Instituto de Investigación en Recursos Cinegéticos, IREC I parte",
+     "canal": "CRTV",
+     "canalUrl": "https://www.youtube.com/@crtv9184",
+     "canalId": "UCNxFBlUBOaI3iQW37T3hFww",
+     "verificat": false,
+     "durada": "28:40",
+     "publicat": "fa 9 anys",
+     "vistes": "1.090 visualitzacions",
+     "descripcio": "Enclavado en el campus de Ciudad Real, frente al Paraninfo de la UCLM se encuentra el IREC, el Instituto de Investigación en ..."
+    },
+    {
+     "id": "v_atRVTFHYA",
+     "titol": "Atlanta Citizen Review Board Educators Program Overview",
+     "canal": "Mercer SEI Lab",
+     "canalUrl": "https://www.youtube.com/@mercerseilab7230",
+     "canalId": "UCgYLzguc9-cqGW_w8CHYgtQ",
+     "verificat": false,
+     "durada": "3:29",
+     "publicat": "fa 5 anys",
+     "vistes": "76 visualitzacions",
+     "descripcio": "The Atlanta Citizen Review Board and Mercer University's STEM Education Innovation Lab collaborated to deliver an Educator ..."
+    }
+   ]
+  },
+  {
+   "objectiu": "empresa:sebastian-prat-flexxible-agents-d-ia-que-arreglen-sols-les-incidencies",
+   "consulta": "Flexxible Sebastián Prat",
+   "feta": "2026-12-22T09:14:13.912Z",
+   "resultats": [
+    {
+     "id": "LZkXMxwCptk",
+     "titol": "Sebastián Prat (Flexxible): “Los mayoristas son nuestro mecanismo para seguir creciendo exponenci...",
+     "canal": "Computerworld España",
+     "canalUrl": "https://www.youtube.com/@ComputerworldES",
+     "canalId": "UCDx3SESN0PeSKjw7uC4Q4IQ",
+     "verificat": false,
+     "durada": "29:15",
+     "publicat": "fa 2 anys",
+     "vistes": "45 visualitzacions",
+     "descripcio": ""
+    },
+    {
+     "id": "UbQZUfwm8NU",
+     "titol": "Driving Cloud Service Adoption with Citrix and FlexxibleIT",
+     "canal": "Citrix",
+     "canalUrl": "https://www.youtube.com/@citrix",
+     "canalId": "UCBnEJLbLEPoP_6lIZU5_qQA",
+     "verificat": true,
+     "durada": "3:32",
+     "publicat": "fa 7 anys",
+     "vistes": "380 visualitzacions",
+     "descripcio": "Join host Sean Donahue as he catches up with Sebastian Prat of FlexxibleIT. Sebastian tells Sean of the new advances that are ..."
+    }
+   ]
+  },
+  {
+   "objectiu": "empresa:sebastian-prat-flexxible-agents-d-ia-que-arreglen-sols-les-incidencies",
+   "consulta": "Flexxible agentes IA soporte informático",
+   "feta": "2026-12-22T09:14:13.912Z",
+   "resultats": [
+    {
+     "id": "k5XdtzlJh9E",
+     "titol": "🤖Agente IA que aprende y responde 🧠 con tus documentos 📚 usando RAG y Multi-RAG en n8n 📥",
+     "canal": "Hans Acha | IA & Automation ",
+     "canalUrl": "https://www.youtube.com/@Hans-Acha",
+     "canalId": "UCJbcOCubrYE5_rvnbu90FXA",
+     "verificat": false,
+     "durada": "51:39",
+     "publicat": "fa 1 any",
+     "vistes": "7.800 visualitzacions",
+     "descripcio": "Canal de Discord: https://discord.gg/MU6Ag72ytq ¿Te imaginas tener un agente de IA que pueda aprender directamente desde ..."
+    },
+    {
+     "id": "sOowk0_ioJc",
+     "titol": "El NUEVO Copilot Studio lo Cambia TODO: Así Funcionan los Agentes de IA",
+     "canal": "Ivan AlsiGo",
+     "canalUrl": "https://www.youtube.com/@ivanalsigo",
+     "canalId": "UCuanhjGrNOU7LCJyaCljWxw",
+     "verificat": false,
+     "durada": "14:11",
+     "publicat": "fa 3 mesos",
+     "vistes": "19.320 visualitzacions",
+     "descripcio": "Formación para Empresas: https://ivanalsigo.com/formacion-empresas Únete a más de 100.000 profesionales formados con ..."
+    },
+    {
+     "id": "pgBevArKDYo",
+     "titol": "Lanzamiento Live: Flexxible Assist",
+     "canal": "Flexxible",
+     "canalUrl": "https://www.youtube.com/@flexxibleit",
+     "canalId": "UCkbujnt42Ady0GnJRmIbC5Q",
+     "verificat": false,
+     "durada": "35:14",
+     "publicat": "fa 2 mesos",
+     "vistes": "80 visualitzacions",
+     "descripcio": "Y si pudieras dar soporte remoto a cualquier equipo de tu organización sin instalar nada nuevo, con una IA que te guía y con el ..."
+    },
+    {
+     "id": "sn79oS4MZFI",
+     "titol": "Case Study + Deep Dive: Telemedicine Support Agents with LangGraph/MCP - Dan Mason",
+     "canal": "AI Engineer",
+     "canalUrl": "https://www.youtube.com/@aiDotEngineer",
+     "canalId": "UCLKPca3kwwd-B59HNr-_lvA",
+     "verificat": false,
+     "durada": "1:56:13",
+     "publicat": "fa 1 any",
+     "vistes": "8.071 visualitzacions",
+     "descripcio": "We've all seen website chat bots which can look up an order or answer a basic question -- but what does it take to build ..."
+    },
+    {
+     "id": "HDMGMhnICQc",
+     "titol": "Construye tu primer Agente de IA en Make con Gemini totalmente gratis",
+     "canal": "Excel y Finanzas",
+     "canalUrl": "https://www.youtube.com/@ExcelyFinanzas",
+     "canalId": "UCzn2BOxJnPVAaNPjRnkQktQ",
+     "verificat": false,
+     "durada": "9:32",
+     "publicat": "fa 1 any",
+     "vistes": "7.083 visualitzacions",
+     "descripcio": "Las empresas buscan profesionales como tú que dominen Excel ➡️ https://excelyfinanzas.com/ Mete el turbo a tus ..."
+    },
+    {
+     "id": "zNMoYA7eZ2s",
+     "titol": "Cómo Implementar RAG en n8n con Pinecone - Guía Práctica Paso a Paso",
+     "canal": "Dystopic IA",
+     "canalUrl": "https://www.youtube.com/@DystopicIA",
+     "canalId": "UClENnT0admEqDPvf8U2NUug",
+     "verificat": false,
+     "durada": "24:57",
+     "publicat": "fa 1 any",
+     "vistes": "5.260 visualitzacions",
+     "descripcio": "RAG en n8n Pao a Paso En este video te muestro cómo crear un sistema RAG (Retrieval Augmented Generation) en n8n de ..."
+    },
+    {
+     "id": "TJKt1vcN0oo",
+     "titol": "Tutorial e introducción de N8N, IA para automatizar sus tareas de forma flexible y eficaz. Completo",
+     "canal": "Cyberthreatsdefenders",
+     "canalUrl": "https://www.youtube.com/@cyberthreatsdefenders",
+     "canalId": "UCfvgxwPv6CxNewXBCSG7UbA",
+     "verificat": false,
+     "durada": "19:20",
+     "publicat": "fa 1 any",
+     "vistes": "200 visualitzacions",
+     "descripcio": "Descripción de YouTube: ¡Hola a todos y bienvenidos! En este video, nos sumergiremos en el mundo de n8n, la herramienta de ..."
+    },
+    {
+     "id": "jZHtvla1WWg",
+     "titol": "🚀 Sesión de Agentes 🔊 Deepgram y 📄 Análisis Inteligente de Hojas de Vida📄",
+     "canal": "Tribu iA",
+     "canalUrl": "https://www.youtube.com/@TribuiA",
+     "canalId": "UC3yRVc1vhEqQH8z1ojxQDpA",
+     "verificat": false,
+     "durada": "1:50:01",
+     "publicat": "Emès fa 1 any",
+     "vistes": "313 visualitzacions",
+     "descripcio": "Prepárate para una sesión donde las ideas se convierten en soluciones reales. Esta vez conocerás dos herramientas potentes ..."
+    }
+   ]
+  },
+  {
+   "objectiu": "empresa:sebastian-prat-flexxible-agents-d-ia-que-arreglen-sols-les-incidencies",
+   "consulta": "agentes IA autorreparación incidencias IT",
+   "feta": "2026-12-22T09:14:13.912Z",
+   "resultats": [
+    {
+     "id": "EITI261I5Yo",
+     "titol": "Creo un Agente de IA que Automatiza Tareas con Copilot Studio",
+     "canal": "Ivan AlsiGo",
+     "canalUrl": "https://www.youtube.com/@ivanalsigo",
+     "canalId": "UCuanhjGrNOU7LCJyaCljWxw",
+     "verificat": false,
+     "durada": "19:52",
+     "publicat": "fa 2 mesos",
+     "vistes": "21.312 visualitzacions",
+     "descripcio": "Formación para Empresas: https://ivanalsigo.com/formacion-empresas Únete a más de 150.000 profesionales formados con ..."
+    },
+    {
+     "id": "-AnvTNlA5g4",
+     "titol": "Crea un agente de IA con Copilot que genera informes automáticamente",
+     "canal": "Ivan AlsiGo",
+     "canalUrl": "https://www.youtube.com/@ivanalsigo",
+     "canalId": "UCuanhjGrNOU7LCJyaCljWxw",
+     "verificat": false,
+     "durada": "15:36",
+     "publicat": "fa 8 mesos",
+     "vistes": "81.616 visualitzacions",
+     "descripcio": "Únete a más de 100.000 profesionales formados con nuestros programas: https://ivanalsigo.com Crear informes siempre con la ..."
+    },
+    {
+     "id": "O5c4CDHKSnQ",
+     "titol": "How to Build an AI Agent That Fixes Your Broken Data Pipelines",
+     "canal": "MotherDuck",
+     "canalUrl": "https://www.youtube.com/@motherduckdb",
+     "canalId": "UCC0AT6XjO_ebWIifTDp5REg",
+     "verificat": false,
+     "durada": "12:30",
+     "publicat": "fa 18 h",
+     "vistes": "235 visualitzacions",
+     "descripcio": "Start using the AI datateam with MotherDuck : https://hubs.la/Q02QnFR40 Fixing broken dashboards and leaky pipelines eats a lot ..."
+    },
+    {
+     "id": "cTOwF5mcsws",
+     "titol": "I Gave My AI Coding Agent Its Own Computer",
+     "canal": "Du’An Lightfoot",
+     "canalUrl": "https://www.youtube.com/@LabEveryday",
+     "canalId": "UCeXMAP0cZ-VZ0VHX9ZV2Abw",
+     "verificat": false,
+     "durada": "19:29",
+     "publicat": "fa 17 h",
+     "vistes": "363 visualitzacions",
+     "descripcio": "Sponsored by Coder. Try Coder Agents: https://fandf.co/3VWweSv If a coding agent runs on your laptop, it can reach everything ..."
+    },
+    {
+     "id": "Yg9HnzF84H8",
+     "titol": "La próxima ola de IA: agentes múltiples autónomos para la automatización empresarial",
+     "canal": "Bridge 2 Success",
+     "canalUrl": "https://www.youtube.com/@bridge_2_success",
+     "canalId": "UClIMg8ZLrGmpsL1SDOD0ENg",
+     "verificat": false,
+     "durada": "3:29",
+     "publicat": "fa 1 any",
+     "vistes": "128 visualitzacions",
+     "descripcio": "En este video, demostramos un sistema de IA multiagente real diseñado para la monitorización automatizada, la creación de ..."
+    },
+    {
+     "id": "CoYAeFlXcc4",
+     "titol": "Creé un Equipo de Agentes de IA en 8 Minutos (Claude Code)",
+     "canal": "jonyl",
+     "canalUrl": "https://www.youtube.com/@jonyl6940",
+     "canalId": "UCa7Z4ya1yY1YZjXLIdYG1tA",
+     "verificat": false,
+     "durada": "7:55",
+     "publicat": "fa 9 mesos",
+     "vistes": "92.095 visualitzacions",
+     "descripcio": "Te imaginas tener un Analista de Datos, un Experto en SEO y un Community Manager trabajando para ti 24/7 sin pagar sueldos?"
+    },
+    {
+     "id": "2MYLJavzWps",
+     "titol": "Deja de Crear Agentes de IA, Haz ESTO en su Lugar",
+     "canal": "Juan Gabriel Gomila",
+     "canalUrl": "https://www.youtube.com/@JuanGabrielGomila",
+     "canalId": "UCMUxXNYrVCv6-bQakhomvBg",
+     "verificat": false,
+     "durada": "17:46",
+     "publicat": "fa 6 mesos",
+     "vistes": "496.967 visualitzacions",
+     "descripcio": "Repositorio de las skills del vídeo: https://github.com/joanby/geo-seo-claude ✓ Tutorial completo de cómo crear tu primera SKILL: ..."
+    },
+    {
+     "id": "UaldIZQ3XEU",
+     "titol": "Soporte informático por WhatsApp: un agente virtual con IA para trabajadores de campo y de primer...",
+     "canal": "InvGate",
+     "canalUrl": "https://www.youtube.com/@InvGate",
+     "canalId": "UC9dZWR9_k5Tj_GkpCtnFBGQ",
+     "verificat": false,
+     "durada": "3:10",
+     "publicat": "fa 18 h",
+     "vistes": "15 visualitzacions",
+     "descripcio": "Comienza una prueba gratuita de InvGate Service Management: https://tinyurl.com/ej69h3kt Implementa un agente virtual con IA ..."
+    }
+   ]
+  },
   {
    "objectiu": "empresa:sebastian-prat-flexxible-agents-d-ia-que-arreglen-sols-les-incidencies",
    "consulta": "Flexxible agentes IA incidencias informáticas",
