@@ -2,6 +2,18 @@
 
 Aquest repositori publica `inteligencia-artificial.cat`. El directori públic és `public/` i es desplega automàticament a Hostinger per FTP quan hi ha un push a `main` (workflow `desplega.yml`).
 
+## ENCÀRREC PUNTUAL — Notícies de la captura d'en Rafael (lot de les 18.05 del 22.12.2026)
+
+**Petició d'en Rafael (22.12.2026, 16.47 h):** que surtin al lot de les **18.05 d'avui, dt 22.12.2026**, les notícies en castellà d'una captura seva (El País, Público, CNN en Español i Diario AS). Comprovat a l'arxiu a les 16.50 h: una és nova, dues reprenen un fet ja publicat i només poden sortir amb un angle nou, i una és un duplicat. Totes en català, amb titular propi (no traduït) i l'enllaç a la font dins del cos; verifica cada dada a la font abans d'escriure-la.
+
+1. **CNN en Español, 21.12 — «Los bancos "corren contra reloj" para proteger tu dinero de los ciberataques impulsados por la inteligencia artificial». NOVA.** Original en anglès de Matt Egan (CNN), llegible a https://finance.yahoo.com/technology/ai/articles/banks-race-against-time-keep-090021247.html. Parla de la banca dels EUA: digues-ho clarament.
+2. **Público, 21.12 — «Éramos pocos y parió la IA: agentes de OpenAI se 'casan' y tienen una 'hija'…»** (https://www.publico.es/ciencias/tecnologia/eramos-pocos-pario-ia-agentes-openai-casan-hija-nuevo-experimento.html). El fet ja es va publicar ahir (`openai-atura-model-intern-eim1-agents-objectius-propis`). Escriu-la com a **ACTUALITZACIÓ** amb el que és nou: la lectura dels experts que recull Público, Carles Sierra (IIIA-CSIC), Nuria Oliver (ELLIS Alacant) i Juan Pavón (UCM), que ho atribueixen al disseny de l'entorn i a la memòria compartida, no a «desitjos» dels agents. El fet, resumit en poques línies i enllaçat a la peça d'ahir. Mira també si OpenAI ja ha tret l'informe complet.
+3. **El País, 22.12 — «Una nueva era para la ciencia (y para el empleo): la IA plantea las conjeturas y los humanos tendrán que comprobarlas».** No se n'ha pogut trobar l'adreça directa ni llegir el text: busca'l. Pel titular sembla que parteix de Claude Conjectures, ja publicat el 18.12 (`anthropic-claude-conjectures-hipotesis-biologia`): no en repeteixis l'anunci; l'angle és què canvia en la feina dels científics. 🛑 Si no pots llegir l'article, no li atribueixis res: fes la peça amb altres fonts que sí que hagis llegit sobre aquest mateix angle. Si no en trobes cap amb contingut nou, no la publiquis i digues-ho al resum. No compta per a la quota de ciència.
+4. **Diario AS, 21.12 — centres comercials que analitzen els moviments dels clients amb càmeres i IA. NO la publiquis:** és el mateix fet que `urw-centres-comercials-ia-segueix-roba-clients-lloguers` (15.12.2026).
+
+- Ocupen fins a 3 de les 5 places del feed; les altres 2 són les de ciència (criteri **d**). No passis de 5.
+- **La sessió que les publiqui ha de treure aquesta secció** del `CLAUDE.md` en el mateix commit. Si el lot de les 18.05 falla, les recull el de les 06.05 del 23.12. Caduca el 24.12.2026.
+
 ## Flux editorial vigent (des del 17.07.2026)
 
 **Les sessions editorials NO escriuen mai directament `public/news.js`, `public/radar.js`, `public/analysis.js`, `public/reflection.js`, `public/daily-image.js`, `public/reflexio-diaria.js` ni `public/reflexions-arxiu.js`.** Aquests fitxers els genera el Content Hub (GitHub Actions) després de validar el contingut.
