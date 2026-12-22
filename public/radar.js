@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Catalunya",
+    "category": "IA I SOCIETAT",
+    "date": "22.12.2026",
+    "title": "L'IREC prova amb l'Hospital Germans Trias una IA per gastar menys energia en climatització",
+    "summary": "El projecte GEOPTIC analitza les dades de calefacció i refrigeració de l'hospital de Badalona i, en simulacions i proves de laboratori, redueix fins a un 90% l'energia per distribuir l'aigua.",
+    "detail": "Els hospitals són dels edificis que més energia consumeixen: funcionen tot el dia, tot l'any, i han de mantenir unes condicions de temperatura i qualitat de l'aire molt estrictes. Una part important d'aquesta factura se l'emporten la calefacció i la refrigeració, amb xarxes de canonades i bombes que mouen l'aigua per tot l'edifici.\n\nEl projecte GEOPTIC, en què participen l'Institut de Recerca en Energia de Catalunya (IREC), l'empresa d'enginyeria i eficiència energètica PACI Global i l'Hospital Universitari Germans Trias i Pujol de Badalona, fa servir eines d'aprenentatge automàtic per analitzar les dades reals de funcionament de la climatització de l'hospital, ajustar-ne el funcionament i detectar anomalies abans que es converteixin en avaries. L'equip, amb l'investigador de l'IREC Ivan Bellanco i l'enginyer de PACI Global Iu Perramon, ha combinat aquestes dades amb una rèplica a escala del sistema de l'hospital muntada al laboratori SEILAB de l'IREC.\n\nSegons els resultats de les simulacions i de les proves de laboratori, les estratègies d'optimització reduirien al voltant d'un 90% l'energia necessària per distribuir l'aigua, comparat amb un escenari sense optimitzar, i més d'un 70% l'electricitat de les bombes de circulació respecte de bombes de cabal fix. A més de l'estalvi, la detecció precoç d'anomalies permetria un manteniment predictiu, és a dir, avançar-se a les avaries en lloc de reparar-les quan ja han passat, cosa especialment important en un hospital.\n\nDe moment, però, són resultats de simulació i de laboratori, no d'una instal·lació en funcionament, i no s'han publicat en cap revista científica. Els impulsors expliquen que cal una segona fase per construir un prototip i provar-lo en instal·lacions reals, i que la idea és aplicar l'eina després a altres edificis grans, indústries i infraestructures.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.cat/ca/societat/intelligencia-artificial-pot-ajudar-reduir-consum-energetic-climatitzacio-hospitals_1743342_102.html",
+    "image": "./assets/irec-germans-trias-ia-climatitzacio-hospital-20261222.jpg",
+    "slug": "irec-germans-trias-ia-climatitzacio-hospital"
+  },
+  {
     "place": "Lleida",
     "category": "IA I SOCIETAT",
     "date": "22.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://valenciaplaza.com/valenciaplaza/bolsas/las-valencianas-substrate-ai-cotizada-de-bme-growth-y-nextbit-impulsada-por-lanzadera-se-alian",
     "image": "./assets/substrate-ai-nextbit-valencia-servidors-ia-20261220.jpg",
     "slug": "substrate-ai-nextbit-valencia-servidors-ia"
-  },
-  {
-    "place": "Catalunya",
-    "category": "IA I SOCIETAT",
-    "date": "19.12.2026",
-    "title": "Catalunya ja té un assistent d'IA al WhatsApp que ajuda a detectar estafes",
-    "summary": "L'Agència de Ciberseguretat de Catalunya posa en marxa un servei on es pot enviar un missatge, un enllaç o una captura de pantalla sospitosos perquè la IA en valori el risc i digui què cal fer.",
-    "detail": "Les estafes digitals ja són el segon delicte més denunciat a Catalunya, després dels furts, amb una mitjana d'unes 80.000 denúncies l'any. Entre el gener i l'agost del 2026 se'n van registrar 53.577, amb un impacte econòmic de 103 milions d'euros, i des del començament del 2024 n'hi ha hagut més de 200.000 víctimes. A l'octubre, el Govern va aprovar el Pla estratègic contra les ciberestafes 2026-2028, que preveia aquest assistent, però aleshores encara s'havia de desenvolupar.\n\nAra ja funciona. L'Agència de Ciberseguretat de Catalunya ha posat en marxa un assistent basat en IA al qual es poden enviar missatges de text, enllaços sospitosos o captures de pantalla de correus, xats de WhatsApp o ofertes en línia. El sistema hi busca indicis de frau i respon amb una valoració del risc i els passos recomanats. N'hi ha prou d'obrir una conversa de WhatsApp amb el número 667 175 567, i també s'hi pot accedir des del web de l'Agència. Abans d'analitzar cada consulta, el sistema elimina les dades personals, i quan rep adreces web, dominis, adreces IP o de correu les contrasta amb fonts d'informació sobre amenaces conegudes.\n\nEl servei és rellevant perquè porta el consell de seguretat al lloc i al moment on es produeix l'engany: just quan algú dubta si ha de clicar un enllaç o pagar. Si l'assistent detecta una amenaça que no coneixia, l'Agència la pot compartir amb la resta d'organismes de ciberseguretat, i a les víctimes les orienta perquè presentin denúncia als Mossos d'Esquadra, guardin les proves i n'informin l'Agència. El pla també inclou una comissaria virtual per denunciar les estafes en línia.\n\nL'assistent no substitueix la prudència ni la denúncia: és una ajuda per valorar un risc, no una garantia que un missatge sigui segur, i les estafes fetes amb IA canvien de forma molt de pressa. Ni el web oficial ni la informació publicada no detallen en quines llengües respon, quin model d'IA fa servir ni qui el gestiona tècnicament, i encara no hi ha dades sobre quantes consultes atén ni amb quina precisió encerta els fraus.",
-    "source": "El Nacional",
-    "url": "https://www.elnacional.cat/ca/societat/whatsapp-detectar-estafes-envia-li-missatge-sospitos-ia-ajuda-descobrir-si-es-no-frau_1742562_102.html",
-    "image": "./assets/catalunya-assistent-ia-whatsapp-detectar-estafes-20261219.jpg",
-    "slug": "catalunya-assistent-ia-whatsapp-detectar-estafes"
   }
 ];
