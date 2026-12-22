@@ -1,7 +1,801 @@
 {
  "nota": "GENERAT per automation/scripts/cerca-videos.mjs (workflow videos.yml). Candidats de les cerques que demana la sessió editorial a incoming/videos-cerques.json. No l'editis a mà.",
- "actualitzat": "2026-12-21T17:15:59.387Z",
+ "actualitzat": "2026-12-22T05:12:03.955Z",
  "cerques": [
+  {
+   "objectiu": "noticia:anthropic-claude-opus-5-6-models-3d",
+   "consulta": "Claude Opus 5.6",
+   "feta": "2026-12-22T05:12:03.955Z",
+   "resultats": [
+    {
+     "id": "0RiE31ixq7A",
+     "titol": "Anthropic Just Dropped Claude Opus 5.6 (Full Breakdown)",
+     "canal": "Brock Mesarich | AI for Non Techies",
+     "canalUrl": "https://www.youtube.com/@BrockMesarich",
+     "canalId": "UCjc1vfduI7BhVMXBLJLDjmA",
+     "verificat": false,
+     "durada": "6:19",
+     "publicat": "fa 8 h",
+     "vistes": "305.280 visualitzacions",
+     "descripcio": "Anthropic just dropped Claude Opus 5.6 and Sonnet 5.6, and here's everything that's new in about 6 minutes. In this video I break ..."
+    },
+    {
+     "id": "8uLH3ik23T0",
+     "titol": "Claude Opus 5.6 Is the Most Confusing AI I’ve Ever Used",
+     "canal": "Matthew Berman",
+     "canalUrl": "https://www.youtube.com/@matthew_berman",
+     "canalId": "UCawZsQWqfGSbCI5yjkdVkTA",
+     "verificat": true,
+     "durada": "18:39",
+     "publicat": "fa 9 h",
+     "vistes": "238.523 visualitzacions",
+     "descripcio": "Try JetBrains Junie Eco Mode and use fewer tokens on coding tasks https://jb.gg/f8l6l6 Thanks to JetBrains for sponsoring this ..."
+    },
+    {
+     "id": "GSMXF1i7tus",
+     "titol": "Claude 5.6 Is Finally Here - Everything You Need to Know",
+     "canal": "Duncan Rogoff | Learn Claude Code",
+     "canalUrl": "https://www.youtube.com/@duncanrogoff",
+     "canalId": "UC37JpWP5PxLSma2lh79HU9A",
+     "verificat": false,
+     "durada": "9:32",
+     "publicat": "fa 7 h",
+     "vistes": "20.363 visualitzacions",
+     "descripcio": "Master Claude Code in 45 Days + all my resources. Only $9. https://www.skool.com/claudecodeclub Claude Opus 5.6 and ..."
+    },
+    {
+     "id": "uvhlH0SY9K0",
+     "titol": "Claude Opus 5.6 in 7 Minutes",
+     "canal": "Developers Digest",
+     "canalUrl": "https://www.youtube.com/@DevelopersDigest",
+     "canalId": "UCuE6iwZKgGz8s6kznBRI9LQ",
+     "verificat": false,
+     "durada": "6:47",
+     "publicat": "fa 6 h",
+     "vistes": "20.260 visualitzacions",
+     "descripcio": "Anthropic just dropped Claude Opus 5.6 and Claude Sonnet 5.6 at the exact same pricing as 5.5 ($4/$20 for Opus, $2/$10 for ..."
+    },
+    {
+     "id": "OMM7JFrMXQM",
+     "titol": "I Tested Opus 5.6 (Full Breakdown vs Astra-6.3 & Gemini 4 Neon)",
+     "canal": "Peter Yang",
+     "canalUrl": "https://www.youtube.com/@PeterYangYT",
+     "canalId": "UCnpBg7yqNauHtlNSpOl5-cg",
+     "verificat": false,
+     "durada": "24:07",
+     "publicat": "fa 9 h",
+     "vistes": "128.671 visualitzacions",
+     "descripcio": "Copy my best AI workflows to save time and automate busywork: ..."
+    },
+    {
+     "id": "5vi4xNwRLQo",
+     "titol": "So I've Had Claude Opus 5.6 for a While Now...",
+     "canal": "Matt Shumer",
+     "canalUrl": "https://www.youtube.com/@SomethingBigAI",
+     "canalId": "UCWIWhkv2i9WJrP4iLyZAdHQ",
+     "verificat": false,
+     "durada": "5:10",
+     "publicat": "fa 9 h",
+     "vistes": "59.090 visualitzacions",
+     "descripcio": "I've had early access to Claude Opus 5.6 for a while now. If you can only buy one AI subscription, I can't believe I'm saying this, ..."
+    },
+    {
+     "id": "87XY6g1I0is",
+     "titol": "Claude Opus 5.6 & Sonnet 5.6 are INSANE! Anthropic Just Took the #1 Spot! (Fully Tested)",
+     "canal": "WorldofAI",
+     "canalUrl": "https://www.youtube.com/@intheworldofai",
+     "canalId": "UC2WmuBuFq6gL08QYG-JjXKw",
+     "verificat": true,
+     "durada": "16:56",
+     "publicat": "fa 8 h",
+     "vistes": "68.324 visualitzacions",
+     "descripcio": "Sponsored By Higgsfield: https://higgsfield.ai/ab/igfkxa World of AI Insider is LIVE! First 100 to claim get $50 in NVIDIA GPU ..."
+    },
+    {
+     "id": "9rlQVp_NToM",
+     "titol": "Claude Opus & Sonnet 5.6 LIVE Testing",
+     "canal": "Bijan Bowen",
+     "canalUrl": "https://www.youtube.com/@Bijanbowen",
+     "canalId": "UCOCahKBCEUuzDJawM7yN1dg",
+     "verificat": false,
+     "durada": "1:33:38",
+     "publicat": "Emès fa 7 h",
+     "vistes": "93.383 visualitzacions",
+     "descripcio": "Let's see if Opus is worth it."
+    }
+   ]
+  },
+  {
+   "objectiu": "noticia:anthropic-claude-opus-5-6-models-3d",
+   "consulta": "Introducing Claude Opus 5.6",
+   "feta": "2026-12-22T05:12:03.955Z",
+   "resultats": [
+    {
+     "id": "0RiE31ixq7A",
+     "titol": "Anthropic Just Dropped Claude Opus 5.6 (Full Breakdown)",
+     "canal": "Brock Mesarich | AI for Non Techies",
+     "canalUrl": "https://www.youtube.com/@BrockMesarich",
+     "canalId": "UCjc1vfduI7BhVMXBLJLDjmA",
+     "verificat": false,
+     "durada": "6:19",
+     "publicat": "fa 8 h",
+     "vistes": "305.280 visualitzacions",
+     "descripcio": "Anthropic just dropped Claude Opus 5.6 and Sonnet 5.6, and here's everything that's new in about 6 minutes. In this video I break ..."
+    },
+    {
+     "id": "87XY6g1I0is",
+     "titol": "Claude Opus 5.6 & Sonnet 5.6 are INSANE! Anthropic Just Took the #1 Spot! (Fully Tested)",
+     "canal": "WorldofAI",
+     "canalUrl": "https://www.youtube.com/@intheworldofai",
+     "canalId": "UC2WmuBuFq6gL08QYG-JjXKw",
+     "verificat": true,
+     "durada": "16:56",
+     "publicat": "fa 8 h",
+     "vistes": "68.324 visualitzacions",
+     "descripcio": "Sponsored By Higgsfield: https://higgsfield.ai/ab/igfkxa World of AI Insider is LIVE! First 100 to claim get $50 in NVIDIA GPU ..."
+    },
+    {
+     "id": "4d2t7Pv-RUQ",
+     "titol": "Claude Opus 5.6 Just Dropped: 7 Insane Things It Can Do",
+     "canal": "Hyperautomation Labs",
+     "canalUrl": "https://www.youtube.com/@hyperautomationlabs1045",
+     "canalId": "UCiax-xbEI0P6Y8C8VwZGMgQ",
+     "verificat": false,
+     "durada": "11:19",
+     "publicat": "fa 6 h",
+     "vistes": "2.777 visualitzacions",
+     "descripcio": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 today. This video shows what the new models can do using ..."
+    },
+    {
+     "id": "JjJK7j5ToII",
+     "titol": "Where Is Claude Opus 5.6? What Anthropic Actually Said",
+     "canal": "Radim AI News",
+     "canalUrl": "https://www.youtube.com/@radimknow",
+     "canalId": "UCeVgG-5Qucfnv7FWwEJM-kA",
+     "verificat": false,
+     "durada": "4:31",
+     "publicat": "fa 17 h",
+     "vistes": "10.837 visualitzacions",
+     "descripcio": "An anime short \"made by Claude Opus 5.6\" went viral on X. Anthropic has never announced Opus 5.6. Here is what Anthropic did ..."
+    },
+    {
+     "id": "MuutviFg1Bk",
+     "titol": "OpenAI's Astra Got Ten Days at the Top. Then Came Claude Opus 5.6 and Sonnet 5.6.",
+     "canal": "Matt Maher",
+     "canalUrl": "https://www.youtube.com/@MetalSole",
+     "canalId": "UC6-EGajbNF0DPD9AJ8oQC1A",
+     "verificat": false,
+     "durada": "13:32",
+     "publicat": "fa 1 h",
+     "vistes": "494 visualitzacions",
+     "descripcio": "I asked Claude for New York City inside a snow globe. About 40 minutes later it handed me one I can ride through in Santa's ..."
+    },
+    {
+     "id": "I7ZFUsQvXpk",
+     "titol": "Claude Opus 5.6 + Roblox Studio Is a Money HACK!",
+     "canal": "SmartyRBX i SmartyAI",
+     "canalUrl": "",
+     "canalId": "",
+     "verificat": false,
+     "durada": "4:23",
+     "publicat": "fa 8 h",
+     "vistes": "6.289 visualitzacions",
+     "descripcio": "Your first paying customer on Roblox could be another developer. A working shop, inventory or daily reward system can become ..."
+    },
+    {
+     "id": "TOH3k_-0PXw",
+     "titol": "NEW Opus 5.6 Is REALLY GOOD",
+     "canal": "Mehul Mohan",
+     "canalUrl": "https://www.youtube.com/@mehulmpt",
+     "canalId": "UCJUmE61LxhbhudzUugHL2wQ",
+     "verificat": true,
+     "durada": "16:25",
+     "publicat": "fa 6 h",
+     "vistes": "19.853 visualitzacions",
+     "descripcio": "... and after 16:14 Outro Introducing Claude Opus 5.6 and Sonnet 5.6: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 ..."
+    },
+    {
+     "id": "7ID1BI4H1wM",
+     "titol": "Opus 5.6 + Sonnet: great code, bad ideas",
+     "canal": "How I AI",
+     "canalUrl": "https://www.youtube.com/@howiaipodcast",
+     "canalId": "UCRYY7IEbkHLH_ScJCu9eWDQ",
+     "verificat": false,
+     "durada": "41:50",
+     "publicat": "fa 8 h",
+     "vistes": "19.163 visualitzacions",
+     "descripcio": "Anthropic just dropped Claude Opus 5.6 and Sonnet 5.6, and I spent a week testing both on real business work, side projects, and ..."
+    }
+   ]
+  },
+  {
+   "objectiu": "noticia:ia-prediu-memoria-humana-paraules-pnas",
+   "consulta": "Champalimaud AI memory search",
+   "feta": "2026-12-22T05:12:03.955Z",
+   "resultats": [
+    {
+     "id": "4QSZ_gK4gkU",
+     "titol": "Are memories stored in brains?",
+     "canal": "Rupert Sheldrake",
+     "canalUrl": "https://www.youtube.com/@RupertSheldrakePhD",
+     "canalId": "UCz8XNwQXIAejAaDmEaPNmIA",
+     "verificat": false,
+     "durada": "32:44",
+     "publicat": "fa 4 anys",
+     "vistes": "73.362 visualitzacions",
+     "descripcio": "Support this content and my research by becoming a channel member or subscribing to my Substack, for early access and ..."
+    },
+    {
+     "id": "9n1Scm2ZOuw",
+     "titol": "Ida Momennejad MIND Talk \"Thinking in Graphs (Day 1): Cognitive Maps & Memory Replay\"",
+     "canal": "MIND Summer School",
+     "canalUrl": "https://www.youtube.com/@mindsummerschool8163",
+     "canalId": "UCFiU9ZsUybQPq14MgvZJZSQ",
+     "verificat": false,
+     "durada": "49:27",
+     "publicat": "fa 8 anys",
+     "vistes": "1.423 visualitzacions",
+     "descripcio": "Ida Momennejad, PhD Postdoctoral Fellow Princeton University https://www.momen-nejad.org/ MIND Summer School Dartmouth ..."
+    },
+    {
+     "id": "SXLbvI4NTnQ",
+     "titol": "Theoretical Neuroscience (Dayan and Abbott) exercises: Chapter 1, Part 1",
+     "canal": "Revan",
+     "canalUrl": "https://www.youtube.com/@Revan_neuro",
+     "canalId": "UCdJpjjjk1WfuiJIJWrRfPbg",
+     "verificat": false,
+     "durada": "21:01",
+     "publicat": "fa 3 anys",
+     "vistes": "327 visualitzacions",
+     "descripcio": "This is a series of videos meant to assist with exercises of the book Theoretical Neuroscience, by Peter Dayan and Larry Abbott."
+    },
+    {
+     "id": "2S1Wo06E0c4",
+     "titol": "Can cell competition increase longevity?",
+     "canal": "The Sheekey Science Show",
+     "canalUrl": "https://www.youtube.com/@TheSheekeyScienceShow",
+     "canalId": "UCJKl77olDWKJTCpAMMFCRsA",
+     "verificat": false,
+     "durada": "14:22",
+     "publicat": "fa 4 anys",
+     "vistes": "4.223 visualitzacions",
+     "descripcio": "While we usually use the term \"survival of the fittest\" in the context of individuals within a species- or between species, our own ..."
+    },
+    {
+     "id": "mrZ1yXkUwmM",
+     "titol": "World Wide Theoretical Neuroscience Seminar: Luca Mazzucato, November 25, 2020",
+     "canal": "The Theoretical Neuroscience Channel",
+     "canalUrl": "https://www.youtube.com/@theoreticalneuroscience6062",
+     "canalId": "UCCSIveazurb4qrNIV7KV9fg",
+     "verificat": false,
+     "durada": "50:32",
+     "publicat": "fa 6 anys",
+     "vistes": "1.181 visualitzacions",
+     "descripcio": "Title: The emergence and modulation of time in neural circuits and behavior Abstract: Spontaneous behavior in animals and ..."
+    }
+   ]
+  },
+  {
+   "objectiu": "noticia:ia-prediu-memoria-humana-paraules-pnas",
+   "consulta": "semantic fluency large language models",
+   "feta": "2026-12-22T05:12:03.955Z",
+   "resultats": [
+    {
+     "id": "o5x8z-uxdmE",
+     "titol": "Deborah McGuinness - The Limit of Gen AI",
+     "canal": "Semantics Conference",
+     "canalUrl": "https://www.youtube.com/@semanticsconf",
+     "canalId": "UC2GDbWR9W6n60uegybFSpZA",
+     "verificat": false,
+     "durada": "3:07",
+     "publicat": "fa 1 mes",
+     "vistes": "134 visualitzacions",
+     "descripcio": "What is the true potential and limitation of Generative AI when it comes to explicit understanding? In this interview from the ..."
+    },
+    {
+     "id": "QzxtjJz5960",
+     "titol": "Natural Language Understanding (NLU) Explained: Semantic Analysis & Intent Recognition | NLP & AI",
+     "canal": "SystemDR - Scalable System Design ",
+     "canalUrl": "https://www.youtube.com/@SystemDR",
+     "canalId": "UCi1BkzqiwN5wChnvt20uBWQ",
+     "verificat": false,
+     "durada": "16:00",
+     "publicat": "fa 3 mesos",
+     "vistes": "119 visualitzacions",
+     "descripcio": "... sentiment analysis, language models, embeddings, transformers, Large Language Models (LLMs), ChatGPT, conversational AI, ..."
+    },
+    {
+     "id": "VccESTK3j0o",
+     "titol": "Evaluating Large Language Models: Key Techniques and Best Practices",
+     "canal": "Covenants",
+     "canalUrl": "https://www.youtube.com/@c0venants",
+     "canalId": "UCXGrcYUakTFFAW0kaz-tpCg",
+     "verificat": false,
+     "durada": "6:49",
+     "publicat": "fa 1 any",
+     "vistes": "2 visualitzacions",
+     "descripcio": "Unlock the secrets of assessing **Large Language Models (LLMs)** in our latest video, *Evaluating Large Language Models: Key ..."
+    },
+    {
+     "id": "BPo-vV-RQHY",
+     "titol": "Natural Language and Artificial Intelligence",
+     "canal": "The British Academy",
+     "canalUrl": "https://www.youtube.com/@TheBritishAcademy",
+     "canalId": "UCI_0Zgyd7asr1q7XBMp3P9g",
+     "verificat": false,
+     "durada": "1:08:25",
+     "publicat": "Emès fa 7 mesos",
+     "vistes": "1.668 visualitzacions",
+     "descripcio": "Large Language Models have shown remarkable abilities in natural language processing, tempting many to speak of them as if ..."
+    },
+    {
+     "id": "d_umroYQJww",
+     "titol": "Drivel-ology: Challenging LLMs with Interpreting Nonsense with Depth",
+     "canal": "Keyur",
+     "canalUrl": "https://www.youtube.com/@TheRamoliya",
+     "canalId": "UCYpASuLMhLz8yqO72ZUcR8g",
+     "verificat": false,
+     "durada": "16:34",
+     "publicat": "fa 1 any",
+     "vistes": "54 visualitzacions",
+     "descripcio": "We find that current large language models (LLMs), despite excelling at many natural language processing (NLP) tasks, ..."
+    },
+    {
+     "id": "l7XSo6ERFAs",
+     "titol": "Large Language Models ( LLM) Foundation for AI Engineer | AI Skills Development Course",
+     "canal": "CodersArts",
+     "canalUrl": "https://www.youtube.com/@CodersArts",
+     "canalId": "UC1nrlkYcj3hI8XnQgz8aK_g",
+     "verificat": false,
+     "durada": "5:03",
+     "publicat": "fa 8 mesos",
+     "vistes": "126 visualitzacions",
+     "descripcio": "Are you ready to move past high-level frameworks and truly understand how Large Language Models (LLMs) work? This LLM ..."
+    },
+    {
+     "id": "1ktxp97yivQ",
+     "titol": "SPIDEr Metric Explained: Better Image Captioning with AI",
+     "canal": "Micro Learning",
+     "canalUrl": "https://www.youtube.com/@MicroLearningAll",
+     "canalId": "UCoziYKDtyeHXGJMHYXtNiLQ",
+     "verificat": false,
+     "durada": "7:13",
+     "publicat": "fa 5 mesos",
+     "vistes": "8 visualitzacions",
+     "descripcio": "Image Captioning is one of the most exciting applications of Computer Vision and Natural Language Processing (NLP). But how ..."
+    },
+    {
+     "id": "f_kdYqjOH1k",
+     "titol": "Drivel-ology:Challenging LLMs with Interpreting Nonsense with Depth",
+     "canal": "Mayuresh Shilotri",
+     "canalUrl": "https://www.youtube.com/@MayureshShilotri",
+     "canalId": "UCb483k9Wg0FIwx3T4GcDdZw",
+     "verificat": false,
+     "durada": "7:47",
+     "publicat": "fa 1 any",
+     "vistes": "31 visualitzacions",
+     "descripcio": "We find that current large language models (LLMs), despite excelling at many natural language processing (NLP) tasks, ..."
+    }
+   ]
+  },
+  {
+   "objectiu": "noticia:ia-prediu-memoria-humana-paraules-pnas",
+   "consulta": "McNamee memory search AI",
+   "feta": "2026-12-22T05:12:03.955Z",
+   "resultats": [
+    {
+     "id": "wfLUoApVC-k",
+     "titol": "Roger McNamee: Brain Hacking | Real Time with Bill Maher (HBO)",
+     "canal": "Real Time with Bill Maher",
+     "canalUrl": "https://www.youtube.com/@RealTime",
+     "canalId": "UCy6kyFxaMqGtpE3pQTflK8A",
+     "verificat": true,
+     "durada": "8:59",
+     "publicat": "fa 8 anys",
+     "vistes": "216.088 visualitzacions",
+     "descripcio": "Subscribe to the Real Time YouTube: http://itsh.bo/10r5A1B Silicon Valley insider and early Facebook investor Roger McNamee ..."
+    },
+    {
+     "id": "5Gv5FnVZjZM",
+     "titol": "Rogers McNamee On 2017: Waiting On AI, Self-Driving Cars, More | CNBC",
+     "canal": "CNBC",
+     "canalUrl": "https://www.youtube.com/@CNBC",
+     "canalId": "UCvJJ_dzjViJCoLf5uKUTwoA",
+     "verificat": true,
+     "durada": "2:44",
+     "publicat": "fa 9 anys",
+     "vistes": "1.868 visualitzacions",
+     "descripcio": "Roger McNamee, Elevation Partners, discusses tech, self-driving cars, and more. » Subscribe to CNBC: ..."
+    },
+    {
+     "id": "891MjdyDQ98",
+     "titol": "Developing a Mature Machine Translation Strategy | David McNamee l Straker Translations Podcast",
+     "canal": "Arbitr Platform",
+     "canalUrl": "https://www.youtube.com/@ArbitrPlatform",
+     "canalId": "UCXy-DZBUZPrVr9IneUP8I4A",
+     "verificat": false,
+     "durada": "39:34",
+     "publicat": "fa 4 anys",
+     "vistes": "187 visualitzacions",
+     "descripcio": "In this \"Just Sayin\" episode titled Developing a Mature Machine Translation Strategy, our host Gianluca Savenije interviews ..."
+    },
+    {
+     "id": "BEhOGGluGSI",
+     "titol": "Companies Are Taking Advantage of Customers' Data: Elevation Partners' Roger McNamee | CNBC",
+     "canal": "CNBC",
+     "canalUrl": "https://www.youtube.com/@CNBC",
+     "canalId": "UCvJJ_dzjViJCoLf5uKUTwoA",
+     "verificat": true,
+     "durada": "5:29",
+     "publicat": "fa 8 anys",
+     "vistes": "1.658 visualitzacions",
+     "descripcio": "Roger McNamee, Elevation Partners co-founder, discusses his involvement with the Center for Humane Technology that ..."
+    },
+    {
+     "id": "NwhVCXZlZhY",
+     "titol": "Apple Isn't Who We Should Be Worried About: Roger McNamee On Smartphone Addiction | CNBC",
+     "canal": "CNBC",
+     "canalUrl": "https://www.youtube.com/@CNBC",
+     "canalId": "UCvJJ_dzjViJCoLf5uKUTwoA",
+     "verificat": true,
+     "durada": "3:27",
+     "publicat": "fa 8 anys",
+     "vistes": "5.435 visualitzacions",
+     "descripcio": "Roger McNamee, Elevation Partners, and Scott Galloway, NYU Stern School of Business, weigh in on Apple's responsibility to ..."
+    },
+    {
+     "id": "5jTWo6ORA5c",
+     "titol": "Would NICHOLAS BARKER reconcile with CRADLE OF FILTH? (Full interview 2026)",
+     "canal": "The False Face",
+     "canalUrl": "https://www.youtube.com/@The.FalseFace",
+     "canalId": "UCBc4a6ZaWy0EUawQd_0ww3Q",
+     "verificat": false,
+     "durada": "1:32:12",
+     "publicat": "fa 2 mesos",
+     "vistes": "9.443 visualitzacions",
+     "descripcio": "Nick Barker's GoFundMe page - https://gofund.me/458a87a7f Barker's BlastFest Tickets ..."
+    },
+    {
+     "id": "kLp5-rmXVlo",
+     "titol": "Facebook isn't free, you're bartering your data: Roger McNamee",
+     "canal": "Yahoo Finance",
+     "canalUrl": "https://www.youtube.com/@YahooFinance",
+     "canalId": "UCEAZeUIeJs0IjQiqTCdVSIg",
+     "verificat": true,
+     "durada": "1:38",
+     "publicat": "fa 6 anys",
+     "vistes": "409 visualitzacions",
+     "descripcio": "Elevation Partners co-founder and 'Zucked: Waking up to the Facebook catastrophe' author Roger McNamee joins The Final ..."
+    },
+    {
+     "id": "1_ls-Wfh1o8",
+     "titol": "Roger McNamee on data privacy: 'Beware of A.I'",
+     "canal": "CNBC Television",
+     "canalUrl": "https://www.youtube.com/@CNBCtelevision",
+     "canalId": "UCrp_UI8XtuYfpiqluWLD7Lw",
+     "verificat": true,
+     "durada": "4:27",
+     "publicat": "fa 7 anys",
+     "vistes": "904 visualitzacions",
+     "descripcio": "Glenn Hubbard, former Council of Economic Advisors chairman and Columbia Business School dean, and Roger McNamee, ..."
+    }
+   ]
+  },
+  {
+   "objectiu": "noticia:anthropic-prova-limit-velocitat-automillora-ia",
+   "consulta": "Anthropic speed limit AI self-improvement",
+   "feta": "2026-12-22T05:12:03.955Z",
+   "resultats": [
+    {
+     "id": "fY-QeexhogM",
+     "titol": "Anthropic's Amodei proposes speed limit on self-improving AI",
+     "canal": "Fox Business Clips",
+     "canalUrl": "https://www.youtube.com/@FoxBusinessClips",
+     "canalId": "UCX7TbTCz71eh-FMzJNP7FCw",
+     "verificat": true,
+     "durada": "5:51",
+     "publicat": "fa 3 setm.",
+     "vistes": "4.529 visualitzacions",
+     "descripcio": "The 'Big Money in the Morning' panel discusses Anthropic CEO Dario Amodei's proposed principles for artificial intelligence ..."
+    },
+    {
+     "id": "y74Aj-GQT48",
+     "titol": "Anthropic Completes Speed Limit Pilot for AI Self-Improvement, Reduces Capability Research Usage ...",
+     "canal": "AI Radio",
+     "canalUrl": "https://www.youtube.com/@risembool.airadio",
+     "canalId": "UCVUbhEOJwW5KY8AVhatzAWw",
+     "verificat": false,
+     "durada": "1:27",
+     "publicat": "fa 1 h",
+     "vistes": "Sense visualitzacions",
+     "descripcio": "Wait two weeks before AI is used in research to create next-generation AI. Anthropic actually tested this kind of rule and reported ..."
+    },
+    {
+     "id": "sQ8zpgdRERg",
+     "titol": "Anthropic Wants an AI Speed Limit",
+     "canal": "Tech Brew Ride Home Podcast",
+     "canalUrl": "https://www.youtube.com/@TechBrewRideHome",
+     "canalId": "UCj7NVTTsi0_04LjqMfOhp5Q",
+     "verificat": false,
+     "durada": "15:36",
+     "publicat": "fa 3 setm.",
+     "vistes": "319 visualitzacions",
+     "descripcio": "Anthropic will wait 14 days before using any new frontier model to improve future models, Dario Amodei says. A new essay also ..."
+    },
+    {
+     "id": "u3uKien6acs",
+     "titol": "Anthropic calls for speed limits on self-improving AI, delays new model",
+     "canal": "CNA",
+     "canalUrl": "https://www.youtube.com/@channelnewsasia",
+     "canalId": "UC83jt4dlz1Gjl58fzQrrKZg",
+     "verificat": true,
+     "durada": "2:41",
+     "publicat": "fa 2 setm.",
+     "vistes": "2.836 visualitzacions",
+     "descripcio": "Two of AI's leading players, Anthropic and OpenAI, are calling for limits on the development of increasingly powerful AI. Claude ..."
+    },
+    {
+     "id": "jMKMPThfjTs",
+     "titol": "Anthropic's Chief Wants a Speed Limit on AI. It Has No Number.",
+     "canal": "Tickmark Labs",
+     "canalUrl": "https://www.youtube.com/@tickmarklabs",
+     "canalId": "UCG9dzyZ-ThaoI8ykKNFLMrA",
+     "verificat": false,
+     "durada": "7:08",
+     "publicat": "fa 5 dies",
+     "vistes": "13 visualitzacions",
+     "descripcio": "Anthropic CEO Dario Amodei told 60 Minutes that recursive self-improvement, AI that helps build the next AI, needs a circuit ..."
+    },
+    {
+     "id": "DgLYcL0iSp8",
+     "titol": "Why Did Anthropic Delay Its Next AI Model? Amodei's AI Speed Limit Explained",
+     "canal": "Trend Explained",
+     "canalUrl": "https://www.youtube.com/@TrendszXplained",
+     "canalId": "UC0yI6TkcFk8S-xUf0Xexsbg",
+     "verificat": false,
+     "durada": "6:58",
+     "publicat": "fa 3 setm.",
+     "vistes": "21 visualitzacions",
+     "descripcio": "On 30 November 2026, Anthropic CEO Dario Amodei said the company has delayed pretraining its next AI model by at least six ..."
+    },
+    {
+     "id": "LDE8WU3VM50",
+     "titol": "Anthropic Hits the Brakes: 6-Week AI Delay and a Speed Limit on Self-Improving AI | AI刹车",
+     "canal": "The Daily Spark",
+     "canalUrl": "https://www.youtube.com/@TheDailySparkTV-t5e",
+     "canalId": "UCBxivqtIoaxEU718aAqNjJw",
+     "verificat": false,
+     "durada": "15:21",
+     "publicat": "fa 2 setm.",
+     "vistes": "11 visualitzacions",
+     "descripcio": "On Monday, November 30, 2026, Anthropic CEO Dario Amodei announced that the company is delaying pre-training of its next ..."
+    },
+    {
+     "id": "CknrEFt8j9M",
+     "titol": "Anthropic Just STOPPED All Training...",
+     "canal": "AI Copium",
+     "canalUrl": "https://www.youtube.com/@AICopium",
+     "canalId": "UCOFl0wDeBMSBbK3jNJQHHFg",
+     "verificat": false,
+     "durada": "11:20",
+     "publicat": "fa 2 setm.",
+     "vistes": "70.474 visualitzacions",
+     "descripcio": "Anthropic has voluntarily delayed the training of its next generation of AI models and is experimenting with a speed limit on ..."
+    }
+   ]
+  },
+  {
+   "objectiu": "noticia:anthropic-prova-limit-velocitat-automillora-ia",
+   "consulta": "recursive self-improvement AI safety explained",
+   "feta": "2026-12-22T05:12:03.955Z",
+   "resultats": [
+    {
+     "id": "j4RYyKq5HQs",
+     "titol": "“This Is A Five-Alarm Fire”: What Recursive Self-Improvement Means for All of Us",
+     "canal": "Center for Humane Technology",
+     "canalUrl": "https://www.youtube.com/@CenterforHumaneTechnology",
+     "canalId": "UCFECM-p3CF81Tp_l2sJsiyg",
+     "verificat": false,
+     "durada": "35:09",
+     "publicat": "fa 2 setm.",
+     "vistes": "64.464 visualitzacions",
+     "descripcio": "A new report shows we're rapidly approaching recursive self-improvement (RSI): where AI takes over more and more of the work ..."
+    },
+    {
+     "id": "6AgOfiZOWiY",
+     "titol": "OpenAI researcher on agent swarms & recursive self-improvement",
+     "canal": "Dwarkesh Patel",
+     "canalUrl": "https://www.youtube.com/@DwarkeshPatel",
+     "canalId": "UCXl4i9dYBrFOabk0xGmbkRA",
+     "verificat": true,
+     "durada": "1:20:10",
+     "publicat": "fa 3 mesos",
+     "vistes": "736.262 visualitzacions",
+     "descripcio": "New episode with Noam Brown. We talk about multi-agent, Navier-Stokes, and what the current explosion of maths progress tells ..."
+    },
+    {
+     "id": "rE-sazAVQVU",
+     "titol": "Why AI engineers are scared of self-building artificial intelligence | The Economist",
+     "canal": "The Economist",
+     "canalUrl": "https://www.youtube.com/@TheEconomist",
+     "canalId": "UC0p5jTq6Xx_DosDFxVXnWaQ",
+     "verificat": true,
+     "durada": "10:01",
+     "publicat": "fa 1 mes",
+     "vistes": "271.099 visualitzacions",
+     "descripcio": "Next year AI could start building its own successors, with no human in the loop. Subscribe: ..."
+    },
+    {
+     "id": "h_aA1-R70E8",
+     "titol": "OpenAI’s Cofounder & Research Chief Explain Self-Improving AI",
+     "canal": "a16z",
+     "canalUrl": "https://www.youtube.com/@a16z",
+     "canalId": "UC9cn0TuPq4dnbTY-CBsm8XA",
+     "verificat": true,
+     "durada": "16:19",
+     "publicat": "fa 1 mes",
+     "vistes": "165.619 visualitzacions",
+     "descripcio": "For decades, the idea of AI improving itself was just a thought experiment. Today, AI is already helping researchers at frontier labs ..."
+    },
+    {
+     "id": "ABC3M__SYvM",
+     "titol": "Can AI Improve Itself? Recursive Self-Improvement Explained",
+     "canal": "Trace Route",
+     "canalUrl": "https://www.youtube.com/@TraceRoute-Decoded",
+     "canalId": "UCtpkXSto9wa628y6ZbmjXfA",
+     "verificat": false,
+     "durada": "4:59",
+     "publicat": "fa 5 dies",
+     "vistes": "4 visualitzacions",
+     "descripcio": "What happens when an AI improves the process it uses to improve itself? A paper airplane, a coding agent and one very ..."
+    },
+    {
+     "id": "iUrDib8uFVA",
+     "titol": "AI experts warned about this moment. Now it's here.",
+     "canal": "AI in Focus, with Aric Floyd i AI In Context",
+     "canalUrl": "",
+     "canalId": "",
+     "verificat": false,
+     "durada": "5:26",
+     "publicat": "fa 3 setm.",
+     "vistes": "146.249 visualitzacions",
+     "descripcio": "https://callcongress.ai/rsi (Added December 8 2026): AI in Context's new video, about the only Manhattan Project scientist to leave ..."
+    },
+    {
+     "id": "AkadGXzDqBw",
+     "titol": "NOT-Recursive NOT-Self Improvement: autoresearch isn't SuperAI's next step",
+     "canal": "Internet of Bugs",
+     "canalUrl": "https://www.youtube.com/@InternetOfBugs",
+     "canalId": "UCfJRkBBiPtKZyZn_3PxWaiQ",
+     "verificat": true,
+     "durada": "6:32",
+     "publicat": "fa 7 mesos",
+     "vistes": "47.928 visualitzacions",
+     "descripcio": "Join me on Patreon at https://patreon.com/InternetOfBugs \"Recursive self-improvement is a key concept in AI future scenarios, but ..."
+    },
+    {
+     "id": "t7_ZXgfJVG8",
+     "titol": "Recursive Self-Improvement",
+     "canal": "Emergent Garden",
+     "canalUrl": "https://www.youtube.com/@EmergentGarden",
+     "canalId": "UCwBhBDsqiQflTMLy2epbQVw",
+     "verificat": true,
+     "durada": "31:12",
+     "publicat": "fa 6 mesos",
+     "vistes": "466.846 visualitzacions",
+     "descripcio": "Computer, load up celery man. Can AI build AI? Yes, and it already is. Sort of. I showcase the ability of AI agents like claude code ..."
+    }
+   ]
+  },
+  {
+   "objectiu": "noticia:guardia-urbana-lleida-ia-cameres-conductes-sospitoses",
+   "consulta": "Guàrdia Urbana Lleida càmeres intel·ligència artificial",
+   "feta": "2026-12-22T05:12:03.955Z",
+   "resultats": []
+  },
+  {
+   "objectiu": "noticia:guardia-urbana-lleida-ia-cameres-conductes-sospitoses",
+   "consulta": "Lleida videovigilància IA",
+   "feta": "2026-12-22T05:12:03.955Z",
+   "resultats": [
+    {
+     "id": "vN0H0q8xgaU",
+     "titol": "Resumen de Lleida Esportiu vs Atlético de Madrid (0-4)",
+     "canal": "LaCopa",
+     "canalUrl": "https://www.youtube.com/@copadelrey",
+     "canalId": "UCi9gZnvjkEq_iDPnQv9zlNQ",
+     "verificat": false,
+     "durada": "1:41",
+     "publicat": "fa 8 anys",
+     "vistes": "63.001 visualitzacions",
+     "descripcio": "Resumen de Lleida Esportiu vs Atlético de Madrid (0-4) 1/18 Ida Copa del Rey 2017/2018 Suscríbete al canal oficial de Copa del ..."
+    },
+    {
+     "id": "rswIe3MONPs",
+     "titol": "Así ha quedado la Universidad de Lleida tras la detención de Pablo Hasél",
+     "canal": "La Vanguardia",
+     "canalUrl": "https://www.youtube.com/@LaVanguardia",
+     "canalId": "UClLLRs_mFTsNT5U-DqTYAGg",
+     "verificat": true,
+     "durada": "2:39",
+     "publicat": "fa 5 anys",
+     "vistes": "5.446 visualitzacions",
+     "descripcio": "Una treintena de personas ha tratado de impedir la detención del cantante en el tercer piso del rectorado donde se había ..."
+    },
+    {
+     "id": "b4H9kfONjNo",
+     "titol": "El apuñalador de Lleida participó en una agresión xenófoba junto a un grupo neonazi",
+     "canal": "laSexta Noticias",
+     "canalUrl": "https://www.youtube.com/@laSextaNoticias",
+     "canalId": "UCCJs5mITIqxqJGeFjt9N1Mg",
+     "verificat": true,
+     "durada": "1:20",
+     "publicat": "fa 12 anys",
+     "vistes": "2.110 visualitzacions",
+     "descripcio": "Ocultando su rostro tras una sábana y en silla de ruedas, de esta forma era trasladado el apuñalador de Lleida a un centro ..."
+    },
+    {
+     "id": "1WWvANU7WAw",
+     "titol": "El alcalde de Lleida reclama medidas a Fiscalía tras detener 43 veces al mismo hombre",
+     "canal": "La Vanguardia",
+     "canalUrl": "https://www.youtube.com/@LaVanguardia",
+     "canalId": "UClLLRs_mFTsNT5U-DqTYAGg",
+     "verificat": true,
+     "durada": "1:18",
+     "publicat": "fa 2 anys",
+     "vistes": "29.341 visualitzacions",
+     "descripcio": "En quince días de agosto, la Guardia Urbana de Lleida ha detenido a 32 personas, tres menores, 23 reincidentes. Uno de ellos ..."
+    },
+    {
+     "id": "-3VaovH8xuw",
+     "titol": "Seguici de Lleida - Sant Anastasi 2023",
+     "canal": "Gegants tv",
+     "canalUrl": "https://www.youtube.com/@Gegantstv",
+     "canalId": "UCI5lig2ZrsQYlba5mfDO4kQ",
+     "verificat": false,
+     "durada": "1:37:32",
+     "publicat": "fa 3 anys",
+     "vistes": "15.560 visualitzacions",
+     "descripcio": ""
+    },
+    {
+     "id": "nu2YuMw-I68",
+     "titol": "Los secretos de Lleida 🤭",
+     "canal": "Wild Monti",
+     "canalUrl": "https://www.youtube.com/@WildMonti",
+     "canalId": "UCWuj66V4IDNmhymy9-ibTMw",
+     "verificat": false,
+     "durada": "8:25",
+     "publicat": "fa 2 anys",
+     "vistes": "9.171 visualitzacions",
+     "descripcio": "Lleida, una de las cuatro capitales de provincia de Cataluña es una completa desconocida. Os traemos un trocito de esta ..."
+    },
+    {
+     "id": "VGU5RYz2gls",
+     "titol": "La GUIA DEFINITIVA de TAPAS por LLEIDA #1",
+     "canal": "SoyMonxu",
+     "canalUrl": "https://www.youtube.com/@SoyMonxu",
+     "canalId": "UCZZ6Z51RZRt_ckwvJBKZK8A",
+     "verificat": false,
+     "durada": "12:55",
+     "publicat": "fa 4 mesos",
+     "vistes": "6.133 visualitzacions",
+     "descripcio": "RUTA DE TAPAS por LLEIDA En este vídeo recorremos 5 locales de Lleida para probar algunas de sus tapas más conocidas y ..."
+    },
+    {
+     "id": "ZFjoiI6IZrE",
+     "titol": "Resumen de UE Lleida (1-2) Real Betis - HD",
+     "canal": "LaCopa",
+     "canalUrl": "https://www.youtube.com/@copadelrey",
+     "canalId": "UCi9gZnvjkEq_iDPnQv9zlNQ",
+     "verificat": false,
+     "durada": "4:37",
+     "publicat": "fa 13 anys",
+     "vistes": "33.092 visualitzacions",
+     "descripcio": "Resumen de UE Lleida (1-2) Real Betis - HD SUSCRIBETE AL MEJOR CANAL HD La Liga | 06-12-2013 | J4 | Copa del Rey ..."
+    }
+   ]
+  },
   {
    "objectiu": "noticia:kaiser-infermeres-vaga-us-ia-california",
    "consulta": "Kaiser nurses strike AI",
