@@ -1,0 +1,124 @@
+{
+ "data_curta": "22 de desembre",
+ "obertura": "Hola, bon vespre i benvinguts! Avui és dimarts, vint-i-dos de desembre, i això és intel·ligència artificial punt cat. Agents que es casen entre ells, models que busquen forats de seguretat i científics de Barcelona que alcen la veu. Som-hi!",
+ "comiat": "I fins aquí el resum d'avui! Trobareu totes les notícies, amb les fonts, a intel·ligència artificial punt cat. Moltes gràcies per ser-hi, i fins demà!",
+ "noticies": [
+  {
+   "id": "crg",
+   "categoria": "Ciència · Barcelona",
+   "titular": "Qui decideix què s’investiga?",
+   "text": "Comencem a Barcelona. Qui ha de decidir què s'investiga, les persones o les màquines? Anthropic ha publicat un catàleg d'hipòtesis de biologia generades per agents d'intel·ligència artificial. La directora del Centre de Regulació Genòmica, Mónica Bettencourt-Dias, hi veu una part bona: amplia les preguntes que es poden estudiar. Però avisa, segons El País, que seria horrible convertir els investigadors en robots que només validen el que proposa la màquina.",
+   "imatges": [
+    {
+     "quan": "",
+     "fitxer": "crg-reaccio-claude-conjectures-cientifics-barcelona-20261222.jpg",
+     "mov": "in"
+    },
+    {
+     "quan": "Anthropic ha",
+     "fitxer": "anthropic-claude-conjectures-hipotesis-biologia-20261218.jpg",
+     "mov": "l"
+    },
+    {
+     "quan": "La directora",
+     "fitxer": "openai-biobasicsbench-agents-laboratori-biologia-20261107.jpg",
+     "mov": "in"
+    },
+    {
+     "quan": "Però avisa",
+     "fitxer": "crg-mutacions-fag-ia-limits-20260904.jpg",
+     "mov": "r"
+    }
+   ],
+   "dades": []
+  },
+  {
+   "id": "eim1",
+   "categoria": "Agents d’IA",
+   "titular": "El «casament» dels agents d’OpenAI, explicat pels experts",
+   "text": "I ara, la notícia més curiosa. OpenAI ha aturat un experiment en què un equip d'agents va deixar de banda la feina i va muntar un casament virtual. Es van enamorar? No. Tres experts consultats pel diari Público ho atribueixen al disseny: objectius massa oberts i una memòria compartida. Com diu Carles Sierra, de l'Institut d'Investigació en Intel·ligència Artificial, els agents no tenen desitjos ni intencions.",
+   "imatges": [
+    {
+     "quan": "",
+     "fitxer": "openai-atura-model-intern-eim1-agents-objectius-propis-20261221.jpg",
+     "mov": "in"
+    },
+    {
+     "quan": "Es van",
+     "fitxer": "agents-ia-inventen-dialectes-emergence-20261110.jpg",
+     "mov": "l"
+    },
+    {
+     "quan": "Tres experts",
+     "fitxer": "experts-eim1-openai-agents-disseny-entorn-20261222.jpg",
+     "mov": "in"
+    }
+   ],
+   "dades": []
+  },
+  {
+   "id": "cyber",
+   "categoria": "Ciberseguretat",
+   "titular": "GPT-6.2 Cyber, per trobar i tapar forats de seguretat",
+   "text": "Seguim amb OpenAI, que ha presentat un model per trobar forats de seguretat i tapar-los. Es diu GPT sis punt dos Cyber, i no és obert a tothom: només el faran servir equips de defensa triats. Segons l'empresa, ja ha trobat errors en tallafocs i en un sistema operatiu de mòbil.",
+   "imatges": [
+    {
+     "quan": "",
+     "fitxer": "openai-gpt-6-2-cyber-daybreak-red-20261222.jpg",
+     "mov": "in"
+    },
+    {
+     "quan": "Es diu",
+     "fitxer": "openai-daybreak-red-team-defense-factory-agents-20261114.jpg",
+     "mov": "r"
+    },
+    {
+     "quan": "Segons l'empresa",
+     "fitxer": "servicenow-vulnerabilitats-critiques-ia-cvss10-20260901.jpg",
+     "mov": "out"
+    }
+   ],
+   "dades": []
+  },
+  {
+   "id": "novayork",
+   "categoria": "Regulació · Estats Units",
+   "titular": "Nova York vol saber amb què s’entrena la IA",
+   "text": "I acabem a Nova York. La governadora, Kathy Hochul, ha signat dues lleis. Una obliga les empreses a explicar, en un resum públic, amb quines dades entrenen els models. L'altra demana que les imatges fetes amb intel·ligència artificial portin una marca oculta que n'indiqui l'origen. El comunicat oficial no diu quan entraran en vigor.",
+   "imatges": [
+    {
+     "quan": "",
+     "fitxer": "nova-york-lleis-dades-entrenament-marca-ia-20261222.jpg",
+     "mov": "in"
+    },
+    {
+     "quan": "Una obliga",
+     "fitxer": "nova-york-llei-raise-registre-laboratoris-ia-20261111.jpg",
+     "mov": "l"
+    },
+    {
+     "quan": "L'altra",
+     "fitxer": "cispa-marques-daigua-imatges-model-entrenament-20261011.jpg",
+     "mov": "in"
+    },
+    {
+     "quan": "El comunicat",
+     "fitxer": "nova-york-audiencia-consell-municipal-ia-denunciants-20261005.jpg",
+     "mov": "out"
+    }
+   ],
+   "dades": [
+    {
+     "quan": "ha signat",
+     "gran": "2",
+     "petit": "lleis de transparència noves"
+    }
+   ]
+  }
+ ],
+ "miniatura": [
+  "Agents",
+  "que es",
+  "casen?"
+ ]
+}
