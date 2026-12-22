@@ -1,8 +1,36 @@
 {
  "nota": "GENERAT per automation/scripts/recull-videos.mjs (workflow videos.yml). No l'editis a mà: per treure un vídeo, posa'n l'identificador a \"exclou\" d'automation/video-channels.json.",
- "actualitzat": "2026-12-22T13:18:50.077Z",
+ "actualitzat": "2026-12-22T17:16:19.844Z",
  "canals": 19,
  "videos": [
+  {
+   "id": "o01zmzrQq34",
+   "titol": "Els EUA aproven restringir l'exportació de xips avançats d'IA a països rivals",
+   "canal": "3CatInfo",
+   "canalId": "UCKseJ43xWvnywQzl6kYbf0g",
+   "grup": "catala",
+   "categoria": "maquinari",
+   "idioma": "ca",
+   "publicat": "2026-12-22T15:38:36.000Z",
+   "descripcio": "La mesura també busca reforçar els mecanismes de rastreig, controlar l'entrenament de tecnologia a través de la IA i pressionar els aliats de Washington perquè també limitin l'accés xinès a la tecnologia per fabricar semiconductors. Subscriu-te al canal oficial de 3CatInfo a YouTube i no et perdis l",
+   "miniatura": "/assets/videos/o01zmzrQq34.jpg"
+  },
+  {
+   "id": "J4cGF7ZmTjE",
+   "titol": "House passes bill to curb AI chip smuggling amid Nvidia probe",
+   "canal": "NBC News",
+   "canalId": "UCeY0bbntWzzVIaj2z3QigXg",
+   "canalUrl": "https://www.youtube.com/@NBCNews",
+   "grup": "relacionat",
+   "categoria": "maquinari",
+   "idioma": "en",
+   "publicat": "2026-12-22T13:18:50.077Z",
+   "descripcio": "The House of Representatives approved a sweeping package of export controls unanimously, sending it on to President Donald ...",
+   "miniatura": "/assets/videos/J4cGF7ZmTjE.jpg",
+   "noticia": "cambra-eua-aprova-llei-xips-ia-xina-331-0",
+   "noticiaTitol": "ACTUALITZACIÓ: El Congrés dels EUA aprova vetar els xips d'IA més potents a la Xina",
+   "resum": "Peça informativa de NBC News sobre l'aprovació a la Cambra de Representants del paquet de controls a l'exportació de xips d'IA, que ara passa a mans del president Trump, en el context de la investigació sobre els xips de Nvidia desviats."
+  },
   {
    "id": "u3uKien6acs",
    "titol": "Anthropic calls for speed limits on self-improving AI, delays new model",
@@ -2533,30 +2561,6 @@
    "miniatura": "/assets/videos/JlOGuapN_5k.jpg"
   },
   {
-   "id": "OMJP67YRNXc",
-   "titol": "CellGemma: Simulating how cells respond to drugs",
-   "canal": "Google DeepMind",
-   "canalId": "UCP7jMXSY2xbc3KCAE0MHQ-A",
-   "grup": "empreses",
-   "categoria": "models",
-   "idioma": "en",
-   "publicat": "2026-12-01T17:05:42.000Z",
-   "descripcio": "Taking a new drug from conception to approval can take 10 to 15 years and cost more than a billion dollars. CellGemma is an open AI model that simulates how cells respond to drugs and other biological perturbations in silico, turning months of physical trial and error into hours on a single GPU. It ",
-   "miniatura": "/assets/videos/OMJP67YRNXc.jpg"
-  },
-  {
-   "id": "R6NGpXDSfIQ",
-   "titol": "What does it take to build a datacenter for 200,000 GPUs? | Microsoft Azure and NVIDIA | Catalyst E6",
-   "canal": "Microsoft",
-   "canalId": "UCFtEEv80fQVKkD4h1PF-Xqw",
-   "grup": "empreses",
-   "categoria": "maquinari",
-   "idioma": "en",
-   "publicat": "2026-12-01T17:00:49.000Z",
-   "descripcio": "What does it take to build the infrastructure behind AI? A bold approach to datacenter design, and two industry leaders pushing the boundaries of what anyone thought possible. Microsoft and NVIDIA are co-designing the next generation of datacenters built for AI from the ground up. That means making ",
-   "miniatura": "/assets/videos/R6NGpXDSfIQ.jpg"
-  },
-  {
    "id": "06uhmzB7mAE",
    "titol": "Anthropic surt a borsa batent tots els rècords",
    "canal": "3CatInfo",
@@ -3776,22 +3780,6 @@
    "peca": "tribuna/horacio-saggion-upf-la-simplificacio-ajuda-a-superar-la-barrera-de-la",
    "pecaTitol": "Horacio Saggion (UPF): «La simplificació ajuda a superar la barrera de la complexitat lingüística»",
    "resum": "Lliçó en castellà del curs en línia de tecnologies del llenguatge humà (moocTLH) en què Horacio Saggion, de la Universitat Pompeu Fabra, presenta la simplificació automàtica de textos. És un vídeo de fa uns quants anys, anterior als grans models de llenguatge dels quals parla l'entrevista."
-  },
-  {
-   "id": "J4cGF7ZmTjE",
-   "titol": "House passes bill to curb AI chip smuggling amid Nvidia probe",
-   "canal": "NBC News",
-   "canalId": "UCeY0bbntWzzVIaj2z3QigXg",
-   "canalUrl": "https://www.youtube.com/@NBCNews",
-   "grup": "relacionat",
-   "categoria": "maquinari",
-   "idioma": "en",
-   "publicat": "2026-12-22T13:18:50.077Z",
-   "descripcio": "The House of Representatives approved a sweeping package of export controls unanimously, sending it on to President Donald ...",
-   "miniatura": "/assets/videos/J4cGF7ZmTjE.jpg",
-   "noticia": "cambra-eua-aprova-llei-xips-ia-xina-331-0",
-   "noticiaTitol": "ACTUALITZACIÓ: El Congrés dels EUA aprova vetar els xips d'IA més potents a la Xina",
-   "resum": "Peça informativa de NBC News sobre l'aprovació a la Cambra de Representants del paquet de controls a l'exportació de xips d'IA, que ara passa a mans del president Trump, en el context de la investigació sobre els xips de Nvidia desviats."
   }
  ]
 }
