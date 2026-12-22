@@ -1,8 +1,96 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-22T09:15:12.062Z",
+ "actualitzat": "2026-12-22T12:10:43.408Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "a934a154ee13",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Agentes de IA incontrolados crean su propia “hija” y organizan una boda",
+   "url": "https://www.levante-emv.com/tendencias21/2026/12/22/agentes-ia-incontrolados-crean-propia-137749194.html",
+   "publicat": "2026-12-22T12:00:39.000Z"
+  },
+  {
+   "id": "cee35536ca17",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "La IA té la solució a un dels grans drames diaris dels espanyols: decidir què menjar",
+   "url": "https://www.elnacional.cat/ca/tecnologia/ia-te-solucio-grans-drames-diaris-espanyols-decidir-menjar_1743912_102.html",
+   "publicat": "2026-12-22T11:45:00.000Z"
+  },
+  {
+   "id": "effb6165810f",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "SAP negocia la compra de Pigment por 2.800 millones para hacer frente al riesgo de la IA",
+   "url": "https://cincodias.elpais.com/companias/2026-12-22/sap-negocia-la-compra-de-pigment-por-2800-millones-para-hacer-frente-al-riesgo-de-la-ia.html",
+   "publicat": "2026-12-22T11:29:49.000Z"
+  },
+  {
+   "id": "8d74d04525a3",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Robert C. Hughes, expert en salut i benestar, alerta sobre les joguines amb IA: \"Pensa-t'ho dues vegades\"",
+   "url": "https://www.elnacional.cat/ca/tecnologia/robert-c-hughes-expert-en-salut-benestar-alerta-sobre-joguines-ia-pensa-tho-dues-vegades_1743792_102.html",
+   "publicat": "2026-12-22T10:30:00.000Z"
+  },
+  {
+   "id": "f6d54a6a0ab0",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Anthropic lanza 270 “conjeturas” biológicas creadas por IA y ofrece 100 millones de dólares para demostrarlas",
+   "url": "https://www.levante-emv.com/tendencias21/2026/12/22/anthropic-lanza-270-conjeturas-biologicas-137743098.html",
+   "publicat": "2026-12-22T10:17:42.000Z"
+  },
+  {
+   "id": "3d6aea1aaacf",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "La CNMV pide a las firmas de inversión reforzar sus defensas ante los ciberataques con IA",
+   "url": "https://cincodias.elpais.com/fondos-y-planes/2026-12-22/la-cnmv-pide-a-las-firmas-de-inversion-reforzar-sus-defensas-ante-los-ciberataques-con-ia.html",
+   "publicat": "2026-12-22T10:15:18.000Z"
+  },
+  {
+   "id": "3177c45c3085",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "OpenAI ofrece en secreto el acceso a sus modelos más potentes: la IA más peligrosa en venta por cientos de millones de dólares",
+   "url": "https://www.lavanguardia.com/neo/ia/20261222/11714660/openai-secreto-acceso-modelos-potentes-ia-peligrosa-venta.html",
+   "publicat": "2026-12-22T09:22:54.000Z"
+  },
+  {
+   "id": "c3f84bec90d8",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "El Congreso de Estados Unidos aprueba restricciones al comercio de chips en medio del escándalo de Nvidia",
+   "url": "https://elpais.com/internacional/2026-12-22/el-congreso-de-ee-uu-aprueba-restricciones-al-comercio-de-chips.html",
+   "publicat": "2026-12-22T09:12:54.000Z"
+  },
   {
    "id": "fb9721e32baa",
    "mitja": "El Periódico",
@@ -10,7 +98,7 @@
    "icona": "/assets/premsa/el-periodico.png",
    "llengua": "es",
    "ambit": "catala",
-   "titol": "El Congreso de EEUU aprueba nuevos controles a la exportación de chips tras el caso Nvidia",
+   "titol": "El Congreso de EEUU aprueba nuevos controles a la exportación de chips tras el escándalo de Nvidia",
    "url": "https://www.elperiodico.com/es/internacional/20261222/congreso-eeuu-aprueba-nuevos-controles-exportacion-chips-caso-nvidia-137736527",
    "publicat": "2026-12-22T08:23:27.000Z"
   },
@@ -2686,94 +2774,6 @@
    "titol": "Andy Burnham advierte de que un ciberataque asistido por IA podría bloquear las retiradas de efectivo de los cajeros",
    "url": "https://elpais.com/economia/2026-12-16/andy-burnham-advierte-de-que-un-ciberataque-asistido-por-ia-podria-bloquear-las-retiradas-de-efectivo-de-los-cajeros.html",
    "publicat": "2026-12-16T08:37:49.000Z"
-  },
-  {
-   "id": "39865bd1c631",
-   "mitja": "El Mundo",
-   "font": "elmundo-tec",
-   "icona": "/assets/premsa/el-mundo.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Del neuralés al gaberil: ¿está inventando la IA lenguajes misteriosos para escapar de nuestro control?",
-   "url": "https://www.elmundo.es/tecnologia/2026/12/16/6b2248c521efa05f2f8b4575.html",
-   "publicat": "2026-12-16T08:20:31.000Z"
-  },
-  {
-   "id": "a573eda9fad3",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "\"Dale a 'Enviar' cuando chasquee los dedos\": así es Skydive, la nueva función de ChatGPT que te permite controlar tu ordenador sin usar las manos",
-   "url": "https://www.elperiodico.com/es/tecnologia/20261216/skydive-chatgpt-inteligencia-artificial-control-ordenador-voz-dv-137515330",
-   "publicat": "2026-12-16T08:15:48.000Z"
-  },
-  {
-   "id": "14ebecd99f86",
-   "mitja": "Diari de Girona",
-   "font": "diaridegirona",
-   "icona": "/assets/premsa/diari-de-girona.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Ni dates importants ni terminacions en 7: aquests són els números preferits de la IA per guanyar la loteria de Nadal de 2026",
-   "url": "https://www.diaridegirona.cat/espanya-internacional/2026/12/16/numeros-preferits-ia-tocar-grossa-loteria-nadal-2026-137539535.html",
-   "publicat": "2026-12-16T07:41:43.000Z"
-  },
-  {
-   "id": "2698c5412245",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "La inteligencia artificial entra en el orden del día de los consejos de administración",
-   "url": "https://cincodias.elpais.com/legal/2026-12-16/la-inteligencia-artificial-entra-en-el-orden-del-dia-de-los-consejos-de-administracion.html",
-   "publicat": "2026-12-16T07:30:00.000Z"
-  },
-  {
-   "id": "f505d6c1162f",
-   "mitja": "El Nacional",
-   "font": "elnacional",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Així pot la IA de Claude crear un widget a la teva mida per al teu iPhone o Android",
-   "url": "https://www.elnacional.cat/ca/tecnologia/aixi-pot-ia-claude-crear-widget-teva-mida-teu-iphone-android_1740987_102.html",
-   "publicat": "2026-12-16T07:30:00.000Z"
-  },
-  {
-   "id": "c9cd8415367d",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Las claves del G-20: rechazo a una regulación global de la IA, el bloque anti Trump en su club de golf y el regreso virtual de Putin",
-   "url": "https://www.lavanguardia.com/internacional/20261216/11709700/claves-g-20-rechazo-regulacion-global-ia-bloque-anti-trump-club-golf-regreso-putin.html",
-   "publicat": "2026-12-16T06:54:30.000Z"
-  },
-  {
-   "id": "6b6e8f8e59ef",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Más ciberataques, IA y dependencia tecnológica: ¿por qué parece que Internet falla cada vez más?",
-   "url": "https://www.elperiodico.com/es/tecnologia/20261216/ciberataques-internet-falla-error-informatico-ciberseguridad-ia-137402517",
-   "publicat": "2026-12-16T05:00:38.000Z"
-  },
-  {
-   "id": "41c203351907",
-   "mitja": "Valencia Plaza",
-   "font": "valenciaplaza",
-   "icona": "/assets/premsa/valencia-plaza.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Tierra de empresas | De ropa para motoristas a tutores de IA para universidades: así emprenden los graduados de la V edición del master MSA de la UPV",
-   "url": "https://valenciaplaza.com/valenciaplaza/tierra-de-empresas/de-ropa-para-motoristas-a-tutores-de-ia-para-universidades-asi-emprenden-los-graduados-de-la-v-edicion-del-master-msa-de-la-upv",
-   "publicat": "2026-12-16T05:00:06.000Z"
   }
  ]
 }
