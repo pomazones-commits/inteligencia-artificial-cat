@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-22T05:13:00.305Z",
+  "generat": "2026-12-22T10:38:52.373Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -135,18 +135,15 @@
       "font": "wordpress",
       "emissora": "RAB Ràdio",
       "programa": "Món Digital",
-      "estat": "ok",
-      "audios": 31,
-      "sobre_ia": 2
+      "estat": "error",
+      "error": "fetch failed"
     },
     {
       "font": "wordpress",
       "emissora": "Ràdio Sant Andreu",
       "programa": "Actualitat",
-      "nom_web": "Ràdio Sant Andreu",
-      "estat": "ok",
-      "audios": 3,
-      "sobre_ia": 0
+      "estat": "error",
+      "error": "HTTP 403"
     },
     {
       "font": "wordpress",
@@ -155,7 +152,7 @@
       "nom_web": "Ràdio Capital. La ràdio de l'Empordà",
       "icona_web": "https://i0.wp.com/www.radiocapital.cat/wp-content/uploads/2014/09/cropped-logo_tune_in.png?fit=512%2C512&ssl=1",
       "estat": "ok",
-      "audios": 18,
+      "audios": 17,
       "sobre_ia": 2
     },
     {
