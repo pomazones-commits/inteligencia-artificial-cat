@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-22T10:38:52.373Z",
+  "generat": "2026-12-22T13:16:27.733Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -135,15 +135,18 @@
       "font": "wordpress",
       "emissora": "RAB Ràdio",
       "programa": "Món Digital",
-      "estat": "error",
-      "error": "fetch failed"
+      "estat": "ok",
+      "audios": 32,
+      "sobre_ia": 2
     },
     {
       "font": "wordpress",
       "emissora": "Ràdio Sant Andreu",
       "programa": "Actualitat",
-      "estat": "error",
-      "error": "HTTP 403"
+      "nom_web": "Ràdio Sant Andreu",
+      "estat": "ok",
+      "audios": 3,
+      "sobre_ia": 0
     },
     {
       "font": "wordpress",
@@ -152,7 +155,7 @@
       "nom_web": "Ràdio Capital. La ràdio de l'Empordà",
       "icona_web": "https://i0.wp.com/www.radiocapital.cat/wp-content/uploads/2014/09/cropped-logo_tune_in.png?fit=512%2C512&ssl=1",
       "estat": "ok",
-      "audios": 17,
+      "audios": 16,
       "sobre_ia": 2
     },
     {
@@ -162,7 +165,7 @@
       "nom_web": "Tarragona Ràdio - Notícies, programes i podcasts de Tarragona",
       "icona_web": "https://www.tarragonaradio.cat/wp-content/uploads/2021/02/cropped-cropped-logo-tarragona-radio-1.png",
       "estat": "ok",
-      "audios": 1,
+      "audios": 2,
       "sobre_ia": 0
     },
     {
