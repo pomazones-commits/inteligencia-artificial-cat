@@ -1,6 +1,6 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-22T12:10:43.408Z",
+ "actualitzat": "2026-12-22T13:16:28.381Z",
  "fonts": 44,
  "articles": [
   {
@@ -236,9 +236,9 @@
   },
   {
    "id": "fbb44e678b63",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
+   "mitja": "El País",
+   "font": "elpais-tec",
+   "icona": "/assets/premsa/el-pais.png",
    "llengua": "es",
    "ambit": "estatal",
    "titol": "La IA pone a trabajar a los científicos: 100 millones de dólares para investigar sus ideas",
@@ -908,6 +908,17 @@
    "titol": "El BBVA avisa a sus clientes para que no faciliten sus claves a la IA",
    "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-20/el-bbva-avisa-a-sus-clientes-para-que-no-faciliten-sus-claves-a-la-ia.html",
    "publicat": "2026-12-20T16:35:16.000Z"
+  },
+  {
+   "id": "fdf1f2e090dc",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "\"Dale a 'Enviar' cuando chasquee los dedos\": así es Skydive, la nueva función de ChatGPT que te permite controlar el ordenador sin usar las manos",
+   "url": "https://www.elperiodico.com/es/tecnologia/20261220/skydive-chatgpt-inteligencia-artificial-control-ordenador-voz-dv-137515330",
+   "publicat": "2026-12-20T12:30:00.000Z"
   },
   {
    "id": "eb40908fffd0",
@@ -2763,17 +2774,6 @@
    "titol": "Xi Jinping i Donald Trump pacten cooperar en xips després de les tensions arran de l'escàndol de Nvidia",
    "url": "https://www.apuntmedia.es/noticies/mon/presidents-xina-estats-units-xi-jinping-donald-trump-pacten-cooperar-semiconductors_1_1916165.html",
    "publicat": "2026-12-16T09:06:35.000Z"
-  },
-  {
-   "id": "d4fd0ddc8b84",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Andy Burnham advierte de que un ciberataque asistido por IA podría bloquear las retiradas de efectivo de los cajeros",
-   "url": "https://elpais.com/economia/2026-12-16/andy-burnham-advierte-de-que-un-ciberataque-asistido-por-ia-podria-bloquear-las-retiradas-de-efectivo-de-los-cajeros.html",
-   "publicat": "2026-12-16T08:37:49.000Z"
   }
  ]
 }
