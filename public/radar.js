@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Lleida",
+    "category": "IA I SOCIETAT",
+    "date": "22.12.2026",
+    "title": "La Guàrdia Urbana de Lleida fa servir la IA a les càmeres per detectar conductes sospitoses",
+    "summary": "El sistema comença amb 16 càmeres del centre i de les zones d'oci nocturn, n'arribarà a 120 i no fa reconeixement facial; són els agents qui decideixen si cal actuar.",
+    "detail": "Les càmeres de videovigilància de Lleida ja no només graven: a partir d'aquesta setmana, un programa d'intel·ligència artificial n'analitza les imatges en directe per detectar comportaments anòmals. L'alcalde, Fèlix Larrosa, i la regidora de Seguretat, Cristina Morón, el van presentar el 21 de desembre, amb representants de l'empresa que el subministra, Alphanet Security Systems.\n\nEl sistema arrenca amb 16 càmeres de l'Eix Comercial, el Centre Històric i les principals zones d'oci nocturn, la Zona Alta i Ricard Viñes, i l'Ajuntament preveu ampliar-lo a 70 en les setmanes vinents i, progressivament, fins a 120. Quan detecta una situació fora del normal, envia un avís a la sala de control de la Guàrdia Urbana, on dos agents decideixen si cal enviar-hi una patrulla. A petició dels policies, també pot buscar persones per la roba que porten, llegir matrícules i calcular el trajecte probable d'un vehicle per interceptar-lo. Segons Alphanet, durant les proves les 16 càmeres van detectar fins a 6.000 situacions anòmales.\n\nL'Ajuntament ho presenta com el pas d'una policia que reacciona a una que preveu. «L'IA avisa, però l'agent és el que acaba decidint què fer», va dir Francesc Santín, d'Alphanet, i Larrosa va voler tranquil·litzar els veïns: «Aquest sistema no és per vigilar la ciutadania». El sistema no fa reconeixement facial, perquè la llei no ho permet, i l'Ajuntament assegura que gestionarà ell mateix les dades.\n\nQueden preguntes obertes que la presentació no va resoldre: quant costa, quant de temps es guarden les imatges i amb quins criteris el programa decideix què és «sospitós», un concepte que pot acabar assenyalant més uns col·lectius que d'altres. Les 6.000 alertes de la fase de proves tampoc no diuen quantes eren fundades. El Reglament europeu d'IA classifica d'alt risc molts dels usos policials d'aquestes eines i hi exigeix supervisió humana i avaluacions d'impacte.",
+    "source": "Segre",
+    "url": "https://www.segre.com/ca/lleida/261221/guardia-urbana-lleida-comenca-utilitzar-l-ia-per-detectar-comportaments-sospitosos-i-prevenir-delictes_1435876.html",
+    "image": "./assets/guardia-urbana-lleida-ia-cameres-conductes-sospitoses-20261222.jpg",
+    "slug": "guardia-urbana-lleida-ia-cameres-conductes-sospitoses"
+  },
+  {
     "place": "Barcelona",
     "category": "IA I SOCIETAT",
     "date": "21.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.elnacional.cat/ca/societat/whatsapp-detectar-estafes-envia-li-missatge-sospitos-ia-ajuda-descobrir-si-es-no-frau_1742562_102.html",
     "image": "./assets/catalunya-assistent-ia-whatsapp-detectar-estafes-20261219.jpg",
     "slug": "catalunya-assistent-ia-whatsapp-detectar-estafes"
-  },
-  {
-    "place": "València",
-    "category": "IA I SOCIETAT",
-    "date": "19.12.2026",
-    "title": "La Generalitat Valenciana presenta Oli i Garrofó, dos models d'IA que conversen en català",
-    "summary": "Els ha fet el grup ELiRF-VRAIN de la Universitat Politècnica de València dins del projecte ValencianIA, amb la Fundació ValgrAI i vuit equips de les universitats públiques valencianes.",
-    "detail": "Les llengües amb menys parlants i menys textos a internet corren el risc de quedar en segon pla en els grans models d'IA, entrenats sobretot en anglès. A la Comunitat Valenciana, la Fundació ValgrAI, que formen la Generalitat Valenciana i les cinc universitats públiques valencianes, treballa des de fa mesos en el projecte ValencianIA perquè el català en la seva variant valenciana tingui eines d'IA pròpies. El 15 de desembre, la Universitat d'Alacant i la Universitat Miguel Hernández d'Elx ja hi havien presentat traductors, correctors i un connector per fer més entenedors els textos.\n\nAquest divendres, 18 de desembre, el vicepresident segon i conseller de Presidència, José Díez, i el secretari autonòmic de Política Institucional i Cohesió Territorial, Carlos Gil, han presentat el projecte al Centre del Carme Cultura Contemporània de València. Hi han mostrat dos models d'IA, Oli i Garrofó, desenvolupats pel grup ELiRF de l'institut VRAIN de la Universitat Politècnica de València. Oli és més lleuger i ràpid i necessita menys capacitat de càlcul; Garrofó resol millor les tasques complexes. Tots dos poden conversar, respondre preguntes, redactar i resumir textos. Al projecte hi participen vuit equips de recerca: tres de la UPV (MLLP, ELiRF-VRAIN i PRHLT), dos de la Universitat d'Alacant (Transducens i CENID/GPLSI), dos de la Universitat Jaume I i un de la Universitat Miguel Hernández. El grup Transducens hi ha presentat també models de traducció automàtica compactes per al valencià estàndard.\n\nDíez ha dit que l'objectiu és que la llengua «ocupi un lloc útil i reconeixible en les tecnologies que estan transformant la societat». És un projecte públic i obert de les universitats, que s'afegeix a iniciatives com ALIA, la família de models públics per al castellà i les llengües cooficials, i a les eines del Projecte Aina a Catalunya. La Universitat Miguel Hernández hi ha aportat una conclusió pràctica: les indicacions i els criteris dels especialistes en llengua milloren clarament la qualitat de les traduccions.\n\nLa informació publicada no diu quin pressupost té el projecte, quan es podran fer servir els models ni amb quines condicions, ni com s'han avaluat davant d'altres models. Carlos Gil ha insistit que calen la participació d'experts en llengua, la validació humana i la transparència sobre què poden fer i què no poden fer aquests sistemes.",
-    "source": "Valencia Plaza",
-    "url": "https://valenciaplaza.com/valenciaplaza/comunitat-valenciana1/presentan-valenciania-un-proyecto-que-impulsa-el-futuro-digital-del-valenciano-con-la-ia",
-    "image": "./assets/generalitat-valenciana-oli-garrofo-models-ia-valenciania-20261219.jpg",
-    "slug": "generalitat-valenciana-oli-garrofo-models-ia-valenciania"
   }
 ];
