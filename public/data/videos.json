@@ -1,8 +1,40 @@
 {
  "nota": "GENERAT per automation/scripts/recull-videos.mjs (workflow videos.yml). No l'editis a mà: per treure un vídeo, posa'n l'identificador a \"exclou\" d'automation/video-channels.json.",
- "actualitzat": "2026-12-22T17:19:18.609Z",
+ "actualitzat": "2026-12-22T18:17:34.472Z",
  "canals": 19,
  "videos": [
+  {
+   "id": "qkOosNi8bi0",
+   "titol": "AI-Powered Cyberattacks In US: State Department, Major Banks Face Fresh Threats",
+   "canal": "CNBC-TV18",
+   "canalId": "UCmRbHAgG2k2vDUvb3xsEunQ",
+   "canalUrl": "https://www.youtube.com/@CNBC-TV18",
+   "grup": "relacionat",
+   "categoria": "societat",
+   "idioma": "en",
+   "publicat": "2026-12-22T17:19:18.609Z",
+   "descripcio": "The growing use of AI by malicious actors has heightened concerns among bank executives, particularly over the speed and ...",
+   "miniatura": "/assets/videos/qkOosNi8bi0.jpg",
+   "noticia": "bancs-eua-ciberatacs-ia-xifratge",
+   "noticiaTitol": "Els bancs dels Estats Units corren a blindar-se contra els ciberatacs fets amb IA",
+   "resum": "Programa del canal econòmic CNBC-TV18 sobre l'augment dels ciberatacs fets amb IA als Estats Units i la preocupació dels directius de la gran banca per la velocitat amb què es produeixen. És en anglès."
+  },
+  {
+   "id": "uPSmlYuiteM",
+   "titol": "Dos agentes de IA planean una boda virtual durante un experimento de OpenAI | Noticias Telemundo",
+   "canal": "Noticias Telemundo",
+   "canalId": "UCRwA1NUcUnwsly35ikGhp0A",
+   "canalUrl": "https://www.youtube.com/@noticias",
+   "grup": "relacionat",
+   "categoria": "altres",
+   "idioma": "es",
+   "publicat": "2026-12-22T17:19:18.609Z",
+   "descripcio": "Video oficial de Noticias Telemundo. Los sistemas intercambiaron cartas y poemas, crearon una tercera herramienta a la que ...",
+   "miniatura": "/assets/videos/uPSmlYuiteM.jpg",
+   "noticia": "experts-eim1-openai-agents-disseny-entorn",
+   "noticiaTitol": "ACTUALITZACIÓ: Tres experts atribueixen el «casament» dels agents d'OpenAI al disseny, no a cap desig",
+   "resum": "Peça informativa de Noticias Telemundo sobre l'experiment d'OpenAI en què uns agents d'IA es van intercanviar cartes i poemes i van planejar un casament virtual. Explica el fet que comenten els experts d'aquesta notícia. És en castellà."
+  },
   {
    "id": "o01zmzrQq34",
    "titol": "Els EUA aproven restringir l'exportació de xips avançats d'IA a països rivals",
@@ -3780,38 +3812,6 @@
    "peca": "tribuna/horacio-saggion-upf-la-simplificacio-ajuda-a-superar-la-barrera-de-la",
    "pecaTitol": "Horacio Saggion (UPF): «La simplificació ajuda a superar la barrera de la complexitat lingüística»",
    "resum": "Lliçó en castellà del curs en línia de tecnologies del llenguatge humà (moocTLH) en què Horacio Saggion, de la Universitat Pompeu Fabra, presenta la simplificació automàtica de textos. És un vídeo de fa uns quants anys, anterior als grans models de llenguatge dels quals parla l'entrevista."
-  },
-  {
-   "id": "qkOosNi8bi0",
-   "titol": "AI-Powered Cyberattacks In US: State Department, Major Banks Face Fresh Threats",
-   "canal": "CNBC-TV18",
-   "canalId": "UCmRbHAgG2k2vDUvb3xsEunQ",
-   "canalUrl": "https://www.youtube.com/@CNBC-TV18",
-   "grup": "relacionat",
-   "categoria": "societat",
-   "idioma": "en",
-   "publicat": "2026-12-22T17:19:18.609Z",
-   "descripcio": "The growing use of AI by malicious actors has heightened concerns among bank executives, particularly over the speed and ...",
-   "miniatura": "/assets/videos/qkOosNi8bi0.jpg",
-   "noticia": "bancs-eua-ciberatacs-ia-xifratge",
-   "noticiaTitol": "Els bancs dels Estats Units corren a blindar-se contra els ciberatacs fets amb IA",
-   "resum": "Programa del canal econòmic CNBC-TV18 sobre l'augment dels ciberatacs fets amb IA als Estats Units i la preocupació dels directius de la gran banca per la velocitat amb què es produeixen. És en anglès."
-  },
-  {
-   "id": "uPSmlYuiteM",
-   "titol": "Dos agentes de IA planean una boda virtual durante un experimento de OpenAI | Noticias Telemundo",
-   "canal": "Noticias Telemundo",
-   "canalId": "UCRwA1NUcUnwsly35ikGhp0A",
-   "canalUrl": "https://www.youtube.com/@noticias",
-   "grup": "relacionat",
-   "categoria": "altres",
-   "idioma": "es",
-   "publicat": "2026-12-22T17:19:18.609Z",
-   "descripcio": "Video oficial de Noticias Telemundo. Los sistemas intercambiaron cartas y poemas, crearon una tercera herramienta a la que ...",
-   "miniatura": "/assets/videos/uPSmlYuiteM.jpg",
-   "noticia": "experts-eim1-openai-agents-disseny-entorn",
-   "noticiaTitol": "ACTUALITZACIÓ: Tres experts atribueixen el «casament» dels agents d'OpenAI al disseny, no a cap desig",
-   "resum": "Peça informativa de Noticias Telemundo sobre l'experiment d'OpenAI en què uns agents d'IA es van intercanviar cartes i poemes i van planejar un casament virtual. Explica el fet que comenten els experts d'aquesta notícia. És en castellà."
   }
  ]
 }
