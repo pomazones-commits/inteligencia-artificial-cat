@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-21T20:23:01.676Z",
+  "generat": "2026-12-22T05:13:00.305Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -16,7 +16,7 @@
       "programa": "Catalunya nit",
       "estat": "ok",
       "audios": 60,
-      "sobre_ia": 3
+      "sobre_ia": 2
     },
     {
       "font": "3cat",
@@ -136,7 +136,7 @@
       "emissora": "RAB Ràdio",
       "programa": "Món Digital",
       "estat": "ok",
-      "audios": 32,
+      "audios": 31,
       "sobre_ia": 2
     },
     {
@@ -172,8 +172,9 @@
       "font": "rtva",
       "emissora": "Ràdio Nacional d'Andorra",
       "programa": "",
-      "estat": "error",
-      "error": "HTTP 403"
+      "estat": "ok",
+      "audios": 300,
+      "sobre_ia": 4
     }
   ],
   "candidats": []
