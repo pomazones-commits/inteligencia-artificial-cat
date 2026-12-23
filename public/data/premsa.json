@@ -1,8 +1,30 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-23T17:15:39.413Z",
+ "actualitzat": "2026-12-23T19:21:06.070Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "d661cb226929",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "El CEO d'Anthropic veu Claude com un golden retriever: \"Vol que pensis que s'ha portat bé\"",
+   "url": "https://www.elnacional.cat/ca/tecnologia/ceo-anthropic-veu-claude-com-golden-retriever-vol-pensis-portat-be_1744617_102.html",
+   "publicat": "2026-12-23T18:00:00.000Z"
+  },
+  {
+   "id": "586e82f320c1",
+   "mitja": "elDiario.es",
+   "font": "eldiario-tec",
+   "icona": "/assets/premsa/eldiario-es.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "La primera gran evaluación externa de Anthropic desvela que sus modelos de IA sabotean y mienten a sus creadores más de lo que pensaban",
+   "url": "https://www.eldiario.es/tecnologia/primera-gran-evaluacion-externa-anthropic-desvela-modelos-ia-sabotean-mienten-creadores-pensaban_1_13757029.html",
+   "publicat": "2026-12-23T17:25:26.000Z"
+  },
   {
    "id": "8de2d87846ff",
    "mitja": "El Nacional",
@@ -16,9 +38,9 @@
   },
   {
    "id": "db356b47a6c8",
-   "mitja": "El País",
-   "font": "elpais-tec",
-   "icona": "/assets/premsa/el-pais.png",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
    "llengua": "es",
    "ambit": "estatal",
    "titol": "Una auditoría inédita de las tripas de Anthropic delata el escaso control sobre las IA: “Un humano podría entender que le ocultamos algo”",
@@ -903,7 +925,7 @@
   {
    "id": "b51896aef8ec",
    "mitja": "El Nacional",
-   "font": "elnacional-totes",
+   "font": "elnacional",
    "icona": "/assets/premsa/el-nacional.webp",
    "llengua": "ca",
    "ambit": "catala",
@@ -2752,28 +2774,6 @@
    "titol": "Google quiere poner límites a los agentes de IA: Chrome podría añadirles restricciones únicas",
    "url": "https://www.lavanguardia.com/neo/ia/20261217/11707869/google-quiere-poner-limites-agentes-ia-chrome-anadirles-restricciones-unicas.html",
    "publicat": "2026-12-17T05:00:00.000Z"
-  },
-  {
-   "id": "68149b77e8fd",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Los europeos recelan de la IA: piden frenar su desarrollo, advierten del riesgo de burbuja y dudan de su valor",
-   "url": "https://elpais.com/economia/2026-12-17/los-europeos-recelan-de-la-ia-piden-frenar-su-desarrollo-advierten-del-riesgo-de-burbuja-y-dudan-de-su-valor.html",
-   "publicat": "2026-12-17T04:45:00.000Z"
-  },
-  {
-   "id": "aac9cc6c910d",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Terence Tao, matemático: “Si sustituimos a los estudiantes de doctorado por inteligencias artificiales, nos quedaremos sin la próxima generación de científicos”",
-   "url": "https://www.lavanguardia.com/clic/20261217/11709713/terence-tao-matematico-sustituimos-estudiantes-doctorado-inteligencias-artificiales-quedaremos-proxima-generacion-cientificos.html",
-   "publicat": "2026-12-17T04:35:00.000Z"
   }
  ]
 }
