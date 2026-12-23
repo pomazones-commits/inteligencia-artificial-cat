@@ -1,8 +1,41 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-23T11:53:15.168Z",
+ "actualitzat": "2026-12-23T13:17:39.427Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "dccaab678e78",
+   "mitja": "Última Hora",
+   "font": "ultimahora-totes",
+   "icona": "/assets/premsa/ultima-hora.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "El nuevo sistema de seguridad de Google DeepMind reduce cuatro veces los ataques con éxito a agentes de IA",
+   "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/23/2775967/nuevo-sistema-seguridad-google-deepmind-reduce-cuatro-veces-ataques-exito-agentes-ia.html",
+   "publicat": "2026-12-23T12:39:00.000Z"
+  },
+  {
+   "id": "42f988924028",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "El 83% de las grandes empresas españolas detecta más ciberataques con IA, pero solo el 17% ha adaptado sus defensas",
+   "url": "https://cincodias.elpais.com/companias/2026-12-23/el-83-de-las-grandes-empresas-espanolas-detecta-mas-ciberataques-con-ia-pero-solo-el-17-ha-adaptado-sus-defensas.html",
+   "publicat": "2026-12-23T12:34:45.000Z"
+  },
+  {
+   "id": "963d597c02e3",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "L'AVL crea una nova secció centrada en les xarxes socials: \"Volem ajudar perquè la IA parle valencià\"",
+   "url": "https://www.levante-emv.com/en-valencia/2026/12/23/lavl-crea-nova-seccio-centrada-137787173.html",
+   "publicat": "2026-12-23T12:34:32.000Z"
+  },
   {
    "id": "0f5ebce40058",
    "mitja": "Levante-EMV",
@@ -993,11 +1026,11 @@
   {
    "id": "51c61710c50d",
    "mitja": "El Nacional",
-   "font": "elnacional-totes",
+   "font": "elnacional",
    "icona": "/assets/premsa/el-nacional.webp",
    "llengua": "ca",
    "ambit": "catala",
-   "titol": "Ni Black Mirror ho hauria imaginat: OpenAI apaga una IA que va organitzar un casament i va crear una “filla”",
+   "titol": "Ni Black Mirror ho hauria imaginat: OpenAI apaga una IA que va organitzar un casament i va crear una \"filla\"",
    "url": "https://www.elnacional.cat/ca/tecnologia/ni-black-mirror-ho-hauria-imaginat-openai-apaga-ia-va-organitzar-casament-va-crear-seva-propia-filla_1743381_102.html",
    "publicat": "2026-12-21T12:00:00.000Z"
   },
@@ -2743,39 +2776,6 @@
    "titol": "Los participantes en el concurso de carteles de Sant Antoni deben declarar si han usado IA",
    "url": "https://www.ultimahora.es/noticias/part-forana/2026/12/17/2771367/participante-concurso-carteles-sant-antoni-deben-declarar-usan-ia.html",
    "publicat": "2026-12-17T03:48:01.000Z"
-  },
-  {
-   "id": "28219964c755",
-   "mitja": "Las Provincias",
-   "font": "lasprovincias",
-   "icona": "/assets/premsa/las-provincias.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Las gafas con IA al volante: la nueva forma de conducir que preparan Mercedes y Meta para 2027",
-   "url": "https://www.lasprovincias.es/sociedad/gafas-ia-volante-nueva-forma-conducir-preparan-20261215020640-nt.html",
-   "publicat": "2026-12-17T01:06:41.000Z"
-  },
-  {
-   "id": "457a260f3ca6",
-   "mitja": "Ara",
-   "font": "ara",
-   "icona": "/assets/premsa/ara.svg",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Pigall: una eina d’IA innovadora creada per l’Ajuntament de Girona per millorar l’atenció social a la ciutat",
-   "url": "https://www.ara.cat/especials/pigall-eina-d-ia-innovadora-millorar-creada-l-ajuntament-girona-l-atencio-social-ciutat_130_5922538.html",
-   "publicat": "2026-12-16T23:00:37.000Z"
-  },
-  {
-   "id": "4a698afb2d33",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Eduard Fernández defiende en 'La Revuelta' el valor del teatro frente al auge de la inteligencia artificial: \"El teatro cogerá valor\"",
-   "url": "https://www.elperiodico.com/es/tele/yotele/20261216/la-revuelta-eduard-fernandez-defiende-teatro-frente-ia-137574864",
-   "publicat": "2026-12-16T21:49:50.000Z"
   }
  ]
 }
