@@ -41,6 +41,12 @@
     .then(response => (response.ok ? response.json() : null))
     .catch(() => null);
 
+  // Vídeo del dia (23.12.2026): surt a mitja hora qualsevol del vespre, i amb el segell
+  // horari la CDN podria servir el fitxer d'ahir fins a l'hora següent. Segell de 5 minuts.
+  const videoReady = fetch(`./data/video-del-dia.json?v=${stamp}${Math.floor(now.getUTCMinutes() / 5)}`)
+    .then(response => (response.ok ? response.json() : null))
+    .catch(() => null);
+
   const escapeHTML = (value = '') => String(value).replace(/[&<>'"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;' })[c]);
   // *cursiva* (12.11.2026): les entradetes de les notícies poden portar termes en cursiva
   // amb asteriscs (convenció de CLAUDE.md, «Text malmès»); es pinten com a <em> sobre el
@@ -55,7 +61,7 @@
     : '';
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  function init(news, radar, status) {
+  function init(news, radar, status, video) {
     // ——— Data i capçalera de l'edició ———
     const dateFormatter = new Intl.DateTimeFormat('ca-ES', { weekday: 'long', day: 'numeric', month: 'long' });
     const currentDate = document.querySelector('#current-date');
@@ -99,7 +105,10 @@
     const showDailyVisual = () => dailyFigure.classList.remove('is-loading');
     dailyImageEl.addEventListener('load', showDailyVisual);
     dailyImageEl.addEventListener('error', hideDailyVisual);
-    if (window.IA_DAILY_IMAGE && window.IA_DAILY_IMAGE.image) {
+    // 23.12.2026: del vespre fins a l'edició de les 06.05, el vídeo del dia ocupa aquest lloc.
+    if (window.IAVideoDia && window.IAVideoDia.vigent(video, status?.editionDate, now)) {
+      window.IAVideoDia.pinta(dailyFigure, video);
+    } else if (window.IA_DAILY_IMAGE && window.IA_DAILY_IMAGE.image) {
       const dailyImage = window.IA_DAILY_IMAGE;
       dailyImageEl.src = dailyImage.image;
       if (dailyImageEl.complete && dailyImageEl.naturalWidth) showDailyVisual();
@@ -938,7 +947,7 @@
     const status = await statusReady;
     const news = Array.isArray(window.IA_NEWS) && window.IA_NEWS.length ? window.IA_NEWS : [];
     const radar = Array.isArray(window.IA_RADAR) && window.IA_RADAR.length ? window.IA_RADAR : [];
-    init(news, radar, status);
+    init(news, radar, status, await videoReady);
   };
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);

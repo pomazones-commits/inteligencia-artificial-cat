@@ -1,0 +1,18 @@
+/* Vídeo del dia a la capçalera de la portada (23.12.2026). Ocupa el lloc de .daily-visual
+   i en copia les mides (portada.css) perquè la capçalera no canviï d'alçada. */
+.edition-heading .daily-visual[hidden] { display: none; }
+.video-dia { display: flex; flex-direction: column; min-width: 0; min-height: 540px; overflow: hidden; border-radius: 42px; color: #fff; background: #111526; box-shadow: 0 35px 100px rgba(29,39,96,.24); }
+.video-dia__marc { position: relative; width: 100%; aspect-ratio: 16/9; background: #000 center/cover no-repeat; }
+.video-dia__marc iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.video-dia__text { display: flex; flex: 1; flex-direction: column; justify-content: center; padding: 24px 28px 26px; }
+.video-dia__data { margin: 0 0 10px; color: var(--lime); font: 600 11px var(--mono); text-transform: uppercase; letter-spacing: .06em; }
+.video-dia h2 { margin: 0; font: 500 30px/1.08 var(--serif); letter-spacing: -.03em; text-wrap: balance; }
+.video-dia__peu { display: flex; flex-wrap: wrap; gap: 0 22px; margin: 10px 0 6px; }
+.video-dia__peu a { display: inline-flex; min-height: 44px; align-items: center; color: #fff; font-size: 14px; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
+.video-dia small { color: rgba(255,255,255,.68); font-size: 12px; }
+@media (max-width: 1020px) { .video-dia { min-height: 500px; } }
+@media (max-width: 700px) {
+  .video-dia { min-height: 0; border-radius: 29px; }
+  .video-dia__text { padding: 20px 22px 22px; }
+  .video-dia h2 { font-size: 25px; }
+}
