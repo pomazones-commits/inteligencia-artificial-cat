@@ -1,8 +1,44 @@
 {
  "nota": "GENERAT per automation/scripts/recull-videos.mjs (workflow videos.yml). No l'editis a mà: per treure un vídeo, posa'n l'identificador a \"exclou\" d'automation/video-channels.json.",
- "actualitzat": "2026-12-22T19:48:56.825Z",
+ "actualitzat": "2026-12-23T05:03:54.080Z",
  "canals": 19,
  "videos": [
+  {
+   "id": "Ja10jidCRf8",
+   "titol": "Create live music videos with Skydive",
+   "canal": "OpenAI",
+   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
+   "grup": "empreses",
+   "categoria": "models",
+   "idioma": "en",
+   "publicat": "2026-12-22T21:00:18.000Z",
+   "descripcio": "A live visualizer that you can edit in the moment, with Skydive in ChatGPT",
+   "miniatura": "/assets/videos/Ja10jidCRf8.jpg"
+  },
+  {
+   "id": "LTjFyjJPhA0",
+   "titol": "Hebbia gets the same answer in 40% fewer steps with GPT-6.3 Astra",
+   "canal": "OpenAI",
+   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
+   "grup": "empreses",
+   "categoria": "models",
+   "idioma": "en",
+   "publicat": "2026-12-22T19:48:07.000Z",
+   "descripcio": "Andoni Tsougarakis, Head of GTM Strategy at Hebbia, shares how his team tests AI agents that help deal teams work across financial filings, credit agreements, and data rooms. On the financial analysis tasks Hebbia tested, GPT-6.3 Astra reached the same answers in about five steps, compared with nine",
+   "miniatura": "/assets/videos/LTjFyjJPhA0.jpg"
+  },
+  {
+   "id": "3Zat8CbqKqw",
+   "titol": "What's new in ChatGPT for Financial Services",
+   "canal": "OpenAI",
+   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
+   "grup": "empreses",
+   "categoria": "models",
+   "idioma": "en",
+   "publicat": "2026-12-22T19:47:14.000Z",
+   "descripcio": "The next generation of ChatGPT for Financial Services is here, powered by GPT-6.3 Astra. With stronger financial reasoning, more precise search, and expanded financial data, investment teams can discover opportunities, understand what’s driving performance, and bring their analysis into Excel and Po",
+   "miniatura": "/assets/videos/3Zat8CbqKqw.jpg"
+  },
   {
    "id": "qkOosNi8bi0",
    "titol": "AI-Powered Cyberattacks In US: State Department, Major Banks Face Fresh Threats",
@@ -2509,78 +2545,6 @@
    "resum": "Vídeo oficial d'OpenAI que anuncia que els agents Dots ja estan disponibles per als usuaris de ChatGPT Plus de tot el món."
   },
   {
-   "id": "RqZM1E16sDc",
-   "titol": "NVIDIA GTC Washington, D.C. 2026: Spotlight Sessions | Live",
-   "canal": "NVIDIA",
-   "canalId": "UCHuiy8bXnmK5nisYHUd1J5g",
-   "grup": "empreses",
-   "categoria": "societat",
-   "idioma": "en",
-   "publicat": "2026-12-01T22:30:34.000Z",
-   "descripcio": "Watch NVIDIA leaders live from GTC Washington, D.C. on December 1 for announcements across infrastructure, security, open models, agents, and physical AI. Join us for four Spotlight Sessions exploring the NVIDIA AI platform and ecosystem, building trust in agents, and reindustrializing America with ",
-   "miniatura": "/assets/videos/RqZM1E16sDc.jpg"
-  },
-  {
-   "id": "aW-ehZLLXQY",
-   "titol": "NVIDIA Foundational Technology Montage | GTC Washington, D.C. 2026 Edition",
-   "canal": "NVIDIA",
-   "canalId": "UCHuiy8bXnmK5nisYHUd1J5g",
-   "grup": "empreses",
-   "categoria": "robotica",
-   "idioma": "en",
-   "publicat": "2026-12-01T22:06:26.000Z",
-   "descripcio": "Explore the technologies powering the next wave of industrial and physical AI. NVIDIA accelerated computing and CUDA-X libraries bring together simulation, robotics, and autonomous systems, helping developers turn breakthroughs in science and engineering into real-world applications. Explore CUDA-X ",
-   "miniatura": "/assets/videos/aW-ehZLLXQY.jpg"
-  },
-  {
-   "id": "LmvFi7__9fc",
-   "titol": "Codex Cloud Updates",
-   "canal": "OpenAI",
-   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
-   "grup": "empreses",
-   "categoria": "programacio",
-   "idioma": "en",
-   "publicat": "2026-12-01T21:29:07.000Z",
-   "descripcio": "Codex can now use a browser and desktop in Codex Cloud to build and test features or reproduce bugs. Try the app yourself via a private preview link or connect over SSH. Start in the Default environment without a repo, or create an environment with a GitHub or GitLab repo.",
-   "miniatura": "/assets/videos/LmvFi7__9fc.jpg"
-  },
-  {
-   "id": "PGrboy9AscU",
-   "titol": "How OpenShell and CrowdStrike Check AI Agent Actions in Real Time",
-   "canal": "NVIDIA",
-   "canalId": "UCHuiy8bXnmK5nisYHUd1J5g",
-   "grup": "empreses",
-   "categoria": "programacio",
-   "idioma": "en",
-   "publicat": "2026-12-01T20:19:05.000Z",
-   "descripcio": "Every agent action needs a security check, and the check must finish before the action does. CrowdStrike has extended the OpenShell reference architecture with Falcon Guardian, its AI detection and response solution. The Falcon sensor collects what each agent is doing. Falcon Guardian's SafeMind dec",
-   "miniatura": "/assets/videos/PGrboy9AscU.jpg"
-  },
-  {
-   "id": "rpBDJkxxut8",
-   "titol": "Inside Quadrillion’s “research lab in a box”",
-   "canal": "OpenAI",
-   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
-   "grup": "empreses",
-   "categoria": "ciencia",
-   "idioma": "en",
-   "publicat": "2026-12-01T20:14:44.000Z",
-   "descripcio": "Quadrillion’s research agents have run experiments for over a month and found new insights right up to the last day. CEO E Chi shows how Qualia uses OpenAI models to suggest experiments and how its agents share what they learn to decide what to try next.",
-   "miniatura": "/assets/videos/rpBDJkxxut8.jpg"
-  },
-  {
-   "id": "c_D02NbFzhk",
-   "titol": "Secure AI Agents in Your Private Network | Self Hosted Claude Managed Agents + OpenShell",
-   "canal": "NVIDIA",
-   "canalId": "UCHuiy8bXnmK5nisYHUd1J5g",
-   "grup": "empreses",
-   "categoria": "programacio",
-   "idioma": "en",
-   "publicat": "2026-12-01T20:08:41.000Z",
-   "descripcio": "Frontier capabilities you can't secure are capabilities you can't use. Agents reason, use tools, read knowledge, and increasingly work together, hundreds at a time. Asking them nicely not to leak API keys or confidential data isn't security. OpenShell is a secure runtime for agents, checking every r",
-   "miniatura": "/assets/videos/c_D02NbFzhk.jpg"
-  },
-  {
    "id": "06uhmzB7mAE",
    "titol": "Anthropic surt a borsa batent tots els rècords",
    "canal": "3CatInfo",
@@ -3353,22 +3317,6 @@
    "peca": "tribuna/anna-camp-icaen-dels-26-centres-de-dades-projectats-a-catalunya-nomes-alguns",
    "pecaTitol": "Anna Camp (ICAEN): dels 26 centres de dades projectats a Catalunya, només alguns acabaran sent una realitat",
    "resum": "Programa «Objetivo Planeta», de RTVE Noticias, dedicat als centres de dades i al seu consum d'energia i d'aigua. Dona context a les qüestions que planteja l'entrevista sobre la demanda elèctrica d'aquestes instal·lacions."
-  },
-  {
-   "id": "vKrX_N0no0Q",
-   "titol": "Conversatorio: El valor de lo humano en tiempos de IA \"¿Qué nos hace humanos?\"",
-   "canal": "Duoc UC A Puertas Abiertas",
-   "canalId": "UCcrzBa5Wwca5zrM0Ueb0QeA",
-   "canalUrl": "https://www.youtube.com/@duocucextension",
-   "grup": "relacionat",
-   "categoria": "altres",
-   "idioma": "es",
-   "publicat": "2026-02-20T06:08:41.179Z",
-   "descripcio": "En un contexto marcado por la inteligencia artificial y los rápidos cambios culturales, exploraremos desde la filosofía y ...",
-   "miniatura": "/assets/videos/vKrX_N0no0Q.jpg",
-   "peca": "tribuna/que-vol-dir-ser-humans",
-   "pecaTitol": "Què vol dir ser humans?",
-   "resum": "Conversa pública del centre xilè Duoc UC sobre el valor de l'humà en temps d'intel·ligència artificial. Parteix de la mateixa pregunta que l'article, què ens fa humans, i l'aborda des de la filosofia i altres mirades."
   },
   {
    "id": "zv0q7ucRrtk",
