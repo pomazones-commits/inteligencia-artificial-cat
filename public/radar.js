@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Catalunya",
+    "category": "IA I SOCIETAT",
+    "date": "23.12.2026",
+    "title": "Catalunya entra en un projecte europeu per tramitar amb IA els permisos industrials",
+    "summary": "El Govern ha aprovat participar en Nav-AI4Permit, liderat per Navarra, que provarà assistents d'IA i comprovacions automàtiques amb mapes per escurçar els tràmits de les indústries netes.",
+    "detail": "Obtenir els permisos per obrir o ampliar una indústria pot convertir-se en un laberint de tràmits entre diverses administracions. La Unió Europea vol escurçar-los sobretot per a les indústries de tecnologies que redueixen les emissions contaminants, i ha obert una línia d'ajuts perquè les autoritats regionals i locals hi apliquin eines digitals i d'intel·ligència artificial. A Catalunya, la Finestreta Única Empresarial ja concentra en un sol punt bona part dels tràmits de les empreses.\n\nEl Govern ha aprovat aquest dimarts, 22 de desembre, que Catalunya participi en el projecte europeu Nav-AI4Permit, que lidera el Govern de Navarra i en què també hi ha l'Ajuntament de Pamplona, la xarxa de regions europees ERRIN i l'empresa pública navarresa Tracasa Instrumental. Hi participarà l'Oficina de Gestió Empresarial del Departament d'Empresa i Treball, que hi aportarà l'experiència de la Finestreta Única. El projecte començarà al gener del 2027 i durarà fins al 30 de juny del 2029. Preveu revisar els passos que han de fer les empreses i detectar-ne els colls d'ampolla, i provar assistents d'IA que ajudin a saber quins tràmits calen i a omplir les sol·licituds, eines per consultar l'estat dels expedients, sistemes de coordinació entre administracions i comprovacions automàtiques amb capes d'informació geogràfica per saber si un projecte industrial encaixa en un terreny determinat.\n\nEl pressupost total és de 2,3 milions d'euros, i la Unió Europea en finançarà fins al 80% de les despeses elegibles, amb un màxim d'1,8 milions. La part catalana és de 352.169 euros: 281.735 de fons europeus i 70.434 de la Generalitat. Segons el Govern, l'objectiu és que les empreses facin menys tràmits, rebin una informació més clara i tinguin abans les autoritzacions, i Catalunya podrà reutilitzar les solucions que funcionin.\n\nÉs un projecte de proves, no una eina que ja funcioni: les mesures s'aniran desplegant de manera progressiva fins al 2029, i el text oficial no concreta quins tràmits es tractaran primer ni com es controlarà que les comprovacions automàtiques no s'equivoquin. Va en la mateixa línia que la llei antiburocràcia que el Govern ha portat al Parlament, que també preveu eines d'IA per accelerar les llicències d'obra dels ajuntaments, però es tracta d'iniciatives diferents.",
+    "source": "ON ECONOMIA (El Nacional)",
+    "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/projecte-europeu-ia-agilitzara-permisos-industrials-catalunya_1744032_102.html",
+    "image": "./assets/catalunya-projecte-europeu-ia-permisos-industrials-20261223.jpg",
+    "slug": "catalunya-projecte-europeu-ia-permisos-industrials"
+  },
+  {
     "place": "Alacant",
     "category": "IA I SOCIETAT",
     "date": "22.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/banc-sabadell-nomena-esteve-mitjavila-com-responsable-nova-area-ia_1743129_102.html",
     "image": "./assets/banc-sabadell-esteve-mitjavila-area-capacitats-ia-20261221.jpg",
     "slug": "banc-sabadell-esteve-mitjavila-area-capacitats-ia"
-  },
-  {
-    "place": "Barcelona",
-    "category": "IA I SOCIETAT",
-    "date": "21.12.2026",
-    "title": "El Govern vol eines d'IA perquè els ajuntaments donin les llicències d'obra més de pressa",
-    "summary": "La llei antiburocràcia que el Govern preveu aprovar dimarts inclou impulsar eines d'intel·ligència artificial perquè els municipis tramitin les llicències urbanístiques, que ara triguen de nou a dotze mesos.",
-    "detail": "Obtenir una llicència d'obra a Catalunya costa ara de mitjana entre nou i dotze mesos, segons les dades que fa servir el Govern. El conseller de la Presidència, Albert Dalmau, ha preparat el que anomena «la primera llei antiburocràcia de Catalunya», un projecte per simplificar els tràmits urbanístics i ambientals que, segons El Nacional, el Govern preveu aprovar aquest dimarts 22 de desembre i enviar al Parlament perquè el tramiti per la via d'urgència.\n\nEntre les mesures, la Generalitat impulsarà eines basades en intel·ligència artificial perquè els ajuntaments tramitin les llicències urbanístiques amb més rapidesa i eficiència, i ajudes tecnològiques perquè els municipis s'adaptin a les noves normes. El projecte preveu també que els promotors puguin presentar un certificat de conformitat d'una entitat col·laboradora autoritzada (ECAU) i que, en aquest cas, l'ajuntament hagi de donar la llicència en un mes. Els informes sectorials que no arribin a temps es donaran per favorables, i el tràmit de suficiència i idoneïtat de les autoritzacions ambientals se substituirà per un formulari estàndard.\n\nEl cas interessa perquè la tramitació urbanística és una de les feines administratives on més es parla de la IA: revisar si un projecte compleix el planejament exigeix creuar molts documents i normes, i molts ajuntaments petits no tenen prou tècnics. Les patronals hi donen suport: Xavier Panés, de la Cecot, diu que escurçarà terminis, i Josep Santacreu, de la Cambra de Comerç de Barcelona, ho veu com «un pas endavant molt important». Els sectors ecologistes i de defensa del patrimoni, en canvi, han alertat dels canvis en l'avaluació ambiental.\n\nDe moment, la IA és només una intenció: la informació no diu quin organisme farà les eines, quan estaran a punt ni quant costaran, i l'última paraula sobre cada llicència continuarà sent dels ajuntaments. A més, el text encara ha de passar pel Consell Executiu i pel Parlament, on pot canviar. La llei preveu que, tres anys després d'entrar en vigor, l'Institut Català d'Avaluació de Polítiques Públiques (Ivàlua) n'avaluï els efectes.",
-    "source": "El Nacional",
-    "url": "https://www.elnacional.cat/ca/politica/avanca-llei-antiburocracia-govern-llicencies-obra-rapides-ia-ajuntaments-silenci-positiu_1742823_102.html",
-    "image": "./assets/govern-llei-antiburocracia-ia-ajuntaments-llicencies-20261221.jpg",
-    "slug": "govern-llei-antiburocracia-ia-ajuntaments-llicencies"
   }
 ];
