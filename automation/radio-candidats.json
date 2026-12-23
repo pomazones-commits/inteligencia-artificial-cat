@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-22T13:16:27.733Z",
+  "generat": "2026-12-23T10:40:35.692Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -24,7 +24,7 @@
       "programa": "El matí de Catalunya Ràdio",
       "estat": "ok",
       "audios": 60,
-      "sobre_ia": 2
+      "sobre_ia": 1
     },
     {
       "font": "3cat",
@@ -72,7 +72,7 @@
       "programa": "La tarda de Ràdio 4",
       "estat": "ok",
       "audios": 60,
-      "sobre_ia": 3
+      "sobre_ia": 2
     },
     {
       "font": "rtve",
@@ -135,9 +135,8 @@
       "font": "wordpress",
       "emissora": "RAB Ràdio",
       "programa": "Món Digital",
-      "estat": "ok",
-      "audios": 32,
-      "sobre_ia": 2
+      "estat": "error",
+      "error": "fetch failed"
     },
     {
       "font": "wordpress",
@@ -155,8 +154,8 @@
       "nom_web": "Ràdio Capital. La ràdio de l'Empordà",
       "icona_web": "https://i0.wp.com/www.radiocapital.cat/wp-content/uploads/2014/09/cropped-logo_tune_in.png?fit=512%2C512&ssl=1",
       "estat": "ok",
-      "audios": 16,
-      "sobre_ia": 2
+      "audios": 12,
+      "sobre_ia": 0
     },
     {
       "font": "wordpress",
@@ -174,7 +173,7 @@
       "programa": "",
       "estat": "ok",
       "audios": 300,
-      "sobre_ia": 4
+      "sobre_ia": 3
     }
   ],
   "candidats": []
