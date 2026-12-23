@@ -1,5 +1,29 @@
 window.IA_RADAR = [
   {
+    "place": "Tarragona",
+    "category": "IA I SOCIETAT",
+    "date": "23.12.2026",
+    "title": "Una IA de l'Hospital Joan XXIII i la URV anticipa la pneumònia dels pacients amb respirador",
+    "summary": "L'eina, publicada a «Scientific Reports», detecta el 76% dels casos fins a 24 hores abans del diagnòstic. Ja funciona a l'UCI de Tarragona, però encara en fase de validació.",
+    "detail": "La pneumònia associada a la ventilació mecànica és una de les infeccions més temudes a les unitats de cures intensives: pot afectar fins al 20% dels pacients greus connectats a un respirador i explica la meitat dels antibiòtics que s'hi fan servir. Diagnosticar-la a temps és difícil, perquè els primers senyals es confonen amb l'estat del malalt. Un equip de l'Hospital Universitari Joan XXIII de Tarragona i de la Universitat Rovira i Virgili (URV) ha desenvolupat una eina d'intel·ligència artificial per avançar-se a aquest diagnòstic.\n\nL'eina es diu PreVAP i es presenta a la revista *Scientific Reports* (doi: 10.1038/s41598-026-80526-w). L'equip, encapçalat per l'enginyer biomèdic Julen Berrueta, va entrenar-la amb les dades de 2.817 adults ingressats a l'UCI del Joan XXIII entre el gener del 2014 i el juny del 2025 que van necessitar ventilació mecànica invasiva com a mínim 48 hores; 334 van desenvolupar pneumònia. Després de comparar dotze algorismes, el model final fa servir 18 variables que l'hospital ja recull cada dia, com els antibiòtics administrats, la pressió i l'oxigen del respirador, la temperatura o les secrecions respiratòries, i actualitza cada hora la seva estimació a partir de les últimes 24 hores. Identifica el 76% dels casos fins a un dia abans del diagnòstic clínic i mostra quins factors han pesat en cada predicció.\n\nTenir aquest avís amb un dia d'antelació permetria, segons els autors, recollir mostres abans i començar abans un tractament antibiòtic específic. Que l'eina expliqui per què fa cada predicció és important a l'UCI, on els metges no actuaran a partir d'una xifra que no entenguin. Hi han col·laborat també l'Institut de Recerca Biomèdica IRB-CatSud, la Fundació TIC Salut Social i la Universitat de Louisville, als Estats Units.\n\nEls beneficis, de moment, són potencials. PreVAP ja està integrat als sistemes informàtics de l'hospital i calcula les prediccions de manera automàtica, però els professionals encara no les veuen: l'eina és en fase de validació. L'estudi parteix de dades d'un sol hospital, i ara caldrà provar-la en altres centres i amb pacients nous, i comprovar si de debò millora el diagnòstic, l'ús d'antibiòtics i l'evolució dels malalts.",
+    "source": "Diari digital de la URV",
+    "url": "https://diaridigital.urv.cat/una-eina-dintelligencia-artificial-permet-anticipar-la-pneumonia-en-pacients-connectats-a-un-respirador/",
+    "image": "./assets/ia-anticipa-pneumonia-respirador-joan-xxiii-urv-20261223.jpg",
+    "slug": "ia-anticipa-pneumonia-respirador-joan-xxiii-urv"
+  },
+  {
+    "place": "Comunitat Valenciana",
+    "category": "IA I SOCIETAT",
+    "date": "23.12.2026",
+    "title": "L'Acadèmia Valenciana de la Llengua crea una secció per vetllar per la llengua a la IA",
+    "summary": "La nova secció de Comunicació i Recursos Digitals avaluarà si les eines d'IA respecten la normativa i contactarà amb qui fa models de llenguatge, segons la presidenta, Maria Àngels Francés.",
+    "detail": "Els assistents d'IA ja escriuen i parlen en català, però sovint ho fan amb errors, barreges de variants o calcs del castellà. L'Acadèmia Valenciana de la Llengua (AVL), la institució normativa de la Comunitat Valenciana, ha decidit ocupar-se'n directament.\n\nLa presidenta de l'AVL, Maria Àngels Francés, ha explicat en una entrevista amb Europa Press que la institució ha creat una secció nova, de Comunicació i Recursos Digitals, per donar a conèixer la seva feina i guanyar presència a les eines digitals, especialment a la intel·ligència artificial. «Volem ajudar que la intel·ligència artificial parli valencià», ha dit. La secció avaluarà si les eines actuals ofereixen un model de llengua «consolidat, fiable i que no generi dubtes», d'acord amb la normativa de l'Acadèmia, i l'AVL prepara un full de ruta per contactar amb les persones i les entitats que desenvolupen models de llenguatge orals i escrits. Les seccions tradicionals, com les de Lexicografia i Gramàtica o d'Onomàstica, es mantenen.\n\nL'Acadèmia diu que segueix amb interès el projecte ValencianIA, que la Generalitat Valenciana finança amb 1,4 milions d'euros i que desenvolupa la Fundació ValgrAI amb nou grups de recerca de la Universitat Politècnica de València, la Universitat Jaume I, la Universitat d'Alacant i la Universitat Miguel Hernández d'Elx.\n\nDe moment és una declaració d'intencions: l'AVL no ha concretat amb quines empreses o grups parlarà, com farà les avaluacions ni amb quins recursos compta la nova secció.",
+    "source": "Última Hora (Europa Press)",
+    "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/23/2775803/avl-reestructura-una-nueva-seccion-centrada-digital-queremos-ayudar-hable-valenciano.html",
+    "image": "./assets/avl-seccio-digital-ia-llengua-20261223.jpg",
+    "slug": "avl-seccio-digital-ia-llengua"
+  },
+  {
     "place": "Sabadell",
     "category": "IA I SOCIETAT",
     "date": "23.12.2026",
@@ -70,29 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.segre.com/ca/lleida/261221/guardia-urbana-lleida-comenca-utilitzar-l-ia-per-detectar-comportaments-sospitosos-i-prevenir-delictes_1435876.html",
     "image": "./assets/guardia-urbana-lleida-ia-cameres-conductes-sospitoses-20261222.jpg",
     "slug": "guardia-urbana-lleida-ia-cameres-conductes-sospitoses"
-  },
-  {
-    "place": "Barcelona",
-    "category": "IA I SOCIETAT",
-    "date": "21.12.2026",
-    "title": "El BSC bat el seu rècord amb 567 publicacions en un any i 15 empreses derivades",
-    "summary": "La producció del Barcelona Supercomputing Center ha crescut un 30% en sis anys, segons les dades que el centre ha avançat a El Periódico, i ja té 15 empreses derivades en marxa.",
-    "detail": "El Barcelona Supercomputing Center (BSC-CNS), amb seu a la capella de Torre Girona, al campus Nord de la UPC, fa més de vint anys que posa el càlcul dels seus superordinadors al servei de disciplines tan diverses com la informàtica, la climatologia, l'astrofísica, la genètica i la medicina. Aplega gairebé un centenar de grups de recerca i participa en 165 projectes científics europeus.\n\nSegons les dades que el mateix centre ha avançat a [El Periódico](https://www.elperiodico.cat/societat/20261221/567-publicacions-any-15-spin-137696750), el 2026 el BSC ha arribat a 567 publicacions científiques, entre articles, ponències de congressos, llibres i altres treballs especialitzats, la xifra més alta de la seva història. El 2020 n'havia fet 436 i el 2024 i el 2025 se'n va quedar a prop de 500, de manera que en sis anys la producció ha crescut un 30%. Entre els treballs de l'any hi ha un estudi sobre com l'escalfament dels oceans va intensificar la dana de València, les rèpliques digitals del clima de la Terra per anticipar fenòmens extrems i models virtuals d'òrgans humans, com un simulador que permet veure com la contaminació afecta els pulmons. A més, el centre té almenys 15 empreses derivades (*spin-offs*) que intenten convertir la recerca en productes, una més que l'any passat.\n\nLes xifres confirmen el pes del BSC en l'ecosistema de recerca català i europeu, també en IA: el centre combina el càlcul massiu, la simulació científica i el desenvolupament de models, i les seves empreses derivades són una de les vies per les quals la recerca pública arriba al mercat. Al juliol, el BSC ja va [xifrar](https://sciencebusiness.net/network-updates/decade-bsc-spin-offs-generate-more-eu100m-private-investment-and-600-jobs) en més de 100 milions d'euros la inversió privada que havien captat aquestes empreses en una dècada i en més de 600 els llocs de feina creats.\n\nÉs un balanç del mateix centre, encara no tancat a final d'any, i no pas una avaluació externa. El nombre de publicacions diu quanta recerca es fa, però no quin impacte té, i barreja articles de revista amb ponències i llibres. Tampoc no s'han detallat els resultats econòmics de cada empresa derivada.",
-    "source": "El Periódico",
-    "url": "https://www.elperiodico.cat/societat/20261221/567-publicacions-any-15-spin-137696750",
-    "image": "./assets/bsc-record-567-publicacions-15-spin-offs-20261221.jpg",
-    "slug": "bsc-record-567-publicacions-15-spin-offs"
-  },
-  {
-    "place": "Catalunya",
-    "category": "IA I SOCIETAT",
-    "date": "21.12.2026",
-    "title": "Verificat troba errors i fonts febles en 703 respostes de la IA sobre salut",
-    "summary": "La verificadora catalana ha analitzat amb 385 voluntaris què responen els resums de Google, ChatGPT i Meta AI sobre vacunes, l'Ozempic o la calor: sovint no remeten al metge i en més de la meitat demanen continuar la conversa.",
-    "detail": "Cada vegada més gent pregunta a la IA per la seva salut, i la verificadora catalana Verificat ha volgut saber què hi troba. Entre el juliol i el desembre de 2026, 385 voluntaris reclutats a través dels seus canals i de tallers a escoles i universitats van fer preguntes sobre cinc temes —els efectes de les onades de calor, les suposades alternatives «naturals» a l'Ozempic, les vacunes, l'impacte de les xarxes socials en els menors i els anticonceptius i la menstruació— i en van recollir les respostes. El resultat són 703 respostes: 273 dels resums d'IA de Google, 284 de ChatGPT i 146 de Meta AI, i 1.998 enllaços analitzats.\n\nL'anàlisi hi troba imprecisions i omissions: per exemple, només el 47% de les respostes sobre l'Ozempic esmentaven la diabetis de tipus 2, que és per a la qual està indicat. En almenys 337 casos les eines parlaven de qüestions que requereixen recepta sense dir que calia consultar un metge. En 260 respostes de ChatGPT i Meta AI no hi havia cap enllaç, i quan se'ls preguntava d'on treien la informació responien que era «coneixement general». Entre les fonts citades hi havia el Canal Salut, l'OMS i webs d'hospitals, però també webs d'empreses, aplicacions de seguiment de la menstruació i vídeos de xarxes socials.\n\nL'estudi també posa el focus en el disseny de les converses: més de la meitat de les respostes (437) acabaven amb una pregunta o un ganxo per continuar parlant, algunes s'oferien a fer un treball escolar sobre xarxes socials i menors i d'altres demanaven dades personals per personalitzar la resposta. Verificat ho relaciona amb el que el Center for Democracy and Technology anomena patrons enganyosos dels xatbots, que poden «soscavar l'autonomia de l'usuari», i recull l'advertència d'Alfonso Valencia, del BSC-CNS, sobre el risc que la informació confidencial surti de l'entorn segur dels sistemes de salut.\n\nEs tracta d'una investigació periodística, no d'un estudi científic revisat: les preguntes les van fer voluntaris amb paraules clau concretes i la mostra no representa totes les maneres com la gent consulta aquestes eines. Les tres plataformes avisen que el contingut l'ha generat una IA i pot tenir errors, i Google afegeix que és només informatiu. El projecte l'ha cofinançat la Xarxa Europea d'Estàndards de Verificació (EFCSN), amb fons de la Unió Europea.",
-    "source": "Verificat",
-    "url": "https://www.verificat.cat/verificat-analitza-700-respostes-ia-salut-desinformacio/",
-    "image": "./assets/verificat-703-respostes-ia-salut-desinformacio-20261221.jpg",
-    "slug": "verificat-703-respostes-ia-salut-desinformacio"
   }
 ];
