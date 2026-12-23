@@ -108,3 +108,21 @@ jobs:
         run: |
           gh workflow run desplega.yml --repo "$GITHUB_REPOSITORY" --ref main \
             || echo "::warning::No he pogut disparar el desplegament; el cron :08/:38 o la xarxa de seguretat ho repescaran."
+
+      # 23.12.2026: fulls amb fotogrames reals dels candidats, perquè la sessió
+      # editorial en pugui jutjar la realització abans de triar (en Rafael no vol
+      # vídeos estèticament dolents). Branca pròpia d'un sol commit que se
+      # sobreescriu; un push del GITHUB_TOKEN no dispara cap altre workflow.
+      - name: Fulls de fotogrames dels candidats
+        if: always()
+        continue-on-error: true
+        timeout-minutes: 4
+        run: |
+          python3 -m pip install --quiet --break-system-packages pillow || python3 -m pip install --quiet pillow
+          python3 automation/scripts/fulls-videos.py --sortida "$RUNNER_TEMP/fulls"
+          ls "$RUNNER_TEMP/fulls"/*.jpg >/dev/null 2>&1 || exit 0
+          export GIT_INDEX_FILE="$RUNNER_TEMP/index-fulls"
+          git --work-tree="$RUNNER_TEMP/fulls" add -A -f .
+          arbre=$(git write-tree)
+          commit=$(git -c user.name="intel·ligènciaartificial.cat bot" -c user.email="actions@users.noreply.github.com" commit-tree "$arbre" -m "[videos] fulls de fotogrames dels candidats")
+          git push --force origin "$commit:refs/heads/videos-fulls"
