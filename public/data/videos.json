@@ -1,8 +1,24 @@
 {
  "nota": "GENERAT per automation/scripts/recull-videos.mjs (workflow videos.yml). No l'editis a mà: per treure un vídeo, posa'n l'identificador a \"exclou\" d'automation/video-channels.json.",
- "actualitzat": "2026-12-23T17:19:14.375Z",
+ "actualitzat": "2026-12-23T18:13:33.099Z",
  "canals": 19,
  "videos": [
+  {
+   "id": "aPY_5seTEyQ",
+   "titol": "Iran Using Nvidia Chips to Power Drones that Targeted American Troops in West Asia: Report | Vantage",
+   "canal": "Firstpost",
+   "canalId": "UCz8QaiQxApLq8sLNcszYyJw",
+   "canalUrl": "https://www.youtube.com/@Firstpost",
+   "grup": "relacionat",
+   "categoria": "maquinari",
+   "idioma": "en",
+   "publicat": "2026-12-23T17:19:14.375Z",
+   "descripcio": "New reports citing US intelligence say that Iran has been using Nvidia chips in its deadly drones. Nvidia Jetson series chips were ...",
+   "miniatura": "/assets/videos/aPY_5seTEyQ.jpg",
+   "noticia": "xips-nvidia-drons-iranians-atacs-tropes-eua",
+   "noticiaTitol": "Els EUA troben xips de Nvidia en drons iranians que van atacar les seves tropes",
+   "resum": "Peça informativa del programa Vantage, de Firstpost, sobre la informació que situa xips de Nvidia dins de drons iranians que van atacar tropes nord-americanes a l'Orient Mitjà. Repassa el que se sap de la troballa i el debat sobre el control de l'exportació de xips."
+  },
   {
    "id": "_Cc0VsNbvrA",
    "titol": "La cara i la creu d'Artex, un software d'intel·ligència artificial",
@@ -2562,18 +2578,6 @@
    "resum": "Gravació oficial de la Comissió Europea amb la intervenció de la presidenta Ursula von der Leyen a la Tech Creators Summit de París, la cimera on es va presentar l'aliança de vuit grans empreses europees per a projectes d'IA."
   },
   {
-   "id": "gNIYsfPpNNA",
-   "titol": "How Clay helps sales teams win with Codex and ChatGPT",
-   "canal": "OpenAI",
-   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
-   "grup": "empreses",
-   "categoria": "empreses",
-   "idioma": "en",
-   "publicat": "2026-12-02T18:10:30.000Z",
-   "descripcio": "Jeff Barg, Head of AI at Clay, explains how Clay builds agents that research accounts and qualify leads. Through the Responses API, Clay uses GPT-6 Sol as its primary model for multistep go-to-market workflows, GPT-6 Astra for harder tasks, and GPT-6 Luna for cost-sensitive work. In this Behind the ",
-   "miniatura": "/assets/videos/gNIYsfPpNNA.jpg"
-  },
-  {
    "id": "p-44TsNnK6A",
    "titol": "Dots are now available to Plus users worldwide.",
    "canal": "OpenAI",
@@ -3443,6 +3447,22 @@
    "resum": "Programa de la DW sobre com fer servir bé la IA a l'escola: els riscos, les regles i les oportunitats. Es pregunta si facilita l'aprenentatge o erosiona la creativitat i el pensament crític, el mateix dubte que expressen els futurs mestres de l'article. En castellà."
   },
   {
+   "id": "w69O65VTRPM",
+   "titol": "REMEDi4ALL: Why Drug Repurposing?",
+   "canal": "REMEDI4ALL",
+   "canalId": "UCTLBcp0p_roMGrh_Eeo3bTw",
+   "canalUrl": "https://www.youtube.com/@remedi4all",
+   "grup": "relacionat",
+   "categoria": "salut",
+   "idioma": "en",
+   "publicat": "2025-12-23T17:19:14.375Z",
+   "descripcio": "REMEDi4ALL is an #EUfunded research initiative to drive forward the repurposing of medicines in Europe. The project, involving ...",
+   "miniatura": "/assets/videos/w69O65VTRPM.jpg",
+   "noticia": "repuragent-agents-ia-nous-usos-farmacs",
+   "noticiaTitol": "Un equip d'agents d'IA busca nous usos per a fàrmacs que ja existeixen",
+   "resum": "Vídeo d'animació del consorci europeu REMEDi4ALL, dins del qual s'ha desenvolupat RepurAgent, que explica per què val la pena buscar nous usos per a medicaments que ja existeixen, sobretot pensant en els pacients que no tenen cap tractament."
+  },
+  {
    "id": "05B8-qs2ceY",
    "titol": "The Future of Sports Science: AI-Powered Motion Tracking",
    "canal": "University of Calgary",
@@ -3888,38 +3908,6 @@
    "peca": "tribuna/victor-martinez-gil-uab-per-primera-vegada-sembla-que-algu-ens-respon-i-aixo-es",
    "pecaTitol": "Víctor Martínez-Gil (UAB): «Per primera vegada, sembla que algú ens respon, i això és el que ens espanta»",
    "resum": "Conferència de la investigadora en robòtica i escriptora Carme Torras a l'Institut d'Estudis Catalans sobre com es troben la ciència i la ficció en la robòtica actual. Dona context a la tradició literària catalana que ha imaginat éssers artificials i que l'entrevista ressegueix."
-  },
-  {
-   "id": "aPY_5seTEyQ",
-   "titol": "Iran Using Nvidia Chips to Power Drones that Targeted American Troops in West Asia: Report | Vantage",
-   "canal": "Firstpost",
-   "canalId": "UCz8QaiQxApLq8sLNcszYyJw",
-   "canalUrl": "https://www.youtube.com/@Firstpost",
-   "grup": "relacionat",
-   "categoria": "maquinari",
-   "idioma": "en",
-   "publicat": "2026-12-23T17:19:14.375Z",
-   "descripcio": "New reports citing US intelligence say that Iran has been using Nvidia chips in its deadly drones. Nvidia Jetson series chips were ...",
-   "miniatura": "/assets/videos/aPY_5seTEyQ.jpg",
-   "noticia": "xips-nvidia-drons-iranians-atacs-tropes-eua",
-   "noticiaTitol": "Els EUA troben xips de Nvidia en drons iranians que van atacar les seves tropes",
-   "resum": "Peça informativa del programa Vantage, de Firstpost, sobre la informació que situa xips de Nvidia dins de drons iranians que van atacar tropes nord-americanes a l'Orient Mitjà. Repassa el que se sap de la troballa i el debat sobre el control de l'exportació de xips."
-  },
-  {
-   "id": "w69O65VTRPM",
-   "titol": "REMEDi4ALL: Why Drug Repurposing?",
-   "canal": "REMEDI4ALL",
-   "canalId": "UCTLBcp0p_roMGrh_Eeo3bTw",
-   "canalUrl": "https://www.youtube.com/@remedi4all",
-   "grup": "relacionat",
-   "categoria": "salut",
-   "idioma": "en",
-   "publicat": "2025-12-23T17:19:14.375Z",
-   "descripcio": "REMEDi4ALL is an #EUfunded research initiative to drive forward the repurposing of medicines in Europe. The project, involving ...",
-   "miniatura": "/assets/videos/w69O65VTRPM.jpg",
-   "noticia": "repuragent-agents-ia-nous-usos-farmacs",
-   "noticiaTitol": "Un equip d'agents d'IA busca nous usos per a fàrmacs que ja existeixen",
-   "resum": "Vídeo d'animació del consorci europeu REMEDi4ALL, dins del qual s'ha desenvolupat RepurAgent, que explica per què val la pena buscar nous usos per a medicaments que ja existeixen, sobretot pensant en els pacients que no tenen cap tractament."
   }
  ]
 }
