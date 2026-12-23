@@ -54,7 +54,7 @@
     const imatge = el('a', '', 'La imatge del dia →');
     imatge.href = './imatge-del-dia.php';
     peu.append(yt, imatge);
-    text.append(el('p', 'video-dia__data', `El dia en vídeo · ${dia}.${mes}.${any}`), h, peu, el('small', '', 'Presentador, veu i imatges generats amb IA'));
+    text.append(el('p', 'video-dia__data', `El dia en vídeo · ${dia}.${mes}.${any}`), h, peu);
     sec.append(marc, text);
     figura.hidden = true;
     figura.after(sec);
