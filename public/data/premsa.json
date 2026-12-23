@@ -1,8 +1,52 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-22T19:40:22.081Z",
+ "actualitzat": "2026-12-23T00:48:26.027Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "cb0cfe5f9cc6",
+   "mitja": "À Punt",
+   "font": "apunt",
+   "icona": "/assets/premsa/a-punt.ico",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Anthropic oferix cent milions de dòlars per a provar hipòtesis científiques de la seua IA",
+   "url": "https://www.apuntmedia.es/noticies/societat/anthropic-oferix-cent-milions-dolars-provar-hipotesis-cientifiques-seua-ia_1_1917607.html",
+   "publicat": "2026-12-22T20:41:26.000Z"
+  },
+  {
+   "id": "7e490342dee4",
+   "mitja": "elDiario.es",
+   "font": "eldiario-tec",
+   "icona": "/assets/premsa/eldiario-es.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Por qué este 2026 ha sido el mejor año para Internet",
+   "url": "https://www.eldiario.es/tecnologia/2026-sido-mejor-ano-internet_129_13753281.html",
+   "publicat": "2026-12-22T20:30:23.000Z"
+  },
+  {
+   "id": "f004c2982fcf",
+   "mitja": "Diari de Girona",
+   "font": "diaridegirona",
+   "icona": "/assets/premsa/diari-de-girona.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "La vena vermella de l’era de la IA",
+   "url": "https://www.diaridegirona.cat/opinio/2026/12/22/vena-vermella-l-ia-137766044.html",
+   "publicat": "2026-12-22T19:57:30.000Z"
+  },
+  {
+   "id": "cc1ac4df5cc1",
+   "mitja": "Diario de Mallorca",
+   "font": "diariodemallorca-totes",
+   "icona": "/assets/premsa/diario-de-mallorca.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La nueva IA de OpenAI crea dos juegos en dos semanas y diseña un núcleo de procesador desde cero",
+   "url": "https://www.diariodemallorca.es/vida-y-estilo/tecnologia/2026/12/22/nueva-ia-openai-crea-juegos-137767905.html",
+   "publicat": "2026-12-22T19:46:40.000Z"
+  },
   {
    "id": "ca13fb8e9bd0",
    "mitja": "El Nacional",
@@ -112,6 +156,17 @@
    "titol": "Platja d'Aro invertirà 886.000 euros per ampliar fins a 90 la xarxa de càmeres de videovigilància i incorporar-hi la IA",
    "url": "https://www.diaridegirona.cat/baix-emporda/2026/12/22/platja-daro-invertira-886-000-137756638.html",
    "publicat": "2026-12-22T14:16:57.000Z"
+  },
+  {
+   "id": "a8cf31ba4369",
+   "mitja": "Las Provincias",
+   "font": "lasprovincias",
+   "icona": "/assets/premsa/las-provincias.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Nervios y colas para examinarse en el segundo piloto de la UPV para evitar las trampas con la IA",
+   "url": "https://www.lasprovincias.es/comunitat/nervios-colas-examinarse-segundo-piloto-upv-evitar-20261222145536-nt.html",
+   "publicat": "2026-12-22T13:57:00.000Z"
   },
   {
    "id": "4f0827b2c5c7",
@@ -1011,7 +1066,7 @@
   {
    "id": "4d74415add0e",
    "mitja": "El Nacional",
-   "font": "elnacional-totes",
+   "font": "elnacional",
    "icona": "/assets/premsa/el-nacional.webp",
    "llengua": "ca",
    "ambit": "catala",
@@ -2717,63 +2772,6 @@
    "titol": "La contaminación del mayor centro de datos de IA de Estados Unidos ya puede detectarse desde el espacio",
    "url": "https://www.levante-emv.com/tendencias21/2026/12/16/contaminacion-mayor-centro-datos-ia-137557655.html",
    "publicat": "2026-12-16T13:39:54.000Z"
-  },
-  {
-   "id": "fbaffa6cd086",
-   "mitja": "Ara Balears",
-   "font": "arabalears",
-   "icona": "/assets/premsa/ara-balears.svg",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "El Govern demana parlar en castellà al Consell Balear del Clima perquè la seva IA no entén el català",
-   "url": "https://www.arabalears.cat/societat/govern-demana-parlar-castella-consell-balear-clima-perque-seva-ia-no-enten-catala_1_5945191.html",
-   "publicat": "2026-12-16T12:45:53.000Z",
-   "noticia": "govern-balear-demana-castella-consell-clima-ia-no-enten-catala",
-   "noticiaTitol": "El Govern balear demana parlar castellà en una reunió perquè la IA no entén el català"
-  },
-  {
-   "id": "73d1d04df140",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Ya disponible Just the Links, una extensión para navegadores que bloquea los resúmenes de búsqueda con IA",
-   "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/16/2771201/disponible-just-the-links-extension-para-navegadores-bloquea-resumenes-busqueda-ia.html",
-   "publicat": "2026-12-16T12:31:00.000Z"
-  },
-  {
-   "id": "f0bb9a765c34",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Jensen Huang, jefe de Nvidia, reconoce haber tenido relaciones sexuales con más mujeres extranjeras",
-   "url": "https://www.elperiodico.com/es/internacional/20261216/jensen-huang-nvidia-relaciones-sexuales-mujeres-extranjeras-infidelidades-137551632",
-   "publicat": "2026-12-16T12:07:06.000Z"
-  },
-  {
-   "id": "987942699fb2",
-   "mitja": "Alicante Plaza",
-   "font": "alicanteplaza",
-   "icona": "/assets/premsa/alicante-plaza.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "INNOVACIÓN | Robótica e inteligencia artificial muestran en Elda cómo dar una segunda vida al calzado",
-   "url": "https://alicanteplaza.es/alicanteplaza/innovacion-alicante/robotica-e-inteligencia-artificial-muestran-en-elda-como-dar-una-segunda-vida-al-calzado",
-   "publicat": "2026-12-16T12:04:37.000Z"
-  },
-  {
-   "id": "c2713509e12e",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "BlackRock identifica (pero no revela) a las 26 cotizadas que disparan su rentabilidad con la IA",
-   "url": "https://cincodias.elpais.com/fondos-y-planes/2026-12-16/blackrock-identifica-pero-no-revela-a-las-26-cotizadas-que-disparan-su-rentabilidad-con-la-ia.html",
-   "publicat": "2026-12-16T11:58:11.000Z"
   }
  ]
 }
