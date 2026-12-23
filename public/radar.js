@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Sabadell",
+    "category": "IA I SOCIETAT",
+    "date": "23.12.2026",
+    "title": "El Banc Sabadell crea una direcció d'IA per coordinar-ne l'ús a tot el banc",
+    "summary": "La dirigirà Esteve Mitjavila, informàtic de la UAB i a l'entitat des del 2008. Decidirà quines eines s'adopten i amb quines garanties, i portarà el control de la inversió en IA.",
+    "detail": "Els bancs són dels sectors que més de pressa adopten la IA, però sovint ho fan a trossos: cada departament prova les seves eines i els seus proveïdors. El Banc Sabadell va anunciar a finals d'octubre una aliança amb T-Systems per estendre els agents d'IA a diversos processos de l'entitat, amb la idea explícita que la tecnologia no quedés reduïda a uns quants departaments.\n\nAra el banc ha creat una nova direcció de Capacitats d'IA (AI Capabilities) i n'ha posat al capdavant Esteve Mitjavila, llicenciat en Informàtica per la Universitat Autònoma de Barcelona i a l'entitat des del 2008, on ha dirigit les àrees d'infraestructura tecnològica, de tecnologia i producció i de dades i analítica. La direcció haurà d'identificar quines capacitats d'IA necessita el banc i fixar criteris per adoptar eines amb garanties de seguretat, control i governança; definir amb les àrees de negoci un catàleg de capacitats i un full de ruta comú per triar els casos d'ús; controlar l'assignació i el seguiment de la inversió tecnològica, i ajudar els departaments a avaluar solucions de tercers pel que fa a la normativa, la seguretat i els contractes amb els proveïdors. També tindrà un observatori per seguir els nous models, proveïdors i canvis normatius.\n\nEl nomenament mostra que la IA passa de ser una sèrie de projectes pilot a una peça de l'organització amb responsable propi, pressupost vigilat i normes comunes, una tendència que es repeteix a la banca. El banc subratlla que l'adopció s'ha de fer amb principis segurs i ètics i mantenint les persones en la presa de decisions, sense delegar aquesta responsabilitat en els sistemes automatitzats, un punt sensible en un sector on la IA pot intervenir en crèdits i en l'atenció als clients.\n\nLa notícia és un canvi organitzatiu i no un resultat: el banc no ha donat xifres de pressupost, de personal ni d'usos concrets de la IA, i caldrà veure quins projectes en surten. Tampoc no s'ha explicat com es combinarà la nova direcció amb l'aliança amb T-Systems ni quins processos seran els primers a canviar.",
+    "source": "ON ECONOMIA (El Nacional)",
+    "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/banc-sabadell-nomena-esteve-mitjavila-com-responsable-nova-area-ia_1743129_102.html",
+    "image": "./assets/banc-sabadell-crea-direccio-ia-esteve-mitjavila-20261223.jpg",
+    "slug": "banc-sabadell-crea-direccio-ia-esteve-mitjavila"
+  },
+  {
     "place": "Catalunya",
     "category": "IA I SOCIETAT",
     "date": "23.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.verificat.cat/verificat-analitza-700-respostes-ia-salut-desinformacio/",
     "image": "./assets/verificat-703-respostes-ia-salut-desinformacio-20261221.jpg",
     "slug": "verificat-703-respostes-ia-salut-desinformacio"
-  },
-  {
-    "place": "Sabadell",
-    "category": "IA I SOCIETAT",
-    "date": "21.12.2026",
-    "title": "El Banc Sabadell crea una direcció d'IA i hi posa Esteve Mitjavila",
-    "summary": "La nova àrea, AI Capabilities, decidirà quines eines d'IA necessita l'entitat, en controlarà la inversió i vigilarà que les decisions continuïn en mans de persones.",
-    "detail": "El Banc Sabadell ha creat una direcció dedicada a la intel·ligència artificial, anomenada AI Capabilities, i n'ha posat al capdavant Esteve Mitjavila, segons ha informat El Nacional aquest dilluns. És un pas més en l'aposta de l'entitat per la IA: a l'octubre ja havia anunciat una aliança amb T-Systems per estendre l'ús d'agents d'IA als seus processos.\n\nMitjavila, enginyer informàtic per la Universitat Autònoma de Barcelona, treballa al banc des del 2008 i hi ha dirigit els departaments d'infraestructura tecnològica, de tecnologia i producció i de dades i analítica. La nova àrea haurà d'identificar quines capacitats d'IA necessita el banc i fixar criteris per adoptar-les amb seguretat i control; definir amb les àrees de negoci un catàleg de capacitats i un full de ruta comú per prioritzar els casos d'ús; supervisar la inversió tecnològica; ajudar els departaments a avaluar eines d'IA de tercers pel que fa a la normativa, la seguretat i els contractes, i mantenir un observatori de nous models, proveïdors i canvis regulatoris.\n\nEl banc subratlla que la IA s'ha d'adoptar amb principis d'ús segur i ètic i mantenint les persones en la presa de decisions, sense delegar aquesta responsabilitat en els sistemes automatitzats. Crear una direcció específica, en comptes de repartir els projectes entre departaments, és una fórmula que estan seguint altres grans entitats financeres per ordenar la despesa i el risc de la IA.\n\nLa informació no concreta el pressupost de la nova àrea, quants professionals hi treballaran ni a qui reportarà Mitjavila, ni detalla quins projectes d'IA té en marxa ara mateix el banc.",
-    "source": "El Nacional",
-    "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/banc-sabadell-nomena-esteve-mitjavila-com-responsable-nova-area-ia_1743129_102.html",
-    "image": "./assets/banc-sabadell-esteve-mitjavila-area-capacitats-ia-20261221.jpg",
-    "slug": "banc-sabadell-esteve-mitjavila-area-capacitats-ia"
   }
 ];
