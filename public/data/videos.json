@@ -1,8 +1,36 @@
 {
  "nota": "GENERAT per automation/scripts/recull-videos.mjs (workflow videos.yml). No l'editis a mà: per treure un vídeo, posa'n l'identificador a \"exclou\" d'automation/video-channels.json.",
- "actualitzat": "2026-12-23T13:19:38.124Z",
+ "actualitzat": "2026-12-23T17:14:34.636Z",
  "canals": 19,
  "videos": [
+  {
+   "id": "_Cc0VsNbvrA",
+   "titol": "La cara i la creu d'Artex, un software d'intel·ligència artificial",
+   "canal": "3CatInfo",
+   "canalId": "UCKseJ43xWvnywQzl6kYbf0g",
+   "grup": "catala",
+   "categoria": "empreses",
+   "idioma": "ca",
+   "publicat": "2026-12-23T15:37:14.000Z",
+   "descripcio": "Està pensat perquè les empreses posin a prova els seus sistemes de seguretat digital, però ara podria estar al darrere dels últims ciberatacs a l'administració espanyola. Subscriu-te al canal oficial de 3CatInfo a YouTube i no et perdis l'actualitat de Catalunya i el món: 👉https://www.youtube.com/@",
+   "miniatura": "/assets/videos/_Cc0VsNbvrA.jpg"
+  },
+  {
+   "id": "LBAOxETOE70",
+   "titol": "Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale",
+   "canal": "Figure",
+   "canalId": "UCYlq-KmwPjc1DtsGmthFqSQ",
+   "canalUrl": "https://www.youtube.com/@figureai",
+   "grup": "relacionat",
+   "categoria": "models",
+   "idioma": "en",
+   "publicat": "2026-12-23T13:19:38.124Z",
+   "descripcio": "Our goal at Figure is to build a truly general-purpose humanoid robot. To get there, we believe robots will need to do what people ...",
+   "miniatura": "/assets/videos/LBAOxETOE70.jpg",
+   "noticia": "figure-400-robots-humanoides-aprenen-rentar-plats",
+   "noticiaTitol": "Figure posa 400 robots humanoides a rentar plats perquè aprenguin entre tots cada cinc minuts",
+   "resum": "Vídeo de presentació de Figure sobre The Loop, la instal·lació on 400 robots humanoides practiquen tasques de cuina i comparteixen el que aprenen. Hi intervenen responsables de l'empresa, que expliquen l'objectiu de l'aprenentatge per reforç a escala de flota."
+  },
   {
    "id": "yANot0ZsjvQ",
    "titol": "Is the Human Mind Ceding Center Stage? | World Science Festival",
@@ -3860,22 +3888,6 @@
    "peca": "tribuna/victor-martinez-gil-uab-per-primera-vegada-sembla-que-algu-ens-respon-i-aixo-es",
    "pecaTitol": "Víctor Martínez-Gil (UAB): «Per primera vegada, sembla que algú ens respon, i això és el que ens espanta»",
    "resum": "Conferència de la investigadora en robòtica i escriptora Carme Torras a l'Institut d'Estudis Catalans sobre com es troben la ciència i la ficció en la robòtica actual. Dona context a la tradició literària catalana que ha imaginat éssers artificials i que l'entrevista ressegueix."
-  },
-  {
-   "id": "LBAOxETOE70",
-   "titol": "Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale",
-   "canal": "Figure",
-   "canalId": "UCYlq-KmwPjc1DtsGmthFqSQ",
-   "canalUrl": "https://www.youtube.com/@figureai",
-   "grup": "relacionat",
-   "categoria": "models",
-   "idioma": "en",
-   "publicat": "2026-12-23T13:19:38.124Z",
-   "descripcio": "Our goal at Figure is to build a truly general-purpose humanoid robot. To get there, we believe robots will need to do what people ...",
-   "miniatura": "/assets/videos/LBAOxETOE70.jpg",
-   "noticia": "figure-400-robots-humanoides-aprenen-rentar-plats",
-   "noticiaTitol": "Figure posa 400 robots humanoides a rentar plats perquè aprenguin entre tots cada cinc minuts",
-   "resum": "Vídeo de presentació de Figure sobre The Loop, la instal·lació on 400 robots humanoides practiquen tasques de cuina i comparteixen el que aprenen. Hi intervenen responsables de l'empresa, que expliquen l'objectiu de l'aprenentatge per reforç a escala de flota."
   }
  ]
 }
