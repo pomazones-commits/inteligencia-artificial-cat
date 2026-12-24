@@ -1,8 +1,96 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-23T19:21:06.070Z",
+ "actualitzat": "2026-12-24T05:17:48.632Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "2c61a62225de",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "De contribuir al desarrollo de Doctoralia a crear una IA que reduce las tareas administrativas de los médicos",
+   "url": "https://www.lavanguardia.com/empresas-de-vanguardia/historias-de-exito/20261224/11715024/contribuir-desarrollo-doctoralia-crear-ia-reduce-tareas-administrativas-medicos.html",
+   "publicat": "2026-12-24T05:00:00.000Z"
+  },
+  {
+   "id": "98094aed4370",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Miriam González, creadora de una IA para combatir su propio cáncer de mama: “Soy la paciente y la investigadora, todo en uno”",
+   "url": "https://www.lavanguardia.com/neo/ciencia-neo/20261224/11709205/miriam-gonzalez-creadora-ia-combatir-propio-cancer-mama-paciente-investigadora.html",
+   "publicat": "2026-12-24T05:00:00.000Z"
+  },
+  {
+   "id": "b2acfc1e4743",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "IA: Cuando la inteligencia deje de ser solo humana",
+   "url": "https://www.lavanguardia.com/internacional/vanguardia-dossier/revista/20261224/11709389/ia-inteligencia-deje-humana.html",
+   "publicat": "2026-12-24T05:00:00.000Z"
+  },
+  {
+   "id": "9039aff01c8e",
+   "mitja": "El País",
+   "font": "elpais-tec",
+   "icona": "/assets/premsa/el-pais.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Carlos Fernández Granda, matemático y experto en IA: “Mis alumnos resuelven sus problemas con lápiz y papel”",
+   "url": "https://elpais.com/tecnologia/2026-12-24/carlos-fernandez-granda-matematico-y-experto-en-ia-mis-alumnos-resuelven-sus-problemas-con-lapiz-y-papel.html",
+   "publicat": "2026-12-24T04:30:01.000Z"
+  },
+  {
+   "id": "984444f8c8ea",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Un 2027 volátil: Kutxabank alerta del riesgo de crédito y liquidez en la IA",
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-24/un-2027-volatil-kutxabank-alerta-del-riesgo-de-credito-y-liquidez-en-la-ia.html",
+   "publicat": "2026-12-24T04:30:01.000Z"
+  },
+  {
+   "id": "3e7ef6aba040",
+   "mitja": "El Nacional",
+   "font": "elnacional-oneconomia",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "R&D és IA i això ho canvia tot",
+   "url": "https://www.elnacional.cat/oneconomia/ca/opinio/r-d-es-ia-aixo-ho-canvia-tot_1744452_102.html",
+   "publicat": "2026-12-24T04:30:00.000Z"
+  },
+  {
+   "id": "a4f704b4d70e",
+   "mitja": "El Nacional",
+   "font": "elnacional-oneconomia",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Una IA pot decidir quant val casa teva? Així funcionen les noves eines immobiliàries",
+   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/ia-pot-decidir-quant-val-casa-teva-aixi-funcionen-noves-eines-immobiliaries_1744500_102.html",
+   "publicat": "2026-12-24T04:30:00.000Z"
+  },
+  {
+   "id": "72b8bf28eaa3",
+   "mitja": "Última Hora",
+   "font": "ultimahora-totes",
+   "icona": "/assets/premsa/ultima-hora.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La IA y los ‘negros literarios’",
+   "url": "https://www.ultimahora.es/opinion/tribuna/2026/12/24/2776293/negros-literarios.html",
+   "publicat": "2026-12-24T03:48:01.000Z"
+  },
   {
    "id": "d661cb226929",
    "mitja": "El Nacional",
@@ -144,7 +232,9 @@
    "ambit": "catala",
    "titol": "La AVL se reestructura con una nueva sección centrada en lo digital: \"Queremos ayudar a que la IA hable valenciano\"",
    "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/23/2775803/avl-reestructura-una-nueva-seccion-centrada-digital-queremos-ayudar-hable-valenciano.html",
-   "publicat": "2026-12-23T10:14:49.000Z"
+   "publicat": "2026-12-23T10:14:49.000Z",
+   "noticia": "avl-seccio-digital-ia-normativa",
+   "noticiaTitol": "L'Acadèmia Valenciana de la Llengua crea una secció perquè la IA en segueixi la normativa"
   },
   {
    "id": "0cb5835486b2",
@@ -780,7 +870,7 @@
   {
    "id": "0a48a139898a",
    "mitja": "El Nacional",
-   "font": "elnacional-totes",
+   "font": "elnacional",
    "icona": "/assets/premsa/el-nacional.webp",
    "llengua": "ca",
    "ambit": "catala",
@@ -2686,94 +2776,6 @@
    "titol": "La IA et mira als ulls | Episodi 3",
    "url": "https://www.apuntmedia.es/programes/codi-valencia/ia-et-mira-als-ulls-episodi-3_135_1913056.html",
    "publicat": "2026-12-17T08:00:23.000Z"
-  },
-  {
-   "id": "dfbe614cf3b3",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Android 17 QPR3 Beta 6 ya está aquí, ¡novedades para Gemini y varias correcciones de errores",
-   "url": "https://cincodias.elpais.com/smartlife/lifestyle/2026-12-17/android-17-qpr3-beta-6-oficial-novedades.html",
-   "publicat": "2026-12-17T08:00:00.000Z"
-  },
-  {
-   "id": "b3ff7a5d0c73",
-   "mitja": "El Nacional",
-   "font": "elnacional-oneconomia",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "La despesa en IA de les administracions a Espanya es multiplica per tres i ja voreja els 150 milions d'euros",
-   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/despesa-en-ia-administracions-espanya-es-multiplica-tres-ja-voreja-150-milions-euros_1741605_102.html",
-   "publicat": "2026-12-17T07:47:00.000Z"
-  },
-  {
-   "id": "9cd46a7df1cb",
-   "mitja": "El Nacional",
-   "font": "elnacional-oneconomia",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "La Unió Europea avisa d'atacs cibernètics amb IA durant el Nadal",
-   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/unio-europea-avisa-atacs-cibernetics-ia-durant-nadal_1741569_102.html",
-   "publicat": "2026-12-17T07:06:57.000Z"
-  },
-  {
-   "id": "d06285c48e92",
-   "mitja": "El Periódico",
-   "font": "elperiodico",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "La tecnològica vietnamita FPT obre una seu dedicada a la IA a la Torre Glòries de Barcelona i fitxarà 500 treballadors",
-   "url": "https://www.elperiodico.cat/economia/20261217/la-tecnologica-vietnamita-fpt-obre-137464759",
-   "publicat": "2026-12-17T06:00:02.000Z"
-  },
-  {
-   "id": "800fdc77d225",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "'Dune' como advertencia: todo lo que la obra magna de la ciencia-ficción nos explica de los peligros de la IA",
-   "url": "https://www.elperiodico.com/es/ocio-y-cultura/20261217/dune-pelicula-peligro-ia-cine-final-explicado-137263592",
-   "publicat": "2026-12-17T05:01:22.000Z"
-  },
-  {
-   "id": "3f529ca7c297",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La compra de IA por parte de la administración pública se dispara con 150 millones adjudicados en 2026, el triple que hace tres años",
-   "url": "https://www.elperiodico.com/es/economia/20261217/compra-ia-parte-administracion-publica-se-dispara-2026-137546782",
-   "publicat": "2026-12-17T05:01:07.000Z"
-  },
-  {
-   "id": "3f1585d23654",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La IA deja sin trabajo a los padres: los agentes empiezan a comprar regalos navideños",
-   "url": "https://www.lavanguardia.com/economia/20261217/11710296/ia-navidad-pablo-foncillas-pf-video-seo-lv.html",
-   "publicat": "2026-12-17T05:00:00.000Z"
-  },
-  {
-   "id": "77451ead4191",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Google quiere poner límites a los agentes de IA: Chrome podría añadirles restricciones únicas",
-   "url": "https://www.lavanguardia.com/neo/ia/20261217/11707869/google-quiere-poner-limites-agentes-ia-chrome-anadirles-restricciones-unicas.html",
-   "publicat": "2026-12-17T05:00:00.000Z"
   }
  ]
 }
