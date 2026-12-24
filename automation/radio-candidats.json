@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-24T05:18:10.018Z",
+  "generat": "2026-12-24T10:48:57.096Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -126,7 +126,7 @@
       "font": "apunt",
       "emissora": "À Punt Ràdio",
       "programa": "",
-      "resultats": 4,
+      "resultats": 5,
       "estat": "ok",
       "audios": 0,
       "sobre_ia": 0
@@ -135,9 +135,8 @@
       "font": "wordpress",
       "emissora": "RAB Ràdio",
       "programa": "Món Digital",
-      "estat": "ok",
-      "audios": 31,
-      "sobre_ia": 2
+      "estat": "error",
+      "error": "fetch failed"
     },
     {
       "font": "wordpress",
@@ -155,7 +154,7 @@
       "nom_web": "Ràdio Capital. La ràdio de l'Empordà",
       "icona_web": "https://i0.wp.com/www.radiocapital.cat/wp-content/uploads/2014/09/cropped-logo_tune_in.png?fit=512%2C512&ssl=1",
       "estat": "ok",
-      "audios": 15,
+      "audios": 14,
       "sobre_ia": 0
     },
     {
@@ -177,5 +176,23 @@
       "sobre_ia": 3
     }
   ],
-  "candidats": []
+  "candidats": [
+    {
+      "id": "3cat-1302058",
+      "emissora": "Catalunya Ràdio",
+      "programa": "El matí de Catalunya Ràdio",
+      "programa_url": "https://www.3cat.cat/3cat/el-mati-de-catalunya-radio/",
+      "data": "2026-12-24",
+      "durada": "15 min",
+      "titol_original": "Román Orús: \"No m'estranyaria que la IA acabés tenint consciència\"",
+      "descripcio_original": "Membre del Panel Científic Internacional i expert en IA a l'ONU, Orús considera que tenir un nou marc regulatori per a la intel·ligència artificial és tan necessari com el cinturó de seguretat al cotxe.",
+      "descripcio_curta": false,
+      "ia_al_titol": true,
+      "url": "https://www.3cat.cat/3cat/roman-orus-no-mestranyaria-que-la-ia-acabes-tenint-consciencia/audio/1302058/",
+      "reproductor": {
+        "tipus": "3cat",
+        "id": "1302058"
+      }
+    }
+  ]
 }
