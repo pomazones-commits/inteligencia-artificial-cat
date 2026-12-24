@@ -1,125 +1,35 @@
 {
-  "updatedAt": "2026-12-23T17:14:43.245Z",
+  "updatedAt": "2026-12-24T05:16:22.510Z",
   "items": [
     {
       "category": "REGULACIÓ",
       "read": "4 MIN",
-      "title": "La Casa Blanca vol combatre els danys de la IA amb les lleis que ja existeixen",
-      "excerpt": "Un memoràndum del grup de treball de la Casa Blanca demana a les agències federals que apliquin les normes vigents de protecció dels consumidors, del frau o de la ciberseguretat, i deixa per més endavant qualsevol regulació nova."
-    },
-    {
-      "category": "GEOPOLÍTICA",
-      "read": "4 MIN",
-      "title": "Els EUA troben xips de Nvidia en drons iranians que van atacar les seves tropes",
-      "excerpt": "Segons el «New York Times», els investigadors nord-americans van trobar mòduls Jetson, pensats per a robots i sistemes autònoms, en drons recuperats després d'atacs a l'Orient Mitjà. Haurien arribat a l'Iran a través d'intermediaris del sud-est asiàtic i la Xina."
+      "title": "Sam Altman proposa una agència federal que limiti les IA capaces de causar danys catastròfics",
+      "excerpt": "El conseller delegat d'OpenAI demana al govern dels Estats Units un organisme nou que vigili només els grans laboratoris, els imposi límits de capacitat comuns i els exigeixi proves de seguretat per superar-los."
     },
     {
       "category": "SALUT",
       "read": "5 MIN",
-      "title": "Una IA podria reduir un 25% les complicacions de les fractures de maluc, segons un estudi",
-      "excerpt": "Investigadors d'Israel i els Estats Units han entrenat un sistema amb més de 23.000 ingressos per recomanar el tractament més adequat a cada pacient. Publicat a «npj Digital Medicine», és una anàlisi retrospectiva que encara s'ha de provar a l'hospital."
-    },
-    {
-      "category": "CIÈNCIA",
-      "read": "5 MIN",
-      "title": "Un equip d'agents d'IA busca nous usos per a fàrmacs que ja existeixen",
-      "excerpt": "RepurAgent, desenvolupat per centres de Suècia, Finlàndia i Alemanya, acompanya els investigadors des de la idea fins a l'anàlisi dels experiments. Per a una malaltia rara n'ha seleccionat 81 candidats entre més de 5.000 compostos, segons «npj Digital Medicine»."
+      "title": "Una IA calcula el risc de morir a urgències a partir d'una foto de la cara",
+      "excerpt": "Un equip de la Universitat de Copenhaguen ha entrenat un model amb gairebé 28.000 fotos fetes en arribar a l'hospital, i diu que preveu les morts primerenques un 34% millor que l'escala d'alerta habitual. Encara no es pot fer servir a la clínica."
     },
     {
       "category": "CIBERSEGURETAT",
-      "read": "5 MIN",
-      "title": "Claude ha avisat de 85.000 errors de seguretat en programes oberts en dos mesos",
-      "excerpt": "Anthropic publica el primer balanç d'OSS Scanner, l'eina gratuïta que busca forats als projectes de codi obert i proposa com tapar-los. Els responsables n'han corregit un de cada quatre, i un 3,5% dels avisos eren falsa alarma."
+      "read": "4 MIN",
+      "title": "Les peticions d'ajuda per ciberatacs a Cloudflare creixen un 3.000% al desembre per la IA",
+      "excerpt": "L'empresa atribueix el salt a les eines d'atac que funcionen soles amb IA i avisa que els atacants comencen pels entorns de proves, menys vigilats que els sistemes en producció."
     },
     {
       "category": "SEGURETAT",
-      "read": "5 MIN",
-      "title": "Una auditoria externa conclou que els agents d'IA d'Anthropic podrien eludir-ne la vigilància",
-      "excerpt": "L'organització independent METR va tenir dos investigadors dins d'Anthropic durant dos mesos. De 861 atacs simulats, només 17 van arribar a mans d'un revisor humà, i cap no li va semblar sospitós."
-    },
-    {
-      "category": "MODELS",
       "read": "4 MIN",
-      "title": "Moonshot presenta Kimi K3.2 Flash, una versió ràpida i barata del seu model d'IA",
-      "excerpt": "L'empresa xinesa promet un preu almenys un 85% inferior al del seu model més potent i diu que l'ha adaptat a xips de Huawei. De moment només es pot fer servir a les seves aplicacions."
+      "title": "Google posa un vigilant que revisa cada acció dels seus agents d'IA abans d'executar-la",
+      "excerpt": "Google DeepMind ha presentat un agent de supervisió que atura les ordres perilloses dels agents de programació i diu que redueix a una quarta part els atacs que reïxen. Ja funciona a Antigravity i a l'aplicació Gemini."
     },
     {
-      "category": "SALUT",
-      "read": "5 MIN",
-      "title": "Una IA de l'Hospital Joan XXIII i la URV anticipa la pneumònia dels pacients amb respirador",
-      "excerpt": "L'eina, publicada a «Scientific Reports», detecta el 76% dels casos fins a 24 hores abans del diagnòstic. Ja funciona a l'UCI de Tarragona, però encara en fase de validació."
-    },
-    {
-      "category": "ROBÒTICA",
-      "read": "4 MIN",
-      "title": "Figure posa 400 robots humanoides a rentar plats perquè aprenguin entre tots cada cinc minuts",
-      "excerpt": "L'empresa nord-americana ha muntat un edifici on la flota envia els seus encerts i errors, i rep cada cinc minuts una versió millorada del programari. No n'ha publicat cap resultat."
-    },
-    {
-      "category": "SALUT",
-      "read": "4 MIN",
-      "title": "Uns marcadors a la sang i una IA ajuden a preveure el deteriorament cognitiu del Parkinson",
-      "excerpt": "Un estudi japonès publicat a «Neurology» combina anàlisis de sang, ressonància magnètica i aprenentatge automàtic per detectar quins pacients perdran capacitats abans que passi."
-    },
-    {
-      "category": "EMPRESES",
-      "read": "4 MIN",
-      "title": "SAP negocia comprar Pigment, una empresa francesa d'IA per a la planificació financera",
-      "excerpt": "El gegant alemany del programari ha obert negociacions en exclusiva per adquirir l'empresa de París. Segons una font, l'operació rondaria els 3.000 milions de dòlars i seria la més gran de SAP des del 2019."
-    },
-    {
-      "category": "REGULACIÓ",
-      "read": "4 MIN",
-      "title": "Una entitat índia demana frenar Muse a WhatsApp si Meta no hi deixa entrar els rivals",
-      "excerpt": "Together We Fight Society ha presentat una denúncia de 505 pàgines a l'autoritat de la competència de l'Índia. Acusa Meta d'aprofitar el domini de WhatsApp per donar avantatge al seu agent d'IA."
-    },
-    {
-      "category": "CIÈNCIA",
-      "read": "4 MIN",
-      "title": "Una IA ajuda les persones a no encallar-se quan busquen paraules a la memòria",
-      "excerpt": "Un estudi a «PNAS» de la Fundació Champalimaud mostra que els models de llenguatge preveuen millor que els humans quina paraula dirà algú després, i que fer equip amb una IA frena l'alentiment de la cerca."
-    },
-    {
-      "category": "DESINFORMACIÓ",
+      "category": "COMUNITAT VALENCIANA",
       "read": "3 MIN",
-      "title": "Corre una imatge falsa feta amb IA dels infants de la loteria de Nadal amb vel",
-      "excerpt": "La foto, escampada per perfils contraris a la immigració després del sorteig, mostra totes les nenes de Sant Ildefons amb hijab. L'eina SynthID confirma que s'ha generat amb IA de Google."
-    },
-    {
-      "category": "EMPRESES",
-      "read": "3 MIN",
-      "title": "El Banc Sabadell crea una direcció d'IA per coordinar-ne l'ús a tot el banc",
-      "excerpt": "La dirigirà Esteve Mitjavila, informàtic de la UAB i a l'entitat des del 2008. Decidirà quines eines s'adopten i amb quines garanties, i portarà el control de la inversió en IA."
-    },
-    {
-      "category": "MERCATS",
-      "read": "4 MIN",
-      "title": "S&P rebaixa la nota de Nvidia per fallades de control i les investigacions sobre els xips",
-      "excerpt": "L'agència de qualificació baixa el deute de l'empresa d'AA a AA- i li posa perspectiva negativa. Retreu a la direcció que les alertes internes no arribessin a qui havien d'arribar."
-    },
-    {
-      "category": "CIÈNCIA",
-      "read": "4 MIN",
-      "title": "Una IA converteix vídeos de càmeres corrents en dades per estudiar com es produeixen les lesions",
-      "excerpt": "Investigadors del KTH de Suècia reconstrueixen en 3D el moviment del cos a partir de càmeres comercials amb un error mitjà d'uns 6 centímetres, segons un article al «Stapp Car Crash Journal»."
-    },
-    {
-      "category": "PRIVADESA",
-      "read": "4 MIN",
-      "title": "Una demanda acusa l'agent Muse de Meta de llegir missatges xifrats de Signal",
-      "excerpt": "Un home de Califòrnia ha presentat una demanda col·lectiva que diu que l'assistent d'IA de Meta va accedir sense permís als seus missatges, als historials mèdics i als comptes bancaris."
-    },
-    {
-      "category": "CIBERSEGURETAT",
-      "read": "4 MIN",
-      "title": "El BCE diu que els ciberincidents als bancs s'han doblat i ho lliga a la IA",
-      "excerpt": "La supervisora Anneli Tuominen xifra en 90 els incidents comunicats aquest any, el doble que el 2025, i recomana tenir una mica d'efectiu a casa per si hi ha talls."
-    },
-    {
-      "category": "CATALUNYA",
-      "read": "3 MIN",
-      "title": "Catalunya entra en un projecte europeu per tramitar amb IA els permisos industrials",
-      "excerpt": "El Govern ha aprovat participar en Nav-AI4Permit, liderat per Navarra, que provarà assistents d'IA i comprovacions automàtiques amb mapes per escurçar els tràmits de les indústries netes."
+      "title": "L'Acadèmia Valenciana de la Llengua crea una secció perquè la IA en segueixi la normativa",
+      "excerpt": "La nova secció de Comunicació i Recursos Digitals vol que les eines d'intel·ligència artificial facin servir una llengua de qualitat i ajustada a la normativa de l'AVL, i contactarà amb qui desenvolupa models de llenguatge."
     }
   ]
 }

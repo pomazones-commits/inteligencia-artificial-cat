@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Comunitat Valenciana",
+    "category": "IA I SOCIETAT",
+    "date": "24.12.2026",
+    "title": "L'Acadèmia Valenciana de la Llengua crea una secció perquè la IA en segueixi la normativa",
+    "summary": "La nova secció de Comunicació i Recursos Digitals vol que les eines d'intel·ligència artificial facin servir una llengua de qualitat i ajustada a la normativa de l'AVL, i contactarà amb qui desenvolupa models de llenguatge.",
+    "detail": "L'Acadèmia Valenciana de la Llengua (AVL), la institució normativa de la llengua a la Comunitat Valenciana, ha reorganitzat les seves àrees de treball. Ho va explicar el 23 de desembre la seva presidenta, la filòloga Maria Àngels Francés, en una entrevista amb Europa Press. L'AVL manté les seccions normatives tradicionals, com la de Lexicografia i Gramàtica i la d'Onomàstica, i n'hi afegeix una de nova, de Comunicació i Recursos Digitals.\n\nLa secció nova té dos objectius: fer més visible la feina de l'Acadèmia i reforçar-ne la presència a les eines digitals, sobretot a la intel·ligència artificial. Segons Francés, la idea és ajudar que els sistemes d'IA facin servir una llengua de qualitat i ajustada a la normativa de l'AVL, oferir recursos perquè la gent resolgui dubtes sobre com parlar en contextos quotidians i formals, comprovar si les eines d'IA actuals responen a aquestes necessitats i fer de referència fiable per evitar confusions. La presidenta va resumir l'objectiu amb una frase: «Volem ajudar perquè la IA parle valencià». L'Acadèmia vol preparar també un full de ruta per contactar amb les persones i les entitats que desenvolupen models de llenguatge orals i escrits.\n\nLa decisió és rellevant perquè els assistents d'IA ja són una de les maneres principals d'escriure i de consultar dubtes, i la qualitat de la llengua que hi fan servir depèn de les dades amb què s'entrenen. Que l'autoritat normativa hi vulgui intervenir directament pot ajudar els projectes que desenvolupen models en català. L'AVL segueix de prop ValencianIA, un projecte finançat per la Generalitat Valenciana amb 1,4 milions d'euros i impulsat amb la Fundació ValgrAI, en què participen nou grups de recerca de la Universitat Politècnica de València, la Universitat Jaume I, la Universitat d'Alacant i la Universitat Miguel Hernández d'Elx.\n\nDe moment és un anunci d'organització interna: l'AVL no ha concretat amb quines empreses o projectes treballarà, ni quins recursos o calendari tindrà la secció. Tampoc no ha explicat com es coordinarà amb altres iniciatives que ja treballen perquè la IA funcioni bé en català, com els models que la Generalitat Valenciana va presentar a mitjan desembre.",
+    "source": "Última Hora (Europa Press)",
+    "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/23/2775803/avl-reestructura-una-nueva-seccion-centrada-digital-queremos-ayudar-hable-valenciano.html",
+    "image": "./assets/avl-seccio-digital-ia-normativa-20261224.jpg",
+    "slug": "avl-seccio-digital-ia-normativa"
+  },
+  {
     "place": "Tarragona",
     "category": "IA I SOCIETAT",
     "date": "23.12.2026",
@@ -10,18 +22,6 @@ window.IA_RADAR = [
     "url": "https://diaridigital.urv.cat/una-eina-dintelligencia-artificial-permet-anticipar-la-pneumonia-en-pacients-connectats-a-un-respirador/",
     "image": "./assets/ia-anticipa-pneumonia-respirador-joan-xxiii-urv-20261223.jpg",
     "slug": "ia-anticipa-pneumonia-respirador-joan-xxiii-urv"
-  },
-  {
-    "place": "Comunitat Valenciana",
-    "category": "IA I SOCIETAT",
-    "date": "23.12.2026",
-    "title": "L'Acadèmia Valenciana de la Llengua crea una secció per vetllar per la llengua a la IA",
-    "summary": "La nova secció de Comunicació i Recursos Digitals avaluarà si les eines d'IA respecten la normativa i contactarà amb qui fa models de llenguatge, segons la presidenta, Maria Àngels Francés.",
-    "detail": "Els assistents d'IA ja escriuen i parlen en català, però sovint ho fan amb errors, barreges de variants o calcs del castellà. L'Acadèmia Valenciana de la Llengua (AVL), la institució normativa de la Comunitat Valenciana, ha decidit ocupar-se'n directament.\n\nLa presidenta de l'AVL, Maria Àngels Francés, ha explicat en una entrevista amb Europa Press que la institució ha creat una secció nova, de Comunicació i Recursos Digitals, per donar a conèixer la seva feina i guanyar presència a les eines digitals, especialment a la intel·ligència artificial. «Volem ajudar que la intel·ligència artificial parli valencià», ha dit. La secció avaluarà si les eines actuals ofereixen un model de llengua «consolidat, fiable i que no generi dubtes», d'acord amb la normativa de l'Acadèmia, i l'AVL prepara un full de ruta per contactar amb les persones i les entitats que desenvolupen models de llenguatge orals i escrits. Les seccions tradicionals, com les de Lexicografia i Gramàtica o d'Onomàstica, es mantenen.\n\nL'Acadèmia diu que segueix amb interès el projecte ValencianIA, que la Generalitat Valenciana finança amb 1,4 milions d'euros i que desenvolupa la Fundació ValgrAI amb nou grups de recerca de la Universitat Politècnica de València, la Universitat Jaume I, la Universitat d'Alacant i la Universitat Miguel Hernández d'Elx.\n\nDe moment és una declaració d'intencions: l'AVL no ha concretat amb quines empreses o grups parlarà, com farà les avaluacions ni amb quins recursos compta la nova secció.",
-    "source": "Última Hora (Europa Press)",
-    "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/23/2775803/avl-reestructura-una-nueva-seccion-centrada-digital-queremos-ayudar-hable-valenciano.html",
-    "image": "./assets/avl-seccio-digital-ia-llengua-20261223.jpg",
-    "slug": "avl-seccio-digital-ia-llengua"
   },
   {
     "place": "Sabadell",
