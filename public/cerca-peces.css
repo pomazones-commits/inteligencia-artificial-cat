@@ -1,0 +1,21 @@
+/* Cercador de peces de col·laboradors a /autors (24.12.2026). Fa servir les variables d'editorial.css. */
+.peces-cerca{margin:38px 0 0;padding:26px;border:1px solid var(--ed-line);border-radius:14px;background:var(--ed-paper)}
+.peces-cerca[hidden],.peces-trobades[hidden]{display:none}
+.peces-cerca__fila{display:grid;grid-template-columns:1fr 260px;gap:16px;align-items:end}
+.peces-cerca label{display:block;margin:0 0 8px;color:var(--ed-blue);font:600 10px var(--ed-mono);letter-spacing:.08em;text-transform:uppercase}
+.peces-cerca input,.peces-cerca select{width:100%;height:50px;padding:0 16px;border:1px solid var(--ed-line);border-radius:12px;background-color:var(--ed-bg);color:var(--ed-ink);font:16px var(--ed-sans)}
+.peces-cerca input:focus-visible,.peces-cerca select:focus-visible,.peces-cerca button:focus-visible{outline:3px solid var(--ed-blue);outline-offset:2px}
+.peces-cerca__peu{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:24px;margin-top:12px;color:var(--ed-muted);font-size:14px}
+.peces-cerca__peu p{margin:0}
+.peces-cerca button{padding:4px 0;border:0;background:none;color:var(--ed-blue);font:600 11px var(--ed-mono);text-decoration:underline;cursor:pointer;white-space:nowrap}
+.peces-trobades{margin:14px 0 0;padding:0;list-style:none}
+.peca-trobada{display:grid;grid-template-columns:76px 1fr;gap:22px;padding:24px 0;border-bottom:1px solid var(--ed-line)}
+.peca-trobada--sense-foto{grid-template-columns:1fr}
+.peca-trobada img{width:76px;height:76px;border-radius:50%;object-fit:cover;background:var(--ed-blue-soft)}
+.peca-trobada h3{margin:6px 0;font:600 24px/1.15 var(--ed-serif);letter-spacing:-.02em}
+.peca-trobada h3 a{text-decoration:none}.peca-trobada h3 a:hover{color:var(--ed-blue);text-decoration:underline}
+.peca-trobada p{max-width:820px;margin:0 0 6px;color:var(--ed-muted);font-size:15px;line-height:1.55}
+.peca-trobada .peca-trobada__qui{font-size:14px}.peca-trobada__qui strong{color:var(--ed-ink)}
+.peca-trobada__tros{font-style:italic}
+.peca-trobada mark{padding:0 1px;border-radius:3px;background:var(--ed-accent);color:var(--ed-ink)}
+@media(max-width:720px){.peces-cerca{padding:18px}.peces-cerca__fila{grid-template-columns:1fr}.peca-trobada{grid-template-columns:56px 1fr;gap:14px}.peca-trobada--sense-foto{grid-template-columns:1fr}.peca-trobada img{width:56px;height:56px}.peca-trobada h3{font-size:21px}}

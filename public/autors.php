@@ -7,6 +7,7 @@ declare(strict_types=1);
 // estudis-arxiu.js i, des del 15.10.2026, empresa.js de «Veus d'empresa»). Quan es publica una peça nova, la fitxa s'actualitza sola.
 // ---------------------------------------------------------------------------
 require __DIR__ . '/inc/plantilla.php';
+require_once __DIR__ . '/inc/eixos.php';
 
 $autors = [];
 foreach (['tribuna', 'estudis', 'empresa'] as $tipus) {
@@ -105,6 +106,7 @@ iacat_capcalera([
     'titol' => 'Qui hi escriu',
     'descripcio' => 'Les persones que signen «La tribuna» i «Estudis» a intel·ligènciaartificial.cat, amb totes les seves peces.',
     'cami' => '/autors',
+    'css' => ['/cerca-peces.css?v=2026122401'],
     'jsonld' => ['@context' => 'https://schema.org', '@type' => 'CollectionPage', 'name' => 'Qui hi escriu', 'url' => IACAT_BASE . '/autors', 'inLanguage' => 'ca',
         'mainEntity' => ['@type' => 'ItemList', 'numberOfItems' => count($llistaLd), 'itemListElement' => $llistaLd]],
 ]);
@@ -114,7 +116,16 @@ iacat_capcalera([
       <p class="editorial-lede">L’actualitat diària la prepara la Redacció IA.cat amb un procés automàtic supervisat. «La tribuna» i «Estudis» són l’excepció: textos escrits i signats per persones que coneixen la IA de prop.</p></div>
       <aside><strong>Vols escriure-hi?</strong>Busquem veus de la recerca, l’empresa, l’educació i el territori. <a href="/escriu.html">Mira com fer-ho →</a></aside>
     </header>
-    <section class="seccio-bloc" aria-labelledby="autors-titol">
+    <?php $totalPeces = array_sum(array_map(static fn(array $a): int => count($a['peces']), $autors)); ?>
+    <form class="peces-cerca" id="peces-cerca" role="search" action="/autors" method="get" hidden>
+      <div class="peces-cerca__fila">
+        <div><label for="peces-q">Cerca entre les <?= $totalPeces ?> peces signades</label><input id="peces-q" name="q" type="search" placeholder="Un autor, una entitat o un tema" autocomplete="off" spellcheck="false" enterkeyhint="search"></div>
+        <div><label for="peces-tema">Secció</label><select id="peces-tema" name="tema"><option value="">Totes</option><?php foreach (iacat_eixos() as $clau => $eix): if ($clau === 'novetats-models-i-productes') { continue; } ?><option value="<?= iacat_e((string) $clau) ?>"><?= iacat_e((string) $eix['short']) ?></option><?php endforeach; ?></select></div>
+      </div>
+      <div class="peces-cerca__peu"><p id="peces-estat" role="status" aria-live="polite"></p><button type="button" id="peces-neteja" hidden>Neteja la cerca</button></div>
+    </form>
+    <ul class="peces-trobades" id="peces-resultats" aria-label="Peces trobades" hidden></ul>
+    <section class="seccio-bloc" id="autors-bloc" aria-labelledby="autors-titol">
       <h2 id="autors-titol"><?= count($autors) ?> <?= count($autors) === 1 ? 'signatura' : 'signatures' ?></h2>
       <p class="seccio-intro">Ordenades per la peça més recent. Cada fitxa recull tot el que la persona ha publicat al web.</p>
       <ul class="seccio-grid">
@@ -131,5 +142,6 @@ iacat_capcalera([
       </ul>
       <p class="seccio-nota">Les notícies, la reflexió del dia, l’anàlisi setmanal i el Quadern IA es publiquen amb la signatura <strong>Redacció IA.cat</strong>. Com es fan: <a href="/redaccio.html">Sobre IA.cat</a>.</p>
     </section>
+    <script defer src="/cerca-peces.js?v=2026122401"></script>
 <?php
 iacat_peu();

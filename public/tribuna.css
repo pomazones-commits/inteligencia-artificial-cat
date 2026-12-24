@@ -106,3 +106,8 @@
   .tribuna-layout:has(.tribuna-photo img[src*="-grup."]) { grid-template-columns: 1fr; gap: 24px; }
   .tribuna-photo:has(img[src*="-doble."]), .tribuna-photo:has(img[src*="-grup."]) { max-width: 440px; }
 }
+
+/* 24.12.2026: enllaç al cercador de peces de col·laboradors (/autors), dins del panell «Cerca» de la portada. */
+.search-form .search-peces { grid-column: 2; margin: -8px 0 0; font-size: 14px; }
+.search-form .search-peces a { color: var(--lime); text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 760px) { .search-form .search-peces { grid-column: 1; margin: 0; } }
