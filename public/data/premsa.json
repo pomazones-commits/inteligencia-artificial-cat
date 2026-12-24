@@ -1,8 +1,52 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-24T05:17:48.632Z",
+ "actualitzat": "2026-12-24T09:14:59.367Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "143dd13fa2a5",
+   "mitja": "El Nacional",
+   "font": "elnacional-oneconomia",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Així et salva la IA els àpats de Nadal",
+   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/aixi-salva-ia-apats-nadal_1744791_102.html",
+   "publicat": "2026-12-24T08:37:05.000Z"
+  },
+  {
+   "id": "6e1bf7c096b3",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Si tens un Mac una mica antic, et quedaràs sense ChatGPT",
+   "url": "https://www.elnacional.cat/ca/tecnologia/si-tens-mac-mica-antic-quedaras-sense-chatgpt_1744767_102.html",
+   "publicat": "2026-12-24T08:05:00.000Z"
+  },
+  {
+   "id": "04184b3b6658",
+   "mitja": "À Punt",
+   "font": "apunt",
+   "icona": "/assets/premsa/a-punt.ico",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "IA de quilòmetre zero | Episodi 4",
+   "url": "https://www.apuntmedia.es/programes/codi-valencia/ia-quilometre-zero-episodi-4_135_1913057.html",
+   "publicat": "2026-12-24T08:00:32.000Z"
+  },
+  {
+   "id": "73f96aeaa47c",
+   "mitja": "Las Provincias",
+   "font": "lasprovincias",
+   "icona": "/assets/premsa/las-provincias.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Varios modelos de inteligencia artificial igualan la precisión de radiólogos expertos al evaluar el cáncer de próstata",
+   "url": "https://www.lasprovincias.es/sociedad/varios-modelos-inteligencia-artificial-rlt_med-20261224071227-nt.html",
+   "publicat": "2026-12-24T07:00:27.000Z"
+  },
   {
    "id": "2c61a62225de",
    "mitja": "La Vanguardia",
@@ -155,7 +199,9 @@
    "ambit": "catala",
    "titol": "El bisbe d'Orihuela-Alacant denuncia una estafa amb vídeos seus manipulats amb intel·ligència artificial",
    "url": "https://www.apuntmedia.es/noticies/societat/bisbe-d-orihuela-alacant-denuncia-una-estafa-videos-seus-manipulats-intel-ligencia-artificial_1_1917769.html",
-   "publicat": "2026-12-23T13:59:13.000Z"
+   "publicat": "2026-12-23T13:59:13.000Z",
+   "noticia": "bisbe-oriola-alacant-estafa-videos-ia",
+   "noticiaTitol": "El bisbe d'Oriola-Alacant denuncia una web que demana diners amb vídeos seus manipulats amb IA"
   },
   {
    "id": "dccaab678e78",
@@ -2732,50 +2778,6 @@
    "titol": "Muse, el nuevo asistente de IA que ha aparecido en WhatsApp: “Lo utilizaremos todos; es la mayor innovación desde que en 2009 se inventó el botón de 'me gusta'”",
    "url": "https://www.lavanguardia.com/neo/20261217/11710786/muse-nuevo-asistente-ia-aparecido-whatsapp-utilizaremos-todos-mayor-innovacion-2009-invento-boton-me-gusta-epm.html",
    "publicat": "2026-12-17T10:19:22.000Z"
-  },
-  {
-   "id": "b639b64f7251",
-   "mitja": "El Periódico",
-   "font": "elperiodico",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Protecció de Dades alerta els professors sobre l'ús de ChatGPT per corregir exàmens i avaluar els alumnes",
-   "url": "https://www.elperiodico.cat/societat/20261217/proteccio-de-dades-alerta-els-137285752",
-   "publicat": "2026-12-17T10:16:09.000Z"
-  },
-  {
-   "id": "02662c16b8b8",
-   "mitja": "dBalears",
-   "font": "dbalears",
-   "icona": "/assets/premsa/dbalears.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "El Govern pretén obligar els representants de la societat civil a parlar en castellà amb l’excusa que les actes de les reunions es fan amb IA",
-   "url": "https://www.dbalears.cat/balears/llengua/2026/12/17/424969/govern-preten-obligar-els-representants-societat-civil-parlar-castella-amb-excusa-les-actes-les-reunions-fan-amb-ia.html",
-   "publicat": "2026-12-17T10:01:00.000Z"
-  },
-  {
-   "id": "930f13058ccc",
-   "mitja": "Levante-EMV",
-   "font": "levante-totes",
-   "icona": "/assets/premsa/levante-emv.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Gusanos de IA: crece el temor a ciberataques protagonizados por programas que aprenden solos",
-   "url": "https://www.levante-emv.com/tendencias21/2026/12/17/gusanos-ia-crece-temor-ciberataques-137583450.html",
-   "publicat": "2026-12-17T08:41:04.000Z"
-  },
-  {
-   "id": "d53cdfdd11df",
-   "mitja": "À Punt",
-   "font": "apunt",
-   "icona": "/assets/premsa/a-punt.ico",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "La IA et mira als ulls | Episodi 3",
-   "url": "https://www.apuntmedia.es/programes/codi-valencia/ia-et-mira-als-ulls-episodi-3_135_1913056.html",
-   "publicat": "2026-12-17T08:00:23.000Z"
   }
  ]
 }
