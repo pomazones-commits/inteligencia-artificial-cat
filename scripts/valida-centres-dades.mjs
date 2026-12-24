@@ -54,5 +54,6 @@ for (const c of dades.canvis || []) {
   if (!ISO.test(c.data || '') || !c.fet) errors.push(`canvis: entrada sense data o sense fet`);
   if (c.id && !ids.has(c.id)) errors.push(`canvis: l'id «${c.id}» no existeix`);
 }
+for (const v of dades.videos || []) if (!/^[A-Za-z0-9_-]{11}$/.test(v.id || '') || !v.titol || !v.canal) errors.push(`videos: cal id d'11 caràcters, titol i canal (${v.id || 'sense id'})`);
 if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
 console.log(`OK: ${ids.size} fitxes vàlides.`);

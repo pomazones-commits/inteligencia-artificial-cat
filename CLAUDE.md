@@ -226,6 +226,8 @@ Només els **dilluns**, al lot de les **10:05**, un cop escrit el lot. La pàgin
 7. Posa `"verificat"` a la data d'avui a cada fitxa que hagis pogut comprovar (encara que no hagi canviat) i `"actualitzat"` a la data d'avui. 🛑 No inventis cap camp: si no el saps, deixa'l buit o `null`. Denominacions territorials: les de la regla de sota.
 8. Valida: `node scripts/valida-centres-dades.mjs`. Inclou el fitxer al commit del lot.
 
+**Vídeos de la pàgina (24.12.2026):** el camp `"videos"` del mateix JSON (`id`, `titol`, `canal`, `canalUrl`, `idioma`, `publicat`, `durada`, `resum`) surt sota el mapa. Els tria en Rafael: la revisió setmanal no els toca ni els treu.
+
 ## Regles
 
 - **Llengua: cap mot inventat.** «Pacar» (calc de l'anglès *to pace*) **no existeix en català**: fes servir «moderar el ritme», «acompassar», «alentir» o «frenar». En una cita traduïda, tradueix el sentit, no la forma de la paraula anglesa. No inventis mai verbs calcats de l'anglès o del castellà.

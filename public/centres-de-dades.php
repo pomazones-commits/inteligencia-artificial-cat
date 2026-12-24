@@ -127,6 +127,12 @@ function cd_marcador(array $pt, array $estats, array $publics): string
 // --- Notícies ---------------------------------------------------------------
 $noticies = array_slice(iacat_cd_noticies(), 0, 12);
 
+// --- Vídeos (24.12.2026) ------------------------------------------------------
+// Camp «videos» de centres-dades.json, triats a mà. Mateix reproductor que les
+// notícies (video.css i video.js, youtube-nocookie.com).
+$videos = array_values(array_filter((array) ($dades['videos'] ?? []), static fn($v) => is_array($v) && preg_match('/^[A-Za-z0-9_-]{11}$/', (string) ($v['id'] ?? ''))));
+$idiomesVideo = ['ca' => 'català', 'en' => 'anglès', 'es' => 'castellà', 'fr' => 'francès'];
+
 // --- JSON-LD ------------------------------------------------------------------
 $llocsLd = [];
 foreach ($items as $i => $it) {
@@ -141,6 +147,7 @@ iacat_capcalera([
     'descripcio' => 'Mapa i fitxes dels centres de dades, supercomputadors i projectes de Catalunya, la Comunitat Valenciana, les Illes Balears i Andorra: estat, potència, inversió, promotor, refrigeració, tràmits i polèmiques.',
     'cami' => '/centres-de-dades',
     'molla' => 'Centres de dades',
+    'css' => $videos ? ['/video.css?v=2026100901'] : [],
     'jsonld' => ['@context' => 'https://schema.org', '@type' => 'CollectionPage', 'name' => 'Centres de dades i supercomputació als territoris de parla catalana', 'url' => IACAT_BASE . '/centres-de-dades', 'inLanguage' => 'ca', 'dateModified' => (string) ($dades['actualitzat'] ?? ''),
         'mainEntity' => ['@type' => 'ItemList', 'numberOfItems' => count($llocsLd), 'itemListElement' => $llocsLd]],
 ]);
@@ -221,6 +228,27 @@ foreach ($etiquetes as [$text, $lat, $lon]): [$ex, $ey] = iacat_cd_projecta($lat
         </aside>
       </div>
     </section>
+
+<?php if ($videos): ?>
+    <section class="seccio-bloc" id="videos" aria-labelledby="t-videos">
+      <h2 id="t-videos"><?= count($videos) > 1 ? 'Vídeos' : 'El vídeo' ?></h2>
+<?php foreach ($videos as $v):
+    $vid = (string) $v['id']; $vTitol = trim((string) ($v['titol'] ?? '')) ?: 'Vídeo de YouTube'; $vIdioma = (string) ($v['idioma'] ?? '');
+    $vMini = is_file(__DIR__ . '/assets/videos/' . $vid . '.jpg') ? '/assets/videos/' . $vid . '.jpg' : 'https://i.ytimg.com/vi/' . $vid . '/hqdefault.jpg';
+    $vCanalUrl = preg_match('#^https://(www\.)?youtube\.com/#', (string) ($v['canalUrl'] ?? '')) ? (string) $v['canalUrl'] : '';
+?>
+      <div class="iac-video" style="max-width:860px;margin-top:0;padding-top:0;border-top:0">
+        <div class="iac-video__frame"><button type="button" class="iac-video__play" data-video-id="<?= iacat_e($vid) ?>" data-video-lang="<?= iacat_e($vIdioma) ?>" data-video-title="<?= iacat_e($vTitol) ?>" aria-label="Reprodueix el vídeo: <?= iacat_e($vTitol) ?>"><img src="<?= iacat_e($vMini) ?>" alt="" loading="lazy" width="480" height="360"><span class="iac-video__icon" aria-hidden="true"></span></button></div>
+        <p class="iac-video__meta"><strong><?= iacat_e($vTitol) ?></strong> · <?= cd_font($vCanalUrl, (string) ($v['canal'] ?? '')) ?><?= !empty($v['publicat']) ? ' · ' . iacat_e(cd_data((string) $v['publicat'])) : '' ?><?= !empty($v['durada']) ? ' · ' . iacat_e((string) $v['durada']) : '' ?> · <a href="https://www.youtube.com/watch?v=<?= iacat_e($vid) ?>" target="_blank" rel="noopener noreferrer">YouTube ↗</a></p>
+<?php if (!empty($v['resum'])): ?>
+        <p class="iac-video__resum"><?= iacat_e((string) $v['resum']) ?></p>
+<?php endif; ?>
+        <p class="iac-video__nota"><?= $vIdioma !== 'ca' && isset($idiomesVideo[$vIdioma]) ? 'Vídeo en ' . iacat_e($idiomesVideo[$vIdioma]) . '. ' : '' ?>El reproductor de YouTube (youtube-nocookie.com) es carrega quan el vídeo apareix a la pantalla.</p>
+      </div>
+<?php endforeach; ?>
+    </section>
+    <script defer src="/video.js?v=2026121305a"></script>
+<?php endif; ?>
 
 <?php $canvis = array_slice(array_reverse((array) ($dades['canvis'] ?? [])), 0, 8); if ($canvis): $noms = array_column($items, 'nom', 'id'); ?>
     <section class="seccio-bloc" id="canvis" aria-labelledby="t-canvis">
