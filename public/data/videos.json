@@ -1,8 +1,20 @@
 {
  "nota": "GENERAT per automation/scripts/recull-videos.mjs (workflow videos.yml). No l'editis a mà: per treure un vídeo, posa'n l'identificador a \"exclou\" d'automation/video-channels.json.",
- "actualitzat": "2026-12-24T13:30:52.058Z",
+ "actualitzat": "2026-12-24T17:18:42.394Z",
  "canals": 19,
  "videos": [
+  {
+   "id": "0R96QvzoPfI",
+   "titol": "Get the most out of GPT-6.3 Astra",
+   "canal": "OpenAI",
+   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
+   "grup": "empreses",
+   "categoria": "models",
+   "idioma": "en",
+   "publicat": "2026-12-24T17:00:02.000Z",
+   "descripcio": "GPT‑6.3 Astra can help you work through complex ideas, make sense of information across files, and turn what you describe into something interactive. It’s available in ChatGPT, Codex, and the API. Learn five ways to get more out of GPT‑6.3 Astra in ChatGPT, from talking through an idea to building a",
+   "miniatura": "/assets/videos/0R96QvzoPfI.jpg"
+  },
   {
    "id": "-eZFtE2XFjs",
    "titol": "Trump Extends Trade Truce With China, Weighs AI Chip Export Bill",
@@ -2497,30 +2509,6 @@
    "publicat": "2026-12-03T18:09:58.000Z",
    "descripcio": "Will AI change the way we work, earn, and grow the economy? In this episode of Google DeepMind: The Podcast, Professor Hannah Fry talks with Alex Imas, Director of AGI Economics and contributor to the DeepMind Institute. Offering one perspective in a much wider debate among economists and researcher",
    "miniatura": "/assets/videos/XIuZWuY_MB0.jpg"
-  },
-  {
-   "id": "aZBP6Ay8YX4",
-   "titol": "Introducing MedGemma 2",
-   "canal": "Google for Developers",
-   "canalId": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
-   "grup": "empreses",
-   "categoria": "models",
-   "idioma": "en",
-   "publicat": "2026-12-03T17:13:55.000Z",
-   "descripcio": "Google Product Manager Gaurav Mohta, Engineering Manager Daniel Golden, and Software Engineer Fereshteh Mahvar introduce MedGemma 2, an open multimodal model for health AI developers built on Gemma 4. Their conversation covers: *Native tool calling for clinical workflows *Stronger reasoning on medic",
-   "miniatura": "/assets/videos/aZBP6Ay8YX4.jpg"
-  },
-  {
-   "id": "hAIsY_z8Z28",
-   "titol": "How Intuit uses OpenAI to investigate security gaps with NightFalcon",
-   "canal": "OpenAI",
-   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
-   "grup": "empreses",
-   "categoria": "empreses",
-   "idioma": "en",
-   "publicat": "2026-12-03T14:01:35.000Z",
-   "descripcio": "87% of NightFalcon’s findings were confirmed vulnerabilities that Intuit fixed. NightFalcon is an AI-powered security-review system built by Intuit and OpenAI. It combines Intuit’s business context with OpenAI models available through Daybreak Blue and Daybreak Red to automate investigations and gui",
-   "miniatura": "/assets/videos/hAIsY_z8Z28.jpg"
   },
   {
    "id": "qD6MGo9c68Y",
