@@ -1,8 +1,32 @@
 {
  "nota": "GENERAT per automation/scripts/recull-videos.mjs (workflow videos.yml). No l'editis a mà: per treure un vídeo, posa'n l'identificador a \"exclou\" d'automation/video-channels.json.",
- "actualitzat": "2026-12-23T18:13:33.099Z",
+ "actualitzat": "2026-12-24T05:16:52.796Z",
  "canals": 19,
  "videos": [
+  {
+   "id": "wEkJ3qe5adM",
+   "titol": "Holiday Fireplace with dots",
+   "canal": "OpenAI",
+   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
+   "grup": "empreses",
+   "categoria": "models",
+   "idioma": "en",
+   "publicat": "2026-12-23T20:25:21.000Z",
+   "descripcio": "A little company for your last few tasks of the year. Meet your dot in ChatGPT. https://chatgpt.com/get-dot/",
+   "miniatura": "/assets/videos/wEkJ3qe5adM.jpg"
+  },
+  {
+   "id": "2wvRG12xP1c",
+   "titol": "Hardware hacking with Gemini Neon in Google Antigravity",
+   "canal": "Google for Developers",
+   "canalId": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+   "grup": "empreses",
+   "categoria": "maquinari",
+   "idioma": "en",
+   "publicat": "2026-12-23T20:00:01.000Z",
+   "descripcio": "Thor Schaeff from Google DeepMind shows how to turn a tiny ESP32 e-paper board into a pocket-sized creative AI gadget using Gemini Neon in Google Antigravity. Speak a prompt, and the device answers with an image, a spoken reply, or a song. The walkthrough covers: *A live demo of the finished build *",
+   "miniatura": "/assets/videos/2wvRG12xP1c.jpg"
+  },
   {
    "id": "aPY_5seTEyQ",
    "titol": "Iran Using Nvidia Chips to Power Drones that Targeted American Troops in West Asia: Report | Vantage",
@@ -2465,102 +2489,6 @@
    "publicat": "2026-12-03T14:01:35.000Z",
    "descripcio": "87% of NightFalcon’s findings were confirmed vulnerabilities that Intuit fixed. NightFalcon is an AI-powered security-review system built by Intuit and OpenAI. It combines Intuit’s business context with OpenAI models available through Daybreak Blue and Daybreak Red to automate investigations and gui",
    "miniatura": "/assets/videos/hAIsY_z8Z28.jpg"
-  },
-  {
-   "id": "RF7Tv4AF4tU",
-   "titol": "Building Pico Cam with Codex",
-   "canal": "OpenAI",
-   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
-   "grup": "empreses",
-   "categoria": "programacio",
-   "idioma": "en",
-   "publicat": "2026-12-03T01:06:40.000Z",
-   "descripcio": "Soon Tiac Ching gave Pico Cam a tiny viewfinder so taking a selfie felt less awkward. He shows Gabriel Chua how he made the sound of the filter dial: he recorded one sweep across the teeth of a comb, then asked Codex to pick out the clicks and vary their pitch. Sarah Perez, TechCrunch: https://techc",
-   "miniatura": "/assets/videos/RF7Tv4AF4tU.jpg"
-  },
-  {
-   "id": "oAZtaKR4Ws4",
-   "titol": "Inside Quadrillion’s “research lab in a box”",
-   "canal": "OpenAI",
-   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
-   "grup": "empreses",
-   "categoria": "ciencia",
-   "idioma": "en",
-   "publicat": "2026-12-02T23:49:37.000Z",
-   "descripcio": "Quadrillion’s research agents have run experiments for over a month and found new insights right up to the last day. CEO E Chi shows how Qualia uses OpenAI models to suggest experiments and how its agents share what they learn to decide what to try next.",
-   "miniatura": "/assets/videos/oAZtaKR4Ws4.jpg"
-  },
-  {
-   "id": "NXDwvNO4_HI",
-   "titol": "Unleash your creativity with Codex",
-   "canal": "OpenAI",
-   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
-   "grup": "empreses",
-   "categoria": "programacio",
-   "idioma": "en",
-   "publicat": "2026-12-02T20:42:54.000Z",
-   "descripcio": "When Chad Nelson pitches an idea, he likes to show people a working prototype. Lately, this Creative Specialist at OpenAI has been building these prototypes with Codex. In this conversation with Romain Huet, Head of DX at OpenAI, Chad shares how he uses Codex to build engaging experiences, and how p",
-   "miniatura": "/assets/videos/NXDwvNO4_HI.jpg"
-  },
-  {
-   "id": "psqFjxfPap0",
-   "titol": "Meet your dot in ChatGPT | Will",
-   "canal": "OpenAI",
-   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
-   "grup": "empreses",
-   "categoria": "models",
-   "idioma": "en",
-   "publicat": "2026-12-02T20:17:07.000Z",
-   "descripcio": "Will’s dot takes on software builds and code reviews, helping him bring ideas to life without spending his whole day at a screen.",
-   "miniatura": "/assets/videos/psqFjxfPap0.jpg"
-  },
-  {
-   "id": "qPBaUNYN1JI",
-   "titol": "Meet your dot in ChatGPT | James",
-   "canal": "OpenAI",
-   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
-   "grup": "empreses",
-   "categoria": "models",
-   "idioma": "en",
-   "publicat": "2026-12-02T20:17:05.000Z",
-   "descripcio": "James’ dot catches paperwork errors before they delay permits, giving him more time to win construction jobs and get home to his family.",
-   "miniatura": "/assets/videos/qPBaUNYN1JI.jpg"
-  },
-  {
-   "id": "iy0dhn8XQgA",
-   "titol": "Meet your dot in ChatGPT | Keith",
-   "canal": "OpenAI",
-   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
-   "grup": "empreses",
-   "categoria": "models",
-   "idioma": "en",
-   "publicat": "2026-12-02T20:17:03.000Z",
-   "descripcio": "Keith’s dot helps turn photos of aging servers into a cloud migration plan, freeing him to solve bigger IT problems for his clients.",
-   "miniatura": "/assets/videos/iy0dhn8XQgA.jpg"
-  },
-  {
-   "id": "Xt6HDJornW0",
-   "titol": "Meet your dot in ChatGPT | Michael",
-   "canal": "OpenAI",
-   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
-   "grup": "empreses",
-   "categoria": "models",
-   "idioma": "en",
-   "publicat": "2026-12-02T20:17:00.000Z",
-   "descripcio": "Michael’s dot handles licensing emails and client requests, freeing him to explore new sounds without the admin hanging over him.",
-   "miniatura": "/assets/videos/Xt6HDJornW0.jpg"
-  },
-  {
-   "id": "zjEKT_R5UaU",
-   "titol": "Meet your dot in ChatGPT | Sarah",
-   "canal": "OpenAI",
-   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
-   "grup": "empreses",
-   "categoria": "models",
-   "idioma": "en",
-   "publicat": "2026-12-02T20:16:57.000Z",
-   "descripcio": "Sarah’s dot coordinates school pickups and pulls podcast numbers, giving her more headspace for her business and her kids.",
-   "miniatura": "/assets/videos/zjEKT_R5UaU.jpg"
   },
   {
    "id": "qD6MGo9c68Y",
