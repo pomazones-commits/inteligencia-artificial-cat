@@ -1,8 +1,41 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-24T09:14:59.367Z",
+ "actualitzat": "2026-12-24T11:58:43.424Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "b8df8d7f5315",
+   "mitja": "Diario de Mallorca",
+   "font": "diariodemallorca-totes",
+   "icona": "/assets/premsa/diario-de-mallorca.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Una inteligencia artificial anticipa la aparición de neumonía en pacientes con respirador",
+   "url": "https://www.diariodemallorca.es/sociedad/2026/12/24/inteligencia-artificial-anticipa-aparicion-neumonia-137811425.html",
+   "publicat": "2026-12-24T11:28:02.000Z"
+  },
+  {
+   "id": "31ca11171521",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Encierran a 16 inteligencias artificiales en 22 “universos falsos” para ver si son capaces de descubrir sus leyes físicas",
+   "url": "https://www.levante-emv.com/tendencias21/2026/12/24/encierran-16-inteligencias-artificiales-22-137809578.html",
+   "publicat": "2026-12-24T10:18:05.000Z"
+  },
+  {
+   "id": "d4a73fe7f9ad",
+   "mitja": "elDiario.es",
+   "font": "eldiario-tec",
+   "icona": "/assets/premsa/eldiario-es.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Endesa denuncia el ciberataque a uno de sus proveedores y el robo de datos y números de teléfono de sus clientes",
+   "url": "https://www.eldiario.es/tecnologia/endesa-denuncia-ciberataque-proveedores-robo-datos-numeros-telefono-clientes_1_13757707.html",
+   "publicat": "2026-12-24T09:12:54.000Z"
+  },
   {
    "id": "143dd13fa2a5",
    "mitja": "El Nacional",
@@ -674,7 +707,7 @@
   {
    "id": "cee35536ca17",
    "mitja": "El Nacional",
-   "font": "elnacional-totes",
+   "font": "elnacional",
    "icona": "/assets/premsa/el-nacional.webp",
    "llengua": "ca",
    "ambit": "catala",
@@ -707,7 +740,7 @@
   {
    "id": "8d74d04525a3",
    "mitja": "El Nacional",
-   "font": "elnacional-totes",
+   "font": "elnacional",
    "icona": "/assets/premsa/el-nacional.webp",
    "llengua": "ca",
    "ambit": "catala",
@@ -2712,72 +2745,6 @@
    "titol": "Protección de Datos alerta a los profesores del uso de ChatGPT para corregir exámenes y evaluar a los alumnos",
    "url": "https://www.informacion.es/sociedad/2026/12/17/agencia-proteccion-datos-alerta-profesores-uso-ia-corregir-examenes-137593484.html",
    "publicat": "2026-12-17T11:58:55.000Z"
-  },
-  {
-   "id": "89def19b6abc",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Vallejo (ICAB) ve necesaria la IA en la abogacía y prevé aprobar una guía el primer trimestre de 2027",
-   "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/17/2771927/vallejo-icab-necesaria-abogacia-preve-aprobar-guia-primer-trimestre-2027.html",
-   "publicat": "2026-12-17T11:46:57.000Z"
-  },
-  {
-   "id": "d1b1ccc49b36",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Exinvestigadores de OpenAI y Anthropic acusan a ambas empresas de relajar la seguridad de sus modelos por presiones",
-   "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/17/2771863/exinvestigadores-openai-anthropic-acusan-ambas-empresas-relajar-seguridad-modelos-por-presiones.html",
-   "publicat": "2026-12-17T11:17:00.000Z"
-  },
-  {
-   "id": "e2cd4507604f",
-   "mitja": "Levante-EMV",
-   "font": "levante-totes",
-   "icona": "/assets/premsa/levante-emv.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "España ante el mundo en 2027: reajuste con Marruecos, riesgos del euroescepticismo e impacto de la IA",
-   "url": "https://www.levante-emv.com/internacional/2026/12/17/espana-mundo-2027-reajuste-marruecos-elcano-informe-137589411.html",
-   "publicat": "2026-12-17T11:00:23.000Z"
-  },
-  {
-   "id": "833738898018",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Google rectifica: las escuelas podrán usar el buscador sin la obligación de activar las funciones de IA de Gemini",
-   "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/17/2771795/google-rectifica-escuelas-podran-usar-buscador-obligacion-activar-funciones-gemini.html",
-   "publicat": "2026-12-17T10:35:59.000Z"
-  },
-  {
-   "id": "61821bd9aff9",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "El ‘rally’ de Anthropic reabre la vía para la salida a Bolsa de OpenAI, que debe convencer de su crecimiento",
-   "url": "https://elpais.com/economia/2026-12-17/el-rally-de-anthropic-reabre-la-via-para-la-salida-a-bolsa-de-openai-que-debe-convencer-de-su-crecimiento.html",
-   "publicat": "2026-12-17T10:29:36.000Z"
-  },
-  {
-   "id": "944e72a63d44",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Muse, el nuevo asistente de IA que ha aparecido en WhatsApp: “Lo utilizaremos todos; es la mayor innovación desde que en 2009 se inventó el botón de 'me gusta'”",
-   "url": "https://www.lavanguardia.com/neo/20261217/11710786/muse-nuevo-asistente-ia-aparecido-whatsapp-utilizaremos-todos-mayor-innovacion-2009-invento-boton-me-gusta-epm.html",
-   "publicat": "2026-12-17T10:19:22.000Z"
   }
  ]
 }
