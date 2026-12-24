@@ -1,9 +1,69 @@
 {
   "editionDate": "2026-12-24",
-  "updatedAt": "2026-12-24T05:31:00.459Z",
-  "batches": 2,
+  "updatedAt": "2026-12-24T09:14:01.176Z",
+  "batches": 3,
   "target": 20,
   "items": [
+    {
+      "category": "EMPRESES",
+      "read": "4 MIN",
+      "slug": "nvidia-llogara-xips-clients-dubtosos",
+      "title": "Nvidia llogarà, i no vendrà, els seus xips d'IA als clients de qui no es fiï",
+      "excerpt": "Jensen Huang diu que l'empresa en conservarà la propietat per poder-los vigilar tota la vida útil, en plena polèmica pel contraban de xips cap a la Xina.",
+      "sourceName": "Euronews",
+      "sourceUrl": "https://www.euronews.com/2026/12/23/nvidia-to-keep-ownership-of-ai-chips-in-doubtful-deals-huang-says",
+      "sourceDate": "23 de desembre de 2026",
+      "body": "Nvidia viu des de fa setmanes sota la pressió de Washington pel desviament dels seus xips d'IA cap a la Xina. El 3 de desembre, el seu conseller delegat, Jensen Huang, va admetre davant d'una comissió del Senat que s'hi havien colat ordinadors amb xips de l'empresa, i el Congrés acaba d'aprovar a les dues cambres una llei per impedir que els xips més avançats arribin a països rivals. Al focus hi ha també Megaspeed, una empresa de computació al núvol de Singapur investigada per haver ajudat presumptament a passar xips de contraban.\n\nEn un episodi del pòdcast «No Priors» publicat aquest dimarts, Huang ha explicat que, quan l'empresa dubti d'un comprador, no li vendrà els xips: en conservarà la propietat i, a la pràctica, els hi llogarà. Els socis de confiança, nord-americans i d'arreu, en podran continuar comprant. «Els podré vigilar durant tota la seva vida», va dir, segons recull Euronews amb informació d'AP. La mesura s'afegeix a les reformes que Nvidia ja havia anunciat contra el contraban, com l'eina de seguiment que hauran de fer servir alguns centres de dades de fora dels Estats Units per confirmar quins xips tenen i on són.\n\nEl canvi és rellevant perquè el control de les exportacions de xips s'ha convertit en una de les grans eines de la cursa de la IA entre els Estats Units i la Xina. Si l'empresa que fabrica el maquinari en conserva la propietat, pot saber on acaba cada xip, cosa que fins ara depenia d'una cadena de subministrament amb molts intermediaris. Huang va pronosticar que la resta del sector haurà de seguir el mateix camí. En el mateix pòdcast va reconèixer que l'empresa no tenia cap pla d'emergència per substituir-lo i que ara n'hi ha un per escrit, amb un equip directiu provisional.\n\nHuang no va concretar quins clients es consideraran dubtosos, ni amb quins criteris, ni com funcionarà el lloguer a la pràctica: amb quins contractes, a quin preu ni amb quina mena de vigilància tècnica. Tampoc no se sap com encaixarà amb la llei que ha aprovat el Congrés ni si n'hi haurà prou per calmar els legisladors que investiguen l'empresa. De moment és un anunci fet en una entrevista, no una política publicada.",
+      "image": "./assets/nvidia-llogara-xips-clients-dubtosos-20261224.jpg"
+    },
+    {
+      "category": "CIÈNCIA",
+      "read": "4 MIN",
+      "slug": "pell-robotica-inflable-michigan-pes-paper",
+      "title": "Una pell inflable permet a una pinça robòtica notar el pes d'un paper adhesiu",
+      "excerpt": "Un equip de la Universitat de Michigan presenta MoiréSkin, uns dits robòtics que mesuren la força amb una càmera i s'endureixen o s'estoven segons com s'inflen.",
+      "sourceName": "Tech Xplore (Universitat de Michigan)",
+      "sourceUrl": "https://techxplore.com/news/2026-12-pliant-robot-fingertips-sticky-weight.html",
+      "sourceDate": "23 de desembre de 2026",
+      "body": "Un dels grans reptes de la robòtica és agafar objectes amb la delicadesa d'una mà humana: una pinça massa rígida aixafa una maduixa, i una de massa tova deixa caure un got ple. Els robots necessiten un tacte que noti forces molt petites i que, alhora, pugui aguantar càrregues més grans. Un equip del laboratori d'intel·ligència ambiental de la Universitat de Michigan, dirigit pel professor d'informàtica Ke Sun, hi ha presentat una solució a MobiCom, el congrés de computació mòbil de l'ACM, amb l'article publicat a les actes del congrés (DOI 10.1145/3795866.3844463).\n\nEl sistema, anomenat MoiréSkin, és una pell inflable feta de dues capes transparents amb ratlles molt fines que s'encreuen, amb una càmera al darrere. Quan alguna cosa prem la superfície, els dibuixos que fan les ratlles en encreuar-se (l'efecte moiré) es desplacen, i la càmera ho enregistra. El sistema combina aquesta imatge amb la pressió de l'aire de dins. Segons els autors, detecta forces de només 3,78 mil·linewtons i situa la vora del contacte amb una precisió d'una dècima de mil·límetre. Muntada en una pinça, va aixecar una maduixa sense aixafar-la, va notar el pes d'un sol paper adhesiu i, amb un got que s'anava omplint d'aigua, va estrènyer més a mesura que augmentava el pes.\n\nLa novetat és que la mateixa pell canvia de rigidesa segons la pressió de l'aire: tova per a objectes delicats i més ferma per a càrregues pesades, sense perdre sensibilitat. És útil per a robots que han de manipular coses molt diferents, des de fruita fins a eines, i és el tipus d'informació que necessiten els sistemes que controlen robots per decidir amb quina força han d'agafar un objecte.\n\nEls resultats són proves de concepte, fetes amb una pinça de mà i un braç construït amb peces de Lego. La nota de la universitat no detalla quants assajos s'hi van fer, quina és la taxa d'error, quant dura la pell ni com es compara amb altres pells robòtiques. Abans que arribi a robots industrials o domèstics caldrà provar-la amb més objectes, durant més temps i en condicions reals.",
+      "image": "./assets/pell-robotica-inflable-michigan-pes-paper-20261224.jpg"
+    },
+    {
+      "category": "MODELS",
+      "read": "4 MIN",
+      "slug": "glm-5-4-z-ai-model-obert-bucle",
+      "title": "La xinesa Z.ai publica GLM-5.4, un model obert que repassa dues vegades les mateixes capes",
+      "excerpt": "L'empresa assegura que, amb 754.000 milions de paràmetres, rendeix com models de dos a tres bilions, gràcies a una arquitectura en bucle.",
+      "sourceName": "Hugging Face (Z.ai)",
+      "sourceUrl": "https://huggingface.co/zai-org/GLM-5.4",
+      "sourceDate": "23 de desembre de 2026",
+      "body": "Z.ai, l'empresa xinesa que fa la família de models GLM, ha publicat a Hugging Face els paràmetres de GLM-5.4, el seu nou model insígnia, de manera que qualsevol el pot baixar i fer funcionar als seus servidors. També es pot fer servir a través de la seva API i dels seus plans de programació. És un dels llançaments oberts més grans de l'any: el model té 754.000 milions de paràmetres i, segons la documentació de l'empresa, admet un context d'un milió de tòquens i respostes de fins a 128.000.\n\nLa novetat és l'arquitectura. En un model de llenguatge corrent, cada capa de la xarxa neuronal s'executa una sola vegada per cada pas; en el «transformador en bucle» de GLM-5.4, un grup de 28 capes del model base GLM-5 es fa passar dues vegades, de manera que la segona passada refina el que ha calculat la primera. Així el model guanya profunditat sense afegir paràmetres. Z.ai no l'ha entrenat de zero: ha adaptat un model ja existent amb entrenament addicional, i hi ha afegit mecanismes perquè la segona passada reutilitzi part de la memòria i dels càlculs d'atenció de la primera. En una prova controlada amb un model més petit, de 30.000 milions de paràmetres, la versió en bucle va costar un 10% més d'entrenament i va millorar sobretot en matemàtiques, raonament científic i textos llargs.\n\nL'empresa afirma que el model arriba al nivell de models de dos a tres bilions de paràmetres, és a dir, de tres a quatre vegades més grans. Si es confirma, és una via per obtenir més capacitat de raonament sense necessitat de més memòria, que és justament el recurs escàs dels centres de dades. El llançament reforça, a més, el pes dels laboratoris xinesos en els models oberts, un terreny on competeixen amb Mistral, Meta i els altres grups xinesos.\n\nLa fitxa de Hugging Face no dona cap resultat numèric de les proves de rendiment ni diu amb claredat la llicència, que figura com a «altra». La mateixa documentació reconeix que el model tendeix a quedar-se atrapat en raonaments massa llargs. La comparació amb models de bilions de paràmetres és de l'empresa i encara no l'ha comprovat cap avaluació independent.",
+      "image": "./assets/glm-5-4-z-ai-model-obert-bucle-20261224.jpg"
+    },
+    {
+      "category": "TRANSPORT",
+      "read": "3 MIN",
+      "slug": "tesla-ven-primer-cybercab-particular",
+      "title": "Tesla lliura el primer cotxe autònom sense volant a un client particular",
+      "excerpt": "El Cybercab, de dues places i sense pedals, costa 29.990 dòlars més 299 al mes, i només es pot fer servir a les zones on Tesla té el servei de robotaxis.",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+      "sourceDate": "23 de desembre de 2026",
+      "body": "El Cybercab és el vehicle autònom de Tesla pensat per funcionar com a taxi sense conductor: té dues places i no porta ni volant ni pedals. L'empresa el va presentar el 2024 i aquest any n'ha començat el servei comercial a Austin, a Texas. A l'octubre, Tesla ja havia anunciat que abans de final d'any en començaria a vendre algunes unitats a particulars.\n\nAquest dimecres, l'empresa ha fet el primer lliurament a un client privat: Matt Holm, fundador del club de propietaris de Tesla d'Austin, que va publicar un vídeo del cotxe arribant tot sol a casa seva. Segons TechCrunch, el preu és de 29.990 dòlars més una subscripció de 299 dòlars al mes. De moment només es ven a compradors triats i només es pot fer servir a les zones on funciona el servei de robotaxis de Tesla, entre les quals hi ha Austin, Dallas i Miami. El cotxe es guia amb el programari de conducció autònoma de l'empresa, que només fa servir càmeres.\n\nÉs la primera vegada que Tesla posa en mans d'un particular un cotxe sense cap control manual, que fins ara només circulava com a taxi de la mateixa empresa. Si el model s'estén, canviaria la idea de tenir cotxe: un vehicle que no es pot conduir i que depèn del permís de l'empresa per circular per cada zona.\n\nEl vehicle té pendent una investigació de l'agència de seguretat viària dels Estats Units (NHTSA), que vol comprovar si compleix les normes federals, que exigeixen elements com un pedal de fre i retrovisors. L'agència la va obrir poques hores després que els primers Cybercabs comencessin a circular per Austin. Tampoc no és clar quantes unitats es vendran ni quan s'obrirà la venda a tothom.",
+      "image": "./assets/tesla-ven-primer-cybercab-particular-20261224.jpg"
+    },
+    {
+      "category": "COMUNITAT VALENCIANA",
+      "read": "3 MIN",
+      "slug": "bisbe-oriola-alacant-estafa-videos-ia",
+      "title": "El bisbe d'Oriola-Alacant denuncia una web que demana diners amb vídeos seus manipulats amb IA",
+      "excerpt": "José Ignacio Munilla avisa que mai no ha demanat donatius fora dels canals oficials. La policia ja ha identificat una víctima i creu que n'hi pot haver més.",
+      "sourceName": "À Punt",
+      "sourceUrl": "https://www.apuntmedia.es/noticies/societat/bisbe-d-orihuela-alacant-denuncia-una-estafa-videos-seus-manipulats-intel-ligencia-artificial_1_1917769.html",
+      "sourceDate": "23 de desembre de 2026",
+      "body": "Les estafes que fan servir la imatge i la veu de persones conegudes, manipulades amb intel·ligència artificial, s'han multiplicat aquest any. La darrera víctima de la suplantació és el bisbe de la diòcesi d'Oriola-Alacant, José Ignacio Munilla, segons ha informat À Punt.\n\nMunilla va presentar dissabte, 19 de desembre, una denúncia a la Policia Nacional contra una pàgina web que demana donatius per a una suposada fundació que cuida infants amb discapacitat. La web fa servir fotografies i vídeos del bisbe manipulats amb IA en què sembla que ell mateix demana ajuda econòmica. El bisbe ho ha fet públic a la xarxa X, ha demanat expressament que ningú no faci cap aportació a través d'aquesta web i ha recordat que mai no ha demanat diners fora dels canals oficials de l'Església o del seu web, i que no ho farà. La policia ha confirmat que ha rebut la denúncia i que, de moment, ha identificat una víctima.\n\nEl cas mostra com aquestes estafes han trobat un terreny propici en les causes solidàries, i més en dates com les de Nadal. Segons la policia, qui fa un donatiu no espera res a canvi i no sol comprovar després on han anat els diners, de manera que pot haver-hi més persones enganyades sense que ho sàpiguen.\n\nLa policia ha advertit que la web està allotjada en un servidor de l'estranger i que probablement no es podrà tancar de manera immediata. No s'ha fet públic quants diners s'han recaptat ni qui hi ha darrere de la pàgina.",
+      "image": "./assets/bisbe-oriola-alacant-estafa-videos-ia-20261224.jpg"
+    },
     {
       "category": "REGULACIÓ",
       "read": "4 MIN",
