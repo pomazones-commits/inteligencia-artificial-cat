@@ -1,8 +1,30 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-24T17:18:38.582Z",
+ "actualitzat": "2026-12-24T19:16:46.681Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "b2e58dcbf790",
+   "mitja": "El Mundo",
+   "font": "elmundo-tec",
+   "icona": "/assets/premsa/el-mundo.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Los chatbots de IA dejan de dar consejos médicos seguros en situaciones graves cuando los pacientes los rebaten",
+   "url": "https://www.elmundo.es/tecnologia/2026/12/24/6b2d6e92fdddffc74a8b4584.html",
+   "publicat": "2026-12-24T19:15:33.000Z"
+  },
+  {
+   "id": "fafeb0b4468f",
+   "mitja": "El País",
+   "font": "elpais-tec",
+   "icona": "/assets/premsa/el-pais.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "La IA da buenos consejos médicos… hasta que el paciente se resiste a obedecerlos: “Respeto tu decisión de quedarte en casa”",
+   "url": "https://elpais.com/ciencia/2026-12-24/la-ia-da-buenos-consejos-medicos-hasta-que-el-paciente-se-resiste-a-obedecerlos-respeto-tu-decision-de-quedarte-en-casa.html",
+   "publicat": "2026-12-24T19:00:00.000Z"
+  },
   {
    "id": "d532c986fc55",
    "mitja": "Ara",
@@ -2569,105 +2591,6 @@
    "titol": "“Amb la IA la gent s’ha de formar i transformar la manera de pensar”",
    "url": "https://www.diarideterrassa.com/gent-de-terrassa/carolina-artiel-salazar-fundadora-de-cf-consulting-amb-la-ia-la-gent-sha-de-formar-i-transformar-la-manera-de-pensar.html",
    "publicat": "2026-12-17T19:23:12.000Z"
-  },
-  {
-   "id": "f93b62f584b2",
-   "mitja": "3CatInfo",
-   "font": "3catinfo",
-   "icona": "/assets/premsa/3catinfo.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Science tria l'avenç científic de l'any: l'ús de la IA en les matemàtiques, que resol grans enigmes",
-   "url": "https://www.3cat.cat/3catinfo/science-tria-lavenc-cientific-de-lany-lus-de-la-ia-en-les-matematiques-que-resol-grans-enigmes/noticia/3445899",
-   "publicat": "2026-12-17T19:04:28.000Z"
-  },
-  {
-   "id": "88be02b699fe",
-   "mitja": "Las Provincias",
-   "font": "lasprovincias",
-   "icona": "/assets/premsa/las-provincias.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La inteligencia artificial y los satélites de órbita baja se alían para revolucionar la predicción meteorológica global",
-   "url": "https://www.lasprovincias.es/ciencia/inteligencia-artificial-satelites-orbita-rlt_esp-20261217071222-nt.html",
-   "publicat": "2026-12-17T19:00:22.000Z"
-  },
-  {
-   "id": "160fbf5be353",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La revista 'Science' elige la revolución de la IA en matemáticas como el avance científico del año",
-   "url": "https://www.elperiodico.com/es/sociedad/20261217/revolucion-inteligencia-artificial-matematicas-avance-cientifico-2026-revista-science-137602586",
-   "publicat": "2026-12-17T19:00:11.000Z"
-  },
-  {
-   "id": "4f119946e0ff",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La revolución de la IA en matemáticas, elegida como el avance científico más importante de 2026",
-   "url": "https://www.lavanguardia.com/ciencia/20261217/11711055/revolucion-ia-matematicas-elegida-avance-cientifico-mas-importante-2026.html",
-   "publicat": "2026-12-17T19:00:00.000Z"
-  },
-  {
-   "id": "c63c455f9571",
-   "mitja": "El País",
-   "font": "elpais-tec",
-   "icona": "/assets/premsa/el-pais.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "La IA que ha puesto patas arriba las matemáticas, elegido hito científico del año",
-   "url": "https://elpais.com/ciencia/2026-12-17/la-ia-que-ha-puesto-patas-arriba-las-matematicas-elegido-hito-cientifico-del-ano.html",
-   "publicat": "2026-12-17T19:00:00.000Z"
-  },
-  {
-   "id": "d9a3d9c1d468",
-   "mitja": "Información",
-   "font": "informacion-totes",
-   "icona": "/assets/premsa/informacion.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Alerta europea por ciberataques de la IA: se aconseja desconectar equipos de internet",
-   "url": "https://www.informacion.es/economia/2026/12/17/alerta-europea-ciberataques-ia-aconseja-desconectar-internet-137612365.html",
-   "publicat": "2026-12-17T18:10:22.000Z"
-  },
-  {
-   "id": "e7cf2616fd94",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La oficina de ciberseguridad de la UE alerta de ataques con IA en Navidad: \"Es un riesgo para la continuidad del negocio\"",
-   "url": "https://www.elperiodico.com/es/economia/20261217/oficina-ciberseguridad-ue-alerta-ataques-ia-navidad-137611929",
-   "publicat": "2026-12-17T18:03:38.000Z"
-  },
-  {
-   "id": "d0d818051ca8",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Los abogados de Barcelona tendrán una guía sobre el uso de la IA para evitar la falsa jurisprudencia o recursos excesivamente extensos",
-   "url": "https://www.elperiodico.com/es/sociedad/20261217/abogados-barcelona-tendran-guia-ia-abogados-buenas-practicas-137611346",
-   "publicat": "2026-12-17T17:49:52.000Z"
-  },
-  {
-   "id": "feaaefdb98d9",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La IA resucita a Clark Gable 65 años después de su muerte",
-   "url": "https://www.elperiodico.com/es/ocio-y-cultura/20261217/ia-resucita-clark-gable-65-137610823",
-   "publicat": "2026-12-17T17:37:02.000Z"
   }
  ]
 }
