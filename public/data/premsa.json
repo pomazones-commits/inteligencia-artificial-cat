@@ -1,8 +1,63 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-24T11:58:43.424Z",
+ "actualitzat": "2026-12-24T13:16:10.079Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "d2174b9c1ff2",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Singapur adelanta a Estados Unidos y presentará cargos criminales contra la empresa que traficó chips de Nvidia",
+   "url": "https://www.levante-emv.com/internacional/2026/12/24/singapur-adelanta-eeuu-cargos-criminales-megaspeed-contrabando-chips-nvidia-ia-china-137813297.html",
+   "publicat": "2026-12-24T12:38:47.000Z"
+  },
+  {
+   "id": "41802e7ce3bd",
+   "mitja": "Información",
+   "font": "informacion-totes",
+   "icona": "/assets/premsa/informacion.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Una intel·ligència artificial anticipa l'aparició de pneumònia en pacients amb respirador",
+   "url": "https://www.informacion.es/en-valencia/2026/12/24/intelligencia-artificial-anticipa-laparicio-pneumonia-137813072.html",
+   "publicat": "2026-12-24T12:33:36.000Z"
+  },
+  {
+   "id": "5878af6f625a",
+   "mitja": "El Nacional",
+   "font": "elnacional-oneconomia",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Artex, la IA xinesa que va néixer per protegir i va acabar facilitant ciberatacs",
+   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/artex-ia-xinesa-va-neixer-protegir-va-acabar-facilitant-ciberatacs_1744971_102.html",
+   "publicat": "2026-12-24T12:31:40.000Z"
+  },
+  {
+   "id": "4f91509c3d1f",
+   "mitja": "elDiario.es",
+   "font": "eldiario-tec",
+   "icona": "/assets/premsa/eldiario-es.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Países Bajos prohíbe la venta de las gafas inteligentes de Meta y Ray-Ban por vulnerar la privacidad",
+   "url": "https://www.eldiario.es/tecnologia/paises-bajos-prohibe-venta-gafas-inteligentes-meta-ray-ban-vulnerar-privacidad_1_13758220.html",
+   "publicat": "2026-12-24T12:16:35.000Z"
+  },
+  {
+   "id": "a238f55a74d3",
+   "mitja": "El Mundo",
+   "font": "elmundo-tec",
+   "icona": "/assets/premsa/el-mundo.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Países Bajos prohíbe la venta de las gafas de Meta por vulnerar la privacidad",
+   "url": "https://www.elmundo.es/tecnologia/2026/12/24/6b2d0ba4e9cf4a85558b457d.html",
+   "publicat": "2026-12-24T12:10:18.000Z"
+  },
   {
    "id": "b8df8d7f5315",
    "mitja": "Diario de Mallorca",
@@ -13,6 +68,17 @@
    "titol": "Una inteligencia artificial anticipa la aparición de neumonía en pacientes con respirador",
    "url": "https://www.diariodemallorca.es/sociedad/2026/12/24/inteligencia-artificial-anticipa-aparicion-neumonia-137811425.html",
    "publicat": "2026-12-24T11:28:02.000Z"
+  },
+  {
+   "id": "27574a8f0984",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "El Hospital Joan XXIII y la URV de Tarragona desarrollan una inteligencia artificial que anticipa la neumonía en pacientes con respirador",
+   "url": "https://www.elperiodico.com/es/tarragona/20261224/inteligencia-artificial-anticipa-aparicion-neumonia-137811421",
+   "publicat": "2026-12-24T11:05:00.000Z"
   },
   {
    "id": "31ca11171521",
@@ -2710,41 +2776,6 @@
    "titol": "El secretario de Comercio de Estados Unidos anuncia que Alice Huang, la amante del jefe de Nvidia, “será imputada muy pronto”",
    "url": "https://elpais.com/us/2026-12-17/el-secretario-de-comercio-de-estados-unidos-anuncia-que-alice-huang-la-amante-del-jefe-de-nvidia-sera-imputada-muy-pronto.html",
    "publicat": "2026-12-17T14:41:47.000Z"
-  },
-  {
-   "id": "616d71e90ed5",
-   "mitja": "Levante-EMV",
-   "font": "levante-totes",
-   "icona": "/assets/premsa/levante-emv.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La UPV ensaya su “modelo aeropuerto” para evitar que se copie: “No puede ser que a los estudiantes honestos los superen los que usan la IA para copiar”",
-   "url": "https://www.levante-emv.com/comunitat-valenciana/2026/12/17/upv-ensaya-modelo-aeropuerto-evitar-137598408.html",
-   "publicat": "2026-12-17T13:17:41.000Z"
-  },
-  {
-   "id": "d0dc30f48cb4",
-   "mitja": "VilaWeb",
-   "font": "vilaweb",
-   "icona": "/assets/premsa/vilaweb.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Avís del Col·legi de l’Advocacia per l’ús excessiu de la IA dels advocats",
-   "url": "https://www.vilaweb.cat/noticies/collegi-advocacia-us-excessiu-ia-advocats",
-   "publicat": "2026-12-17T12:13:56.000Z",
-   "noticia": "icab-alerta-abus-ia-advocats-recursos",
-   "noticiaTitol": "El Col·legi de l'Advocacia de Barcelona alerta de recursos de 150 pàgines fets amb IA"
-  },
-  {
-   "id": "ee0e2e449b8a",
-   "mitja": "Información",
-   "font": "informacion-totes",
-   "icona": "/assets/premsa/informacion.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Protección de Datos alerta a los profesores del uso de ChatGPT para corregir exámenes y evaluar a los alumnos",
-   "url": "https://www.informacion.es/sociedad/2026/12/17/agencia-proteccion-datos-alerta-profesores-uso-ia-corregir-examenes-137593484.html",
-   "publicat": "2026-12-17T11:58:55.000Z"
   }
  ]
 }
