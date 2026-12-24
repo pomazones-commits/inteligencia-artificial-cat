@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Alacant",
+    "category": "IA I SOCIETAT",
+    "date": "24.12.2026",
+    "title": "El bisbe d'Oriola-Alacant denuncia una web que demana diners amb vídeos seus manipulats amb IA",
+    "summary": "José Ignacio Munilla avisa que mai no ha demanat donatius fora dels canals oficials. La policia ja ha identificat una víctima i creu que n'hi pot haver més.",
+    "detail": "Les estafes que fan servir la imatge i la veu de persones conegudes, manipulades amb intel·ligència artificial, s'han multiplicat aquest any. La darrera víctima de la suplantació és el bisbe de la diòcesi d'Oriola-Alacant, José Ignacio Munilla, segons ha informat À Punt.\n\nMunilla va presentar dissabte, 19 de desembre, una denúncia a la Policia Nacional contra una pàgina web que demana donatius per a una suposada fundació que cuida infants amb discapacitat. La web fa servir fotografies i vídeos del bisbe manipulats amb IA en què sembla que ell mateix demana ajuda econòmica. El bisbe ho ha fet públic a la xarxa X, ha demanat expressament que ningú no faci cap aportació a través d'aquesta web i ha recordat que mai no ha demanat diners fora dels canals oficials de l'Església o del seu web, i que no ho farà. La policia ha confirmat que ha rebut la denúncia i que, de moment, ha identificat una víctima.\n\nEl cas mostra com aquestes estafes han trobat un terreny propici en les causes solidàries, i més en dates com les de Nadal. Segons la policia, qui fa un donatiu no espera res a canvi i no sol comprovar després on han anat els diners, de manera que pot haver-hi més persones enganyades sense que ho sàpiguen.\n\nLa policia ha advertit que la web està allotjada en un servidor de l'estranger i que probablement no es podrà tancar de manera immediata. No s'ha fet públic quants diners s'han recaptat ni qui hi ha darrere de la pàgina.",
+    "source": "À Punt",
+    "url": "https://www.apuntmedia.es/noticies/societat/bisbe-d-orihuela-alacant-denuncia-una-estafa-videos-seus-manipulats-intel-ligencia-artificial_1_1917769.html",
+    "image": "./assets/bisbe-oriola-alacant-estafa-videos-ia-20261224.jpg",
+    "slug": "bisbe-oriola-alacant-estafa-videos-ia"
+  },
+  {
     "place": "Comunitat Valenciana",
     "category": "IA I SOCIETAT",
     "date": "24.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.elnacional.cat/ca/societat/intelligencia-artificial-pot-ajudar-reduir-consum-energetic-climatitzacio-hospitals_1743342_102.html",
     "image": "./assets/irec-germans-trias-ia-climatitzacio-hospital-20261222.jpg",
     "slug": "irec-germans-trias-ia-climatitzacio-hospital"
-  },
-  {
-    "place": "Lleida",
-    "category": "IA I SOCIETAT",
-    "date": "22.12.2026",
-    "title": "La Guàrdia Urbana de Lleida fa servir la IA a les càmeres per detectar conductes sospitoses",
-    "summary": "El sistema comença amb 16 càmeres del centre i de les zones d'oci nocturn, n'arribarà a 120 i no fa reconeixement facial; són els agents qui decideixen si cal actuar.",
-    "detail": "Les càmeres de videovigilància de Lleida ja no només graven: a partir d'aquesta setmana, un programa d'intel·ligència artificial n'analitza les imatges en directe per detectar comportaments anòmals. L'alcalde, Fèlix Larrosa, i la regidora de Seguretat, Cristina Morón, el van presentar el 21 de desembre, amb representants de l'empresa que el subministra, Alphanet Security Systems.\n\nEl sistema arrenca amb 16 càmeres de l'Eix Comercial, el Centre Històric i les principals zones d'oci nocturn, la Zona Alta i Ricard Viñes, i l'Ajuntament preveu ampliar-lo a 70 en les setmanes vinents i, progressivament, fins a 120. Quan detecta una situació fora del normal, envia un avís a la sala de control de la Guàrdia Urbana, on dos agents decideixen si cal enviar-hi una patrulla. A petició dels policies, també pot buscar persones per la roba que porten, llegir matrícules i calcular el trajecte probable d'un vehicle per interceptar-lo. Segons Alphanet, durant les proves les 16 càmeres van detectar fins a 6.000 situacions anòmales.\n\nL'Ajuntament ho presenta com el pas d'una policia que reacciona a una que preveu. «L'IA avisa, però l'agent és el que acaba decidint què fer», va dir Francesc Santín, d'Alphanet, i Larrosa va voler tranquil·litzar els veïns: «Aquest sistema no és per vigilar la ciutadania». El sistema no fa reconeixement facial, perquè la llei no ho permet, i l'Ajuntament assegura que gestionarà ell mateix les dades.\n\nQueden preguntes obertes que la presentació no va resoldre: quant costa, quant de temps es guarden les imatges i amb quins criteris el programa decideix què és «sospitós», un concepte que pot acabar assenyalant més uns col·lectius que d'altres. Les 6.000 alertes de la fase de proves tampoc no diuen quantes eren fundades. El Reglament europeu d'IA classifica d'alt risc molts dels usos policials d'aquestes eines i hi exigeix supervisió humana i avaluacions d'impacte.",
-    "source": "Segre",
-    "url": "https://www.segre.com/ca/lleida/261221/guardia-urbana-lleida-comenca-utilitzar-l-ia-per-detectar-comportaments-sospitosos-i-prevenir-delictes_1435876.html",
-    "image": "./assets/guardia-urbana-lleida-ia-cameres-conductes-sospitoses-20261222.jpg",
-    "slug": "guardia-urbana-lleida-ia-cameres-conductes-sospitoses"
   }
 ];
