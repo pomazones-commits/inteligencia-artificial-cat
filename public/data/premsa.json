@@ -1,18 +1,40 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-25T17:16:16.894Z",
+ "actualitzat": "2026-12-25T19:04:27.383Z",
  "fonts": 44,
  "articles": [
   {
-   "id": "d0d72a12f21c",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
+   "id": "ab9d11c5998e",
+   "mitja": "Diario de Mallorca",
+   "font": "diariodemallorca-totes",
+   "icona": "/assets/premsa/diario-de-mallorca.png",
    "llengua": "es",
    "ambit": "catala",
    "titol": "Negra previsión sobre los ciberataques con IA: 642.500 millones en pérdidas hasta 2030 si no se actúa a tiempo",
-   "url": "https://www.elperiodico.com/es/politica/20261225/inquietante-prevision-oleada-ciberataques-ia-perdidas-millones-euros-137828610",
-   "publicat": "2026-12-25T17:15:27.000Z"
+   "url": "https://www.diariodemallorca.es/nacional/2026/12/25/inquietante-prevision-oleada-ciberataques-ia-perdidas-millones-euros-137829944.html",
+   "publicat": "2026-12-25T18:16:12.000Z"
+  },
+  {
+   "id": "3dd787f639af",
+   "mitja": "3CatInfo",
+   "font": "3catinfo",
+   "icona": "/assets/premsa/3catinfo.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Carles III alerta sobre la IA en el discurs de Nadal: \"Que no eclipsi la llum de la humanitat\"",
+   "url": "https://www.3cat.cat/3catinfo/carles-iii-alerta-sobre-la-ia-en-el-discurs-de-nadal-que-no-eclipsi-la-llum-de-la-humanitat/noticia/3447108",
+   "publicat": "2026-12-25T17:17:50.000Z"
+  },
+  {
+   "id": "36e0a1c0b7b9",
+   "mitja": "El Periódico",
+   "font": "elperiodico",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Negra previsió sobre els ciberatacs amb IA: 642.500 milions en pèrdues fins al 2030 si no s’actua a temps",
+   "url": "https://www.elperiodico.cat/politica/20261225/inquietant-previsio-onada-ciberatacs-ia-perdues-milions-euros-137828610",
+   "publicat": "2026-12-25T16:15:27.000Z"
   },
   {
    "id": "a3450bba3200",
@@ -505,7 +527,7 @@
   {
    "id": "d661cb226929",
    "mitja": "El Nacional",
-   "font": "elnacional-totes",
+   "font": "elnacional",
    "icona": "/assets/premsa/el-nacional.webp",
    "llengua": "ca",
    "ambit": "catala",
@@ -2499,17 +2521,6 @@
    "titol": "Fast falles, slow falles: què crema la IA",
    "url": "https://www.diarilaveu.cat/societat/fast-falles-slow-falles-que-crema-la-ia-662576",
    "publicat": "2026-12-18T20:30:00.000Z"
-  },
-  {
-   "id": "a01d02c208a7",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Una herramienta con IA analiza las notas de los médicos en busca de soledad para ayudar a prevenir el suicidio",
-   "url": "https://www.elperiodico.com/es/sanidad/20261218/herramienta-ia-analiza-notas-medicos-en-busca-soledad-prevenir-suicidio-137651066",
-   "publicat": "2026-12-18T17:17:37.000Z"
   }
  ]
 }
