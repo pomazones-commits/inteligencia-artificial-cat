@@ -1,9 +1,69 @@
 {
   "editionDate": "2026-12-25",
-  "updatedAt": "2026-12-25T05:31:27.424Z",
-  "batches": 2,
+  "updatedAt": "2026-12-25T09:14:52.161Z",
+  "batches": 3,
   "target": 20,
   "items": [
+    {
+      "category": "CIBERSEGURETAT",
+      "read": "4 MIN",
+      "slug": "corea-sud-duanes-atac-ia-860000-viatgers",
+      "title": "Corea del Sud sospita que un atac amb IA ha exposat dades de 860.000 viatgers",
+      "excerpt": "El servei de duanes sud-coreà va detectar dimarts accessos anòmals al sistema de declaració en línia dels viatgers i sospita que els atacants van fer servir la intel·ligència artificial.",
+      "sourceName": "Reuters (AsiaOne)",
+      "sourceUrl": "https://www.asiaone.com/asia/south-korea-suspected-ai-hack-exposes-data-86k-travellers",
+      "sourceDate": "25 de desembre de 2026",
+      "body": "Corea del Sud encadena des de fa setmanes una onada d'atacs informàtics contra bancs i entitats financeres, l'empresa pública d'electricitat i el Ministeri de Justícia. Ara s'hi afegeix el Servei de Duanes de Corea, que gestiona les declaracions que els viatgers fan en línia quan entren al país.\n\nSegons ha explicat l'agència aquest divendres, recollit per Reuters, dimarts va detectar accessos anòmals al sistema de declaració duanera en línia i els va tallar de seguida amb mesures d'emergència. Calcula que les dades de prop de 860.000 persones podrien haver quedat exposades: nom, data de naixement, els tres primers caràcters del passaport, el contingut de la declaració, el nombre de familiars que acompanyaven el viatger i si formava part d'una tripulació. L'agència sospita que els intrusos es van ajudar de la intel·ligència artificial.\n\nEl cas il·lustra una tendència que els governs i les empreses de ciberseguretat repeteixen aquest desembre: les eines d'IA abarateixen i acceleren els atacs contra administracions que guarden dades de milions de persones. Duanes avisarà les persones que podrien estar afectades i demanarà una inspecció conjunta de seguretat al servei d'intel·ligència i a l'agència de ciberseguretat del país.\n\nDe moment, però, hi ha més preguntes que respostes. L'agència no ha explicat per què creu que els atacants van fer servir la IA, no ha identificat cap sospitós i encara investiga l'abast real de la filtració i com es va produir, de manera que la xifra de 860.000 persones és provisional. Algunes versions de la notícia parlen de 86.000 afectats, però el cos de la informació de Reuters i la resta de mitjans en donen 860.000.",
+      "image": "./assets/corea-sud-duanes-atac-ia-860000-viatgers-20261225.jpg"
+    },
+    {
+      "category": "CIÈNCIA",
+      "read": "5 MIN",
+      "slug": "deepmind-multiverse-agents-ia-fallen-tasques",
+      "title": "Els millors agents d'IA encara fallen tres de cada deu encàrrecs quotidians, segons DeepMind",
+      "excerpt": "MultiVerse, una prova de Google DeepMind, MLCommons i la Universitat de Tel Aviv, posa dotze models a treballar amb rèpliques de 35 serveis com el correu o la missatgeria. El millor arriba al 70% d'encerts.",
+      "sourceName": "arXiv (Google DeepMind, MLCommons i Universitat de Tel Aviv)",
+      "sourceUrl": "https://arxiv.org/abs/2611.37957",
+      "sourceDate": "27 de novembre de 2026",
+      "body": "Cada vegada més gent encarrega als agents d'IA feines que travessen diversos serveis alhora: buscar una dada al correu, consultar el calendari i avisar algú per missatge. Les proves habituals, però, solen mesurar una sola eina i encàrrecs ben definits. Un equip de Google DeepMind, el consorci MLCommons i la Universitat de Tel Aviv ha construït una prova, MultiVerse, que s'acosta més a l'ús real.\n\nMultiVerse simula 35 serveis coneguts (correu, missatgeria de feina, xarxes socials, música…) amb 809 eines en un entorn tancat, sense tocar els serveis de debò. Hi han posat a prova nou models comercials i tres d'oberts, sols i dins de quatre programes d'agent que fan servir els usuaris. La millor combinació resol el 70% dels encàrrecs, i el millor model obert, el 52,4%. En els encàrrecs amb conversa, on l'usuari simulat no ho diu tot d'entrada, el 29,5% dels intents acaben sense que l'agent pregunti la informació que li falta: per exemple, envia l'hora d'un sopar canviat deduint-la d'una cita repetida del calendari en comptes de demanar-la.\n\nEl resultat dibuixa el límit pràctic dels agents que les empreses ja venen com a assistents personals: fan bé moltes tasques, però en fallen prou per no poder-los deixar sols en coses que importen, i sovint omplen els buits suposant en lloc de preguntar. Els autors també troben que els programes d'agent pensats per a usuaris finals no milloren de mitjana el rendiment respecte al model sol, i que cap no és sistemàticament el millor.\n\nCal llegir-ho amb prudència. És una prepublicació a arXiv, encara no revisada per parells, i el treball és en part de Google, que també fabrica alguns dels models avaluats. Els serveis són rèpliques construïdes a partir de la documentació pública, no els reals, i les xifres valen per als models i les versions provats a finals de novembre.",
+      "image": "./assets/deepmind-multiverse-agents-ia-fallen-tasques-20261225.jpg"
+    },
+    {
+      "category": "PRODUCTES",
+      "read": "3 MIN",
+      "slug": "chatgpt-codex-generen-so-musica-instrumental",
+      "title": "ChatGPT i Codex ja creen efectes de so, música instrumental i veus",
+      "excerpt": "OpenAI obre a tots els plans de pagament una funció que crea pistes d'àudio en estèreo a partir d'una descripció. No fa cançons cantades, no imita artistes i no clona veus.",
+      "sourceName": "OpenAI (centre d'ajuda)",
+      "sourceUrl": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+      "sourceDate": "24 de desembre de 2026",
+      "body": "Fins ara, qui feia un vídeo, una animació o un joc amb ChatGPT o amb Codex, l'assistent de programació d'OpenAI, havia de buscar el so en una altra banda. OpenAI ha començat a oferir a tot el món la generació d'àudio dins de les dues eines, al web i a l'aplicació d'ordinador.\n\nSegons la seva pàgina d'ajuda, l'usuari descriu el so que vol i quan ha de sonar, i el sistema crea i superposa efectes, ambient, música instrumental i veus en estèreo d'alta qualitat. Després es pot ajustar demanant els canvis amb paraules, per exemple pujar el volum d'un efecte o avançar-lo uns segons. Està activat per defecte per a tots els plans de pagament de ChatGPT, però només en el mode Work amb més capacitat de raonament: no funciona en el mode Instant ni, de moment, a través de l'API per a desenvolupadors.\n\nAmb això, OpenAI tanca un buit en la seva oferta per a creadors, on Google ja hi té models de música com Lyria. La funció arriba poques setmanes després que la mateixa empresa hagi començat a fusionar el mode Work amb l'experiència habitual de ChatGPT.\n\nLa companyia hi posa límits clars: només música instrumental, sense cançons, lletres ni veu cantada, i sense imitar l'estil d'un artista concret. Les veus de diàlegs i narracions són sintètiques i no es poden clonar veus reals. Tampoc no es pot editar un àudio pujat per l'usuari ni fer-lo servir de referència, i hi ha límits d'ús que OpenAI no detalla.",
+      "image": "./assets/chatgpt-codex-generen-so-musica-instrumental-20261225.jpg"
+    },
+    {
+      "category": "RECERCA",
+      "read": "4 MIN",
+      "slug": "anthropic-beques-conjectures-renuncia-recerca-similar",
+      "title": "Les beques d'Anthropic obliguen a no reclamar si l'empresa investiga idees semblants",
+      "excerpt": "Les condicions de les ajudes per comprovar conjectures fetes amb Claude diuen que Anthropic pot investigar el mateix pel seu compte i que les sol·licituds no són confidencials.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
+      "sourceDate": "24 de desembre de 2026",
+      "body": "Anthropic ha obert un programa d'ajudes, l'Exploration Grant Program del projecte Claude Conjectures, que finança centres de recerca perquè comprovin al laboratori o amb càlculs conjectures científiques elaborades amb el seu model Claude. Les condicions del programa, publicades al web del projecte, han aixecat preguntes sobre qui es queda les idees.\n\nSegons recull The Decoder, l'apartat 3.5 de les condicions diu que els sol·licitants accepten que Anthropic o altres poden fer recerca semblant de manera independent i que renuncien a qualsevol reclamació per aquesta similitud; afegeix que res no obliga Anthropic a abstenir-se d'investigar en cap camp. L'apartat 3.7 preveu que l'empresa deixi d'acceptar sol·licituds sobre una conjectura quan ja n'ha triat una o quan la comença a provar ella mateixa. Les sol·licituds no són confidencials, encara que portin dades inèdites i plans d'experiments, i les poden avaluar investigadors de l'empresa, revisors externs i el mateix Claude. En canvi, els centres conserven la propietat de les dades, dels resultats i dels invents, i Anthropic no n'obté cap dret.\n\nLes clàusules arriben enmig d'un debat creixent sobre si els científics poden confiar les seves idees als laboratoris d'IA, que tenen models capaços de desenvolupar-les més de pressa que ells. Aquests dies, a més, les demostracions matemàtiques fetes amb IA per OpenAI i per un investigador d'Anthropic han provocat queixes de matemàtics sobre el reconeixement de la feina aliena.\n\nAnthropic no ha explicat públicament per què ha redactat així les condicions. Una lectura possible, que apunta el mateix mitjà, és que l'empresa es vol protegir d'una allau de reclamacions per coincidència, inevitables en un programa en què moltes persones treballen sobre les mateixes conjectures. Que un text legal ho permeti no vol dir que Anthropic ho faci, i de moment no consta cap cas concret.",
+      "image": "./assets/anthropic-beques-conjectures-renuncia-recerca-similar-20261225.jpg"
+    },
+    {
+      "category": "ILLES BALEARS",
+      "read": "4 MIN",
+      "slug": "alcudia-jove-app-ia-llengua-signes",
+      "title": "Un jove d'Alcúdia crea una aplicació gratuïta d'IA que tradueix la llengua de signes",
+      "excerpt": "Nicolás Rodríguez, de 21 anys, ha fet Manos que hablan: la càmera del mòbil reconeix els signes i els converteix en veu. Encara és experimental i reconeix 227 paraules, sobretot de salut.",
+      "sourceName": "Última Hora",
+      "sourceUrl": "https://www.ultimahora.es/noticias/part-forana/2026/12/25/2776375/joven-alcudia-crea-inteligencia-artificial-aplicacion-gratuita-para-comunicarse-personas-sordas.html",
+      "sourceDate": "25 de desembre de 2026",
+      "body": "Les persones sordes que es comuniquen en llengua de signes sovint depenen d'un familiar o d'un intèrpret per fer gestions tan corrents com anar al metge, al banc o a una oficina pública. Un jove d'Alcúdia, a Mallorca, ha volgut fer-ho una mica més fàcil amb la intel·ligència artificial.\n\nNicolás Rodríguez, de 21 anys, estudia màrqueting i, segons explica a Última Hora, tenia pocs coneixements de programació quan va començar. La seva aplicació, Manos que hablan, funciona des del navegador del mòbil, sense instal·lar res ni anuncis. La persona sorda signa davant de la càmera i el telèfon diu en veu alta el que ha signat; quan l'altra persona respon, el missatge surt escrit a la pantalla. Reconeix 227 paraules de la llengua de signes espanyola, la majoria relacionades amb la salut, com «ambulància» o «dolor», i l'alfabet dactilològic. L'ha entrenat amb uns 8.000 vídeos de 124 persones que la Universitat de Vigo comparteix en obert.\n\nEl projecte és un exemple de com les eines d'IA permeten ara que una sola persona construeixi un servei útil sense una gran empresa al darrere. Segons el web de l'aplicació, la càmera es processa al mateix aparell i no se'n guarden vídeos, només punts de referència de les mans, la cara i el cos. Rodríguez demana a les persones sordes que coneguin la llengua de signes que hi ensenyin signes nous des del web, perquè aprengui més de pressa, i el projecte viu de donatius, que es reparteixen entre la millora de l'aplicació i fundacions de la llengua de signes.\n\nEl mateix autor avisa que és una eina experimental, que s'equivoca i que no substitueix un intèrpret professional: en una urgència o en un tràmit important cal comprovar el text. Amb 227 paraules, a més, queda molt lluny del vocabulari d'una conversa normal, i el web diu que encara està pendent la revisió per part de persones sordes i d'intèrprets.",
+      "image": "./assets/alcudia-jove-app-ia-llengua-signes-20261225.jpg"
+    },
     {
       "category": "XIPS",
       "read": "4 MIN",

@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Mallorca",
+    "category": "IA I SOCIETAT",
+    "date": "25.12.2026",
+    "title": "Un jove d'Alcúdia crea una aplicació gratuïta d'IA que tradueix la llengua de signes",
+    "summary": "Nicolás Rodríguez, de 21 anys, ha fet Manos que hablan: la càmera del mòbil reconeix els signes i els converteix en veu. Encara és experimental i reconeix 227 paraules, sobretot de salut.",
+    "detail": "Les persones sordes que es comuniquen en llengua de signes sovint depenen d'un familiar o d'un intèrpret per fer gestions tan corrents com anar al metge, al banc o a una oficina pública. Un jove d'Alcúdia, a Mallorca, ha volgut fer-ho una mica més fàcil amb la intel·ligència artificial.\n\nNicolás Rodríguez, de 21 anys, estudia màrqueting i, segons explica a Última Hora, tenia pocs coneixements de programació quan va començar. La seva aplicació, Manos que hablan, funciona des del navegador del mòbil, sense instal·lar res ni anuncis. La persona sorda signa davant de la càmera i el telèfon diu en veu alta el que ha signat; quan l'altra persona respon, el missatge surt escrit a la pantalla. Reconeix 227 paraules de la llengua de signes espanyola, la majoria relacionades amb la salut, com «ambulància» o «dolor», i l'alfabet dactilològic. L'ha entrenat amb uns 8.000 vídeos de 124 persones que la Universitat de Vigo comparteix en obert.\n\nEl projecte és un exemple de com les eines d'IA permeten ara que una sola persona construeixi un servei útil sense una gran empresa al darrere. Segons el web de l'aplicació, la càmera es processa al mateix aparell i no se'n guarden vídeos, només punts de referència de les mans, la cara i el cos. Rodríguez demana a les persones sordes que coneguin la llengua de signes que hi ensenyin signes nous des del web, perquè aprengui més de pressa, i el projecte viu de donatius, que es reparteixen entre la millora de l'aplicació i fundacions de la llengua de signes.\n\nEl mateix autor avisa que és una eina experimental, que s'equivoca i que no substitueix un intèrpret professional: en una urgència o en un tràmit important cal comprovar el text. Amb 227 paraules, a més, queda molt lluny del vocabulari d'una conversa normal, i el web diu que encara està pendent la revisió per part de persones sordes i d'intèrprets.",
+    "source": "Última Hora",
+    "url": "https://www.ultimahora.es/noticias/part-forana/2026/12/25/2776375/joven-alcudia-crea-inteligencia-artificial-aplicacion-gratuita-para-comunicarse-personas-sordas.html",
+    "image": "./assets/alcudia-jove-app-ia-llengua-signes-20261225.jpg",
+    "slug": "alcudia-jove-app-ia-llengua-signes"
+  },
+  {
     "place": "Alacant",
     "category": "IA I SOCIETAT",
     "date": "24.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.anthropic.com/conjectures",
     "image": "./assets/crg-reaccio-claude-conjectures-cientifics-barcelona-20261222.jpg",
     "slug": "crg-reaccio-claude-conjectures-cientifics-barcelona"
-  },
-  {
-    "place": "Catalunya",
-    "category": "IA I SOCIETAT",
-    "date": "22.12.2026",
-    "title": "L'IREC prova amb l'Hospital Germans Trias una IA per gastar menys energia en climatització",
-    "summary": "El projecte GEOPTIC analitza les dades de calefacció i refrigeració de l'hospital de Badalona i, en simulacions i proves de laboratori, redueix fins a un 90% l'energia per distribuir l'aigua.",
-    "detail": "Els hospitals són dels edificis que més energia consumeixen: funcionen tot el dia, tot l'any, i han de mantenir unes condicions de temperatura i qualitat de l'aire molt estrictes. Una part important d'aquesta factura se l'emporten la calefacció i la refrigeració, amb xarxes de canonades i bombes que mouen l'aigua per tot l'edifici.\n\nEl projecte GEOPTIC, en què participen l'Institut de Recerca en Energia de Catalunya (IREC), l'empresa d'enginyeria i eficiència energètica PACI Global i l'Hospital Universitari Germans Trias i Pujol de Badalona, fa servir eines d'aprenentatge automàtic per analitzar les dades reals de funcionament de la climatització de l'hospital, ajustar-ne el funcionament i detectar anomalies abans que es converteixin en avaries. L'equip, amb l'investigador de l'IREC Ivan Bellanco i l'enginyer de PACI Global Iu Perramon, ha combinat aquestes dades amb una rèplica a escala del sistema de l'hospital muntada al laboratori SEILAB de l'IREC.\n\nSegons els resultats de les simulacions i de les proves de laboratori, les estratègies d'optimització reduirien al voltant d'un 90% l'energia necessària per distribuir l'aigua, comparat amb un escenari sense optimitzar, i més d'un 70% l'electricitat de les bombes de circulació respecte de bombes de cabal fix. A més de l'estalvi, la detecció precoç d'anomalies permetria un manteniment predictiu, és a dir, avançar-se a les avaries en lloc de reparar-les quan ja han passat, cosa especialment important en un hospital.\n\nDe moment, però, són resultats de simulació i de laboratori, no d'una instal·lació en funcionament, i no s'han publicat en cap revista científica. Els impulsors expliquen que cal una segona fase per construir un prototip i provar-lo en instal·lacions reals, i que la idea és aplicar l'eina després a altres edificis grans, indústries i infraestructures.",
-    "source": "El Nacional",
-    "url": "https://www.elnacional.cat/ca/societat/intelligencia-artificial-pot-ajudar-reduir-consum-energetic-climatitzacio-hospitals_1743342_102.html",
-    "image": "./assets/irec-germans-trias-ia-climatitzacio-hospital-20261222.jpg",
-    "slug": "irec-germans-trias-ia-climatitzacio-hospital"
   }
 ];
