@@ -1,8 +1,85 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-25T00:53:10.429Z",
+ "actualitzat": "2026-12-25T05:17:41.521Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "0d596a7067e8",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "El jefe de Anthropic consulta a un caballo: “Suena disparatado, pero es eficaz”",
+   "url": "https://www.lavanguardia.com/vida/20261225/11716061/jefe-anthropic-dario-amodei-inteligencia-artificial-ia.html",
+   "publicat": "2026-12-25T05:00:00.000Z"
+  },
+  {
+   "id": "3e668341ec41",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "“Los riesgos ya están apareciendo”: las 7 medidas de Bill Gates para controlar a la IA",
+   "url": "https://www.lavanguardia.com/neo/ia/20261225/11710745/riesgos-apareciendo-7-medidas-bill-gates-controlar-ia.html",
+   "publicat": "2026-12-25T05:00:00.000Z"
+  },
+  {
+   "id": "883bc3d63cad",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "2027, el año de la verdad para las inversiones en IA",
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-25/2027-el-ano-de-la-verdad-para-las-inversiones-en-ia.html",
+   "publicat": "2026-12-25T04:30:00.000Z"
+  },
+  {
+   "id": "becf9358647c",
+   "mitja": "El Nacional",
+   "font": "elnacional-oneconomia",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "L'idioma que la intel·ligència artificial diu que va inventar",
+   "url": "https://www.elnacional.cat/oneconomia/ca/opinio/idioma-intelligencia-artificial-diu-va-inventar_1744944_102.html",
+   "publicat": "2026-12-25T04:30:00.000Z"
+  },
+  {
+   "id": "8a9fba182d35",
+   "mitja": "Segre",
+   "font": "segre",
+   "icona": "/assets/premsa/segre.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Que la IA no sigui un llop per a l’home",
+   "url": "https://www.segre.com/ca/opinio/editorial/261225/que-la-ia-no-sigui-un-llop-per-a-lhome_1439246.html",
+   "publicat": "2026-12-25T04:20:54.000Z"
+  },
+  {
+   "id": "9930dbe92b38",
+   "mitja": "Última Hora",
+   "font": "ultimahora-totes",
+   "icona": "/assets/premsa/ultima-hora.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Un joven de Alcúdia crea con inteligencia artificial una aplicación gratuita para comunicarse con personas sordas",
+   "url": "https://www.ultimahora.es/noticias/part-forana/2026/12/25/2776375/joven-alcudia-crea-inteligencia-artificial-aplicacion-gratuita-para-comunicarse-personas-sordas.html",
+   "publicat": "2026-12-25T03:48:01.000Z"
+  },
+  {
+   "id": "00b184df63f6",
+   "mitja": "El Periódico",
+   "font": "elperiodico",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "La IA torceversos",
+   "url": "https://www.elperiodico.cat/opinio/20261225/ia-torceversos-137820031",
+   "publicat": "2026-12-25T00:14:07.000Z"
+  },
   {
    "id": "1025d54678ac",
    "mitja": "La Vanguardia",
@@ -13,6 +90,17 @@
    "titol": "¿Y si la IA se autodestruye?",
    "url": "https://www.lavanguardia.com/opinion/20261225/11716091/ia-autodestruye.html",
    "publicat": "2026-12-24T23:30:00.000Z"
+  },
+  {
+   "id": "050c68788fca",
+   "mitja": "El Periódico",
+   "font": "elperiodico",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Els ciberatacs amb IA podrien causar pèrdues de 642.500 milions en 4 anys",
+   "url": "https://www.elperiodico.cat/politica/20261225/els-ciberatacs-amb-ia-podrien-137819882",
+   "publicat": "2026-12-24T22:10:01.000Z"
   },
   {
    "id": "e68558729442",
@@ -348,9 +436,9 @@
   },
   {
    "id": "db356b47a6c8",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
+   "mitja": "El País",
+   "font": "elpais-tec",
+   "icona": "/assets/premsa/el-pais.png",
    "llengua": "es",
    "ambit": "estatal",
    "titol": "Una auditoría inédita de las tripas de Anthropic delata el escaso control sobre las IA: “Un humano podría entender que le ocultamos algo”",
@@ -2547,50 +2635,6 @@
    "titol": "La acusada de disparar contra la casa de Rihanna consultó a ChatGPT cómo sobrevivir a un tiroteo",
    "url": "https://www.elperiodico.com/es/ocio-y-cultura/20261218/acusada-disparar-casa-rihanna-consulto-137621119",
    "publicat": "2026-12-18T06:00:49.000Z"
-  },
-  {
-   "id": "baa3e56957d0",
-   "mitja": "Regió7",
-   "font": "regio7",
-   "icona": "/assets/premsa/regio7.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "‘Science’ tria la IA en matemàtiques com a avenç de l’any",
-   "url": "https://www.regio7.cat/societat/2026/12/18/science-tria-ia-matematiques-com-137622969.html",
-   "publicat": "2026-12-18T05:01:59.000Z"
-  },
-  {
-   "id": "45ed66601db3",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La asesoría que ha puesto a trabajar a la inteligencia artificial",
-   "url": "https://www.lavanguardia.com/empresas-de-vanguardia/historias-de-exito/20261218/11707812/asesoria-puesto-trabajar-inteligencia-artificial.html",
-   "publicat": "2026-12-18T05:00:00.000Z"
-  },
-  {
-   "id": "d53c93190bb3",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "La ardua tarea de vigilar a quienes controlan la IA",
-   "url": "https://cincodias.elpais.com/aniversario/48-a/2026-12-18/la-ardua-tarea-de-vigilar-a-quienes-controlan-la-ia.html",
-   "publicat": "2026-12-18T04:30:00.000Z"
-  },
-  {
-   "id": "e43cc5fa7fd0",
-   "mitja": "El Nacional",
-   "font": "elnacional-oneconomia",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "La intel·ligència artificial ha matat l'esforç i ningú ha anat al vetllatori",
-   "url": "https://www.elnacional.cat/oneconomia/ca/opinio/intelligencia-artificial-ha-matat-esforc-ningu-ha-anart-vetllatori-mookie-tenembaum_1741551_102.html",
-   "publicat": "2026-12-18T04:30:00.000Z"
   }
  ]
 }
