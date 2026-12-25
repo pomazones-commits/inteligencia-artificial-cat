@@ -1,8 +1,30 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-24T19:16:46.681Z",
+ "actualitzat": "2026-12-25T00:53:10.429Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "1025d54678ac",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "¿Y si la IA se autodestruye?",
+   "url": "https://www.lavanguardia.com/opinion/20261225/11716091/ia-autodestruye.html",
+   "publicat": "2026-12-24T23:30:00.000Z"
+  },
+  {
+   "id": "e68558729442",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Los chatbots de IA dejan de dar consejos médicos seguros cuando los pacientes los rebaten",
+   "url": "https://www.elperiodico.com/es/sanidad/20261224/chatbots-ia-disenados-adulacion-consejos-medicos-137818670",
+   "publicat": "2026-12-24T19:28:45.000Z"
+  },
   {
    "id": "b2e58dcbf790",
    "mitja": "El Mundo",
@@ -2569,28 +2591,6 @@
    "titol": "La intel·ligència artificial ha matat l'esforç i ningú ha anat al vetllatori",
    "url": "https://www.elnacional.cat/oneconomia/ca/opinio/intelligencia-artificial-ha-matat-esforc-ningu-ha-anart-vetllatori-mookie-tenembaum_1741551_102.html",
    "publicat": "2026-12-18T04:30:00.000Z"
-  },
-  {
-   "id": "c85d3e4953e5",
-   "mitja": "3CatInfo",
-   "font": "3catinfo",
-   "icona": "/assets/premsa/3catinfo.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Nvidia: El secretari de Comerç dels EUA eludeix responsabilitats i confia que s'imputi Alice Huang",
-   "url": "https://www.3cat.cat/3catinfo/nvidia-el-secretari-de-comerc-dels-eua-eludeix-responsabilitats-i-confia-que-simputi-alice-huang/noticia/3445939",
-   "publicat": "2026-12-17T22:50:45.000Z"
-  },
-  {
-   "id": "d92307f0cadb",
-   "mitja": "Diari de Terrassa",
-   "font": "diarideterrassa",
-   "icona": "/assets/premsa/diari-de-terrassa.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "“Amb la IA la gent s’ha de formar i transformar la manera de pensar”",
-   "url": "https://www.diarideterrassa.com/gent-de-terrassa/carolina-artiel-salazar-fundadora-de-cf-consulting-amb-la-ia-la-gent-sha-de-formar-i-transformar-la-manera-de-pensar.html",
-   "publicat": "2026-12-17T19:23:12.000Z"
   }
  ]
 }
