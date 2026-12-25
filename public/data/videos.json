@@ -1,8 +1,24 @@
 {
  "nota": "GENERAT per automation/scripts/recull-videos.mjs (workflow videos.yml). No l'editis a mà: per treure un vídeo, posa'n l'identificador a \"exclou\" d'automation/video-channels.json.",
- "actualitzat": "2026-12-25T13:19:02.528Z",
+ "actualitzat": "2026-12-25T17:15:31.482Z",
  "canals": 19,
  "videos": [
+  {
+   "id": "BUjWq63U01Y",
+   "titol": "LIVE: Pope Leo XIV presides over Christmas Day Mass and delivers Urbi et Orbi blessing",
+   "canal": "Associated Press",
+   "canalId": "UC52X5wxOL_s5yw0dQk7NtgA",
+   "canalUrl": "https://www.youtube.com/@AssociatedPress",
+   "grup": "relacionat",
+   "categoria": "altres",
+   "idioma": "en",
+   "publicat": "2026-12-25T13:19:02.528Z",
+   "descripcio": "Watch live as Pope Leo XIV presides over Christmas Day Mass at the Vatican and gives his traditional Urbi et Orbi blessing from ...",
+   "miniatura": "/assets/videos/BUjWq63U01Y.jpg",
+   "noticia": "papa-lleo-nadal-progres-tecnologic-persona",
+   "noticiaTitol": "El papa avisa per Nadal que el progrés tecnològic ha de servir la persona",
+   "resum": "Retransmissió en directe de l'agència AP de la missa del dia de Nadal que Lleó XIV va presidir al Vaticà i de la benedicció «Urbi et Orbi» des de la basílica de Sant Pere. Recull la celebració sencera, que inclou l'homilia de la notícia."
+  },
   {
    "id": "jdetBpB_urw",
    "titol": "세관신고 웹 해킹..86만 명 개인정보 유출 추정 / SBS / 자막뉴스",
@@ -2360,18 +2376,6 @@
    "miniatura": "/assets/videos/HyOg_PdrvGg.jpg"
   },
   {
-   "id": "82q_tzFR-BI",
-   "titol": "How GoDaddy scales security with OpenAI Daybreak",
-   "canal": "OpenAI",
-   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
-   "grup": "empreses",
-   "categoria": "empreses",
-   "idioma": "en",
-   "publicat": "2026-12-04T16:00:37.000Z",
-   "descripcio": "“It’s not humanly possible to scale security at the pace at which we are moving.” GoDaddy CISO Sarath Geethakumar shares how his team is using AI to help security keep pace with product development, from product design and threat modeling to code review and automated penetration testing. With OpenAI",
-   "miniatura": "/assets/videos/82q_tzFR-BI.jpg"
-  },
-  {
    "id": "Elblh0st5qw",
    "titol": "T'ho expliquem | La seguretat a internet, amenaçada per la IA",
    "canal": "3CatInfo",
@@ -3876,22 +3880,6 @@
    "peca": "tribuna/victor-martinez-gil-uab-per-primera-vegada-sembla-que-algu-ens-respon-i-aixo-es",
    "pecaTitol": "Víctor Martínez-Gil (UAB): «Per primera vegada, sembla que algú ens respon, i això és el que ens espanta»",
    "resum": "Conferència de la investigadora en robòtica i escriptora Carme Torras a l'Institut d'Estudis Catalans sobre com es troben la ciència i la ficció en la robòtica actual. Dona context a la tradició literària catalana que ha imaginat éssers artificials i que l'entrevista ressegueix."
-  },
-  {
-   "id": "BUjWq63U01Y",
-   "titol": "LIVE: Pope Leo XIV presides over Christmas Day Mass and delivers Urbi et Orbi blessing",
-   "canal": "Associated Press",
-   "canalId": "UC52X5wxOL_s5yw0dQk7NtgA",
-   "canalUrl": "https://www.youtube.com/@AssociatedPress",
-   "grup": "relacionat",
-   "categoria": "altres",
-   "idioma": "en",
-   "publicat": "2026-12-25T13:19:02.528Z",
-   "descripcio": "Watch live as Pope Leo XIV presides over Christmas Day Mass at the Vatican and gives his traditional Urbi et Orbi blessing from ...",
-   "miniatura": "/assets/videos/BUjWq63U01Y.jpg",
-   "noticia": "papa-lleo-nadal-progres-tecnologic-persona",
-   "noticiaTitol": "El papa avisa per Nadal que el progrés tecnològic ha de servir la persona",
-   "resum": "Retransmissió en directe de l'agència AP de la missa del dia de Nadal que Lleó XIV va presidir al Vaticà i de la benedicció «Urbi et Orbi» des de la basílica de Sant Pere. Recull la celebració sencera, que inclou l'homilia de la notícia."
   }
  ]
 }
