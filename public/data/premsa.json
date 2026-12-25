@@ -1,8 +1,52 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-25T13:15:58.253Z",
+ "actualitzat": "2026-12-25T17:16:16.894Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "d0d72a12f21c",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Negra previsión sobre los ciberataques con IA: 642.500 millones en pérdidas hasta 2030 si no se actúa a tiempo",
+   "url": "https://www.elperiodico.com/es/politica/20261225/inquietante-prevision-oleada-ciberataques-ia-perdidas-millones-euros-137828610",
+   "publicat": "2026-12-25T17:15:27.000Z"
+  },
+  {
+   "id": "a3450bba3200",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Carlos III, en su discurso de Navidad: La IA nunca debe eclipsar \"la luz de la humanidad\"",
+   "url": "https://www.elperiodico.com/es/politica/20261225/carlos-iii-discurso-navidad-ia-rey-reino-unido-inteligencia-artificial-137827766",
+   "publicat": "2026-12-25T16:06:54.000Z"
+  },
+  {
+   "id": "a66375054022",
+   "mitja": "Ara",
+   "font": "ara",
+   "icona": "/assets/premsa/ara.svg",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Àtia Cortés, experta en IA i ètica: “Hem de preservar les característiques que ens fan humans: el pensament crític i l’empatia”",
+   "url": "https://www.ara.cat/ciencia-medi-ambient/tecnologia/atia-cortes-experta-ia-etica-hem-preservar-caracteristiques-humans-pensament-critic-l-empatia_1_5951405.html",
+   "publicat": "2026-12-25T15:41:58.000Z"
+  },
+  {
+   "id": "9108b2cf78b6",
+   "mitja": "Ara",
+   "font": "ara",
+   "icona": "/assets/premsa/ara.svg",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Ricard Solé, físic i biòleg de la UPF: “La intel·ligència artificial és un virus i ens hi hem d’immunitzar”",
+   "url": "https://www.ara.cat/ciencia-medi-ambient/tecnologia/ricard-sole-fisic-bioleg-upf-intel-ligencia-artificial-virus-hi-hem-d-immunitzar_1_5950258.html",
+   "publicat": "2026-12-25T15:40:35.000Z"
+  },
   {
    "id": "739c467ca4e9",
    "mitja": "La Vanguardia",
@@ -483,7 +527,7 @@
   {
    "id": "8de2d87846ff",
    "mitja": "El Nacional",
-   "font": "elnacional-totes",
+   "font": "elnacional",
    "icona": "/assets/premsa/el-nacional.webp",
    "llengua": "ca",
    "ambit": "catala",
@@ -2466,76 +2510,6 @@
    "titol": "Una herramienta con IA analiza las notas de los médicos en busca de soledad para ayudar a prevenir el suicidio",
    "url": "https://www.elperiodico.com/es/sanidad/20261218/herramienta-ia-analiza-notas-medicos-en-busca-soledad-prevenir-suicidio-137651066",
    "publicat": "2026-12-18T17:17:37.000Z"
-  },
-  {
-   "id": "cb17c41fe21c",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La IA acelera el cibercrimen y lo convierte en problema de seguridad nacional",
-   "url": "https://www.elperiodico.com/es/sociedad/20261218/ia-acelera-cibercimen-problema-seguridad-nacional-137646695",
-   "publicat": "2026-12-18T16:58:03.000Z"
-  },
-  {
-   "id": "3ccc9ab3b3ed",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Micron se desploma en Bolsa tras decepcionar con sus previsiones y reabre dudas con la IA",
-   "url": "https://cincodias.elpais.com/companias/2026-12-18/micron-se-desploma-en-bolsa-tras-decepcionar-con-sus-previsiones-y-reabre-dudas-con-la-ia.html",
-   "publicat": "2026-12-18T15:57:20.000Z"
-  },
-  {
-   "id": "4ef40ec22de4",
-   "mitja": "Valencia Plaza",
-   "font": "valenciaplaza",
-   "icona": "/assets/premsa/valencia-plaza.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Comunitat Valenciana | Presentan ValencianIA, un proyecto que impulsa el futuro digital del valenciano con la IA",
-   "url": "https://valenciaplaza.com/valenciaplaza/comunitat-valenciana1/presentan-valenciania-un-proyecto-que-impulsa-el-futuro-digital-del-valenciano-con-la-ia",
-   "publicat": "2026-12-18T15:10:31.000Z",
-   "noticia": "generalitat-valenciana-oli-garrofo-models-ia-valenciania",
-   "noticiaTitol": "La Generalitat Valenciana presenta Oli i Garrofó, dos models d'IA que conversen en català"
-  },
-  {
-   "id": "66db8c1b1fc3",
-   "mitja": "Nació Digital",
-   "font": "naciodigital-totes",
-   "icona": "/assets/premsa/nacio-digital.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Què està passant amb els ciberatacs? «És una guerra, i la IA ens l'està guanyant»",
-   "url": "https://naciodigital.cat/societat/que-esta-passant-amb-els-ciberatacs-es-una-guerra-i-la-ia-ens-lesta-guanyant.html",
-   "publicat": "2026-12-18T14:59:48.000Z"
-  },
-  {
-   "id": "0bb797c4cf80",
-   "mitja": "3CatInfo",
-   "font": "3catinfo",
-   "icona": "/assets/premsa/3catinfo.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Una IA guanya un concurs literari de Torredembarra: \"És el frau automatitzat global\"",
-   "url": "https://www.3cat.cat/3catinfo/una-ia-guanya-un-concurs-literari-de-torredembarra-es-el-frau-automatitzat-global/noticia/3445638",
-   "publicat": "2026-12-18T14:00:09.000Z",
-   "noticia": "concurs-literari-torredembarra-desqualifica-guanyador-ia",
-   "noticiaTitol": "Un concurs literari de Torredembarra desqualifica el guanyador infantil: creu que era una IA"
-  },
-  {
-   "id": "54d8f8bfbb36",
-   "mitja": "Información",
-   "font": "informacion-totes",
-   "icona": "/assets/premsa/informacion.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La Fundación prohíbe el uso de la inteligencia artificial en el concurso del logotipo del Centenario de las Hogueras",
-   "url": "https://www.informacion.es/alicante/2026/12/18/fundacion-prohibe-inteligencia-artificial-concurso-logotipo-centenario-hogueras-137640300.html",
-   "publicat": "2026-12-18T13:48:06.000Z"
   }
  ]
 }
