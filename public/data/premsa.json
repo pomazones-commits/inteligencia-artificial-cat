@@ -1,8 +1,19 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-25T09:15:36.991Z",
+ "actualitzat": "2026-12-25T11:50:40.094Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "739c467ca4e9",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "El Papa da la voz de alarma sobre la inteligencia artificial en la misa de Navidad",
+   "url": "https://www.lavanguardia.com/internacional/20261225/11716978/papa-da-voz-alarma-sobre-inteligencia-artificial-misa-navidad.html",
+   "publicat": "2026-12-25T10:35:05.000Z"
+  },
   {
    "id": "dd0173e25251",
    "mitja": "El Periódico",
@@ -2547,72 +2558,6 @@
    "titol": "Alexa estrena una función en Amazon Photos para explorar tus recuerdos con IA",
    "url": "https://cincodias.elpais.com/smartlife/lifestyle/2026-12-18/alexa-amazon-photos-explorar-recuerdos-ia.html",
    "publicat": "2026-12-18T12:00:00.000Z"
-  },
-  {
-   "id": "30f2b36eb566",
-   "mitja": "El Nacional",
-   "font": "elnacional-oneconomia",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "El BBVA signa una aliança amb Microsoft per crear un assistent d'IA intern",
-   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/bbva-signa-alianca-microsoft-crear-assistent-ia-intern_1742349_102.html",
-   "publicat": "2026-12-18T11:31:30.000Z"
-  },
-  {
-   "id": "aa3a0bd9ca44",
-   "mitja": "elDiario.es",
-   "font": "eldiario-tec",
-   "icona": "/assets/premsa/eldiario-es.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "La Fundación Jiménez Díaz pide a sus pacientes cambiar contraseñas tras el ciberataque con IA a Quirónsalud",
-   "url": "https://www.eldiario.es/tecnologia/fundacion-jimenez-diaz-pide-pacientes-cambiar-contrasena-ciberataque-ia-quironsalud_1_13746004.html",
-   "publicat": "2026-12-18T11:04:18.000Z"
-  },
-  {
-   "id": "8e0376615e9e",
-   "mitja": "Levante-EMV",
-   "font": "levante-totes",
-   "icona": "/assets/premsa/levante-emv.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "El equipo del biotecnólogo César de la Fuente diseña con IA una molécula capaz de combatir bacterias ocultas en células humanas de laboratorio",
-   "url": "https://www.levante-emv.com/sociedad/2026/12/18/equipo-biotecnologo-cesar-fuente-disena-137633447.html",
-   "publicat": "2026-12-18T11:04:15.000Z"
-  },
-  {
-   "id": "386627cf1d50",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "GPT-6.3 Astra se hace viral por deducir lo que alguien escribe y, supuestamente, adivinar contraseñas",
-   "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/18/2772595/gpt-astra-hace-viral-por-deducir-alguien-escribe-supuestamente-adivinar-contrasenas.html",
-   "publicat": "2026-12-18T10:58:00.000Z"
-  },
-  {
-   "id": "d3f1bc94f970",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "OpenAI busca la igualdad en el sector de la IA: la firma de Sam Altman reclama una regulación de los modelos generativos desde el primer día",
-   "url": "https://www.lavanguardia.com/neo/ia/20261218/11711845/openai-busca-igualdad-sector-ia-firma-sam-altman-reclama-regulacion-modelos-generativos-primer-dia.html",
-   "publicat": "2026-12-18T09:52:45.000Z"
-  },
-  {
-   "id": "e649e6a77d29",
-   "mitja": "Información",
-   "font": "informacion-totes",
-   "icona": "/assets/premsa/informacion.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Un exbanquero de Alcoy crea una serie de dibujos animados con IA para explicar los problemas de comprar una vivienda",
-   "url": "https://www.informacion.es/alcoy/2026/12/18/exbanquero-alcoy-crea-serie-dibujos-137627657.html",
-   "publicat": "2026-12-18T09:25:53.000Z"
   }
  ]
 }
