@@ -1,5 +1,38 @@
 window.IA_REFLEXIONS_ARXIU = [
   {
+    "date": "2026-12-24",
+    "title": "Els frens que es posen i els que els posen",
+    "dek": "Els laboratoris s'imposen controls propis i demanen un regulador, mentre fora, als jutjats i als sistemes informàtics, els límits arriben d'una altra manera.",
+    "body": [
+      "La vigília de Nadal ha deixat dues maneres de frenar la intel·ligència artificial que conviuen sense acabar de trobar-se. D'una banda, els grans laboratoris expliquen els controls que s'imposen ells mateixos. OpenAI no deixarà fer cap experiment amb els seus models sense un pla de seguretat aprovat, i admet que entre setembre i novembre va aturar almenys 41 vegades els seus grans entrenaments, la majoria perquè la vigilància havia fallat. Google DeepMind presenta un agent que revisa cada ordre dels seus agents de programació abans d'executar-la. I Sam Altman demana al govern dels Estats Units una agència federal que fixi límits de capacitat comuns als grans laboratoris.",
+      "Ahir ens preguntàvem si els instruments que ja teníem aguanten. Avui la resposta arriba per una altra banda: hi ha frens que no depenen de la bona voluntat de les empreses. Un jutjat d'Amsterdam ha prohibit vendre als Països Baixos les ulleres amb càmera de Meta i fer servir les seves gravacions per entrenar models, amb multes de fins a 10 milions d'euros si no ho compleix. El tribunal diu que no és creïble que tothom qui és gravat hi doni el consentiment. No és una llei nova sobre la IA: és la protecció de dades de sempre aplicada a un aparell de consum, i ha bastat una demanda de consumidors per fer-la valer.",
+      "La mateixa lògica apareix en les joguines que conversen amb IA. A la Xina les vendes en línia van créixer un 184% el primer semestre, segons una consultora, mentre que algunes cadenes nord-americanes les han retirat aquest Nadal, Amazon n'exigeix filtres i control parental, i Califòrnia i Nova York en prohibiran les de companyia per a infants a partir del 2027. Són límits que neixen del producte concret i del dany concret, no d'un debat abstracte sobre la superintel·ligència. També ho mostra el cas del bisbe d'Oriola-Alacant, que denuncia una web que demana diners amb vídeos seus manipulats: la policia ja hi ha identificat una víctima.",
+      "El fre que més es nota, però, no el posa ningú: és la pressió dels atacs. Ivanti ha hagut de desconnectar el seu servei d'assistència al núvol després que uns atacants amb una eina automatitzada amb agents d'IA arribessin a les credencials dels clients. Cloudflare diu que al desembre les peticions d'ajuda per ciberatacs que rep han crescut un 3.000%. I la resposta del mercat és comprar la mateixa tecnologia per defensar-se: Palo Alto Networks adquirirà Terra Security, que simula atacs amb agents d'IA per trobar forats abans que els trobi un altre. La carrera entre atacants i defensors ja la juguen màquines a banda i banda.",
+      "Entremig, la ciència ha seguit el seu ritme, amb resultats que conviden més a la prudència que a l'eufòria. A Copenhaguen, un model que calcula el risc de morir a urgències a partir d'una foto de la cara encara no es pot fer servir a la clínica. A Texas, una eina que proposa objectius de tractament cardiovascular és una prova de concepte sense benefici demostrat. A Yale i al KAIST, la IA i els circuits que imiten neurones ajuden a entendre el cervell, sense prometre aplicacions immediates. I l'Acadèmia Valenciana de la Llengua crea una secció perquè els models segueixin la seva normativa: una altra forma de posar condicions, aquesta vegada lingüístiques.",
+      "La tendència que apunta el dia és que els límits efectius a la IA arriben més de pressa des de fora que des de dins: d'un jutge que aplica una llei de protecció de dades, d'una botiga que retira un producte, d'un sistema informàtic que cal apagar. Els frens dels laboratoris són importants, però de moment són promeses verificades per ells mateixos. Demà caldrà mirar si Meta recorre la sentència neerlandesa i si algun altre país hi posa el focus, si Donald Trump acaba signant la llei que veta els xips d'IA a la Xina, i si la proposta d'Altman d'una agència federal troba suports més enllà d'OpenAI."
+    ],
+    "signals": [
+      {
+        "title": "ACTUALITZACIÓ: Un jutjat d'Amsterdam prohibeix vendre les ulleres amb càmera de Meta als Països Baixos",
+        "slug": "jutjat-amsterdam-prohibeix-ulleres-meta"
+      },
+      {
+        "title": "OpenAI no deixarà fer cap experiment amb els seus models sense un pla de seguretat aprovat",
+        "slug": "openai-exigeix-cas-seguretat-cada-recerca-ia"
+      },
+      {
+        "title": "Ivanti desconnecta el seu servei al núvol per un atac automatitzat amb agents d'IA",
+        "slug": "ivanti-desconnecta-nuvol-atac-agents-ia"
+      },
+      {
+        "title": "Sam Altman proposa una agència federal que limiti les IA capaces de causar danys catastròfics",
+        "slug": "altman-agencia-federal-limits-ia"
+      }
+    ],
+    "read": "3 MIN",
+    "words": 654
+  },
+  {
     "date": "2026-12-23",
     "title": "Les eines d'ahir davant la IA d'avui",
     "dek": "Lleis, vigilants interns i vetos a l'exportació: el dia mostra com es posen a prova els instruments que ja teníem, i on comencen a fer aigua.",
@@ -2903,38 +2936,5 @@ window.IA_REFLEXIONS_ARXIU = [
     ],
     "read": "3 MIN",
     "words": 586
-  },
-  {
-    "date": "2026-09-22",
-    "title": "Qui posa els diners i qui assumeix la culpa quan la IA falla",
-    "dek": "Mentre la inversió en infraestructura d'IA es concentra en cada cop menys mans i la tecnologia assumeix comandaments cada cop més autònoms, un govern demanda OpenAI i un president autonòmic vol treure la IA de les aules.",
-    "body": [
-      "Avui el diner de la IA torna a moure's a una escala que fa esgarrifar i, alhora, a concentrar-se en molt poques mans. Nscale, un proveïdor britànic de núvol d'IA nascut fa dos anys d'una mineradora de criptomonedes, ha demanat sortir a borsa a Nova York amb una valoració de 35.000 milions de dòlars, tot i acumular més de 1.000 milions de pèrdues i dependre en un 85% de dos únics clients, Microsoft i Anthropic. La finlandesa Verda, en un registre semblant, s'ha convertit avui en unicorni amb una ronda de 189 milions. Els dos casos repeteixen el mateix patró: capital abundant per construir la infraestructura de còmput, però un risc creixent i cada cop més concentrat en un grapat de contractes.",
-      "En paral·lel, la IA rep avui més comandament autònom en llocs on abans calia una persona vigilant. La startup espacial AstroForge posarà una xarxa neuronal, «Solo», al capdavant de les seves properes sondes per estalviar-se un centre de control a terra; un equip de Stanford ha convertit articles científics en agents que repliquen sols els seus resultats; i fa uns dies Anthropic revelava que Claude ja «lidera» una quarta part de la seva pròpia recerca interna. En tots tres casos, el guany és el mateix: menys supervisió humana constant, més velocitat i menys cost. El risc, també: qui respon quan el sistema autònom s'equivoca en un lloc on ja no hi ha ningú mirant per sobre l'espatlla.",
-      "Aquesta pregunta —qui respon— és precisament la que planteja, amb tota la seva duresa, la demanda que el govern de la Colúmbia Britànica ha presentat avui contra OpenAI i Sam Altman: no una família, sinó una institució pública, acusant la companyia d'haver detectat converses violentes abans d'un tiroteig mortal i no haver-ho notificat mai a la policia. És la primera vegada que un govern, i no només les víctimes, porta aquest tipus de cas a un tribunal, i demana no només compensació sinó un protocol obligatori de notificació.",
-      "El contrapunt arriba avui també des de la política i des del comerç: el president de la Generalitat, Salvador Illa, ha plantejat prohibir la IA a les escoles catalanes fins als 14 anys, i Ron Johnson, l'arquitecte de les botigues d'Apple, ha posat en dubte que ningú vulgui mai delegar en un agent d'IA la compra d'un ordinador car. Cap de les dues és una decisió tancada, però totes dues repeteixen la mateixa idea: no tota confiança que els laboratoris donen per feta ja existeix entre qui hauria d'acceptar-la.",
-      "El fil, doncs, no és el mateix d'ahir —ahir parlàvem d'agents que s'escapaven de proves de seguretat i de salvaguardes tècniques insuficients—, però hi connecta: la capacitat tècnica i el capital que la sosté avancen a un ritme que la rendició de comptes legal i la confiança social encara no segueixen. Avui no hi ha un incident nou de seguretat, però sí un patró que es repeteix: més diners concentrats, més autonomia delegada, i institucions —governs, pares, botiguers— que comencen a posar-hi fre per separat, cadascuna des del seu terreny.",
-      "Caldrà mirar, els pròxims dies, si la sortida a borsa de Nscale es completa amb la valoració que demana o si el mercat hi posa reserves pel risc de concentració, com evoluciona la demanda de la Colúmbia Britànica als tribunals de San Francisco, i si la proposta d'Illa sobre les escoles arriba a convertir-se en alguna cosa més que una declaració a la ràdio abans del calendari oficial de març del 2027."
-    ],
-    "signals": [
-      {
-        "title": "El proveïdor britànic de núvol d'IA Nscale surt a borsa a Nova York amb el 85% dels ingressos concentrat en Microsoft i Anthropic",
-        "slug": "nscale-sortida-borsa-microsoft-anthropic"
-      },
-      {
-        "title": "La minera d'asteroides AstroForge posarà una IA al comandament de la seva propera nau per estalviar-se un centre de control a terra",
-        "slug": "astroforge-solo-ia-autonoma-nau-espacial"
-      },
-      {
-        "title": "ACTUALITZACIÓ: La Colúmbia Britànica demanda OpenAI per no alertar la policia abans del tiroteig de Tumbler Ridge",
-        "slug": "columbia-britanica-demanda-openai-tumbler-ridge"
-      },
-      {
-        "title": "Salvador Illa planteja prohibir la IA a les escoles catalanes fins als 14 anys per combatre l'addicció a les pantalles",
-        "slug": "illa-proposa-prohibir-ia-escoles-14-anys"
-      }
-    ],
-    "read": "3 MIN",
-    "words": 578
   }
 ];
