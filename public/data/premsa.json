@@ -1,8 +1,52 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-25T05:17:41.521Z",
+ "actualitzat": "2026-12-25T09:15:36.991Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "dd0173e25251",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Trump asegura que firmará la ley para restringir la exportación de chips avanzados de IA",
+   "url": "https://www.elperiodico.com/es/internacional/20261225/trump-asegura-firmara-ley-restringir-137822211",
+   "publicat": "2026-12-25T08:57:41.000Z"
+  },
+  {
+   "id": "ebebdf5a8257",
+   "mitja": "Segre",
+   "font": "segre",
+   "icona": "/assets/premsa/segre.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Ana Lavedán: «El valor humà cura allà on la IA no arriba»",
+   "url": "https://www.segre.com/ca/vint-dos/261225/ana-lavedan-el-valor-hum-cura-all-on-la-ia-no-arriba_1439085.html",
+   "publicat": "2026-12-25T07:00:00.000Z"
+  },
+  {
+   "id": "96a19d3c6a99",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "“Los modelos ya son más inteligentes que las personas”: Sam Altman, CEO de OpenAI, propone una agencia de la IA para establecer normas y controlarla",
+   "url": "https://www.lavanguardia.com/neo/ia/20261225/11716329/sam-altman-ceo-openai-agencia-ia-normas-modelos-inteligentes-personas.html",
+   "publicat": "2026-12-25T06:50:00.000Z"
+  },
+  {
+   "id": "f628d5d95955",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "¿Por qué la inteligencia artificial nos recomienda unos destinos y no otros?",
+   "url": "https://www.lavanguardia.com/magazine/viajes/20261225/11715565/inteligencia-artificial-recomienda-destinos-motivos.html",
+   "publicat": "2026-12-25T06:00:00.000Z"
+  },
   {
    "id": "0d596a7067e8",
    "mitja": "La Vanguardia",
@@ -10,7 +54,7 @@
    "icona": "/assets/premsa/la-vanguardia.webp",
    "llengua": "es",
    "ambit": "catala",
-   "titol": "El jefe de Anthropic consulta a un caballo: “Suena disparatado, pero es eficaz”",
+   "titol": "El jefe de Anthropic tiene un caballo como asesor: “Suena disparatado, pero es eficaz”",
    "url": "https://www.lavanguardia.com/vida/20261225/11716061/jefe-anthropic-dario-amodei-inteligencia-artificial-ia.html",
    "publicat": "2026-12-25T05:00:00.000Z"
   },
@@ -67,7 +111,9 @@
    "ambit": "catala",
    "titol": "Un joven de Alcúdia crea con inteligencia artificial una aplicación gratuita para comunicarse con personas sordas",
    "url": "https://www.ultimahora.es/noticias/part-forana/2026/12/25/2776375/joven-alcudia-crea-inteligencia-artificial-aplicacion-gratuita-para-comunicarse-personas-sordas.html",
-   "publicat": "2026-12-25T03:48:01.000Z"
+   "publicat": "2026-12-25T03:48:01.000Z",
+   "noticia": "alcudia-jove-app-ia-llengua-signes",
+   "noticiaTitol": "Un jove d'Alcúdia crea una aplicació gratuïta d'IA que tradueix la llengua de signes"
   },
   {
    "id": "00b184df63f6",
@@ -562,7 +608,7 @@
   {
    "id": "d5ccfc6fe13a",
    "mitja": "El Nacional",
-   "font": "elnacional-totes",
+   "font": "elnacional",
    "icona": "/assets/premsa/el-nacional.webp",
    "llengua": "ca",
    "ambit": "catala",
@@ -2567,74 +2613,6 @@
    "titol": "Un exbanquero de Alcoy crea una serie de dibujos animados con IA para explicar los problemas de comprar una vivienda",
    "url": "https://www.informacion.es/alcoy/2026/12/18/exbanquero-alcoy-crea-serie-dibujos-137627657.html",
    "publicat": "2026-12-18T09:25:53.000Z"
-  },
-  {
-   "id": "c5b575fb63ec",
-   "mitja": "Valencia Plaza",
-   "font": "valenciaplaza",
-   "icona": "/assets/premsa/valencia-plaza.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Mercados | Las valencianas Substrate AI, cotizada de BME Growth, y Nextbit, impulsada por Lanzadera, se alían",
-   "url": "https://valenciaplaza.com/valenciaplaza/bolsas/las-valencianas-substrate-ai-cotizada-de-bme-growth-y-nextbit-impulsada-por-lanzadera-se-alian",
-   "publicat": "2026-12-18T08:58:05.000Z",
-   "noticia": "substrate-ai-nextbit-valencia-servidors-ia",
-   "noticiaTitol": "Les valencianes Substrate AI i Nextbit s'alien per vendre capacitat d'IA amb servidors propis"
-  },
-  {
-   "id": "d9fea088e85f",
-   "mitja": "Información",
-   "font": "informacion",
-   "icona": "/assets/premsa/informacion.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La inteligencia artificial se adentra en los grandes enigmas matemáticos y protagoniza el avance científico del año, según Science",
-   "url": "https://www.informacion.es/tendencias21/2026/12/18/inteligencia-artificial-adentra-grandes-enigmas-137626714.html",
-   "publicat": "2026-12-18T08:40:07.000Z"
-  },
-  {
-   "id": "b42a8f00162b",
-   "mitja": "Las Provincias",
-   "font": "lasprovincias",
-   "icona": "/assets/premsa/las-provincias.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Un nuevo método comprime la memoria de los modelos de inteligencia artificial sin sacrificar su precisión lingüística",
-   "url": "https://www.lasprovincias.es/tecnologia/nuevo-metodo-comprime-memoria-rlt_arx-20261218071223-nt.html",
-   "publicat": "2026-12-18T07:25:23.000Z"
-  },
-  {
-   "id": "51c75c136921",
-   "mitja": "El Nacional",
-   "font": "elnacional-oneconomia",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Una empresa del Vietnam tria Barcelona per instal·lar un 'hub' d'IA",
-   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/empresa-vietnam-tria-barcelona-installar-hub-ia_1742151_102.html",
-   "publicat": "2026-12-18T06:58:18.000Z"
-  },
-  {
-   "id": "b7cdd5424bfd",
-   "mitja": "Ara",
-   "font": "ara",
-   "icona": "/assets/premsa/ara.svg",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "“El món ha canviat molt amb dos mesos”: la revolució de la IA en les matemàtiques, avenç científic de l’any",
-   "url": "https://www.ara.cat/ciencia-medi-ambient/mon-canviat-mesos-revolucio-ia-matematiques-avenc-cientific-l-any_1_5946568.html",
-   "publicat": "2026-12-18T06:02:43.000Z"
-  },
-  {
-   "id": "0c3fe8fdde74",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La acusada de disparar contra la casa de Rihanna consultó a ChatGPT cómo sobrevivir a un tiroteo",
-   "url": "https://www.elperiodico.com/es/ocio-y-cultura/20261218/acusada-disparar-casa-rihanna-consulto-137621119",
-   "publicat": "2026-12-18T06:00:49.000Z"
   }
  ]
 }
