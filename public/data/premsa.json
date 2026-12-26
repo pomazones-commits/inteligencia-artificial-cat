@@ -1,6 +1,6 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-26T05:17:18.828Z",
+ "actualitzat": "2026-12-26T05:31:46.100Z",
  "fonts": 44,
  "articles": [
   {
@@ -111,7 +111,9 @@
    "ambit": "catala",
    "titol": "Ricard Solé, físic i biòleg de la UPF: “La intel·ligència artificial és un virus i ens hi hem d’immunitzar”",
    "url": "https://www.ara.cat/ciencia-medi-ambient/tecnologia/ricard-sole-fisic-bioleg-upf-intel-ligencia-artificial-virus-hi-hem-d-immunitzar_1_5950258.html",
-   "publicat": "2026-12-25T15:40:35.000Z"
+   "publicat": "2026-12-25T15:40:35.000Z",
+   "noticia": "ricard-sole-upf-ia-virus-cognitiu",
+   "noticiaTitol": "El físic Ricard Solé, de la UPF, compara la IA amb un virus que ens fa més dependents"
   },
   {
    "id": "739c467ca4e9",
@@ -2420,28 +2422,6 @@
    "titol": "La Agència de Ciberseguretat lanza un asistente IA para prevenir estafas digitales",
    "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/19/2773255/agencia-ciberseguretat-lanza-asistente-para-prevenir-estafas-digitales.html",
    "publicat": "2026-12-19T05:59:54.000Z"
-  },
-  {
-   "id": "4d99180130f2",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "¿Cómo saber si es una estafa? La Generalitat crea un bot de IA para ayudar a detectar el fraude",
-   "url": "https://www.lavanguardia.com/economia/20261219/11712367/generalitat-crea-bot-ia-ayudar-detectar-fraude-informatico.html",
-   "publicat": "2026-12-19T05:28:04.000Z"
-  },
-  {
-   "id": "8595172caf42",
-   "mitja": "Regió7",
-   "font": "regio7",
-   "icona": "/assets/premsa/regio7.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Berta Bertrans, metgessa de família de l'EAP Navàs-Balsareny: «La IA no ha de fer el diagnòstic perquè s’ha de preservar el criteri clínic humà, però dona suport»",
-   "url": "https://www.regio7.cat/bages/2026/12/19/berta-bertrans-metgessa-familia-leap-137606961.html",
-   "publicat": "2026-12-19T05:26:03.000Z"
   }
  ]
 }
