@@ -1,8 +1,30 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-26T13:13:35.707Z",
+ "actualitzat": "2026-12-26T17:21:10.984Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "041b1105f1c8",
+   "mitja": "dBalears",
+   "font": "dbalears",
+   "icona": "/assets/premsa/dbalears.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Sis de cada deu usuaris d'Internet de les Illes Balears ja utilitzen intel·ligència artificial",
+   "url": "https://www.dbalears.cat/balears/balears/2026/12/26/425227/sis-cada-deu-usuaris-internet-les-illes-balears-utilitzen-intel-ligencia-artificial.html",
+   "publicat": "2026-12-26T15:35:00.000Z"
+  },
+  {
+   "id": "95e21e7d39d1",
+   "mitja": "Ara",
+   "font": "ara",
+   "icona": "/assets/premsa/ara.svg",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Valeria, la IA catalana de gestió laboral per contractar “24/7”",
+   "url": "https://empreses.ara.cat/innovacio/valeria-ia-catalana-gestio-laboral-contractar-24-7_1_5937550.html",
+   "publicat": "2026-12-26T15:01:11.000Z"
+  },
   {
    "id": "b8f8dbac02f2",
    "mitja": "El Nacional",
@@ -45,7 +67,9 @@
    "ambit": "catala",
    "titol": "La indústria de la litigació massiva, l'efecte de la IA que pot provocar més col·lapse als jutjats",
    "url": "https://www.3cat.cat/3catinfo/la-industria-de-la-litigacio-massiva-lefecte-de-la-ia-que-pot-provocar-mes-collapse-als-jutjats/noticia/3447014",
-   "publicat": "2026-12-26T06:20:02.000Z"
+   "publicat": "2026-12-26T06:20:02.000Z",
+   "noticia": "magistrat-tsjc-demandes-massives-ia-jutjats",
+   "noticiaTitol": "Un magistrat del TSJC alerta que les demandes massives fetes amb IA col·lapsen els jutjats"
   },
   {
    "id": "213c1534fc81",
@@ -397,7 +421,7 @@
   {
    "id": "31f706dfb7a9",
    "mitja": "El Nacional",
-   "font": "elnacional-totes",
+   "font": "elnacional",
    "icona": "/assets/premsa/el-nacional.webp",
    "llengua": "ca",
    "ambit": "catala",
@@ -2303,50 +2327,6 @@
    "titol": "Red.es sufre un ciberataque, aunque asegura que no se ha detectado filtración de datos personales",
    "url": "https://www.eldiario.es/tecnologia/red-sufre-ciberataque-asegura-no-detectado-filtracion-datos-personales_1_13748805.html",
    "publicat": "2026-12-19T18:16:51.000Z"
-  },
-  {
-   "id": "389908330647",
-   "mitja": "Diari de Tarragona",
-   "font": "diaridetarragona",
-   "icona": "/assets/premsa/diari-de-tarragona.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Catalunya crea un asistente con IA para ayudar a los ciudadanos a detectar la ciberestafas",
-   "url": "https://www.diaridetarragona.com/catalunya/278632/catalunya-crea-asistente-ia-ayudar-ciudadanos-detectar-ciberestafas.html",
-   "publicat": "2026-12-19T17:20:05.000Z"
-  },
-  {
-   "id": "79b8e0dbcbdf",
-   "mitja": "elDiario.es",
-   "font": "eldiario-tec",
-   "icona": "/assets/premsa/eldiario-es.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Opacidad y eufemismos para maquillar la ola de ciberataques: \"La IA está exponiendo las vergüenzas de todos\"",
-   "url": "https://www.eldiario.es/tecnologia/opacidad-eufemismos-maquillar-ola-ciberataques-ia-exponiendo-verguenzas_1_13743828.html",
-   "publicat": "2026-12-19T17:15:40.000Z"
-  },
-  {
-   "id": "c358664c4977",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-tec",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Un investigador de Google advierte del riesgo de “un Chernóbil de la IA” si no se pone un control",
-   "url": "https://www.lavanguardia.com/vida/20261219/11712879/investigador-google-advierte-riesgo-chernobil-ia-pone-control.html",
-   "publicat": "2026-12-19T17:05:08.000Z"
-  },
-  {
-   "id": "45e7557f6c83",
-   "mitja": "3CatInfo",
-   "font": "3catinfo",
-   "icona": "/assets/premsa/3catinfo.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Dimiteix un dels caps de la intel·ligència artificial de Google: \"Hi pot haver un Txernòbil de la IA\"",
-   "url": "https://www.3cat.cat/3catinfo/dimiteix-un-dels-caps-de-la-intelligencia-artificial-de-google-hi-pot-haver-un-txernobil-de-la-ia/noticia/3446202",
-   "publicat": "2026-12-19T13:15:26.000Z"
   }
  ]
 }
