@@ -1,8 +1,52 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-26T05:31:46.100Z",
+ "actualitzat": "2026-12-26T07:52:52.186Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "7efa2623ff9f",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Sam Altman, CEO d'OpenAI, creu que la IA no ha de respondre a tot: \"Una àvia pot ser millor opció\"",
+   "url": "https://www.elnacional.cat/ca/tecnologia/sam-altman-ceo-openai-creu-ia-no-ha-respondre-tot-avia-pot-ser-millor-opcio_1745259_102.html",
+   "publicat": "2026-12-26T07:00:00.000Z"
+  },
+  {
+   "id": "ebc3a2ffcac3",
+   "mitja": "3CatInfo",
+   "font": "3catinfo",
+   "icona": "/assets/premsa/3catinfo.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "La indústria de la litigació massiva, l'efecte de la IA que pot provocar més col·lapse als jutjats",
+   "url": "https://www.3cat.cat/3catinfo/la-industria-de-la-litigacio-massiva-lefecte-de-la-ia-que-pot-provocar-mes-collapse-als-jutjats/noticia/3447014",
+   "publicat": "2026-12-26T06:20:02.000Z"
+  },
+  {
+   "id": "213c1534fc81",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "“Con Muse pueden saber lo que planeamos, lo que compramos, con quién hablamos y hasta lo que nos preocupa”: la nueva IA de WhatsApp hace saltar las alarmas",
+   "url": "https://www.lavanguardia.com/neo/ia/20261226/11716368/muse-planeamos-compramos-hablamos-preocupa-nueva-ia-whatsapp-saltar-alarmas.html",
+   "publicat": "2026-12-26T06:00:00.000Z"
+  },
+  {
+   "id": "a0d60ef05520",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Ciberataques en España y en el mundo, en directo: última hora de las empresas afectadas, robo de datos e inteligencia artificial",
+   "url": "https://www.elperiodico.com/es/economia/20261226/ciberataques-espana-ultima-hora-directo-137660590",
+   "publicat": "2026-12-26T05:46:00.000Z"
+  },
   {
    "id": "b15fa18f4614",
    "mitja": "Levante-EMV",
@@ -114,6 +158,17 @@
    "publicat": "2026-12-25T15:40:35.000Z",
    "noticia": "ricard-sole-upf-ia-virus-cognitiu",
    "noticiaTitol": "El físic Ricard Solé, de la UPF, compara la IA amb un virus que ens fa més dependents"
+  },
+  {
+   "id": "1fb2411782aa",
+   "mitja": "Ara",
+   "font": "ara",
+   "icona": "/assets/premsa/ara.svg",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Els èxits de la ciència del 2026, l’any que la IA ho ha canviat tot",
+   "url": "https://www.ara.cat/ciencia-medi-ambient/exits-ciencia-2026-l-any-ia-ho-canviat_1_5952867.html",
+   "publicat": "2026-12-25T15:39:53.000Z"
   },
   {
    "id": "739c467ca4e9",
@@ -2356,72 +2411,6 @@
    "titol": "La UE alerta de un aumento de los ciberataques con IA estas Navidades: \"Los agentes de inteligencia artificial no se van de vacaciones\"",
    "url": "https://www.elperiodico.com/es/tecnologia/20261219/ue-alerta-aumento-ciberataques-ia-navidades-137661770",
    "publicat": "2026-12-19T09:06:59.000Z"
-  },
-  {
-   "id": "7a4993f89459",
-   "mitja": "Regió7",
-   "font": "regio7",
-   "icona": "/assets/premsa/regio7.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "L'Agència de Ciberseguretat estrena un assistent amb IA per ajudar la ciutadania a detectar ciberestafes",
-   "url": "https://www.regio7.cat/arreu-catalunya-espanya-mon/2026/12/19/lagencia-ciberseguretat-estrena-assistent-amb-137660832.html",
-   "publicat": "2026-12-19T07:22:41.000Z"
-  },
-  {
-   "id": "ccd2a9ee6f02",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Última hora de los ciberataques en España: empresas afectadas, robo de datos e inteligencia artificial, en directo",
-   "url": "https://www.elperiodico.com/es/tecnologia/20261219/ciberataques-espana-ultima-hora-directo-137660590",
-   "publicat": "2026-12-19T07:13:53.000Z"
-  },
-  {
-   "id": "c9a11f570edb",
-   "mitja": "3CatInfo",
-   "font": "3catinfo",
-   "icona": "/assets/premsa/3catinfo.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "\"M'estan estafant?\" Ja pots fer consultes per WhatsApp a una IA de l'Agència de Ciberseguretat",
-   "url": "https://www.3cat.cat/3catinfo/mestan-estafant-ja-pots-fer-consultes-per-whatsapp-a-una-ia-de-lagencia-de-ciberseguretat/noticia/3446069",
-   "publicat": "2026-12-19T06:18:36.000Z"
-  },
-  {
-   "id": "6b17fea4138c",
-   "mitja": "Ara",
-   "font": "ara",
-   "icona": "/assets/premsa/ara.svg",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "M’estan estafant? La Generalitat crea un xat amb IA per esvair dubtes",
-   "url": "https://www.ara.cat/economia/tecnologia/m-estafant-generalitat-crea-xat-ia-esvair-dubtes_1_5947395.html",
-   "publicat": "2026-12-19T06:00:44.000Z"
-  },
-  {
-   "id": "c5feb55e3743",
-   "mitja": "VilaWeb",
-   "font": "vilaweb",
-   "icona": "/assets/premsa/vilaweb.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "El nou assistent d’intel·ligència artificial que us ajuda a detectar ciberestafes",
-   "url": "https://www.vilaweb.cat/noticies/nou-assistent-intelligencia-artificial-ajuda-detectar-ciberestafes",
-   "publicat": "2026-12-19T06:00:04.000Z"
-  },
-  {
-   "id": "784907e9ec46",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La Agència de Ciberseguretat lanza un asistente IA para prevenir estafas digitales",
-   "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/19/2773255/agencia-ciberseguretat-lanza-asistente-para-prevenir-estafas-digitales.html",
-   "publicat": "2026-12-19T05:59:54.000Z"
   }
  ]
 }
