@@ -1,6 +1,6 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-25T19:04:27.383Z",
+ "actualitzat": "2026-12-26T00:39:56.063Z",
  "fonts": 44,
  "articles": [
   {
@@ -131,7 +131,7 @@
    "icona": "/assets/premsa/la-vanguardia.webp",
    "llengua": "es",
    "ambit": "catala",
-   "titol": "El jefe de Anthropic tiene un caballo como asesor: “Suena disparatado, pero es eficaz”",
+   "titol": "El jefe de la IA tiene un caballo como asesor: “Suena disparatado, pero es eficaz”",
    "url": "https://www.lavanguardia.com/vida/20261225/11716061/jefe-anthropic-dario-amodei-inteligencia-artificial-ia.html",
    "publicat": "2026-12-25T05:00:00.000Z"
   },
@@ -2488,39 +2488,6 @@
    "titol": "ChatGPT elige cinco números para la Lotería de Navidad 2026: cuáles son sus favoritos",
    "url": "https://www.ultimahora.es/xaloc/dudas-respuestas/2026/12/19/2756537/chatgpt-elige-cinco-numeros-para-loteria-navidad-2026-cuales-son-favoritos.html",
    "publicat": "2026-12-19T02:59:01.000Z"
-  },
-  {
-   "id": "d0485fab70b0",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La mujer acusada de disparar contra Rihanna preguntó por su dirección y consejos judiciales a ChatGPT",
-   "url": "https://www.lavanguardia.com/gente/20261218/11712280/mujer-acusada-disparar-rihanna-pregunto-direccion-consejos-judiciales-chatgpt.html",
-   "publicat": "2026-12-18T22:36:51.000Z"
-  },
-  {
-   "id": "dde2438cf90c",
-   "mitja": "El Nacional",
-   "font": "elnacional",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Un investigador de Google plega i alerta que la indústria podria provocar un \"Txernòbil de la IA\"",
-   "url": "https://www.elnacional.cat/ca/internacional/investigador-google-plega-alerta-industria-podria-provocar-txernobil-ia_1742694_102.html",
-   "publicat": "2026-12-18T21:23:00.000Z"
-  },
-  {
-   "id": "a01e68dc91d2",
-   "mitja": "Diari La Veu",
-   "font": "diarilaveu",
-   "icona": "/assets/premsa/diari-la-veu.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Fast falles, slow falles: què crema la IA",
-   "url": "https://www.diarilaveu.cat/societat/fast-falles-slow-falles-que-crema-la-ia-662576",
-   "publicat": "2026-12-18T20:30:00.000Z"
   }
  ]
 }
