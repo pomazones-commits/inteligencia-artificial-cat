@@ -1,8 +1,19 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-26T07:52:52.186Z",
+ "actualitzat": "2026-12-26T09:14:49.528Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "76fd5923bb59",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Un ciberataque con IA contra el servicio de aduanas de Corea del Sur roba datos de unas 860.000 personas",
+   "url": "https://www.elperiodico.com/es/internacional/20261226/ciberataque-ia-corea-sur-datos-aduanas-137834213",
+   "publicat": "2026-12-26T08:42:58.000Z"
+  },
   {
    "id": "7efa2623ff9f",
    "mitja": "El Nacional",
@@ -144,7 +155,9 @@
    "ambit": "catala",
    "titol": "Àtia Cortés, experta en IA i ètica: “Hem de preservar les característiques que ens fan humans: el pensament crític i l’empatia”",
    "url": "https://www.ara.cat/ciencia-medi-ambient/tecnologia/atia-cortes-experta-ia-etica-hem-preservar-caracteristiques-humans-pensament-critic-l-empatia_1_5951405.html",
-   "publicat": "2026-12-25T15:41:58.000Z"
+   "publicat": "2026-12-25T15:41:58.000Z",
+   "noticia": "atia-cortes-bsc-ia-no-decideixi-sola",
+   "noticiaTitol": "Àtia Cortés, del BSC, vol que la IA no decideixi mai sola en medicina o justícia"
   },
   {
    "id": "9108b2cf78b6",
@@ -507,7 +520,7 @@
   {
    "id": "6e1bf7c096b3",
    "mitja": "El Nacional",
-   "font": "elnacional-totes",
+   "font": "elnacional",
    "icona": "/assets/premsa/el-nacional.webp",
    "llengua": "ca",
    "ambit": "catala",
@@ -2400,17 +2413,6 @@
    "titol": "Auriculares con IA, qué deben ofrecer para transcribir y traducir conversaciones sin problemas",
    "url": "https://cincodias.elpais.com/smartlife/gadgets/2026-12-19/auriculares-ia-transcribir-traducir.html",
    "publicat": "2026-12-19T09:30:00.000Z"
-  },
-  {
-   "id": "281f0470bed7",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La UE alerta de un aumento de los ciberataques con IA estas Navidades: \"Los agentes de inteligencia artificial no se van de vacaciones\"",
-   "url": "https://www.elperiodico.com/es/tecnologia/20261219/ue-alerta-aumento-ciberataques-ia-navidades-137661770",
-   "publicat": "2026-12-19T09:06:59.000Z"
   }
  ]
 }
