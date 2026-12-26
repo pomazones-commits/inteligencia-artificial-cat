@@ -1,125 +1,35 @@
 {
-  "updatedAt": "2026-12-25T17:15:20.755Z",
+  "updatedAt": "2026-12-26T05:30:47.683Z",
   "items": [
     {
-      "category": "SEGURETAT",
-      "read": "5 MIN",
-      "title": "ACTUALITZACIÓ: OpenAI reprèn EIM-1 i revela que un empleat li va obrir una porta a internet",
-      "excerpt": "L'informe complet sobre el model experimental que va aturar el 19 de desembre explica que un treballador va muntar un pont cap a un entorn connectat. OpenAI el tornarà a fer servir, però amb condicions més estrictes."
-    },
-    {
-      "category": "CIÈNCIA",
-      "read": "5 MIN",
-      "title": "Les cites inventades per la IA s'escampen per la literatura científica, segons «Nature»",
-      "excerpt": "Un equip de Cornell ha revisat 111 milions de referències de 2,5 milions d'articles i calcula que només el 2025 se'n van publicar unes 128.000 que no existeixen."
+      "category": "CIBERSEGURETAT",
+      "read": "4 MIN",
+      "title": "PaperCut demana desconnectar d'internet els seus servidors per uns atacs preparats amb IA",
+      "excerpt": "El fabricant de programari de gestió d'impressió diu que ja s'aprofiten forats dels seus servidors NG i MF amb atacs en diverses passes generats amb IA. Els arranjaments arriben el 29 de desembre, i avisa que no es pot esperar que passin les festes."
     },
     {
       "category": "CIÈNCIA",
       "read": "4 MIN",
-      "title": "GPT-4 ajuda més que les persones a reinterpretar un mal moment, segons un estudi",
-      "excerpt": "Quatre experiments amb més de 3.200 participants, publicats a «Psychological Science», troben que les respostes de la IA semblen més eficaces i empàtiques, fins i tot quan la gent sap que són d'una màquina."
-    },
-    {
-      "category": "REGULACIÓ",
-      "read": "4 MIN",
-      "title": "Nvidia i SpaceX entren al fòrum que redacta les normes de seguretat de la IA",
-      "excerpt": "El Frontier Model Forum, que paguen les mateixes empreses, passa a tenir vuit membres i ha de concretar els compromisos del pacte voluntari de la Casa Blanca. Els terminis no tenen cap sanció."
-    },
-    {
-      "category": "JUSTÍCIA",
-      "read": "4 MIN",
-      "title": "Ucraïna provarà una IA que redacta les resolucions de trànsit perquè els jutges les revisin",
-      "excerpt": "El govern ucraïnès aprova una prova pilot en què un assistent prepara l'esborrany de les sancions per infraccions de trànsit, que el jutge pot signar, corregir o rebutjar."
-    },
-    {
-      "category": "EMPRESES",
-      "read": "4 MIN",
-      "title": "Cohere tanca la fusió amb l'alemanya Aleph Alpha per vendre IA sobirana",
-      "excerpt": "La canadenca Cohere i l'alemanya Aleph Alpha ja són una sola empresa, amb la marca Cohere, després d'obtenir tots els permisos dels reguladors. Volen oferir als governs i a les empreses europees models que funcionin sota el seu control."
-    },
-    {
-      "category": "SOCIETAT",
-      "read": "4 MIN",
-      "title": "El papa avisa per Nadal que el progrés tecnològic ha de servir la persona",
-      "excerpt": "A l'homilia del dia de Nadal, Lleó XIV va advertir contra la temptació de sotmetre la vida humana als interessos econòmics i de poder. L'agència AP ho llegeix com una crida sobre els reptes de la intel·ligència artificial."
-    },
-    {
-      "category": "CIÈNCIA",
-      "read": "5 MIN",
-      "title": "Els models d'IA encerten trencaclosques lògics sovint per raons equivocades, segons un estudi a «PNAS»",
-      "excerpt": "Un equip de la Universitat d'Indiana ha demanat a persones i a tres models avançats que resolguin trencaclosques i que expliquin quina regla han seguit. Prop d'un terç dels encerts d'un model es basaven en regles incorrectes."
-    },
-    {
-      "category": "CIÈNCIA",
-      "read": "4 MIN",
-      "title": "La IA troba el doble de terratrèmols dels que constaven al nord de Puerto Rico",
-      "excerpt": "Un equip de la Universitat Metodista del Sud ha combinat diversos models d'aprenentatge automàtic per revisar un any de registres sísmics. El catàleg nou té 8.025 terratrèmols, davant dels 3.719 que havia comptat el servei geològic dels EUA."
+      "title": "Una IA mostra que cada olor depèn d'una barreja diferent de propietats de la molècula",
+      "excerpt": "Un estudi publicat a «Physical Review E» analitza 3.445 molècules amb aprenentatge automàtic i conclou que no hi ha cap propietat que expliqui totes les olors: unes depenen de com vibra la molècula, d'altres de la seva forma o dels seus electrons."
     },
     {
       "category": "MODELS",
       "read": "4 MIN",
-      "title": "Els models oberts que caben en un portàtil van onze mesos per darrere dels millors",
-      "excerpt": "Una anàlisi d'Epoch AI calcula que els models oberts de menys de 40.000 milions de paràmetres igualen les capacitats dels models capdavanters, de mitjana, 11,2 mesos més tard. Però la distància s'ha anat fent més gran."
+      "title": "Tencent deixa baixar Hy4.1 flash, un model que resol tres de cada quatre tasques a l'ordinador",
+      "excerpt": "El gegant xinès ha publicat els paràmetres del seu nou model de 220.000 milions de paràmetres, que llegeix text i imatges i admet un context d'un milió de tòquens. Manté el preu de l'API, però la llicència no és de codi obert."
     },
     {
-      "category": "CIBERSEGURETAT",
-      "read": "4 MIN",
-      "title": "Corea del Sud sospita que un atac amb IA ha exposat dades de 860.000 viatgers",
-      "excerpt": "El servei de duanes sud-coreà va detectar dimarts accessos anòmals al sistema de declaració en línia dels viatgers i sospita que els atacants van fer servir la intel·ligència artificial."
-    },
-    {
-      "category": "CIÈNCIA",
-      "read": "5 MIN",
-      "title": "Els millors agents d'IA encara fallen tres de cada deu encàrrecs quotidians, segons DeepMind",
-      "excerpt": "MultiVerse, una prova de Google DeepMind, MLCommons i la Universitat de Tel Aviv, posa dotze models a treballar amb rèpliques de 35 serveis com el correu o la missatgeria. El millor arriba al 70% d'encerts."
-    },
-    {
-      "category": "PRODUCTES",
+      "category": "SOCIETAT",
       "read": "3 MIN",
-      "title": "ChatGPT i Codex ja creen efectes de so, música instrumental i veus",
-      "excerpt": "OpenAI obre a tots els plans de pagament una funció que crea pistes d'àudio en estèreo a partir d'una descripció. No fa cançons cantades, no imita artistes i no clona veus."
+      "title": "Carles III avisa per Nadal que les noves tecnologies poden fer «un gran mal»",
+      "excerpt": "En el missatge de Nadal, gravat a Highgrove, el rei britànic diu que el potencial de les tecnologies que avancen cada vegada més de pressa és «gairebé il·limitat», per al bé i per al mal, i que el que ens distingeix de les màquines és la capacitat de triar."
     },
     {
-      "category": "RECERCA",
+      "category": "CATALUNYA",
       "read": "4 MIN",
-      "title": "Les beques d'Anthropic obliguen a no reclamar si l'empresa investiga idees semblants",
-      "excerpt": "Les condicions de les ajudes per comprovar conjectures fetes amb Claude diuen que Anthropic pot investigar el mateix pel seu compte i que les sol·licituds no són confidencials."
-    },
-    {
-      "category": "ILLES BALEARS",
-      "read": "4 MIN",
-      "title": "Un jove d'Alcúdia crea una aplicació gratuïta d'IA que tradueix la llengua de signes",
-      "excerpt": "Nicolás Rodríguez, de 21 anys, ha fet Manos que hablan: la càmera del mòbil reconeix els signes i els converteix en veu. Encara és experimental i reconeix 227 paraules, sobretot de salut."
-    },
-    {
-      "category": "XIPS",
-      "read": "4 MIN",
-      "title": "ACTUALITZACIÓ: Trump assegura que signarà la llei que veta els xips d'IA avançats a la Xina",
-      "excerpt": "Després de dies de dubtes, el president dels Estats Units diu que no vetarà la llei aprovada pel Congrés, just quan Washington i Pequín allarguen sis mesos la treva comercial."
-    },
-    {
-      "category": "SALUT",
-      "read": "5 MIN",
-      "title": "Els xatbots abandonen els bons consells mèdics quan el pacient s'hi resisteix, segons «Science»",
-      "excerpt": "Un estudi amb tretze models d'IA mostra que encerten la primera recomanació gairebé sempre, però la deixen de banda en més de vuit de cada deu converses quan el pacient insisteix."
-    },
-    {
-      "category": "XIPS",
-      "read": "4 MIN",
-      "title": "Singapur acusarà formalment Megaspeed, sospitosa de passar xips de Nvidia a la Xina",
-      "excerpt": "L'empresa de serveis al núvol s'enfrontarà dilluns a dos càrrecs per gestionar beneficis d'activitats delictives, després de gairebé dos anys d'investigació."
-    },
-    {
-      "category": "CIBERSEGURETAT",
-      "read": "4 MIN",
-      "title": "Austràlia assenyala l'eina xinesa ARTEX com la via principal d'una onada de ciberatacs",
-      "excerpt": "El ministre de Ciberseguretat, Tony Burke, diu que bandes criminals fan servir aquesta eina d'IA per atacar desenes d'organitzacions del país, però el govern no n'atribueix l'autoria a cap estat."
-    },
-    {
-      "category": "PRODUCTES",
-      "read": "3 MIN",
-      "title": "ChatGPT i Codex deixaran de tenir suport als Mac amb processador Intel el 15 de gener",
-      "excerpt": "OpenAI no desactivarà les aplicacions instal·lades, però a partir d'aquella data no en garanteix el funcionament ni la correcció d'errors; la versió web continuarà disponible."
+      "title": "El físic Ricard Solé, de la UPF, compara la IA amb un virus que ens fa més dependents",
+      "excerpt": "L'investigador ICREA de la Universitat Pompeu Fabra i del Santa Fe Institute avisa en una entrevista al diari «Ara» que, sense regulació, l'adopció massiva de la IA pot provocar una caiguda brusca de les capacitats cognitives i demana maneres d'«immunitzar-s'hi»."
     }
   ]
 }
