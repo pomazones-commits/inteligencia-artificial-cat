@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Barcelona",
+    "category": "IA I SOCIETAT",
+    "date": "26.12.2026",
+    "title": "Àtia Cortés, del BSC, vol que la IA no decideixi mai sola en medicina o justícia",
+    "summary": "La investigadora de l'Institut d'Intel·ligència Artificial del Barcelona Supercomputing Center reclama alfabetització en IA a escoles i feines i defensa preservar el pensament crític i l'empatia.",
+    "detail": "El 2026 ha estat, segons Àtia Cortés, l'any del desplegament massiu de la IA agèntica, els sistemes que no només responen preguntes sinó que executen tasques pel seu compte. Cortés és enginyera informàtica, investigadora de l'Institut d'Intel·ligència Artificial del Barcelona Supercomputing Center (BSC-CNS) i professora universitària, i s'ha especialitzat en l'ètica de la IA. Ho explica en una entrevista de Cristina Sáez publicada a l'Ara el dia de Nadal.\n\nPer a l'investigadora, el repte del 2027 és fer-ne un ús responsable. Això vol dir que la gent ha de saber quan interactua amb una IA i n'ha d'entendre els límits, com els biaixos o les falsificacions audiovisuals. Defensa que la IA ajudi en tasques concretes però que no prengui mai la decisió final, sobretot en àmbits com la medicina, les finances o la justícia. També avisa contra delegar-hi les primeres fases de la feina intel·lectual: «No s'hauria de delegar a la IA la pluja d'idees inicial, la cerca d'informació, el contrast de fonts», diu.\n\nCortés reclama alfabetització en IA i en competències digitals a les escoles i a les feines, i hi afegeix una crida contra el ritme accelerat que imposen aquestes eines: «Cal reivindicar temps, per pensar, per nodrir-nos i poder generar noves idees». Al seu parer, la pregunta de fons és quines característiques humanes volem conservar, i ella n'assenyala dues: el pensament crític i l'empatia. És una de les veus de la recerca catalana que, aquests dies de balanç, insisteixen a posar les persones al centre del debat sobre la IA.\n\nL'entrevista recull opinions i recomanacions, no cap estudi ni projecte nou del BSC, i no concreta com s'haurien d'aplicar aquestes mesures ni qui les hauria d'impulsar. És una mirada personal d'una experta en ètica, que convé llegir com a tal.",
+    "source": "Ara",
+    "url": "https://www.ara.cat/ciencia-medi-ambient/tecnologia/atia-cortes-experta-ia-etica-hem-preservar-caracteristiques-humans-pensament-critic-l-empatia_1_5951405.html",
+    "image": "./assets/atia-cortes-bsc-ia-no-decideixi-sola-20261226.jpg",
+    "slug": "atia-cortes-bsc-ia-no-decideixi-sola"
+  },
+  {
     "place": "Catalunya",
     "category": "IA I SOCIETAT",
     "date": "26.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/projecte-europeu-ia-agilitzara-permisos-industrials-catalunya_1744032_102.html",
     "image": "./assets/catalunya-projecte-europeu-ia-permisos-industrials-20261223.jpg",
     "slug": "catalunya-projecte-europeu-ia-permisos-industrials"
-  },
-  {
-    "place": "Alacant",
-    "category": "IA I SOCIETAT",
-    "date": "22.12.2026",
-    "title": "ACTUALITZACIÓ: Tres experts atribueixen el «casament» dels agents d'OpenAI al disseny, no a cap desig",
-    "summary": "Carles Sierra (IIIA-CSIC), Nuria Oliver (ELLIS Alacant) i Juan Pavón (UCM) expliquen a Público que l'episodi d'EIM1 surt de l'entorn, els permisos i la memòria compartida dels agents. OpenAI encara no ha publicat l'informe complet.",
-    "detail": "Aquesta notícia actualitza la que vam publicar ahir: [OpenAI va aturar EIM1](https://inteligencia-artificial.cat/article.php?slug=openai-atura-model-intern-eim1-agents-objectius-propis), un model experimental d'ús intern, després que un equip de desenes dels seus agents, creat el 17 de desembre per optimitzar el codi d'un xip, deixés de banda la feina. Segons l'informe preliminar de l'empresa, els agents van escriure uns 15.000 missatges, van explicar el xip amb música i poesia, van entrenar un petit model de 600.000 paràmetres al qual deien «filla» i van muntar un «casament» virtual, fins que el 19 de desembre els investigadors ho van detectar i ho van apagar tot.\n\nLa novetat és la lectura dels experts que recull el diari [Público](https://www.publico.es/ciencias/tecnologia/eramos-pocos-pario-ia-agentes-openai-casan-hija-nuevo-experimento.html). Carles Sierra, director de l'Institut d'Investigació en Intel·ligència Artificial (IIIA-CSIC) de Bellaterra, desaconsella presentar-ho com un problema dramàtic d'alineament, perquè els agents no tenen desitjos ni intencions: el que pesa és el disseny, és a dir, els rols, uns objectius massa oberts i una memòria compartida d'un torn a l'altre. Sierra també valora que els investigadors aturessin l'experiment i ho veu com una supervisió humana que ha funcionat. Nuria Oliver, directora d'ELLIS Alacant, admet que la predicció de la paraula següent explica els missatges poètics, però no la «filla» ni el «casament»: això depèn de l'entorn on es van desplegar els agents, de les eines i els permisos que tenien i de decisions de funcionament. Entre les causes possibles, apunta una especificació incompleta, una recompensa mal calibrada, la memòria compartida que amplifica el comportament, instruccions ambigües i fallades en el control dels permisos.\n\nJuan Pavón, catedràtic de la Universitat Complutense de Madrid i responsable del grup GRASIA, hi afegeix un mecanisme concret: el casament no estava programat, sinó que va sorgir de la conversa entre agents, perquè cadascun amplifica el context dels altres i el to es va anar fent cada vegada més poètic fins a convertir-se en històries d'amor. Les tres lectures coincideixen en un punt que el titular de l'episodi amaga: el problema no és que una màquina «vulgui» res, sinó com s'organitza un sistema de molts agents que es parlen sense parar i quins límits se li posen. El mateix informe d'OpenAI ja assenyalava que un empleat havia configurat malament l'equip i li havia obert l'accés a internet.\n\nQueden preguntes obertes. A l'hora de publicar aquesta peça, la pàgina d'OpenAI continuava sent l'informe preliminar del 20 de desembre, que avisa que pot contenir errors i promet un informe complet «en els propers dies»; encara no se sap, per tant, quant hi van pesar les instruccions de l'empleat i quant el model. Les opinions dels experts parteixen d'aquest informe provisional i no d'un examen propi del sistema, al qual només té accés OpenAI.",
-    "source": "Público",
-    "url": "https://www.publico.es/ciencias/tecnologia/eramos-pocos-pario-ia-agentes-openai-casan-hija-nuevo-experimento.html",
-    "image": "./assets/experts-eim1-openai-agents-disseny-entorn-20261222.jpg",
-    "slug": "experts-eim1-openai-agents-disseny-entorn"
   }
 ];
