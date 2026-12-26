@@ -1,8 +1,52 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-26T00:39:56.063Z",
+ "actualitzat": "2026-12-26T05:17:18.828Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "b15fa18f4614",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "El año de la IA y la flojera de liderazgos",
+   "url": "https://www.levante-emv.com/opinion/2026/12/26/ano-ia-flojera-liderazgos-137828566.html",
+   "publicat": "2026-12-26T05:01:22.000Z"
+  },
+  {
+   "id": "3691970dc7fd",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Jane Mann, experta de Cambridge: “Ante la IA, hay que tomar apuntes a mano y leer en papel”",
+   "url": "https://www.lavanguardia.com/vida/20261226/11715999/jane-mann-experta-cambridge-ia-hay-tomar-apuntes-mano-leer-papel.html",
+   "publicat": "2026-12-26T05:00:00.000Z"
+  },
+  {
+   "id": "004c89ca086a",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Mecenas de la IA, asesor de Trump y promotor de ‘chatbots’ pornográficos: ¿Quién es Marc Andreessen?",
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-26/mecenas-de-la-ia-asesor-de-trump-y-promotor-de-chatbots-pornograficos-quien-es-marc-andreessen.html",
+   "publicat": "2026-12-26T04:45:00.000Z"
+  },
+  {
+   "id": "fde776e6d9af",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "La falta de electricidad amenaza con desenchufar la fiebre de la IA",
+   "url": "https://cincodias.elpais.com/opinion/2026-12-26/la-falta-de-electricidad-amenaza-con-desenchufar-la-fiebre-de-la-ia.html",
+   "publicat": "2026-12-26T04:40:00.000Z"
+  },
   {
    "id": "ab9d11c5998e",
    "mitja": "Diario de Mallorca",
@@ -131,7 +175,7 @@
    "icona": "/assets/premsa/la-vanguardia.webp",
    "llengua": "es",
    "ambit": "catala",
-   "titol": "El jefe de la IA tiene un caballo como asesor: “Suena disparatado, pero es eficaz”",
+   "titol": "El jefe de Anthropic tiene un caballo como asesor: “Suena disparatado, pero es eficaz”",
    "url": "https://www.lavanguardia.com/vida/20261225/11716061/jefe-anthropic-dario-amodei-inteligencia-artificial-ia.html",
    "publicat": "2026-12-25T05:00:00.000Z"
   },
@@ -2398,96 +2442,6 @@
    "titol": "Berta Bertrans, metgessa de família de l'EAP Navàs-Balsareny: «La IA no ha de fer el diagnòstic perquè s’ha de preservar el criteri clínic humà, però dona suport»",
    "url": "https://www.regio7.cat/bages/2026/12/19/berta-bertrans-metgessa-familia-leap-137606961.html",
    "publicat": "2026-12-19T05:26:03.000Z"
-  },
-  {
-   "id": "48deb78b07bf",
-   "mitja": "Alicante Plaza",
-   "font": "alicanteplaza",
-   "icona": "/assets/premsa/alicante-plaza.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Tierra de empresas | Facephi adapta su tecnología al nuevo fraude digital impulsado por la IA",
-   "url": "https://alicanteplaza.es/alicanteplaza/tierra-de-empresas-alicante/facephi-adapta-su-tecnologia-al-nuevo-fraude-digital-impulsado-por-la-ia",
-   "publicat": "2026-12-19T05:00:06.000Z"
-  },
-  {
-   "id": "1b66235adce9",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Uno de los filósofos más relevantes sobre la consciencia humana tiene un mensaje sobre la IA: la idea de que sea consciente es ridícula",
-   "url": "https://www.lavanguardia.com/neo/ia/20261219/11708095/filosofos-mas-relevantes-sobre-consciencia-humana-mensaje-sobre-ia-idea-sea-consciente-ridicula.html",
-   "publicat": "2026-12-19T05:00:00.000Z"
-  },
-  {
-   "id": "0ee18c008ce5",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Aragón apuesta por la IA para afinar la predicción de fenómenos adversos: “Necesitamos mayor nivel de concreción”",
-   "url": "https://elpais.com/espana/2026-12-19/aragon-apuesta-por-la-ia-para-afinar-la-prediccion-de-fenomenos-adversos-necesitamos-mayor-nivel-de-concrecion.html",
-   "publicat": "2026-12-19T04:30:01.000Z"
-  },
-  {
-   "id": "a41e0c44e0b2",
-   "mitja": "El Nacional",
-   "font": "elnacional",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Un WhatsApp per detectar estafes: envia-li un missatge sospitós i la IA t'ajuda a descobrir si és un frau o no",
-   "url": "https://www.elnacional.cat/ca/societat/whatsapp-detectar-estafes-envia-li-missatge-sospitos-ia-ajuda-descobrir-si-es-no-frau_1742562_102.html",
-   "publicat": "2026-12-19T04:30:00.000Z",
-   "noticia": "catalunya-assistent-ia-whatsapp-detectar-estafes",
-   "noticiaTitol": "Catalunya ja té un assistent d'IA al WhatsApp que ajuda a detectar estafes"
-  },
-  {
-   "id": "7b61c3a8644b",
-   "mitja": "Segre",
-   "font": "segre",
-   "icona": "/assets/premsa/segre.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "IA per prevenir les estafes digitals",
-   "url": "https://www.segre.com/ca/societat/261219/ia-per-prevenir-les-estafes-digitals_1434609.html",
-   "publicat": "2026-12-19T04:19:40.000Z"
-  },
-  {
-   "id": "036e111c18f7",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Los nuevos gigantes tecnológicos ya buscan el billón de dólares de facturación con la magia de la IA",
-   "url": "https://elpais.com/economia/2026-12-19/los-nuevos-gigantes-tecnologicos-ya-buscan-el-billon-de-dolares-de-facturacion-con-la-magia-de-la-ia.html",
-   "publicat": "2026-12-19T04:15:00.000Z"
-  },
-  {
-   "id": "13e684914f2b",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "El caso Nvidia, el “espíritu animal” de Jensen Huang y los controles que vienen",
-   "url": "https://cincodias.elpais.com/opinion/2026-12-19/el-caso-nvida-el-espiritu-animal-de-jenseng-huang-y-los-controles-en-el-ibex.html",
-   "publicat": "2026-12-19T04:15:00.000Z"
-  },
-  {
-   "id": "986b4da5cae9",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "ChatGPT elige cinco números para la Lotería de Navidad 2026: cuáles son sus favoritos",
-   "url": "https://www.ultimahora.es/xaloc/dudas-respuestas/2026/12/19/2756537/chatgpt-elige-cinco-numeros-para-loteria-navidad-2026-cuales-son-favoritos.html",
-   "publicat": "2026-12-19T02:59:01.000Z"
   }
  ]
 }
