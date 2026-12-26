@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-26T09:13:58.836Z",
+  "updatedAt": "2026-12-26T13:12:48.384Z",
   "items": [
+    {
+      "category": "GEOPOLÍTICA",
+      "read": "4 MIN",
+      "slug": "iran-amenaca-infraestructures-ia-eua-golf",
+      "title": "Iran amenaça les infraestructures d'IA dels EUA al Golf si es reprèn la guerra",
+      "excerpt": "La Guàrdia Revolucionària avisa que, si Washington torna a atacar el país l'any que ve, les inversions nord-americanes en IA a la regió podrien quedar «reduïdes a cendres».",
+      "sourceName": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake",
+      "sourceDate": "25 de desembre de 2026",
+      "body": "Els centres de dades s'han convertit en un objectiu militar. Les monarquies del Golf hi han apostat fort per deixar de dependre del petroli, i les grans empreses nord-americanes de la IA hi tenen projectes enormes: Stargate UAE, el clúster d'un gigawatt que G42 aixeca a Abu Dhabi amb OpenAI i Nvidia; els 15.000 milions de dòlars que Microsoft s'ha compromès a invertir als Emirats fins al 2029, o el gran campus de Humain que l'Aràbia Saudita projecta a Riad.\n\nAquest divendres, el portaveu de la Guàrdia Revolucionària iraniana, el general Hossein Mohebbi, es va adreçar al públic nord-americà per advertir que una nova ofensiva militar dels Estats Units l'any que ve tindria conseqüències «desastroses» per a les inversions en IA de la regió, que quedarien «reduïdes a cendres». No va concretar cap instal·lació. Segons recorda Al Jazeera, el cos ja havia difós al març una llista d'«objectius nous» amb infraestructures al núvol de Google, Microsoft i Oracle a Israel i als països del Golf, i l'1 de març uns drons iranians van colpejar dos centres de dades d'Amazon Web Services als Emirats i en van danyar un tercer a Bahrain.\n\nL'amenaça importa perquè no és teòrica: al setembre Amazon encara no havia pogut recuperar l'accés a una part dels recursos i les dades d'aquelles regions. L'analista Andreas Krieg, del King's College de Londres, observa que l'advertiment també va adreçat a Abu Dhabi, Riad i Doha, que podrien pressionar Washington perquè no reprengui els atacs, i recorda que no cal destruir els servidors per deixar fora de servei un centre de dades. Segons Reuters, els Emirats es plantegen repartir les instal·lacions en més llocs i fins i tot fer-les subterrànies.\n\nCal llegir-ho com el que és: una declaració de dissuasió en plena guerra, sense objectius concrets ni calendari. No se sap si Iran té capacitat per atacar instal·lacions ben protegides ni com respondrien els Estats Units i els seus aliats. El que sí que mostra és que la IA ja no és només una qüestió de xips i de diners: la seva infraestructura física s'ha convertit en una peça més del conflicte.",
+      "image": "./assets/iran-amenaca-infraestructures-ia-eua-golf-20261226.jpg"
+    },
+    {
+      "category": "SALUT",
+      "read": "4 MIN",
+      "slug": "robot-ia-ecografies-tiroide-assaig-clinic",
+      "title": "Un robot amb IA fa ecografies de tiroide i obté imatges millors que els radiòlegs novells",
+      "excerpt": "Un assaig amb 301 persones a dos hospitals de Guangzhou mostra que el sistema IS-MAN completa nou de cada deu exploracions sense que ningú mogui la sonda, segons «Nature Biomedical Engineering».",
+      "sourceName": "Nature Biomedical Engineering",
+      "sourceUrl": "https://doi.org/10.1038/s41551-026-01856-8",
+      "sourceDate": "22 de desembre de 2026",
+      "body": "L'ecografia és una de les proves més habituals i barates de la medicina, però depèn molt de qui sosté la sonda: un radiòleg expert obté imatges que un de novell no aconsegueix, i això limita els programes de cribratge on falten especialistes. Fins ara, la IA en aquest camp es limitava sobretot a llegir les imatges ja fetes.\n\nUn equip del Primer Hospital Afiliat de la Universitat Sun Yat-sen, a Guangzhou, presenta a «Nature Biomedical Engineering» IS-MAN, un sistema que fa l'exploració sencera amb supervisió humana. Té dues parts: un braç robòtic que controla la força i segueix la imatge per mantenir la sonda ben recolzada al coll, i diversos agents basats en models de llenguatge que decideixen la pauta d'exploració, interpreten les imatges i redacten l'informe. En un estudi prospectiu i aleatoritzat amb 301 participants a dos centres, en què cada persona era explorada pel robot i per radiòlegs júniors, el sistema va completar el 91,7% de les exploracions i va obtenir imatges més completes i de més qualitat que els radiòlegs novells.\n\nAmb les imatges captades pel robot, la classificació del risc dels nòduls de tiroide va arribar a una àrea sota la corba de 0,849, una mesura de capacitat diagnòstica en què 1 seria la perfecció. A més, el 98,7% dels participants va dir que l'havien trobada una prova segura. Els autors defensen que és una de les primeres proves clíniques prospectives que la IA pot passar de mirar imatges a fer l'exploració ella mateixa.\n\nEls límits són clars. És una autonomia supervisada, no un robot que treballi sol; la comparació es fa amb radiòlegs júniors, no amb experts; l'estudi es limita a la tiroide i a dos hospitals d'un mateix país, i un 8% de les exploracions no es van poder completar. Caldran assajos més grans, en altres òrgans i sistemes sanitaris, abans de saber si pot ajudar de debò allà on falten especialistes.",
+      "image": "./assets/robot-ia-ecografies-tiroide-assaig-clinic-20261226.jpg"
+    },
+    {
+      "category": "CIÈNCIA",
+      "read": "4 MIN",
+      "slug": "models-ia-revisio-articles-prestigi-autor",
+      "title": "Els models d'IA puntuen pitjor el mateix article si l'autor sembla menys prestigiós",
+      "excerpt": "Un estudi a «JAMA Ophthalmology» amb quatre models d'Anthropic, OpenAI i Google mostra que reprodueixen un biaix clàssic de la revisió científica i recomana amagar-los qui signa.",
+      "sourceName": "JAMA Ophthalmology",
+      "sourceUrl": "https://doi.org/10.1001/jamaophthalmol.2026.5798",
+      "sourceDate": "23 de desembre de 2026",
+      "body": "Cada vegada més revistes i investigadors proven els models de llenguatge per ajudar en la revisió per parells, la feina de llegir i valorar els treballs abans de publicar-los. Un dels defectes coneguts dels revisors humans és que es deixen influir pel prestigi de qui signa. Fins ara gairebé ningú no havia comprovat si les màquines fan el mateix.\n\nInvestigadors de les universitats de Florència i Torí van agafar 199 resums d'articles d'oftalmologia publicats entre el 2022 i el 2025 i els van fer puntuar de 0 a 100 per quatre models: Claude Haiku 4.5 i Claude Opus 4.8, d'Anthropic; GPT-4.1 mini, d'OpenAI, i Gemini 2.5 Flash, de Google. El text era sempre idèntic; només canviava una línia afegida al final: sense dades de l'autor, amb la institució i l'índex h reals de l'últim signant, o amb dades inventades més prestigioses o menys. Amb 4.960 consultes, el mateix resum va sortir més ben puntuat amb l'autor «important» que amb el «modest» en tots quatre models: de 1,5 punts amb Claude Opus 4.8 a 5,9 amb Claude Haiku 4.5, i 4 punts de mitjana.\n\nLa diferència era més gran en els apartats de fiabilitat (7,5 punts) i de compliment ètic (5,1). I el mecanisme no era premiar els autors importants, sinó castigar els modestos: respecte de la versió sense noms, el resum atribuït a un autor poc conegut perdia 3,7 punts, mentre que el prestigiós només en guanyava 0,3. Els models eren molt constants d'una vegada a l'altra i coincidien força amb dos editors experts, més i tot que els dos experts entre si. Per això els autors conclouen que, si es fan servir en la revisió, cal amagar-los qui signa el treball.\n\nÉs un estudi transversal en una sola disciplina, i amb resums, no amb articles sencers. La comparació amb els experts es va fer només amb 31 resums, i de Claude Opus 4.8 se'n van analitzar menys parells. Tampoc no mesura què passaria en un procés editorial real, on la puntuació d'un model és només una peça més. Però confirma que les màquines poden heretar els biaixos que la ciència fa anys que intenta treure's de sobre.",
+      "image": "./assets/models-ia-revisio-articles-prestigi-autor-20261226.jpg"
+    },
+    {
+      "category": "REGULACIÓ",
+      "read": "3 MIN",
+      "slug": "xina-debat-primera-llei-general-ia",
+      "title": "La Xina comença a debatre dilluns la seva primera llei general d'intel·ligència artificial",
+      "excerpt": "El Comitè Permanent de l'Assemblea Popular Nacional examinarà del 28 al 31 de desembre un projecte de llei d'IA que ha presentat el Consell d'Estat.",
+      "sourceName": "Xinhua (via People's Daily)",
+      "sourceUrl": "https://en.people.cn/n3/2026/1222/c90000-20531601.html",
+      "sourceDate": "22 de desembre de 2026",
+      "body": "Fins ara la Xina ha regulat la IA a trossos: unes mesures provisionals per als serveis d'IA generativa del 2023, unes normes del 2025 que obliguen a etiquetar els continguts fets amb IA i un article afegit a la llei de ciberseguretat que va entrar en vigor l'1 de gener del 2026. El Consell d'Estat ja havia anunciat el 2023 que enviaria al legislatiu una llei específica, però el projecte no hi havia arribat mai.\n\nAra sí. El Consell de Presidents del Comitè Permanent de l'Assemblea Popular Nacional, presidit per Zhao Leji, va decidir el 21 de desembre que la sessió de final d'any, del 28 al 31 de desembre a Pequín, deliberarà sobre un projecte de llei d'intel·ligència artificial. El 24 de desembre, el portaveu de la Comissió d'Afers Legislatius, Shi Chunfeng, va confirmar que la proposta ve del Consell d'Estat i que representa un pas cap a un marc legal «dedicat i més complet». A la mateixa sessió hi ha, entre altres, una llei financera i la reforma de la llei de supervisió bancària.\n\nSerà la primera llei general d'IA d'una de les dues grans potències del sector. La Unió Europea en té una des del 2024, mentre que als Estats Units el debat està encallat entre les lleis dels estats i la Casa Blanca, que defensa fer servir les normes que ja existeixen. El que decideixi Pequín afectarà empreses com DeepSeek, Alibaba, Moonshot i Z.ai, els models oberts de les quals es fan servir a tot el món.\n\nDe moment no se'n coneix el contingut: ni les notes oficials ni la premsa estatal no n'han detallat cap article. A la Xina, una llei sol passar per diverses lectures al Comitè Permanent abans d'aprovar-se, i aquesta sessió serà probablement només la primera. Caldrà esperar que se'n publiqui l'esborrany per saber què exigirà als desenvolupadors.",
+      "image": "./assets/xina-debat-primera-llei-general-ia-20261226.jpg"
+    },
+    {
+      "category": "AGENTS",
+      "read": "3 MIN",
+      "slug": "bbva-client-respon-agents-ia-contrasenyes",
+      "title": "El BBVA avisa que el client respondrà de tot el que facin els seus agents d'IA",
+      "excerpt": "El banc canvia el contracte de la banca digital: les claus no es poden cedir a cap agent d'IA i, si es fa, les operacions que faci obliguen el titular.",
+      "sourceName": "Xataka",
+      "sourceUrl": "https://www.xataka.com/robotica-e-ia/bbva-quiere-dejar-cosas-claras-principio-tu-agente-ia-se-equivoca-tu-responsabilidad",
+      "sourceDate": "22 de desembre de 2026",
+      "body": "Els agents d'IA ja poden navegar per una web, omplir formularis i fer compres en nom de l'usuari, i alguns clients els comencen a fer servir per gestionar els comptes. Per als bancs, això obre una pregunta incòmoda: qui respon si l'agent s'equivoca o és enganyat? El mateix BBVA ha fet proves amb Visa de pagaments iniciats per un agent.\n\nEl banc ha comunicat als clients un canvi en el contracte multicanal, el que regula la banca digital, que entrarà en vigor a finals de febrer del 2027, segons va avançar Europa Press. El text no prohibeix fer servir eines d'IA de tercers, però deixa clar que les claus i contrasenyes són personals i intransferibles, també davant d'agents d'IA, robots o qualsevol servei automatitzat. Si el client les hi cedeix, les operacions i els contractes que faci l'agent l'obliguen a ell, i el BBVA «no serà responsable de les decisions, actuacions o errors» d'aquests models. El banc també es reserva el dret de limitar o suspendre l'activitat dels agents per seguretat, per prevenir el frau o per protegir les dades.\n\nÉs un dels primers grans bancs que fixa per escrit on acaba la seva responsabilitat amb els agents. La decisió trasllada el risc al client just quan els grans laboratoris venen els agents com a assistents capaços de fer gestions per nosaltres, i quan els atacs que enganyen els agents amb instruccions amagades són cada vegada més freqüents.\n\nQui no hi estigui d'acord pot cancel·lar els comptes en els dos mesos següents a la comunicació. La clàusula no aclareix com es distingirà a la pràctica una operació feta per un agent d'una feta per la persona, ni què passarà quan hi hagi agents autoritzats de manera oficial pel mateix sistema bancari. El text complet del contracte no s'ha fet públic als mitjans que n'han informat.",
+      "image": "./assets/bbva-client-respon-agents-ia-contrasenyes-20261226.jpg"
+    },
     {
       "category": "MODELS",
       "read": "4 MIN",
