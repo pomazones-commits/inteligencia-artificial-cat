@@ -1,8 +1,30 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-27T17:16:58.317Z",
+ "actualitzat": "2026-12-27T18:15:45.157Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "8d7319d36ceb",
+   "mitja": "Diario de Mallorca",
+   "font": "diariodemallorca-totes",
+   "icona": "/assets/premsa/diario-de-mallorca.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "El 61% de internautas de Baleares ha usado inteligencia artificial en los tres últimos meses",
+   "url": "https://www.diariodemallorca.es/mallorca/2026/12/27/61-internautas-baleares-usado-inteligencia-137861951.html",
+   "publicat": "2026-12-27T18:00:35.000Z"
+  },
+  {
+   "id": "b60a05cca136",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "NVIDIA Shield TV 2: todo lo que sabemos del esperado regreso del reproductor",
+   "url": "https://cincodias.elpais.com/smartlife/gadgets/2026-12-27/nvidia-shield-tv-2-todo-lo-que-sabemos-del-esperado-regreso-del-reproductor.html",
+   "publicat": "2026-12-27T17:30:00.000Z"
+  },
   {
    "id": "bd95eb93d6c5",
    "mitja": "El Nacional",
@@ -13,6 +35,17 @@
    "titol": "Andy Jassy, CEO d'Amazon, sobre el futur de les compres: \"Hi haurà moltes maneres de comprar amb agents d'IA\"",
    "url": "https://www.elnacional.cat/ca/tecnologia/andy-jassy-ceo-amazon-sobre-futur-compres-hi-haura-moltes-maneres-comprar-agents-ia_1744713_102.html",
    "publicat": "2026-12-27T15:00:00.000Z"
+  },
+  {
+   "id": "4360bcce7c5e",
+   "mitja": "El Punt Avui",
+   "font": "elpuntavui-societat",
+   "icona": "/assets/premsa/el-punt-avui.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "La IA, la calor i la llengua, al centre de tot",
+   "url": "https://www.elpuntavui.cat/societat/article/5-societat/2701230-la-ia-la-calor-i-la-llengua-al-centre-de-tot.html",
+   "publicat": "2026-12-27T14:23:38.000Z"
   },
   {
    "id": "c2dfd37d84ac",
@@ -2278,17 +2311,6 @@
    "titol": "La Viquipèdia té un problema seriós i és per culpa de la IA, però no pel que creus",
    "url": "https://www.elnacional.cat/ca/tecnologia/viquipedia-te-problema-serios-es-culpa-ia-pero-no-creus_1743126_102.html",
    "publicat": "2026-12-20T20:05:00.000Z"
-  },
-  {
-   "id": "2dce63852069",
-   "mitja": "El País",
-   "font": "elpais-tec",
-   "icona": "/assets/premsa/el-pais.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "OpenAI anuncia la resolución del tercer problema matemático del milenio en apenas tres meses",
-   "url": "https://elpais.com/ciencia/2026-12-20/openai-anuncia-la-tercera-resolucion-de-uno-de-los-problemas-matematicos-del-milenio-en-apenas-tres-meses.html",
-   "publicat": "2026-12-20T17:54:14.000Z"
   }
  ]
 }
