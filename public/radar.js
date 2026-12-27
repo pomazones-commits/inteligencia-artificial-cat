@@ -1,5 +1,29 @@
 window.IA_RADAR = [
   {
+    "place": "Illes Balears",
+    "category": "IA I SOCIETAT",
+    "date": "27.12.2026",
+    "title": "Sis de cada deu internautes de les Illes Balears ja fan servir la IA generativa",
+    "summary": "El 61% dels usuaris d'internet de les Illes han fet servir una eina d'IA generativa en els últims tres mesos, cinc punts per sobre de la mitjana espanyola, segons dades de l'INE.",
+    "detail": "L'ús de la intel·ligència artificial generativa s'ha estès a una velocitat que poques tecnologies havien tingut, i les estadístiques oficials ja en recullen l'abast. El diari dBalears ha publicat aquest 26 de desembre l'Obsímetre, una anàlisi dels hàbits digitals de les llars a partir de dades de l'Institut Nacional d'Estadística (INE), amb les xifres de les Illes Balears.\n\nSegons aquestes dades, el 61% dels usuaris d'internet de les Illes han fet servir alguna eina d'IA generativa en els últims tres mesos, davant del 56,1% del conjunt de l'Estat. Un any abans eren el 43,9%, de manera que l'ús ha crescut 17,1 punts. El 53,9% la fa servir per a qüestions personals, el 33,6% a la feina i el 25,8% per estudiar, tres percentatges per sobre de la mitjana estatal. Les Illes també superen la mitjana en connexió diària a internet (95,4% de la població de 16 a 74 anys) i en competències digitals avançades (44,8%).\n\nLes xifres situen les Balears entre els territoris on la IA ha entrat més de pressa a la vida quotidiana, i no només a la feina: la majoria de l'ús és personal. El mateix estudi apunta un risc associat: el 72,9% dels internautes de les Illes diuen haver trobat informació falsa o dubtosa a la xarxa, i el 34% reconeix que l'ha vista sense comprovar si era certa, en tots dos casos per sobre de la mitjana estatal.\n\nLes dades mesuren si algú ha fet servir una eina d'IA, no amb quina freqüència ni per a què exactament, i es basen en les respostes d'una enquesta. La informació publicada tampoc no detalla l'ús per edats ni per illes, de manera que no permet saber si el creixement és igual a Mallorca, Menorca, Eivissa i Formentera.",
+    "source": "dBalears",
+    "url": "https://www.dbalears.cat/balears/balears/2026/12/26/425227/sis-cada-deu-usuaris-internet-les-illes-balears-utilitzen-intel-ligencia-artificial.html",
+    "image": "./assets/balears-sis-de-cada-deu-internautes-ia-20261227.jpg",
+    "slug": "balears-sis-de-cada-deu-internautes-ia"
+  },
+  {
+    "place": "Barcelona",
+    "category": "IA I SOCIETAT",
+    "date": "27.12.2026",
+    "title": "Valeria, una empresa de Barcelona, fa amb un agent d'IA la feina d'una gestoria laboral",
+    "summary": "La jove empresa barcelonina tramita contractes amb la Seguretat Social i calcula nòmines amb un agent d'IA supervisat per experts. Diu que ja té un centenar de clients i 2 milions d'euros de facturació.",
+    "detail": "La gestió laboral —donar d'alta els treballadors, preparar els contractes, fer les nòmines— és una feina de molta paperassa que la majoria de petites empreses deixen en mans d'una gestoria. Per a negocis amb molta rotació de personal, com la restauració o el repartiment, cada contractació urgent pot ser un coll d'ampolla. És el problema que diu resoldre Valeria, una jove empresa de Barcelona de la qual parla aquest 26 de desembre el diari Ara.\n\nSegons explica el seu conseller delegat i cofundador, Pau Laporte, que abans havia dirigit les operacions d'una cuina fantasma comprada després per Glovo, Valeria ha construït un agent d'IA que permet a les empreses contractar sense passar per un gestor. L'agent recull les dades necessàries, es connecta al sistema RED de la Seguretat Social i prepara i omple la documentació; el client hi accedeix des d'un portal web o per WhatsApp, i un equip d'experts laborals supervisa el procés. L'empresa també ofereix un programa de nòmines que avisa el responsable quan hi ha dades errònies o que falten. Valeria, fundada per Laporte amb Sergio Morales i Carlos Saiz, diu que té un centenar de clients, més de 50 treballadors i uns 2 milions d'euros de facturació, i aspira a arribar als 10 milions i als 400 clients el 2027.\n\nEl cas és un exemple de com els agents d'IA comencen a entrar en tasques administratives regulades, on un error té conseqüències legals per a l'empresa i per al treballador. Laporte defensa que el seu és «un producte molt determinista» que «no al·lucina», i el fet que hi hagi experts humans validant els tràmits és precisament el que pot fer-lo acceptable en un àmbit tan sensible.\n\nLes xifres i les previsions són de la mateixa empresa i no s'han verificat de manera independent, i l'article no informa de finançament extern. Tampoc no hi ha dades públiques sobre la taxa d'errors de l'agent ni sobre qui en respon quan un tràmit surt malament. La pregunta de fons, que planteja el mateix diari, és si les empreses confiaran a una IA una feina tan delicada com la contractació del seu personal.",
+    "source": "Ara",
+    "url": "https://empreses.ara.cat/innovacio/valeria-ia-catalana-gestio-laboral-contractar-24-7_1_5937550.html",
+    "image": "./assets/valeria-barcelona-agent-ia-gestoria-laboral-20261227.jpg",
+    "slug": "valeria-barcelona-agent-ia-gestoria-laboral"
+  },
+  {
     "place": "Barcelona",
     "category": "IA I SOCIETAT",
     "date": "26.12.2026",
@@ -70,29 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/23/2775803/avl-reestructura-una-nueva-seccion-centrada-digital-queremos-ayudar-hable-valenciano.html",
     "image": "./assets/avl-seccio-digital-ia-normativa-20261224.jpg",
     "slug": "avl-seccio-digital-ia-normativa"
-  },
-  {
-    "place": "Tarragona",
-    "category": "IA I SOCIETAT",
-    "date": "23.12.2026",
-    "title": "Una IA de l'Hospital Joan XXIII i la URV anticipa la pneumònia dels pacients amb respirador",
-    "summary": "L'eina, publicada a «Scientific Reports», detecta el 76% dels casos fins a 24 hores abans del diagnòstic. Ja funciona a l'UCI de Tarragona, però encara en fase de validació.",
-    "detail": "La pneumònia associada a la ventilació mecànica és una de les infeccions més temudes a les unitats de cures intensives: pot afectar fins al 20% dels pacients greus connectats a un respirador i explica la meitat dels antibiòtics que s'hi fan servir. Diagnosticar-la a temps és difícil, perquè els primers senyals es confonen amb l'estat del malalt. Un equip de l'Hospital Universitari Joan XXIII de Tarragona i de la Universitat Rovira i Virgili (URV) ha desenvolupat una eina d'intel·ligència artificial per avançar-se a aquest diagnòstic.\n\nL'eina es diu PreVAP i es presenta a la revista *Scientific Reports* (doi: 10.1038/s41598-026-80526-w). L'equip, encapçalat per l'enginyer biomèdic Julen Berrueta, va entrenar-la amb les dades de 2.817 adults ingressats a l'UCI del Joan XXIII entre el gener del 2014 i el juny del 2025 que van necessitar ventilació mecànica invasiva com a mínim 48 hores; 334 van desenvolupar pneumònia. Després de comparar dotze algorismes, el model final fa servir 18 variables que l'hospital ja recull cada dia, com els antibiòtics administrats, la pressió i l'oxigen del respirador, la temperatura o les secrecions respiratòries, i actualitza cada hora la seva estimació a partir de les últimes 24 hores. Identifica el 76% dels casos fins a un dia abans del diagnòstic clínic i mostra quins factors han pesat en cada predicció.\n\nTenir aquest avís amb un dia d'antelació permetria, segons els autors, recollir mostres abans i començar abans un tractament antibiòtic específic. Que l'eina expliqui per què fa cada predicció és important a l'UCI, on els metges no actuaran a partir d'una xifra que no entenguin. Hi han col·laborat també l'Institut de Recerca Biomèdica IRB-CatSud, la Fundació TIC Salut Social i la Universitat de Louisville, als Estats Units.\n\nEls beneficis, de moment, són potencials. PreVAP ja està integrat als sistemes informàtics de l'hospital i calcula les prediccions de manera automàtica, però els professionals encara no les veuen: l'eina és en fase de validació. L'estudi parteix de dades d'un sol hospital, i ara caldrà provar-la en altres centres i amb pacients nous, i comprovar si de debò millora el diagnòstic, l'ús d'antibiòtics i l'evolució dels malalts.",
-    "source": "Diari digital de la URV",
-    "url": "https://diaridigital.urv.cat/una-eina-dintelligencia-artificial-permet-anticipar-la-pneumonia-en-pacients-connectats-a-un-respirador/",
-    "image": "./assets/ia-anticipa-pneumonia-respirador-joan-xxiii-urv-20261223.jpg",
-    "slug": "ia-anticipa-pneumonia-respirador-joan-xxiii-urv"
-  },
-  {
-    "place": "Sabadell",
-    "category": "IA I SOCIETAT",
-    "date": "23.12.2026",
-    "title": "El Banc Sabadell crea una direcció d'IA per coordinar-ne l'ús a tot el banc",
-    "summary": "La dirigirà Esteve Mitjavila, informàtic de la UAB i a l'entitat des del 2008. Decidirà quines eines s'adopten i amb quines garanties, i portarà el control de la inversió en IA.",
-    "detail": "Els bancs són dels sectors que més de pressa adopten la IA, però sovint ho fan a trossos: cada departament prova les seves eines i els seus proveïdors. El Banc Sabadell va anunciar a finals d'octubre una aliança amb T-Systems per estendre els agents d'IA a diversos processos de l'entitat, amb la idea explícita que la tecnologia no quedés reduïda a uns quants departaments.\n\nAra el banc ha creat una nova direcció de Capacitats d'IA (AI Capabilities) i n'ha posat al capdavant Esteve Mitjavila, llicenciat en Informàtica per la Universitat Autònoma de Barcelona i a l'entitat des del 2008, on ha dirigit les àrees d'infraestructura tecnològica, de tecnologia i producció i de dades i analítica. La direcció haurà d'identificar quines capacitats d'IA necessita el banc i fixar criteris per adoptar eines amb garanties de seguretat, control i governança; definir amb les àrees de negoci un catàleg de capacitats i un full de ruta comú per triar els casos d'ús; controlar l'assignació i el seguiment de la inversió tecnològica, i ajudar els departaments a avaluar solucions de tercers pel que fa a la normativa, la seguretat i els contractes amb els proveïdors. També tindrà un observatori per seguir els nous models, proveïdors i canvis normatius.\n\nEl nomenament mostra que la IA passa de ser una sèrie de projectes pilot a una peça de l'organització amb responsable propi, pressupost vigilat i normes comunes, una tendència que es repeteix a la banca. El banc subratlla que l'adopció s'ha de fer amb principis segurs i ètics i mantenint les persones en la presa de decisions, sense delegar aquesta responsabilitat en els sistemes automatitzats, un punt sensible en un sector on la IA pot intervenir en crèdits i en l'atenció als clients.\n\nLa notícia és un canvi organitzatiu i no un resultat: el banc no ha donat xifres de pressupost, de personal ni d'usos concrets de la IA, i caldrà veure quins projectes en surten. Tampoc no s'ha explicat com es combinarà la nova direcció amb l'aliança amb T-Systems ni quins processos seran els primers a canviar.",
-    "source": "ON ECONOMIA (El Nacional)",
-    "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/banc-sabadell-nomena-esteve-mitjavila-com-responsable-nova-area-ia_1743129_102.html",
-    "image": "./assets/banc-sabadell-crea-direccio-ia-esteve-mitjavila-20261223.jpg",
-    "slug": "banc-sabadell-crea-direccio-ia-esteve-mitjavila"
   }
 ];
