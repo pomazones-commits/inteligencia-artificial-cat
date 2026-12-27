@@ -1,8 +1,19 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-27T13:15:15.872Z",
+ "actualitzat": "2026-12-27T17:16:58.317Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "bd95eb93d6c5",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Andy Jassy, CEO d'Amazon, sobre el futur de les compres: \"Hi haurà moltes maneres de comprar amb agents d'IA\"",
+   "url": "https://www.elnacional.cat/ca/tecnologia/andy-jassy-ceo-amazon-sobre-futur-compres-hi-haura-moltes-maneres-comprar-agents-ia_1744713_102.html",
+   "publicat": "2026-12-27T15:00:00.000Z"
+  },
   {
    "id": "c2dfd37d84ac",
    "mitja": "Última Hora",
@@ -12,7 +23,9 @@
    "ambit": "catala",
    "titol": "Investigadores de la UPV desarrollan una tecnología con IA que mejora la calidad de las resonancias cerebrales",
    "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/27/2777563/investigadores-upv-desarrollan-tecnologia-que-mejora-calidad-resonancias-cerebrales.html",
-   "publicat": "2026-12-27T11:21:45.000Z"
+   "publicat": "2026-12-27T11:21:45.000Z",
+   "noticia": "upv-cahal-ia-millora-ressonancies-cerebrals",
+   "noticiaTitol": "Una IA de la UPV millora les ressonàncies del cervell sense inventar-se l'anatomia"
   },
   {
    "id": "b65db7cc11d1",
@@ -2276,28 +2289,6 @@
    "titol": "OpenAI anuncia la resolución del tercer problema matemático del milenio en apenas tres meses",
    "url": "https://elpais.com/ciencia/2026-12-20/openai-anuncia-la-tercera-resolucion-de-uno-de-los-problemas-matematicos-del-milenio-en-apenas-tres-meses.html",
    "publicat": "2026-12-20T17:54:14.000Z"
-  },
-  {
-   "id": "d29972f8451b",
-   "mitja": "Ara",
-   "font": "ara",
-   "icona": "/assets/premsa/ara.svg",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "OpenAI afirma que la seva IA ha resolt un altre dels problemes matemàtics del mil·lenni",
-   "url": "https://www.ara.cat/economia/tecnologia/openai-afirma-seva-ia-resolt-dels-problemes-matematics-mil-lenni_25_5949538.html",
-   "publicat": "2026-12-20T16:39:54.000Z"
-  },
-  {
-   "id": "d4ef2839bc33",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "El BBVA avisa a sus clientes para que no faciliten sus claves a la IA",
-   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-20/el-bbva-avisa-a-sus-clientes-para-que-no-faciliten-sus-claves-a-la-ia.html",
-   "publicat": "2026-12-20T16:35:16.000Z"
   }
  ]
 }
