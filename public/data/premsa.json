@@ -1,8 +1,19 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-27T11:28:53.583Z",
+ "actualitzat": "2026-12-27T13:15:15.872Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "c2dfd37d84ac",
+   "mitja": "Última Hora",
+   "font": "ultimahora-totes",
+   "icona": "/assets/premsa/ultima-hora.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Investigadores de la UPV desarrollan una tecnología con IA que mejora la calidad de las resonancias cerebrales",
+   "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/27/2777563/investigadores-upv-desarrollan-tecnologia-que-mejora-calidad-resonancias-cerebrales.html",
+   "publicat": "2026-12-27T11:21:45.000Z"
+  },
   {
    "id": "b65db7cc11d1",
    "mitja": "Diari de Girona",
@@ -125,6 +136,17 @@
    "titol": "Kate Crawford: “Me preocupa qué pasará ahora que la IA empieza a desarrollar nueva IA”",
    "url": "https://elpais.com/tecnologia/2026-12-27/kate-crawford-me-preocupa-que-pasara-ahora-que-la-ia-empieza-a-desarrollar-nueva-ia.html",
    "publicat": "2026-12-27T04:30:00.000Z"
+  },
+  {
+   "id": "9c84956e85ea",
+   "mitja": "El Periódico",
+   "font": "elperiodico",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "¿On invertir el 2027? Els analistes auguren nous rècords a la borsa, tipus al 3% i un any decisiu per a la IA",
+   "url": "https://www.elperiodico.cat/economia/20261227/invertir-2027-analistes-auguren-nous-137849116",
+   "publicat": "2026-12-27T04:00:29.000Z"
   },
   {
    "id": "2388f79f4aa7",
@@ -2276,17 +2298,6 @@
    "titol": "El BBVA avisa a sus clientes para que no faciliten sus claves a la IA",
    "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-20/el-bbva-avisa-a-sus-clientes-para-que-no-faciliten-sus-claves-a-la-ia.html",
    "publicat": "2026-12-20T16:35:16.000Z"
-  },
-  {
-   "id": "fdf1f2e090dc",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "\"Dale a 'Enviar' cuando chasquee los dedos\": así es Skydive, la nueva función de ChatGPT que te permite controlar el ordenador sin usar las manos",
-   "url": "https://www.elperiodico.com/es/tecnologia/20261220/skydive-chatgpt-inteligencia-artificial-control-ordenador-voz-dv-137515330",
-   "publicat": "2026-12-20T12:30:00.000Z"
   }
  ]
 }
