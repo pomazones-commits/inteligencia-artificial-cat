@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Castelló",
+    "category": "IA I SOCIETAT",
+    "date": "27.12.2026",
+    "title": "Una empresa de Castelló ajuda amb IA els policies locals a fer la paperassa",
+    "summary": "Chatpol, creada per un inspector en excedència, ja treballa amb una trentena d'administracions, com Dénia, Altea i Monòver, i diu que redueix un 80% el temps dels tràmits.",
+    "detail": "La policia local ha d'aplicar normes de molts àmbits, del trànsit a l'urbanisme i la convivència, i cada actuació deixa una gran quantitat de documents. En un poble petit, un atestat demana el mateix procediment que en una gran ciutat, però treure una patrulla del carrer perquè l'emplení hi té conseqüències més grans. És el problema que vol resoldre Chatpol, una empresa emergent amb seu a Castelló.\n\nL'empresa la va fundar el setembre del 2025 Iván Felipe Peris, inspector de la Policia Local en excedència, i té un equip de cinc persones. Ha passat pels programes d'acceleració de Lanzadera i, segons explica al diari Información, ja treballa amb més d'una trentena d'administracions, entre les quals els ajuntaments de Dénia, Altea, Monòver i Sant Miquel de Salines, a més d'oferir formació a consistoris més grans com el d'Elx. L'eina és un assistent que només respon a partir de la normativa i els documents que s'hi han carregat, ajuda a consultar dubtes jurídics, permet dictar àudios que es converteixen en informes amb plantilles i admet imatges. Peris assegura que redueix «prop d'un 80%» el temps dedicat a la paperassa i insisteix que «hi ha d'haver supervisió humana: no parlem d'automatització».\n\nÉs un cas d'ús d'IA a l'administració local amb un objectiu molt concret: alliberar temps dels agents perquè en passin més al carrer. També apunta a un mercat on hi ha molt marge, perquè, segons el fundador, més del 70% de les plantilles no estan preparades per a aquesta tecnologia o no tenen els equips adequats, i alguns ajuntaments petits ho estan més que els mitjans o grans.\n\nLa reducció del 80% del temps és una xifra de l'empresa, sense cap avaluació independent, i no es detalla quins serveis té contractats cada ajuntament. Fer servir IA en informes policials obliga a vigilar molt la protecció de dades i els errors: l'empresa diu que compleix l'Esquema Nacional de Seguretat i que treballa amb servidors certificats de Google Cloud, però un informe policial mal redactat pot tenir conseqüències jurídiques, i la responsabilitat continua sent de l'agent que el signa.",
+    "source": "Información",
+    "url": "https://www.informacion.es/economia/2026/12/27/chatpol-ia-quiere-poner-mas-policias-calle-137836001.html",
+    "image": "./assets/chatpol-castello-ia-policies-locals-20261227.jpg",
+    "slug": "chatpol-castello-ia-policies-locals"
+  },
+  {
     "place": "Illes Balears",
     "category": "IA I SOCIETAT",
     "date": "27.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.apuntmedia.es/noticies/societat/bisbe-d-orihuela-alacant-denuncia-una-estafa-videos-seus-manipulats-intel-ligencia-artificial_1_1917769.html",
     "image": "./assets/bisbe-oriola-alacant-estafa-videos-ia-20261224.jpg",
     "slug": "bisbe-oriola-alacant-estafa-videos-ia"
-  },
-  {
-    "place": "Comunitat Valenciana",
-    "category": "IA I SOCIETAT",
-    "date": "24.12.2026",
-    "title": "L'Acadèmia Valenciana de la Llengua crea una secció perquè la IA en segueixi la normativa",
-    "summary": "La nova secció de Comunicació i Recursos Digitals vol que les eines d'intel·ligència artificial facin servir una llengua de qualitat i ajustada a la normativa de l'AVL, i contactarà amb qui desenvolupa models de llenguatge.",
-    "detail": "L'Acadèmia Valenciana de la Llengua (AVL), la institució normativa de la llengua a la Comunitat Valenciana, ha reorganitzat les seves àrees de treball. Ho va explicar el 23 de desembre la seva presidenta, la filòloga Maria Àngels Francés, en una entrevista amb Europa Press. L'AVL manté les seccions normatives tradicionals, com la de Lexicografia i Gramàtica i la d'Onomàstica, i n'hi afegeix una de nova, de Comunicació i Recursos Digitals.\n\nLa secció nova té dos objectius: fer més visible la feina de l'Acadèmia i reforçar-ne la presència a les eines digitals, sobretot a la intel·ligència artificial. Segons Francés, la idea és ajudar que els sistemes d'IA facin servir una llengua de qualitat i ajustada a la normativa de l'AVL, oferir recursos perquè la gent resolgui dubtes sobre com parlar en contextos quotidians i formals, comprovar si les eines d'IA actuals responen a aquestes necessitats i fer de referència fiable per evitar confusions. La presidenta va resumir l'objectiu amb una frase: «Volem ajudar perquè la IA parle valencià». L'Acadèmia vol preparar també un full de ruta per contactar amb les persones i les entitats que desenvolupen models de llenguatge orals i escrits.\n\nLa decisió és rellevant perquè els assistents d'IA ja són una de les maneres principals d'escriure i de consultar dubtes, i la qualitat de la llengua que hi fan servir depèn de les dades amb què s'entrenen. Que l'autoritat normativa hi vulgui intervenir directament pot ajudar els projectes que desenvolupen models en català. L'AVL segueix de prop ValencianIA, un projecte finançat per la Generalitat Valenciana amb 1,4 milions d'euros i impulsat amb la Fundació ValgrAI, en què participen nou grups de recerca de la Universitat Politècnica de València, la Universitat Jaume I, la Universitat d'Alacant i la Universitat Miguel Hernández d'Elx.\n\nDe moment és un anunci d'organització interna: l'AVL no ha concretat amb quines empreses o projectes treballarà, ni quins recursos o calendari tindrà la secció. Tampoc no ha explicat com es coordinarà amb altres iniciatives que ja treballen perquè la IA funcioni bé en català, com els models que la Generalitat Valenciana va presentar a mitjan desembre.",
-    "source": "Última Hora (Europa Press)",
-    "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/23/2775803/avl-reestructura-una-nueva-seccion-centrada-digital-queremos-ayudar-hable-valenciano.html",
-    "image": "./assets/avl-seccio-digital-ia-normativa-20261224.jpg",
-    "slug": "avl-seccio-digital-ia-normativa"
   }
 ];
