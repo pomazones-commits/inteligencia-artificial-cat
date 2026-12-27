@@ -1,8 +1,30 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-27T05:16:18.936Z",
+ "actualitzat": "2026-12-27T09:16:44.482Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "94fde6fdf9e1",
+   "mitja": "Ara",
+   "font": "ara",
+   "icona": "/assets/premsa/ara.svg",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "La gigafactoria d’IA de Móra la Nova arriba a l’examen clau de Brussel·les",
+   "url": "https://www.ara.cat/economia/tecnologia/gigafactoria-d-ia-mora-nova-l-examen-clau-brussel_1_5953057.html",
+   "publicat": "2026-12-27T07:00:30.000Z"
+  },
+  {
+   "id": "dc26179d3413",
+   "mitja": "Ara",
+   "font": "ara",
+   "icona": "/assets/premsa/ara.svg",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Ciberatacs: una de les cares B de la IA",
+   "url": "https://empreses.ara.cat/opinio/ciberatacs-cares-b-ia_129_5952150.html",
+   "publicat": "2026-12-27T07:00:27.000Z"
+  },
   {
    "id": "3e5435a16319",
    "mitja": "Información",
@@ -12,7 +34,9 @@
    "ambit": "catala",
    "titol": "Chatpol, la IA que quiere poner más policías locales en la calle",
    "url": "https://www.informacion.es/economia/2026/12/27/chatpol-ia-quiere-poner-mas-policias-calle-137836001.html",
-   "publicat": "2026-12-27T05:00:52.000Z"
+   "publicat": "2026-12-27T05:00:52.000Z",
+   "noticia": "chatpol-castello-ia-policies-locals",
+   "noticiaTitol": "Una empresa de Castelló ajuda amb IA els policies locals a fer la paperassa"
   },
   {
    "id": "42ee3208ca73",
@@ -2230,85 +2254,6 @@
    "titol": "\"Dale a 'Enviar' cuando chasquee los dedos\": así es Skydive, la nueva función de ChatGPT que te permite controlar el ordenador sin usar las manos",
    "url": "https://www.elperiodico.com/es/tecnologia/20261220/skydive-chatgpt-inteligencia-artificial-control-ordenador-voz-dv-137515330",
    "publicat": "2026-12-20T12:30:00.000Z"
-  },
-  {
-   "id": "eb40908fffd0",
-   "mitja": "Información",
-   "font": "informacion-totes",
-   "icona": "/assets/premsa/informacion.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Precios según tu salario, barrio o sexo: la IA dicta cada vez más el coste de tu próxima compra",
-   "url": "https://www.informacion.es/economia/2026/12/20/precio-compra-algoritmo-ia-supermercado-salario-pagas-mas-137681070.html",
-   "publicat": "2026-12-20T07:45:04.000Z"
-  },
-  {
-   "id": "dec970068872",
-   "mitja": "Diari de Girona",
-   "font": "diaridegirona",
-   "icona": "/assets/premsa/diari-de-girona.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Girona en 3D de la mà de la intel·ligència artificial",
-   "url": "https://www.diaridegirona.cat/girona/2026/12/20/girona-3d-ma-intelligencia-artificial-137604091.html",
-   "publicat": "2026-12-20T07:30:06.000Z"
-  },
-  {
-   "id": "e462cdff8892",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Un controlador aéreo denuncia riesgos en los vuelos por una nueva herramienta de IA en EEUU",
-   "url": "https://www.elperiodico.com/es/internacional/20261220/controlador-aereo-denuncia-riesgos-vuelos-ia-eeuu-137680736",
-   "publicat": "2026-12-20T07:19:39.000Z"
-  },
-  {
-   "id": "b98dd18ae5c5",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "ChatGPT, Gemini y Claude eligen sus números para el Gordo de la Lotería de Navidad 2026: dos coinciden en ir a por el número 'feo'",
-   "url": "https://www.elperiodico.com/es/loteria-navidad/20261220/chatgpt-gemini-claude-eligen-numeros-gordo-loteria-navidad-ia-dv-137647767",
-   "publicat": "2026-12-20T07:01:06.000Z"
-  },
-  {
-   "id": "30430f9fd7a1",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "\"¿Quién gana con la IA?\"",
-   "url": "https://www.elperiodico.com/es/entre-todos/participacion/ia-inteligencia-artificial-amenazas-carta-lector-alba-valero-137617169",
-   "publicat": "2026-12-20T06:00:17.000Z"
-  },
-  {
-   "id": "47674c22055e",
-   "mitja": "El Nacional",
-   "font": "elnacional",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Avança la \"llei antiburocràcia\" del Govern: Llicències d'obra ràpides, IA pels ajuntaments i silenci positiu",
-   "url": "https://www.elnacional.cat/ca/politica/avanca-llei-antiburocracia-govern-llicencies-obra-rapides-ia-ajuntaments-silenci-positiu_1742823_102.html",
-   "publicat": "2026-12-20T06:00:00.000Z",
-   "noticia": "govern-llei-antiburocracia-ia-ajuntaments-llicencies",
-   "noticiaTitol": "El Govern vol eines d'IA perquè els ajuntaments donin les llicències d'obra més de pressa"
-  },
-  {
-   "id": "7ac054b54c9b",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Àlex Llaó, ingeniero informático y cofundador de iOpos Academia: “Crear una plataforma con inteligencia artificial es cada vez más sencillo. Construir una academia es algo muy diferente”",
-   "url": "https://www.lavanguardia.com/empresas-de-vanguardia/historias-de-exito/20261220/11700211/alex-llao-ingeniero-informatico-cofundador-iopos-academia-crear-plataforma-inteligencia-artificial-vez-mas-sencillo-construir-academia-diferente.html",
-   "publicat": "2026-12-20T06:00:00.000Z"
   }
  ]
 }
