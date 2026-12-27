@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-24T17:52:43.803Z",
+  "generat": "2026-12-27T05:16:16.174Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -8,7 +8,7 @@
       "programa": "Revolució 4.0",
       "estat": "ok",
       "audios": 60,
-      "sobre_ia": 10
+      "sobre_ia": 9
     },
     {
       "font": "3cat",
@@ -120,7 +120,7 @@
       "programa": "El món a RAC1",
       "estat": "ok",
       "audios": 928,
-      "sobre_ia": 2
+      "sobre_ia": 1
     },
     {
       "font": "apunt",
@@ -136,7 +136,7 @@
       "emissora": "RAB Ràdio",
       "programa": "Món Digital",
       "estat": "ok",
-      "audios": 31,
+      "audios": 30,
       "sobre_ia": 2
     },
     {
@@ -145,7 +145,7 @@
       "programa": "Actualitat",
       "nom_web": "Ràdio Sant Andreu",
       "estat": "ok",
-      "audios": 5,
+      "audios": 4,
       "sobre_ia": 0
     },
     {
@@ -155,7 +155,7 @@
       "nom_web": "Ràdio Capital. La ràdio de l'Empordà",
       "icona_web": "https://i0.wp.com/www.radiocapital.cat/wp-content/uploads/2014/09/cropped-logo_tune_in.png?fit=512%2C512&ssl=1",
       "estat": "ok",
-      "audios": 16,
+      "audios": 19,
       "sobre_ia": 0
     },
     {
@@ -174,8 +174,26 @@
       "programa": "",
       "estat": "ok",
       "audios": 300,
-      "sobre_ia": 3
+      "sobre_ia": 2
     }
   ],
-  "candidats": []
+  "candidats": [
+    {
+      "id": "3cat-1301968",
+      "emissora": "Catalunya Ràdio",
+      "programa": "Revolució 4.0",
+      "programa_url": "https://www.3cat.cat/3cat/revolucio/",
+      "data": "2026-12-27",
+      "durada": "12 min",
+      "titol_original": "Agents d'IA, quan les màquines passen de respondre a actuar",
+      "descripcio_original": "Parlem de com els agents digitals estan passant de respondre preguntes a actuar de manera autònoma i de com aquesta nova tecnologia transformarà el futur de les empreses i del món laboral. Xantal Llavina conversa amb Magda Teruel, arquitecta de solucions de Microsoft, i Laura Gil, chief digital data officer de Damm, sobre els nous ecosistemes d'agents, la interacció entre màquines, la gestió segura de les dades i les habilitats humanes que guanyaran valor en un futur en què cada vegada delegarem més tasques a la tecnologia.",
+      "descripcio_curta": false,
+      "ia_al_titol": true,
+      "url": "https://www.3cat.cat/3cat/agents-dia-quan-les-maquines-passen-de-respondre-a-actuar/audio/1301968/",
+      "reproductor": {
+        "tipus": "3cat",
+        "id": "1301968"
+      }
+    }
+  ]
 }
