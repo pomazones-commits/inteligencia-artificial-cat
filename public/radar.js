@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "València",
+    "category": "IA I SOCIETAT",
+    "date": "27.12.2026",
+    "title": "Una IA de la UPV millora les ressonàncies del cervell sense inventar-se l'anatomia",
+    "summary": "Investigadors de l'Institut ITACA de la Universitat Politècnica de València han creat Cahal, una eina que afina les ressonàncies de baixa resolució i, en una prova, ajuda a distingir molt millor l'Alzheimer.",
+    "detail": "Moltes ressonàncies magnètiques del cervell que es fan als hospitals tenen poca resolució: són ràpides i serveixen per al diagnòstic del dia a dia, però perden detalls que serien útils per mesurar estructures petites o lesions. Hi ha eines d'IA que intenten afinar aquestes imatges, però el risc és que s'inventin el que no hi ha.\n\nEl Laboratori d'Anàlisi d'Imatge Mèdica (MIA-LAB) de l'Institut ITACA de la Universitat Politècnica de València ha presentat Cahal, una eina que augmenta la resolució de les ressonàncies clíniques i en recupera detalls anatòmics procurant no alterar l'anatomia original. El treball, signat per Sergio Morell, Ángela González i José Vicente Manjón amb un equip internacional, s'ha publicat a la revista Medical Image Analysis. En imatges de persones amb Alzheimer, la capacitat de distingir-les de les sanes (mesurada amb l'índex AUC) va passar de 0,66 amb la imatge de baixa resolució a 0,93 amb Cahal, a prop del 0,96 de les imatges originals d'alta resolució. També va conservar millor el volum de l'hipocamp i va delimitar millor les lesions de l'esclerosi múltiple.\n\nL'equip va comprovar a més que algunes eines d'IA semblants poden modificar estructures del cervell o fer desaparèixer lesions reals, un error greu en un context clínic. Cahal processa una ressonància en uns 1,5 segons, davant dels 30 d'una altra tecnologia provada. Està previst integrar-la a volBrain, la plataforma internacional d'anàlisi cerebral que desenvolupen l'ITACA-UPV, el CNRS i la Universitat de Bordeus.\n\nEls mateixos autors avisen que cal validar-la més abans de fer-la servir de manera general als hospitals. La informació prové de la nota difosa per l'agència Europa Press, que no indica l'identificador (DOI) de l'article ni el nombre de pacients de les proves, de manera que les xifres s'han de llegir com a resultats de recerca, no com a rendiment clínic. El projecte, ClinicBrain, el finança el Ministeri de Ciència i Innovació.",
+    "source": "Europa Press (Última Hora)",
+    "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/27/2777563/investigadores-upv-desarrollan-tecnologia-que-mejora-calidad-resonancias-cerebrales.html",
+    "image": "./assets/upv-cahal-ia-millora-ressonancies-cerebrals-20261227.jpg",
+    "slug": "upv-cahal-ia-millora-ressonancies-cerebrals"
+  },
+  {
     "place": "Castelló",
     "category": "IA I SOCIETAT",
     "date": "27.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.ultimahora.es/noticias/part-forana/2026/12/25/2776375/joven-alcudia-crea-inteligencia-artificial-aplicacion-gratuita-para-comunicarse-personas-sordas.html",
     "image": "./assets/alcudia-jove-app-ia-llengua-signes-20261225.jpg",
     "slug": "alcudia-jove-app-ia-llengua-signes"
-  },
-  {
-    "place": "Alacant",
-    "category": "IA I SOCIETAT",
-    "date": "24.12.2026",
-    "title": "El bisbe d'Oriola-Alacant denuncia una web que demana diners amb vídeos seus manipulats amb IA",
-    "summary": "José Ignacio Munilla avisa que mai no ha demanat donatius fora dels canals oficials. La policia ja ha identificat una víctima i creu que n'hi pot haver més.",
-    "detail": "Les estafes que fan servir la imatge i la veu de persones conegudes, manipulades amb intel·ligència artificial, s'han multiplicat aquest any. La darrera víctima de la suplantació és el bisbe de la diòcesi d'Oriola-Alacant, José Ignacio Munilla, segons ha informat À Punt.\n\nMunilla va presentar dissabte, 19 de desembre, una denúncia a la Policia Nacional contra una pàgina web que demana donatius per a una suposada fundació que cuida infants amb discapacitat. La web fa servir fotografies i vídeos del bisbe manipulats amb IA en què sembla que ell mateix demana ajuda econòmica. El bisbe ho ha fet públic a la xarxa X, ha demanat expressament que ningú no faci cap aportació a través d'aquesta web i ha recordat que mai no ha demanat diners fora dels canals oficials de l'Església o del seu web, i que no ho farà. La policia ha confirmat que ha rebut la denúncia i que, de moment, ha identificat una víctima.\n\nEl cas mostra com aquestes estafes han trobat un terreny propici en les causes solidàries, i més en dates com les de Nadal. Segons la policia, qui fa un donatiu no espera res a canvi i no sol comprovar després on han anat els diners, de manera que pot haver-hi més persones enganyades sense que ho sàpiguen.\n\nLa policia ha advertit que la web està allotjada en un servidor de l'estranger i que probablement no es podrà tancar de manera immediata. No s'ha fet públic quants diners s'han recaptat ni qui hi ha darrere de la pàgina.",
-    "source": "À Punt",
-    "url": "https://www.apuntmedia.es/noticies/societat/bisbe-d-orihuela-alacant-denuncia-una-estafa-videos-seus-manipulats-intel-ligencia-artificial_1_1917769.html",
-    "image": "./assets/bisbe-oriola-alacant-estafa-videos-ia-20261224.jpg",
-    "slug": "bisbe-oriola-alacant-estafa-videos-ia"
   }
 ];

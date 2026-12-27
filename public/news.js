@@ -1,5 +1,68 @@
 window.IA_NEWS = [
   {
+    "category": "MITJANS",
+    "read": "4 MIN",
+    "slug": "meta-paga-100-milions-any-noticies-ia",
+    "title": "Meta gasta més de 100 milions de dòlars l'any en notícies per a la seva IA",
+    "excerpt": "Un escrit judicial de la demanda d'Entrepreneur Media revela quant paga Meta als editors perquè el seu assistent pugui fer servir les notícies, i quant hi afegeix per entrenar-hi els models.",
+    "sourceName": "Business Insider (Yahoo Finance)",
+    "sourceUrl": "https://finance.yahoo.com/technology/ai/articles/meta-spending-somewhere-north-100-112320238.html",
+    "sourceDate": "25 de desembre de 2026",
+    "body": "Les grans empreses d'IA fa temps que negocien amb els mitjans de comunicació per poder fer servir les seves notícies, però gairebé mai no se'n coneixen les xifres. Ara una d'aquestes xifres ha sortit d'un jutjat. L'editorial nord-americana Entrepreneur Media va demandar Meta el novembre del 2025 davant d'un tribunal federal de Califòrnia: l'acusa d'haver fet servir els seus llibres, revistes i webs per entrenar models d'IA sense permís ni compensació.\n\nSegons un escrit presentat a la causa el 23 de desembre, del qual informa Business Insider, el responsable de llicències de Meta va declarar que l'empresa gasta «una mica més de 100 milions de dòlars» l'any, a ritme anual, en acords amb mitjans. L'escrit detalla un acord de l'octubre del 2024 amb un editor de nom ratllat: 11,2 milions de dòlars l'any perquè l'assistent de Meta en pugui fer servir els continguts en temps real, sense dret a entrenar-hi models, i 4,39 milions més per fer-ho amb l'arxiu, una opció que Meta va exercir. També cita negociacions amb dues editores de revistes per uns 10 milions l'any cadascuna.\n\nLa rellevància és doble. D'una banda, és una de les primeres vegades que es veu el preu real d'aquests tractes i que l'entrenament es paga a part de l'ús de les notícies per respondre preguntes. De l'altra, l'escrit recull documents interns de Meta segons els quals l'empresa sabia que les seves eines podien prendre visites als webs dels mitjans («estem deixant els webs fora del circuit», diu un d'ells) i que, en una prova interna, només el 0,24% de les respostes de Meta AI citaven una font externa.\n\nCal llegir-ho amb cautela: les xifres surten d'un escrit de la part que demanda, que cita declaracions i documents interns, i els noms dels editors hi són ratllats. Meta nega haver infringit els drets d'autor i defensa que el seu ús dels textos és legal com a «ús legítim» (fair use) segons la llei nord-americana. Al costat de la inversió en IA prevista per al 2026, d'entre 135.000 i 145.000 milions de dòlars, el que paga per les notícies és una part molt petita.",
+    "image": "./assets/meta-paga-100-milions-any-noticies-ia-20261227.jpg"
+  },
+  {
+    "category": "SALUT",
+    "read": "4 MIN",
+    "slug": "upv-cahal-ia-millora-ressonancies-cerebrals",
+    "title": "Una IA de la UPV millora les ressonàncies del cervell sense inventar-se l'anatomia",
+    "excerpt": "Investigadors de l'Institut ITACA de la Universitat Politècnica de València han creat Cahal, una eina que afina les ressonàncies de baixa resolució i, en una prova, ajuda a distingir molt millor l'Alzheimer.",
+    "sourceName": "Europa Press (Última Hora)",
+    "sourceUrl": "https://www.ultimahora.es/noticias/comunidades/2026/12/27/2777563/investigadores-upv-desarrollan-tecnologia-que-mejora-calidad-resonancias-cerebrales.html",
+    "sourceDate": "27 de desembre de 2026",
+    "body": "Moltes ressonàncies magnètiques del cervell que es fan als hospitals tenen poca resolució: són ràpides i serveixen per al diagnòstic del dia a dia, però perden detalls que serien útils per mesurar estructures petites o lesions. Hi ha eines d'IA que intenten afinar aquestes imatges, però el risc és que s'inventin el que no hi ha.\n\nEl Laboratori d'Anàlisi d'Imatge Mèdica (MIA-LAB) de l'Institut ITACA de la Universitat Politècnica de València ha presentat Cahal, una eina que augmenta la resolució de les ressonàncies clíniques i en recupera detalls anatòmics procurant no alterar l'anatomia original. El treball, signat per Sergio Morell, Ángela González i José Vicente Manjón amb un equip internacional, s'ha publicat a la revista Medical Image Analysis. En imatges de persones amb Alzheimer, la capacitat de distingir-les de les sanes (mesurada amb l'índex AUC) va passar de 0,66 amb la imatge de baixa resolució a 0,93 amb Cahal, a prop del 0,96 de les imatges originals d'alta resolució. També va conservar millor el volum de l'hipocamp i va delimitar millor les lesions de l'esclerosi múltiple.\n\nL'equip va comprovar a més que algunes eines d'IA semblants poden modificar estructures del cervell o fer desaparèixer lesions reals, un error greu en un context clínic. Cahal processa una ressonància en uns 1,5 segons, davant dels 30 d'una altra tecnologia provada. Està previst integrar-la a volBrain, la plataforma internacional d'anàlisi cerebral que desenvolupen l'ITACA-UPV, el CNRS i la Universitat de Bordeus.\n\nEls mateixos autors avisen que cal validar-la més abans de fer-la servir de manera general als hospitals. La informació prové de la nota difosa per l'agència Europa Press, que no indica l'identificador (DOI) de l'article ni el nombre de pacients de les proves, de manera que les xifres s'han de llegir com a resultats de recerca, no com a rendiment clínic. El projecte, ClinicBrain, el finança el Ministeri de Ciència i Innovació.",
+    "image": "./assets/upv-cahal-ia-millora-ressonancies-cerebrals-20261227.jpg"
+  },
+  {
+    "category": "CIÈNCIA",
+    "read": "4 MIN",
+    "slug": "ia-preveu-com-queda-atrapat-co2-sota-terra",
+    "title": "Una IA preveu en quines formes queda atrapat el CO₂ que es guarda sota terra",
+    "excerpt": "Un equip de la Universitat Nazarbayev, al Kazakhstan, ha entrenat models d'aprenentatge automàtic amb 523 simulacions per calcular de pressa com evoluciona el CO₂ injectat en un aqüífer salí durant 200 anys.",
+    "sourceName": "Gas Science and Engineering (Phys.org)",
+    "sourceUrl": "https://phys.org/news/2026-12-screens-storage-scenarios-faster-full.html",
+    "sourceDate": "24 de desembre de 2026",
+    "body": "Una de les vies per reduir les emissions és capturar el CO₂ i injectar-lo en roques profundes plenes d'aigua salada, els aqüífers salins. Per saber si un emmagatzematge serà segur cal preveure, durant segles, quina part del gas continua lliure, quina es dissol a l'aigua, quina queda presa als porus de la roca i quina es converteix en mineral. Fer-ho amb simulacions físiques completes és lent i car, sobretot si s'han de provar molts escenaris.\n\nInvestigadors de la Universitat Nazarbayev, encapçalats per Ilya Bayanov, han publicat a la revista Gas Science and Engineering (DOI 10.1016/j.jgsce.2026.205985) una alternativa. Van construir un model en 3D d'un aqüífer salí carbonatat heterogeni i hi van simular 523 escenaris durant 200 anys, variant les propietats de la roca i la manera d'injectar. Amb les 33.472 dades resultants van entrenar sis models d'aprenentatge automàtic. El millor, CatBoost, va encertar les quatre formes d'atrapament amb un coeficient R² d'uns 0,94 per al CO₂ lliure i el dissolt i d'uns 0,92 per al retingut als porus i el mineralitzat, en escenaris que no havia vist durant l'entrenament.\n\nL'interès és pràctic: un model així permet descartar o triar escenaris d'injecció en molt menys temps abans de fer les simulacions detallades. L'equip també va provar la regressió simbòlica, que dona equacions explícites en comptes d'una caixa negra; va ser una mica menys precisa (R² entre 0,87 i 0,92), però permet entendre quins factors pesen més en cada forma d'atrapament.\n\nEls límits són clars. Totes les dades surten de simulacions d'un sol tipus d'aqüífer, no de mesures de camp, i el mateix resum de l'article reconeix que el rendiment en condicions reals no s'ha provat. L'article tampoc no quantifica quant temps estalvia respecte de les simulacions completes. Els autors volen afegir-hi dades de camp, la mecànica de la roca i les propietats de la capa que fa de tap.",
+    "image": "./assets/ia-preveu-com-queda-atrapat-co2-sota-terra-20261227.jpg"
+  },
+  {
+    "category": "CIÈNCIA",
+    "read": "4 MIN",
+    "slug": "ia-sonar-cartografia-fons-mari-golf-alaska",
+    "title": "Una IA aprofita dècades de dades de sonar per cartografiar el fons marí d'Alaska",
+    "excerpt": "Científics del servei de pesca dels EUA han entrenat una xarxa neuronal amb imatges submarines perquè distingeixi la sorra de la roca a partir dels ecos del sonar que els vaixells registren a cada campanya.",
+    "sourceName": "Limnology and Oceanography: Methods (Phys.org)",
+    "sourceUrl": "https://phys.org/news/2026-12-deep-substrate-gulf-alaska.html",
+    "sourceDate": "22 de desembre de 2026",
+    "body": "Saber de què és fet el fons del mar, sorra, fang o roca, és bàsic per gestionar la pesca i protegir els hàbitats, però els mapes detallats són escassos. Els sonars multifeix fan bons mapes, però són cars. En canvi, els vaixells científics porten dècades enregistrant amb sonars d'un sol feix, més simples, els ecos del fons mentre fan les campanyes de pesca, i aquestes dades sovint es queden sense aprofitar per a aquest fi.\n\nKaruna Agarwal i Kresimir Williams, del Centre de Ciència Pesquera d'Alaska de l'agència nord-americana NOAA, han publicat a la revista Limnology and Oceanography: Methods (DOI 10.1002/lom3.70037) un mètode per aprofitar-les. Una càmera estereoscòpica remolcada darrere del vaixell va fotografiar el fons; uns experts en van classificar una part i un model automàtic, la resta. Després van aparellar aquestes classificacions amb els ecos del sonar als mateixos punts i van entrenar una xarxa neuronal convolucional. El model encerta el tipus de fons dominant amb una precisió d'un 94% per a la sorra i el fang i d'un 78% per a la roca, i els mapes resultants tenen un error d'un 12%.\n\nCom que el sonar registra dades de manera contínua, cobreix molta més superfície que les càmeres, i el model pot treballar gairebé en temps real. Els autors ja l'han aplicat a les dades de la campanya del 2019 per cartografiar els fons sorrencs del golf d'Alaska. Els mapes poden servir per estudiar on viuen les espècies, gestionar la pesca i planificar campanyes en zones on és difícil fer servir xarxes d'arrossegament.\n\nEls autors reconeixen que la classificació encara té incertesa i milloraria amb més dades d'entrenament, i que en hàbitats més complexos caldrà ajustar el mètode, perquè només s'ha provat amb fons semblants als del golf d'Alaska. La comparació amb els mapes d'hàbitat que ja existien és limitada, perquè aquells cobreixen zones més petites.",
+    "image": "./assets/ia-sonar-cartografia-fons-mari-golf-alaska-20261227.jpg"
+  },
+  {
+    "category": "POLÍTICA",
+    "read": "4 MIN",
+    "slug": "nova-york-signa-moratoria-grans-centres-dades",
+    "title": "La governadora de Nova York signa una moratòria als grans centres de dades",
+    "excerpt": "Kathy Hochul va signar la llei el 24 de desembre amb un pacte per canviar-la al gener: frenarà els projectes de 36 megavats o més com a mínim fins a finals del 2027 i retallarà els avantatges fiscals.",
+    "sourceName": "WAMC (WRVO)",
+    "sourceUrl": "https://www.wrvo.org/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill",
+    "sourceDate": "24 de desembre de 2026",
+    "body": "Els centres de dades que alimenten la IA demanen tanta electricitat que als Estats Units s'han convertit en un tema polític de primer ordre, per l'efecte que poden tenir en la xarxa elèctrica i en les factures. A l'estat de Nova York, el parlament va aprovar al juny una moratòria d'un any per als centres de dades de 20 megavats o més, amb un estudi ampli dels efectes sobre l'aigua i el medi ambient. Al juliol, la governadora, Kathy Hochul, va dictar una ordre executiva més limitada, per als de 50 megavats o més.\n\nHochul va signar la llei el 24 de desembre, poc abans que s'acabés el termini, amb un acord perquè el parlament hi introdueixi canvis importants quan torni a reunir-se al gener. Segons informa la ràdio pública WAMC, el pacte situa el llindar en 36 megavats, l'equivalent al consum d'unes 22.000 llars, i, segons la senadora Kristen Gonzalez, impulsora de la llei, la moratòria durarà com a mínim fins a finals del 2027. Els canvis també retallaran els avantatges fiscals de l'estat per a aquests centres i impediran que els grans projectes rebin electricitat hidràulica a preu rebaixat.\n\nHochul ha presentat la llei com «les proteccions més fortes del país» contra el creixement descontrolat dels grans centres de dades i ha dit que les tecnològiques s'han de pagar les seves factures d'electricitat. Les patronals tecnològiques i el Consell Empresarial de l'Estat de Nova York s'hi oposen i preveuen que l'estat en sortirà perjudicat econòmicament, mentre que l'organització ecologista Food & Water Watch acusa la governadora d'haver buidat el text original.\n\nEncara queden incògnites. El memoràndum de la governadora que resumeix l'acord no inclou el text concret dels canvis, i la peça periodística recull dues versions del calendari: fins a finals del 2027 o fins a sis mesos després que l'estat acabi l'estudi sobre l'impacte en la xarxa, previst per al juliol. Fins que el parlament no aprovi les esmenes al gener, l'abast exacte de la moratòria no serà definitiu.",
+    "image": "./assets/nova-york-signa-moratoria-grans-centres-dades-20261227.jpg",
+    "etiquetes": [
+      "centres-de-dades"
+    ]
+  },
+  {
     "category": "CIBERSEGURETAT",
     "read": "4 MIN",
     "slug": "singapur-atacs-ia-dades-11-milions-pacients",
