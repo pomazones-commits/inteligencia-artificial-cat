@@ -1,8 +1,30 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-27T18:15:45.157Z",
+ "actualitzat": "2026-12-27T22:41:02.803Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "ef52f947556b",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Aquest collaret amb IA ha passat de costar 99 dòlars a més de 12.000 a l'any",
+   "url": "https://www.elnacional.cat/ca/tecnologia/aquest-collar-ia-ha-passat-costar-99-dolars-mes-12000-any_1745601_102.html",
+   "publicat": "2026-12-27T21:14:00.000Z"
+  },
+  {
+   "id": "9459c5e31f99",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Warner Bros. prepara un remake de 'Tienes un email' en la era de la Inteligencia Artificial",
+   "url": "https://www.lavanguardia.com/cultura/20261227/11717756/warner-bros-prepara-remake-tienes-email-inteligencia-artificial.html",
+   "publicat": "2026-12-27T18:42:56.000Z"
+  },
   {
    "id": "8d7319d36ceb",
    "mitja": "Diario de Mallorca",
@@ -2300,17 +2322,6 @@
    "titol": "La IA puede romper el contrato social",
    "url": "https://www.lavanguardia.com/opinion/20261221/11707487/ia-romper-contrato-social.html",
    "publicat": "2026-12-20T23:12:09.000Z"
-  },
-  {
-   "id": "4d74415add0e",
-   "mitja": "El Nacional",
-   "font": "elnacional",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "La Viquipèdia té un problema seriós i és per culpa de la IA, però no pel que creus",
-   "url": "https://www.elnacional.cat/ca/tecnologia/viquipedia-te-problema-serios-es-culpa-ia-pero-no-creus_1743126_102.html",
-   "publicat": "2026-12-20T20:05:00.000Z"
   }
  ]
 }
