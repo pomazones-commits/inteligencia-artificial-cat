@@ -1,8 +1,30 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-27T09:16:44.482Z",
+ "actualitzat": "2026-12-27T11:28:53.583Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "b65db7cc11d1",
+   "mitja": "Diari de Girona",
+   "font": "diaridegirona",
+   "icona": "/assets/premsa/diari-de-girona.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "On invertir el 2027? Els analistes auguren nous rècords borsaris, tipus d'interès al 3% i un any decisiu per a la IA",
+   "url": "https://www.diaridegirona.cat/economia/2026/12/27/on-invertir-2027-analistes-records-borsa-137853110.html",
+   "publicat": "2026-12-27T10:48:55.000Z"
+  },
+  {
+   "id": "c4cf0d7cab67",
+   "mitja": "Regió7",
+   "font": "regio7",
+   "icona": "/assets/premsa/regio7.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Nadal(IA)",
+   "url": "https://www.regio7.cat/opinio/2026/12/27/nadal-ia-137852824.html",
+   "publicat": "2026-12-27T10:37:22.000Z"
+  },
   {
    "id": "94fde6fdf9e1",
    "mitja": "Ara",
@@ -125,6 +147,17 @@
    "titol": "La IA habla una lengua que no entendemos",
    "url": "https://www.lavanguardia.com/cultura/20261227/11717044/ia-idioma-inventado-burguess-la-naranja-mecanica.html",
    "publicat": "2026-12-26T23:00:00.000Z"
+  },
+  {
+   "id": "4920dc62b1e8",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Así será la economía mundial en 2027, el año de la verdad para la inteligencia artificial",
+   "url": "https://elpais.com/economia/negocios/2026-12-26/asi-sera-la-economia-mundial-en-2027-el-ano-de-la-verdad-para-la-inteligencia-artificial.html",
+   "publicat": "2026-12-26T16:45:00.000Z"
   },
   {
    "id": "041b1105f1c8",
