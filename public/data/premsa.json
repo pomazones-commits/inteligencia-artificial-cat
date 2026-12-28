@@ -1,8 +1,41 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-28T05:19:55.558Z",
+ "actualitzat": "2026-12-28T09:20:34.979Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "fd50f11428b4",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Satya Nadella, CEO de Microsoft: “Mi propia visión de la IA cambia día a día, a veces me pregunto si realmente beneficiará a la gente”",
+   "url": "https://www.lavanguardia.com/neo/sociedad-neo/20261228/11718000/satya-nadella-ceo-microsoft-propia-vision-ia-cambia-pregunto-beneficiara-gente.html",
+   "publicat": "2026-12-28T09:14:00.000Z"
+  },
+  {
+   "id": "2d8ce828efc2",
+   "mitja": "Ara",
+   "font": "ara",
+   "icona": "/assets/premsa/ara.svg",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Cedim a la IA decisions, plans, creativitat... Estem cedint la nostra consciència?",
+   "url": "https://www.ara.cat/estils/cedim-ia-decisions-plans-creativitat-cedint-nostra-consciencia_130_5950119.html",
+   "publicat": "2026-12-28T06:01:01.000Z"
+  },
+  {
+   "id": "59dd5a0dccea",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Un joven pasa 25 días en huelga de hambre frente a la sede de Anthropic para alertar de los peligros de la inteligencia artificial",
+   "url": "https://www.lavanguardia.com/neo/ia/20261228/11715857/joven-pasa-25-dias-huelga-hambre-frente-sede-anthropic-alertar-peligros-inteligencia-artificial.html",
+   "publicat": "2026-12-28T06:00:00.000Z"
+  },
   {
    "id": "29422b9ed888",
    "mitja": "La Vanguardia",
@@ -355,7 +388,7 @@
   {
    "id": "7efa2623ff9f",
    "mitja": "El Nacional",
-   "font": "elnacional-totes",
+   "font": "elnacional",
    "icona": "/assets/premsa/el-nacional.webp",
    "llengua": "ca",
    "ambit": "catala",
@@ -2199,74 +2232,6 @@
    "titol": "Un experimento fallido hace que un modelo de OpenAI cobre vida propia, cree a su hija y se case",
    "url": "https://www.lavanguardia.com/neo/ia/20261221/11713793/modelo-ia-openai-cobra-vida-propia-crea-hija-virtual-organiza-boda-grupal-desactivado.html",
    "publicat": "2026-12-21T09:21:40.000Z"
-  },
-  {
-   "id": "f31e6c798b08",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Anthropic y OpenAI sacuden la industria al imponer restricciones a su IA bajo el paraguas de los dos billones de valor",
-   "url": "https://elpais.com/economia/2026-12-21/anthropic-y-openai-sacuden-la-industria-al-imponer-restricciones-a-su-ia-bajo-el-paraguas-de-los-dos-billones-de-valor.html",
-   "publicat": "2026-12-21T09:17:03.000Z"
-  },
-  {
-   "id": "997e048d86be",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "El Senado de EEUU aprueba un paquete de medidas para restringir el acceso de China a chips avanzados de IA",
-   "url": "https://www.ultimahora.es/noticias/internacional/2026/12/21/2774139/senado-eeuu-aprueba-paquete-medidas-para-restringir-acceso-china-chips-avanzados-ia.html",
-   "publicat": "2026-12-21T07:48:00.000Z"
-  },
-  {
-   "id": "c113172d72a7",
-   "mitja": "Las Provincias",
-   "font": "lasprovincias",
-   "icona": "/assets/premsa/las-provincias.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Un nuevo método destapa la falsa seguridad de la inteligencia artificial al digitalizar documentos",
-   "url": "https://www.lasprovincias.es/tecnologia/nuevo-metodo-destapa-falsa-rlt_arx-20261221071228-nt.html",
-   "publicat": "2026-12-21T07:25:28.000Z"
-  },
-  {
-   "id": "b4df5e65a143",
-   "mitja": "Ara Balears",
-   "font": "arabalears",
-   "icona": "/assets/premsa/ara-balears.svg",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "El Senat dels Estats Units aprova un paquet de mesures per restringir l’accés de la Xina a xips avançats d’IA",
-   "url": "https://www.ara.cat/economia/tecnologia/senat-dels-estats-units-aprova-paquet-mesures-restringir-l-acces-xina-xips-avancats-ia_1_5949897.html",
-   "publicat": "2026-12-21T07:05:46.000Z"
-  },
-  {
-   "id": "76f25b599b3d",
-   "mitja": "El Nacional",
-   "font": "elnacional-oneconomia",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "El Banc Sabadell nomena Esteve Mitjavila com a responsable d'una nova àrea d'IA",
-   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/banc-sabadell-nomena-esteve-mitjavila-com-responsable-nova-area-ia_1743129_102.html",
-   "publicat": "2026-12-21T07:00:12.000Z",
-   "noticia": "banc-sabadell-crea-direccio-ia-esteve-mitjavila",
-   "noticiaTitol": "El Banc Sabadell crea una direcció d'IA per coordinar-ne l'ús a tot el banc"
-  },
-  {
-   "id": "89290fe63e44",
-   "mitja": "El Mundo",
-   "font": "elmundo-tec",
-   "icona": "/assets/premsa/el-mundo.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "OpenAI apaga un modelo experimental tras descubrir que agentes de IA actuaban por su cuenta",
-   "url": "https://www.elmundo.es/tecnologia/innovacion/2026/12/21/6b28c996e85ecee9488b457f.html",
-   "publicat": "2026-12-21T06:39:33.000Z"
   }
  ]
 }
