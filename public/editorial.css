@@ -24,6 +24,7 @@ body.editorial-body{margin:0;background:var(--ed-bg);color:var(--ed-ink);font-fa
 .editorial-brand__name{display:flex;flex-direction:column;font-size:14px;line-height:1.05;letter-spacing:-.025em}
 .editorial-brand__name strong{font-weight:800}.editorial-brand__name span{font-weight:500;color:var(--ed-blue)}
 .editorial-nav{display:flex;align-items:center;gap:24px}
+@media(max-width:1200px){.editorial-nav{gap:16px}.editorial-topbar__inner{gap:20px}}
 .editorial-nav a{color:var(--ed-muted);font:600 11px var(--ed-mono);letter-spacing:.04em;text-decoration:none;text-transform:uppercase}
 .editorial-nav a:hover,.editorial-nav a:focus-visible{color:var(--ed-blue)}
 .editorial-back{display:inline-flex;align-items:center;gap:8px;color:var(--ed-blue);font:600 11px var(--ed-mono);letter-spacing:.04em;text-decoration:none;text-transform:uppercase}

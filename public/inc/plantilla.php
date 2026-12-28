@@ -41,7 +41,7 @@ function iacat_capcalera(array $meta): void
   <link rel="alternate" type="application/rss+xml" title="intel·ligènciaartificial.cat — notícies" href="/feed.xml">
   <link rel="preload" href="/assets/fonts/onest-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/fonts.css?v=2026112601">
-  <link rel="stylesheet" href="/editorial.css?v=2026112602">
+  <link rel="stylesheet" href="/editorial.css?v=2026122801">
   <link rel="stylesheet" href="/seccions.css?v=2026112501">
   <script defer src="/shared.js?v=2026120601"></script>
   <script defer src="/comptador.js?v=2026110501"></script><script defer src="/tipografia.js?v=2026112602"></script>
@@ -61,7 +61,7 @@ function iacat_capcalera(array $meta): void
 
 function iacat_barra(): void
 {
-    ?><header class="editorial-topbar"><div class="editorial-shell editorial-topbar__inner"><a class="editorial-brand" href="/" aria-label="intel·ligènciaartificial.cat, inici"><span class="editorial-brand__mark">ia</span><span class="editorial-brand__name"><strong>intel·ligència</strong><span>artificial.cat</span></span></a><nav class="editorial-nav" aria-label="Navegació principal"><a href="/#ultima-hora">Última hora</a><a href="/tribuna.html">Tribuna</a><a href="/seccions">Seccions</a><a href="/#catalunya">Radar català</a><a href="/dossiers.html">Dossiers</a><a href="/club-de-lectura">Club de lectura</a><a href="/arxiu.html">Arxiu</a><a href="/radio">Ràdio</a><a href="/analisi.html">Anàlisi</a><a href="/premsa">Premsa</a><a href="/videos">Vídeos</a><a href="/models">Models</a><a href="/agora/">Àgora</a></nav><a class="editorial-back" href="/">← Portada</a></div></header>
+    ?><header class="editorial-topbar"><div class="editorial-shell editorial-topbar__inner"><a class="editorial-brand" href="/" aria-label="intel·ligènciaartificial.cat, inici"><span class="editorial-brand__mark">ia</span><span class="editorial-brand__name"><strong>intel·ligència</strong><span>artificial.cat</span></span></a><nav class="editorial-nav" aria-label="Navegació principal"><a href="/#ultima-hora">Última hora</a><a href="/tribuna.html">Tribuna</a><a href="/autors">Qui hi escriu</a><a href="/seccions">Seccions</a><a href="/#catalunya">Radar català</a><a href="/dossiers.html">Dossiers</a><a href="/club-de-lectura">Club de lectura</a><a href="/arxiu.html">Arxiu</a><a href="/radio">Ràdio</a><a href="/analisi.html">Anàlisi</a><a href="/premsa">Premsa</a><a href="/videos">Vídeos</a><a href="/models">Models</a><a href="/agora/">Àgora</a></nav><a class="editorial-back" href="/">← Portada</a></div></header>
 <?php
 }
 

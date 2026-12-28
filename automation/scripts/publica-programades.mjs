@@ -72,8 +72,9 @@ export const SECCIONS = {
 export const HTML_DE = {
   'tribuna.js': ['tribuna.html', 'arxiu-tribuna.html'],
   'tribuna-arxiu.js': ['tribuna.html', 'arxiu-tribuna.html'],
-  'estudis.js': ['estudi.html', 'arxiu-estudis.html'],
-  'estudis-arxiu.js': ['estudi.html', 'arxiu-estudis.html'],
+  // 28.12.2026: tribuna.html obre l'estudi quan és ell qui ocupa «La tribuna», i l'arxiu els llista.
+  'estudis.js': ['estudi.html', 'arxiu-estudis.html', 'tribuna.html', 'arxiu-tribuna.html'],
+  'estudis-arxiu.js': ['estudi.html', 'arxiu-estudis.html', 'arxiu-tribuna.html'],
   'empresa.js': ['empresa.html']
 };
 

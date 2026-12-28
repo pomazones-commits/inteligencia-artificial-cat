@@ -38,7 +38,7 @@
   <script defer src="/comptador.js?v=2026110501"></script><script defer src="/tipografia.js?v=2026112602"></script>
 </head>
 <body class="editorial-body">
-  <header class="editorial-topbar"><div class="editorial-shell editorial-topbar__inner"><a class="editorial-brand" href="./" aria-label="intel·ligènciaartificial.cat, inici"><span class="editorial-brand__mark">ia</span><span class="editorial-brand__name"><strong>intel·ligència</strong><span>artificial.cat</span></span></a><nav class="editorial-nav" aria-label="Navegació principal"><a href="./#ultima-hora">Última hora</a><a href="./tribuna.html">Tribuna</a><a href="./seccions">Seccions</a><a href="./#catalunya">Radar català</a><a href="./dossiers.html">Dossiers</a><a href="./arxiu.html">Arxiu</a><a href="./analisi.html">Anàlisi</a><a href="/models">Models</a></nav><a class="editorial-back" href="./">← Portada</a></div></header>
+  <header class="editorial-topbar"><div class="editorial-shell editorial-topbar__inner"><a class="editorial-brand" href="./" aria-label="intel·ligènciaartificial.cat, inici"><span class="editorial-brand__mark">ia</span><span class="editorial-brand__name"><strong>intel·ligència</strong><span>artificial.cat</span></span></a><nav class="editorial-nav" aria-label="Navegació principal"><a href="./#ultima-hora">Última hora</a><a href="./tribuna.html">Tribuna</a><a href="./autors">Qui hi escriu</a><a href="./seccions">Seccions</a><a href="./#catalunya">Radar català</a><a href="./dossiers.html">Dossiers</a><a href="./arxiu.html">Arxiu</a><a href="./analisi.html">Anàlisi</a><a href="/models">Models</a></nav><a class="editorial-back" href="./">← Portada</a></div></header>
 
   <main class="editorial-shell editorial-main" id="tribuna-main">
     <nav class="editorial-breadcrumb" aria-label="Fil d’Ariadna"><a href="./">Portada</a><span>/</span><span>La tribuna</span></nav>
@@ -60,7 +60,7 @@
         <aside class="article-sidebar">
           <section class="article-sidecard"><h2>Comparteix</h2><div class="article-share-clean"><a id="share-linkedin" href="#" target="_blank" rel="noopener noreferrer">LinkedIn</a><a id="share-whatsapp" href="#" target="_blank" rel="noopener noreferrer">WhatsApp</a><a id="share-mail" href="#">Correu</a><button type="button" data-copy-url="https://inteligencia-artificial.cat/tribuna.html">Copia</button></div></section>
           <section class="article-sidecard"><h2>Sobre aquesta peça</h2><p>La tribuna publica escrits signats per persones expertes. Cada tribuna surt també a la secció temàtica que li correspon. Les opinions expressades són de l’autoria. <a href="./redaccio.html">Consulta el mètode editorial →</a></p></section>
-          <section class="article-sidecard"><h2>Tribunes anteriors</h2><p>Recull de totes les tribunes publicades fins ara. <a href="./arxiu-tribuna.html">Ves a l’arxiu de la tribuna →</a> · <a href="/seccions">Les seccions</a></p></section>
+          <section class="article-sidecard"><h2>Tribunes anteriors</h2><p>Recull de tots els articles, entrevistes i estudis publicats fins ara. <a href="./arxiu-tribuna.html">Ves a l’arxiu de la tribuna →</a> · <a href="/autors">Qui hi escriu</a> · <a href="/seccions">Les seccions</a></p></section>
         </aside>
       </div>
     </div>
@@ -70,6 +70,7 @@
 
   <script src="./tribuna.js?v=2026122506p"></script>
   <script src="./tribuna-arxiu.js?v=2026122706p"></script>
+  <script src="./estudis.js?v=2026122606p"></script>
   <script src="./series.js?v=2026102002c"></script>
   <script src="./peces.js?v=2026112401b"></script>
   <script src="./lector.js?v=2026102201b"></script>
@@ -85,6 +86,17 @@
       var idx = forcat !== null ? forcat : parseInt(new URLSearchParams(location.search).get('arxiu'), 10);
       var esArxivada = !isNaN(idx) && idx >= 0 && !!arxiu[idx];
       var t = esArxivada ? arxiu[idx] : window.IA_TRIBUNA;
+      // 28.12.2026 (avís de Carles Sierra): «Tribuna» del menú ha de portar a la peça que
+      // ocupa «La tribuna» a la portada, que també pot ser un estudi (mateixa regla que
+      // app.js: la més recent de les dues vigents, sense les sèries amb banda pròpia).
+      var est = window.IA_ESTUDI;
+      var clauData = function (p) { return String((p && p.date) || '').split('.').reverse().join(''); };
+      if (forcat === null && !esArxivada && est && est.title &&
+          ['veus-de-civicai', 'veus-de-l-administracio', 'converses'].indexOf(est.serie) < 0 &&
+          (!t || clauData(est) > clauData(t))) {
+        location.replace('./estudi.html');
+        return;
+      }
       // /tribuna/<id>: la peça que ha triat el servidor (peca.php, 18.10.2026), mai la veïna.
       if (window.IA_PECA && window.IA_PECA.tipus === 'tribuna' && window.IA_PECA.item && window.IA_PECA.item.title) t = window.IA_PECA.item;
       var estat = document.getElementById('estat');
