@@ -1,8 +1,19 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-28T09:20:34.979Z",
+ "actualitzat": "2026-12-28T09:35:03.011Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "55bdb5a355db",
+   "mitja": "Diario de Mallorca",
+   "font": "diariodemallorca-totes",
+   "icona": "/assets/premsa/diario-de-mallorca.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Baleares creará un gemelo digital de sus bosques para anticipar incendios forestales con inteligencia artificial",
+   "url": "https://www.diariodemallorca.es/mallorca/2026/12/28/baleares-creara-gemelo-digital-bosques-137869666.html",
+   "publicat": "2026-12-28T09:25:15.000Z"
+  },
   {
    "id": "fd50f11428b4",
    "mitja": "La Vanguardia",
@@ -2221,17 +2232,6 @@
    "titol": "Verificat analiza más de 700 respuestas de IA sobre salud: así contribuyen a la desinformación",
    "url": "https://www.lavanguardia.com/vida/verificacion/20261221/11713809/verificat-analiza-mas-700-respuestas-ia-sobre-salud-asi-contribuyen-desinformacion.html",
    "publicat": "2026-12-21T09:46:19.000Z"
-  },
-  {
-   "id": "7fa62cab242c",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Un experimento fallido hace que un modelo de OpenAI cobre vida propia, cree a su hija y se case",
-   "url": "https://www.lavanguardia.com/neo/ia/20261221/11713793/modelo-ia-openai-cobra-vida-propia-crea-hija-virtual-organiza-boda-grupal-desactivado.html",
-   "publicat": "2026-12-21T09:21:40.000Z"
   }
  ]
 }
