@@ -93,6 +93,7 @@ RewriteRule ^(tribuna|estudis|analisi|quadern|reflexio|empresa)/([a-z0-9-]+)/?$ 
 
 # Seccions de servei (24.09.2026).
 RewriteRule ^autors/?$ autors.php [L,QSA]
+RewriteRule ^autors-tribuna/?$ autors.php?tribuna=1 [L,QSA]
 RewriteRule ^autor/([a-z0-9-]+)/?$ autors.php?nom=$1 [L,QSA]
 RewriteRule ^agenda/?$ agenda.php [L,QSA]
 RewriteRule ^glossari/?$ glossari.php [L,QSA]

@@ -79,6 +79,9 @@
 /* Sèrie de la peça («Veus de l'ACIA»), sota l'autor (28.12.2026). */
 .tribuna-byline.tribuna-serie { margin-top: -14px; color: rgba(255,255,255,.82); }
 
+/* Enllaç a /autors-tribuna, sota el botó (28.12.2026). */
+.tribuna-byline.tribuna-autors { margin: 20px 0 0; color: rgba(255,255,255,.82); }
+
 /* Entitat de l'autor enllaçada dins del byline (01.10.2026): no és un botó. */
 .tribuna-byline a {
   display: inline;

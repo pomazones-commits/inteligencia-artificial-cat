@@ -9,10 +9,19 @@ declare(strict_types=1);
 require __DIR__ . '/inc/plantilla.php';
 require_once __DIR__ . '/inc/eixos.php';
 
+// /autors-tribuna (28.12.2026, petició d'en Rafael): només qui ha passat per «La tribuna».
+// Hi compten els convidats (articles, estudis, «Converses» i «Veus de l'ACIA») i, d'abans del
+// 22.10.2026, també les veus de CIVICAi i de l'administració, que aleshores hi sortien.
+$nomesTribuna = isset($_GET['tribuna']);
+$esDeLaTribuna = static fn(array $p): bool => in_array($p['tipus'], ['tribuna', 'estudis'], true)
+    && (in_array((string) ($p['item']['serie'] ?? ''), ['', 'converses', 'veus-de-l-acia'], true)
+        || ($p['dataIso'] !== '' && $p['dataIso'] < '2026-10-22'));
+
 $autors = [];
 foreach (['tribuna', 'estudis', 'empresa'] as $tipus) {
     foreach (iacat_peces($tipus) as $peca) {
         if ($peca['autor'] === '') { continue; }
+        if ($nomesTribuna && !$esDeLaTribuna($peca)) { continue; }
         $clau = iacat_slug($peca['autor']);
         if (!isset($autors[$clau])) {
             $autors[$clau] = ['nom' => $peca['autor'], 'rol' => '', 'org' => '', 'orgUrl' => '', 'foto' => '', 'fotoAlt' => '', 'peces' => [], 'darrera' => ''];
@@ -96,6 +105,47 @@ if ($nom !== '') {
     exit;
 }
 
+// --- Els autors de La tribuna -------------------------------------------------
+if ($nomesTribuna) {
+    $llistaLd = [];
+    foreach ($autors as $clau => $a) {
+        $llistaLd[] = ['@type' => 'ListItem', 'position' => count($llistaLd) + 1, 'url' => IACAT_BASE . '/autor/' . $clau, 'name' => $a['nom']];
+    }
+    $descTribuna = 'Totes les persones que han escrit o han estat entrevistades a «La tribuna» d’intel·ligènciaartificial.cat.';
+    iacat_capcalera([
+        'titol' => 'Els autors de La tribuna', 'descripcio' => $descTribuna, 'cami' => '/autors-tribuna',
+        'molla' => 'Autors', 'mollaPare' => ['La tribuna', '/arxiu-tribuna.html'],
+        'jsonld' => ['@context' => 'https://schema.org', '@type' => 'CollectionPage', 'name' => 'Els autors de La tribuna', 'url' => IACAT_BASE . '/autors-tribuna', 'inLanguage' => 'ca',
+            'mainEntity' => ['@type' => 'ItemList', 'numberOfItems' => count($llistaLd), 'itemListElement' => $llistaLd]],
+    ]);
+    ?>
+    <header class="seccio-hero">
+      <div><p class="editorial-kicker">La tribuna</p><h1 class="editorial-display">Els autors de <em>La tribuna.</em></h1>
+      <p class="editorial-lede">Totes les persones que hi han publicat un article, un estudi o una entrevista.</p></div>
+      <aside><strong>Vols escriure-hi?</strong>Busquem veus de la recerca, l’empresa, l’educació i el territori. <a href="/escriu.html">Mira com fer-ho →</a></aside>
+    </header>
+    <section class="seccio-bloc" aria-labelledby="autors-titol">
+      <h2 id="autors-titol"><?= count($autors) ?> signatures</h2>
+      <p class="seccio-intro">Primer, qui hi ha publicat més recentment. <a href="/arxiu-tribuna.html">Totes les tribunes</a> · <a href="/autors">Tothom qui escriu al web, amb cercador</a></p>
+      <ul class="seccio-grid">
+        <?php foreach ($autors as $clau => $a): $ultima = $a['peces'][0]; ?>
+        <li class="fitxa autor-fitxa">
+          <?= $retrat($a) ?>
+          <div>
+            <h3><a href="/autor/<?= iacat_e($clau) ?>"><?= iacat_e($a['nom']) ?></a></h3>
+            <?php if ($a['rol'] !== ''): ?><p><?= iacat_rol_html($a['rol'], $a['org'], $a['orgUrl']) ?></p><?php endif; ?>
+            <p style="margin-top:10px"><a href="<?= iacat_e(parse_url($ultima['url'], PHP_URL_PATH) ?: $ultima['url']) ?>"><?= iacat_e($ultima['titol']) ?></a></p>
+            <p class="fitxa__meta" style="margin-top:10px"><?= iacat_e(iacat_data_llarga($ultima['dataIso'])) ?></p>
+          </div>
+        </li>
+        <?php endforeach; ?>
+      </ul>
+    </section>
+    <?php
+    iacat_peu();
+    exit;
+}
+
 // --- Totes les signatures ----------------------------------------------------
 $llistaLd = [];
 $i = 0;
@@ -127,7 +177,7 @@ iacat_capcalera([
     <ul class="peces-trobades" id="peces-resultats" aria-label="Peces trobades" hidden></ul>
     <section class="seccio-bloc" id="autors-bloc" aria-labelledby="autors-titol">
       <h2 id="autors-titol"><?= count($autors) ?> <?= count($autors) === 1 ? 'signatura' : 'signatures' ?></h2>
-      <p class="seccio-intro">Ordenades per la peça més recent. Cada fitxa recull tot el que la persona ha publicat al web.</p>
+      <p class="seccio-intro">Ordenades per la peça més recent. Cada fitxa recull tot el que la persona ha publicat al web. <a href="/autors-tribuna">Només els autors de La tribuna →</a></p>
       <ul class="seccio-grid">
         <?php foreach ($autors as $clau => $a): $n = count($a['peces']); $ultima = $a['peces'][0]; ?>
         <li class="fitxa autor-fitxa">
