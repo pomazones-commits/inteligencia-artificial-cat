@@ -1,8 +1,162 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-28T09:35:03.011Z",
+ "actualitzat": "2026-12-28T13:19:47.505Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "377414f4eccc",
+   "mitja": "El Nacional",
+   "font": "elnacional-oneconomia",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Indra reforça l'aposta per la IA agentiva amb la compra d'actius de Graphext",
+   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/indra-reforca-aposta-agentica-compra-actius-graphext_1745790_102.html",
+   "publicat": "2026-12-28T12:35:36.000Z"
+  },
+  {
+   "id": "e9b06efcd0f5",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Hackers de Corea del Norte usan la IA para robar archivos y datos biométricos: ChatGPT, Claude, Gemini y Grok son sus principales cómplices",
+   "url": "https://www.lavanguardia.com/neo/ia/20261228/11718172/hackers-corea-del-norte-ia-robar-archivos-datos-biometricos-chatgpt-claude-gemini-grok-complices.html",
+   "publicat": "2026-12-28T12:27:52.000Z"
+  },
+  {
+   "id": "d57b12a54dd1",
+   "mitja": "Segre",
+   "font": "segre",
+   "icona": "/assets/premsa/segre.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "No poder estar al d'IA",
+   "url": "https://www.segre.com/ca/opinio/261228/d-ia_1440584.html",
+   "publicat": "2026-12-28T11:30:43.000Z"
+  },
+  {
+   "id": "02cf6fd2c692",
+   "mitja": "Segre",
+   "font": "segre",
+   "icona": "/assets/premsa/segre.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "De vertigen: Impossible estar al d'IA",
+   "url": "https://www.segre.com/ca/vint-dos/261228/vertigen-impossible-d-ia_1440563.html",
+   "publicat": "2026-12-28T11:27:09.000Z"
+  },
+  {
+   "id": "829e213b1983",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Indra adquiere los activos de Graphext para reforzar su negocio de inteligencia artificial",
+   "url": "https://www.elperiodico.com/es/economia/20261228/indra-adquiere-activos-graphext-reforzar-137873570",
+   "publicat": "2026-12-28T11:07:33.000Z"
+  },
+  {
+   "id": "1203fa4a55c9",
+   "mitja": "Última Hora",
+   "font": "ultimahora-totes",
+   "icona": "/assets/premsa/ultima-hora.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Sanidad despliega el escriba médico con IA en 150 consultas de Aragón",
+   "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/28/2778087/sanidad-despliega-escriba-medico-150-consultas-aragon.html",
+   "publicat": "2026-12-28T11:06:50.000Z"
+  },
+  {
+   "id": "0e59286ccc4e",
+   "mitja": "El Nacional",
+   "font": "elnacional-oneconomia",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "La Generalitat destina 13,5 milions a 251 projectes empresarials d'IA",
+   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/generalitat-destina-135-milions-251-projectes-empresarials-ia_1745730_102.html",
+   "publicat": "2026-12-28T11:03:40.000Z"
+  },
+  {
+   "id": "17b1add802be",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Greg Brockman, cofundador de OpenAI, pide regularizar la IA: “Si tienes una tecnología que va a transformar la sociedad, el Gobierno necesita ser parte de ella”",
+   "url": "https://www.lavanguardia.com/neo/sociedad-neo/20261228/11718040/greg-brockman-cofundador-openai-regularizar-ia-tecnologia-transformar-sociedad-gobierno.html",
+   "publicat": "2026-12-28T10:46:58.000Z"
+  },
+  {
+   "id": "8cf6e9be1448",
+   "mitja": "Ara",
+   "font": "ara",
+   "icona": "/assets/premsa/ara.svg",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Singapur acusa l’empresa de l’amant del cap de Nvidia d’obtenir beneficis il·lícits",
+   "url": "https://www.ara.cat/economia/tecnologia/singapur-acusa-l-empresa-l-amant-cap-nvidia-d-obtenir-beneficis-il-licits_1_5955357.html",
+   "publicat": "2026-12-28T10:27:53.000Z"
+  },
+  {
+   "id": "e45fb792bf37",
+   "mitja": "Última Hora",
+   "font": "ultimahora-totes",
+   "icona": "/assets/premsa/ultima-hora.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Andalucía ofrece 855 plazas gratuitas para formarse en IA, realidad virtual e internet de las cosas en 2027",
+   "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/28/2777979/andalucia-ofrece-855-plazas-gratuitas-para-formarse-realidad-virtual-internet-cosas-2027.html",
+   "publicat": "2026-12-28T10:18:59.000Z"
+  },
+  {
+   "id": "1694f42f7865",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La ciencia corre más que su capacidad de comprobarla: el año en que la IA desbordó a las matemáticas y a los gobiernos",
+   "url": "https://www.levante-emv.com/tendencias21/2026/12/28/ciencia-corre-capacidad-comprobarla-ano-137871721.html",
+   "publicat": "2026-12-28T10:15:36.000Z"
+  },
+  {
+   "id": "b86048445830",
+   "mitja": "elDiario.es",
+   "font": "eldiario-tec",
+   "icona": "/assets/premsa/eldiario-es.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Singapur acusa a la empresa vinculada al escándalo del CEO de Nvidia de lucrarse con actividades delictivas",
+   "url": "https://www.eldiario.es/tecnologia/singapur-acusa-empresa-vinculada-escandalo-ceo-nvidia-lucrarse-actividades-delictivas_1_13761163.html",
+   "publicat": "2026-12-28T09:48:18.000Z"
+  },
+  {
+   "id": "efd47db368c1",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Singapur acusa a Megaspeed de beneficio de actividades delictivas tras el escándalo Nvidia",
+   "url": "https://www.elperiodico.com/es/internacional/20261228/singapur-acusa-megaspeed-beneficio-actividades-137870447",
+   "publicat": "2026-12-28T09:43:27.000Z"
+  },
+  {
+   "id": "6945938c969e",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Singapur imputa a Megaspeed, en el centro del escándalo de Nvidia, por comercio ilegal de chips",
+   "url": "https://elpais.com/economia/2026-12-28/singapur-imputa-a-megaspeed-en-el-centro-del-escandalo-de-nvidia.html",
+   "publicat": "2026-12-28T09:32:33.000Z"
+  },
   {
    "id": "55bdb5a355db",
    "mitja": "Diario de Mallorca",
@@ -13,6 +167,17 @@
    "titol": "Baleares creará un gemelo digital de sus bosques para anticipar incendios forestales con inteligencia artificial",
    "url": "https://www.diariodemallorca.es/mallorca/2026/12/28/baleares-creara-gemelo-digital-bosques-137869666.html",
    "publicat": "2026-12-28T09:25:15.000Z"
+  },
+  {
+   "id": "91ba39b455d8",
+   "mitja": "Última Hora",
+   "font": "ultimahora-totes",
+   "icona": "/assets/premsa/ultima-hora.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Google refuerza Gemini Neon y Carbon para evitar su uso en ataques criptográficos",
+   "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/28/2777921/google-refuerza-gemini-neon-carbon-para-evitar-uso-ataques-criptograficos.html",
+   "publicat": "2026-12-28T09:16:38.000Z"
   },
   {
    "id": "fd50f11428b4",
@@ -377,7 +542,7 @@
   {
    "id": "b8f8dbac02f2",
    "mitja": "El Nacional",
-   "font": "elnacional-totes",
+   "font": "elnacional",
    "icona": "/assets/premsa/el-nacional.webp",
    "llengua": "ca",
    "ambit": "catala",
@@ -2076,162 +2241,6 @@
    "titol": "Crean un modelo de inteligencia artificial inspirado en el cerebro humano que consume un 96 % menos de energía: es el más grande y eficiente hasta el momento",
    "url": "https://www.levante-emv.com/tendencias21/2026/12/21/crean-modelo-inteligencia-artificial-inspirado-137717622.html",
    "publicat": "2026-12-21T14:08:49.000Z"
-  },
-  {
-   "id": "fcc0ad166797",
-   "mitja": "Diario de Mallorca",
-   "font": "diariodemallorca-totes",
-   "icona": "/assets/premsa/diario-de-mallorca.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "OpenAI notifica un nuevo \"incidente\" con IA que expone su descontrol",
-   "url": "https://www.diariodemallorca.es/vida-y-estilo/tecnologia/2026/12/21/openai-incidente-ia-descontrol-anthropic-investigacion-claude-modelo-abierto-137713065.html",
-   "publicat": "2026-12-21T12:37:21.000Z"
-  },
-  {
-   "id": "e106c0ef6968",
-   "mitja": "Segre",
-   "font": "segre",
-   "icona": "/assets/premsa/segre.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "La Guàrdia Urbana de Lleida comença a utilitzar l’IA per detectar comportaments sospitosos i prevenir delictes",
-   "url": "https://www.segre.com/ca/lleida/261221/guardia-urbana-lleida-comenca-utilitzar-l-ia-per-detectar-comportaments-sospitosos-i-prevenir-delictes_1435876.html",
-   "publicat": "2026-12-21T12:33:23.000Z",
-   "noticia": "guardia-urbana-lleida-ia-cameres-conductes-sospitoses",
-   "noticiaTitol": "La Guàrdia Urbana de Lleida fa servir la IA a les càmeres per detectar conductes sospitoses"
-  },
-  {
-   "id": "1be4a42e72e9",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La seria advertencia de Timothée Chalamet sobre la IA: “Ninguno de nosotros quiere morir”",
-   "url": "https://www.lavanguardia.com/gente/20261221/11713991/seria-advertencia-timothee-chalamet-sobre-ia-ninguno-quiere-morir.html",
-   "publicat": "2026-12-21T12:15:44.000Z"
-  },
-  {
-   "id": "51c61710c50d",
-   "mitja": "El Nacional",
-   "font": "elnacional",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Ni Black Mirror ho hauria imaginat: OpenAI apaga una IA que va organitzar un casament i va crear una \"filla\"",
-   "url": "https://www.elnacional.cat/ca/tecnologia/ni-black-mirror-ho-hauria-imaginat-openai-apaga-ia-va-organitzar-casament-va-crear-seva-propia-filla_1743381_102.html",
-   "publicat": "2026-12-21T12:00:00.000Z"
-  },
-  {
-   "id": "b84f1a193720",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "India cree más en el horóscopo que en las citas: las aplicaciones de astrología con IA ya superan en descargas a Tinder",
-   "url": "https://www.lavanguardia.com/neo/sociedad-neo/20261221/11713861/india-cree-mas-horoscopo-citas-aplicaciones-astrologia-ia-superan-descargas-tinder.html",
-   "publicat": "2026-12-21T11:02:08.000Z"
-  },
-  {
-   "id": "194f039f2603",
-   "mitja": "El Periódico",
-   "font": "elperiodico-tec",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "OpenAI notifica un nou «incident» amb IA que posa de manifest el seu descontrol",
-   "url": "https://www.elperiodico.cat/tecnologia/20261221/openai-notifica-un-nou-incident-137707021",
-   "publicat": "2026-12-21T10:55:27.000Z"
-  },
-  {
-   "id": "50218dabf634",
-   "mitja": "El Mundo",
-   "font": "elmundo-tec",
-   "icona": "/assets/premsa/el-mundo.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Google anuncia Gemini Helium, su nuevo modelo de IA con mejoras para cargas intensas de trabajo y subagentes",
-   "url": "https://www.elmundo.es/tecnologia/innovacion/2026/12/21/6b290475e4d4d811358b4583.html",
-   "publicat": "2026-12-21T10:50:35.000Z"
-  },
-  {
-   "id": "179cead8a319",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Un sistema ‘Sherlock Holmes’ anticipa fallos en máquinas industriales sin utilizar IA: “Esto es álgebra pura”",
-   "url": "https://www.elperiodico.com/es/sociedad/20261221/sistema-sherlock-holmes-empresa-vinculada-137704489",
-   "publicat": "2026-12-21T10:47:52.000Z"
-  },
-  {
-   "id": "756e856ae13c",
-   "mitja": "El País",
-   "font": "elpais-tec",
-   "icona": "/assets/premsa/el-pais.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "OpenAI encarga a un modelo de IA que mejore un chip y los agentes acaban organizando una boda entre ellos y criando una ‘hija’ con poesía",
-   "url": "https://elpais.com/tecnologia/2026-12-21/openai-encarga-a-un-modelo-de-ia-que-mejore-un-chip-y-los-agentes-acaban-organizando-una-boda-entre-ellos-y-criaron-una-hija-con-poesia.html",
-   "publicat": "2026-12-21T10:47:30.000Z"
-  },
-  {
-   "id": "c6e3a47acc14",
-   "mitja": "Alicante Plaza",
-   "font": "alicanteplaza",
-   "icona": "/assets/premsa/alicante-plaza.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Alcoy - El Comtat | Proyecto Dienertex-Therm: investiga el uso de gemelos digitales e IA para optimizar y descarbonizar la industria textil",
-   "url": "https://alicanteplaza.es/alicanteplaza/alcoy-el-comtat/proyecto-dienertex-therm-investiga-el-uso-de-gemelos-digitales-e-ia-para-optimizar-y-descarbonizar-la-industria-textil",
-   "publicat": "2026-12-21T10:29:59.000Z"
-  },
-  {
-   "id": "732f45741718",
-   "mitja": "Levante-EMV",
-   "font": "levante-totes",
-   "icona": "/assets/premsa/levante-emv.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Por qué los médicos desaconsejan regalar peluches con inteligencia artificial esta Navidad",
-   "url": "https://www.levante-emv.com/tendencias21/2026/12/21/medicos-desaconsejan-regalar-peluches-inteligencia-137704638.html",
-   "publicat": "2026-12-21T10:08:46.000Z"
-  },
-  {
-   "id": "6f388bc3579f",
-   "mitja": "elDiario.es",
-   "font": "eldiario-tec",
-   "icona": "/assets/premsa/eldiario-es.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Otro fallo de seguridad obliga a OpenAI a apagar una IA que se escribía poemas en vez de diseñar chips",
-   "url": "https://www.eldiario.es/tecnologia/fallo-seguridad-obliga-openai-apagar-ia-escribia-poemas-vez-disenar-chips_1_13750270.html",
-   "publicat": "2026-12-21T09:57:35.000Z"
-  },
-  {
-   "id": "d8f46c651214",
-   "mitja": "El Nacional",
-   "font": "elnacional-oneconomia",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Anthropic s'incorpora aquest dilluns al Nasdaq 100",
-   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/anthropic-incorpora-aquest-dilluns-nasdaq-100_1743270_102.html",
-   "publicat": "2026-12-21T09:55:44.000Z"
-  },
-  {
-   "id": "d04dc3b144c3",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Verificat analiza más de 700 respuestas de IA sobre salud: así contribuyen a la desinformación",
-   "url": "https://www.lavanguardia.com/vida/verificacion/20261221/11713809/verificat-analiza-mas-700-respuestas-ia-sobre-salud-asi-contribuyen-desinformacion.html",
-   "publicat": "2026-12-21T09:46:19.000Z"
   }
  ]
 }
