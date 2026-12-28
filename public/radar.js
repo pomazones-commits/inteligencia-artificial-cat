@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Barcelona",
+    "category": "IA I SOCIETAT",
+    "date": "28.12.2026",
+    "title": "El Govern dobla els ajuts a empreses per fer servir la IA: 13,5 milions el 2026",
+    "summary": "Els diners, gestionats per ACCIÓ, han anat a 251 projectes, més del doble dels sis milions del 2025, i una cinquantena faran proves en centres com el BSC, Eurecat o el CVC.",
+    "detail": "Fer servir la intel·ligència artificial a l'empresa demana diners, temps i coneixement, i sovint les pimes no saben per on començar. La Generalitat té diverses línies d'ajut, gestionades per l'agència per a la competitivitat de l'empresa, ACCIÓ, per ajudar-les a fer el primer diagnòstic, a incorporar la tecnologia o a fer-ne recerca pròpia.\n\nSegons un comunicat del Govern d'aquest dilluns que recull Via Empresa, el 2026 aquestes línies han destinat 13,5 milions d'euros a 251 projectes empresarials per explorar o incorporar la IA, més del doble dels sis milions que s'hi van dedicar el 2025. El gruix ha anat a projectes de recerca i desenvolupament de les empreses (21 iniciatives i 4,8 milions) i a l'adopció de tecnologia (54 iniciatives i 4,6 milions). Les més nombroses són les de diagnòstic i exploració, 156 iniciatives amb 3,1 milions en total, i una vintena d'empreses emergents i de nova creació han rebut gairebé un milió, sobretot a través de la convocatòria del Fons de Transició Nuclear.\n\nLes xifres donen una idea de l'escala de l'adopció de la IA a l'empresa catalana: la majoria de projectes són petits i de primer contacte, amb uns 20.000 euros de mitjana en el cas dels diagnòstics. A més, 49 dels 251 projectes, un 20%, també formen part de les actuacions del Digital Innovation Hub de Catalunya (DIH4CAT) per al 2026-2028, i podran fer proves de concepte, pilots i prototips en infraestructures de recerca i tecnologia com el Barcelona Supercomputing Center, Eurecat, Leitat, el Centre de Visió per Computador, l'ICN2 o l'ICFO. El DIH4CAT té un pressupost inicial d'11 milions per al 2027 i el 2028.\n\nEl comunicat no diu quines empreses n'han rebut els ajuts ni de quins sectors són, ni tampoc quants d'aquests projectes han acabat amb la IA funcionant de debò a l'empresa. Un ajut de diagnòstic és un primer pas, no una implantació, i caldrà esperar els resultats dels pilots per saber quin impacte real tenen aquests diners.",
+    "source": "Via Empresa",
+    "url": "https://www.viaempresa.cat/innovacio/govern-ha-destinat-135-milions-durant-2026-projectes-empresarials-sobre-ia_2245526_102.html",
+    "image": "./assets/govern-dobla-ajuts-empreses-ia-13-milions-20261228.jpg",
+    "slug": "govern-dobla-ajuts-empreses-ia-13-milions"
+  },
+  {
     "place": "València",
     "category": "IA I SOCIETAT",
     "date": "27.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.ara.cat/ciencia-medi-ambient/tecnologia/ricard-sole-fisic-bioleg-upf-intel-ligencia-artificial-virus-hi-hem-d-immunitzar_1_5950258.html",
     "image": "./assets/ricard-sole-upf-ia-virus-cognitiu-20261226.jpg",
     "slug": "ricard-sole-upf-ia-virus-cognitiu"
-  },
-  {
-    "place": "Mallorca",
-    "category": "IA I SOCIETAT",
-    "date": "25.12.2026",
-    "title": "Un jove d'Alcúdia crea una aplicació gratuïta d'IA que tradueix la llengua de signes",
-    "summary": "Nicolás Rodríguez, de 21 anys, ha fet Manos que hablan: la càmera del mòbil reconeix els signes i els converteix en veu. Encara és experimental i reconeix 227 paraules, sobretot de salut.",
-    "detail": "Les persones sordes que es comuniquen en llengua de signes sovint depenen d'un familiar o d'un intèrpret per fer gestions tan corrents com anar al metge, al banc o a una oficina pública. Un jove d'Alcúdia, a Mallorca, ha volgut fer-ho una mica més fàcil amb la intel·ligència artificial.\n\nNicolás Rodríguez, de 21 anys, estudia màrqueting i, segons explica a Última Hora, tenia pocs coneixements de programació quan va començar. La seva aplicació, Manos que hablan, funciona des del navegador del mòbil, sense instal·lar res ni anuncis. La persona sorda signa davant de la càmera i el telèfon diu en veu alta el que ha signat; quan l'altra persona respon, el missatge surt escrit a la pantalla. Reconeix 227 paraules de la llengua de signes espanyola, la majoria relacionades amb la salut, com «ambulància» o «dolor», i l'alfabet dactilològic. L'ha entrenat amb uns 8.000 vídeos de 124 persones que la Universitat de Vigo comparteix en obert.\n\nEl projecte és un exemple de com les eines d'IA permeten ara que una sola persona construeixi un servei útil sense una gran empresa al darrere. Segons el web de l'aplicació, la càmera es processa al mateix aparell i no se'n guarden vídeos, només punts de referència de les mans, la cara i el cos. Rodríguez demana a les persones sordes que coneguin la llengua de signes que hi ensenyin signes nous des del web, perquè aprengui més de pressa, i el projecte viu de donatius, que es reparteixen entre la millora de l'aplicació i fundacions de la llengua de signes.\n\nEl mateix autor avisa que és una eina experimental, que s'equivoca i que no substitueix un intèrpret professional: en una urgència o en un tràmit important cal comprovar el text. Amb 227 paraules, a més, queda molt lluny del vocabulari d'una conversa normal, i el web diu que encara està pendent la revisió per part de persones sordes i d'intèrprets.",
-    "source": "Última Hora",
-    "url": "https://www.ultimahora.es/noticias/part-forana/2026/12/25/2776375/joven-alcudia-crea-inteligencia-artificial-aplicacion-gratuita-para-comunicarse-personas-sordas.html",
-    "image": "./assets/alcudia-jove-app-ia-llengua-signes-20261225.jpg",
-    "slug": "alcudia-jove-app-ia-llengua-signes"
   }
 ];
