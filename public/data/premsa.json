@@ -1,8 +1,41 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-28T17:16:26.275Z",
+ "actualitzat": "2026-12-28T23:58:46.227Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "b72ff4ba214f",
+   "mitja": "Diari de Girona",
+   "font": "diaridegirona",
+   "icona": "/assets/premsa/diari-de-girona.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Indra reforça el seu negoci d’IA a l’adquirir els actius de Graphext",
+   "url": "https://www.diaridegirona.cat/economia/2026/12/29/indra-reforca-seu-negoci-d-137892997.html",
+   "publicat": "2026-12-28T23:10:23.000Z"
+  },
+  {
+   "id": "8d4e2980108d",
+   "mitja": "El Periódico",
+   "font": "elperiodico",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Un estudiant de 20 anys crea una IA per obtenir contractes públics",
+   "url": "https://www.elperiodico.cat/economia/20261229/estudiant-20-anys-crea-ia-137892248",
+   "publicat": "2026-12-28T22:10:25.000Z"
+  },
+  {
+   "id": "2dda07e13ac4",
+   "mitja": "El Mundo",
+   "font": "elmundo-tec",
+   "icona": "/assets/premsa/el-mundo.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Anthropic retira una función oculta de Claude que identificaba el ordenador de los usuarios",
+   "url": "https://www.elmundo.es/tecnologia/creadores/2026/12/28/6b32d7d721efa0767b8b456f.html",
+   "publicat": "2026-12-28T21:58:52.000Z"
+  },
   {
    "id": "7b46d626027b",
    "mitja": "Última Hora",
@@ -2076,138 +2109,6 @@
    "titol": "Els Goigs i la IA",
    "url": "https://www.diaridetarragona.com/opinion/el-voraviu/278739/els-goigs-i-ia.html",
    "publicat": "2026-12-22T04:00:00.000Z"
-  },
-  {
-   "id": "2dcd133998e2",
-   "mitja": "elDiario.es",
-   "font": "eldiario-tec",
-   "icona": "/assets/premsa/eldiario-es.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Así funciona Artex, el 'general' de la IA detrás del caos mundial de ciberataques",
-   "url": "https://www.eldiario.es/tecnologia/funciona-artex-general-ia-detras-caos-mundial-ciberataques_1_13751566.html",
-   "publicat": "2026-12-21T21:01:54.000Z"
-  },
-  {
-   "id": "6fea2e94774f",
-   "mitja": "VilaWeb",
-   "font": "vilaweb",
-   "icona": "/assets/premsa/vilaweb.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Neel Nanda, l’investigador que ha dimitit de Google per alertar del perill de la IA: “Hauríem d’estar morts de por”",
-   "url": "https://www.vilaweb.cat/noticies/neel-nanda-ia-perills-seguretat-google-entrevista",
-   "publicat": "2026-12-21T20:40:29.000Z"
-  },
-  {
-   "id": "78920e6efa30",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Lógica borrosa e IA indescifrable",
-   "url": "https://www.elperiodico.com/es/opinion/20261221/logica-borrosa-ia-indescifrable-137729569",
-   "publicat": "2026-12-21T20:27:48.000Z"
-  },
-  {
-   "id": "5b5f42c1177d",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "OpenAI Voyager promete resolver problemas que llevaban años atascados con ayuda de su nueva IA",
-   "url": "https://cincodias.elpais.com/smartlife/lifestyle/2026-12-21/openai-voyager-promete-resolver-problemas-que-llevaban-anos-atascados-con-ayuda-de-su-nueva-ia.html",
-   "publicat": "2026-12-21T20:20:33.000Z"
-  },
-  {
-   "id": "3b810cb6b67e",
-   "mitja": "El Mundo",
-   "font": "elmundo-tec",
-   "icona": "/assets/premsa/el-mundo.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Dos inteligencias artificiales de OpenAI organizaron una boda y tuvieron una \"hija\" entrenada con poesía",
-   "url": "https://www.elmundo.es/tecnologia/innovacion/2026/12/21/6b29879bfc6c83126d8b4571.html",
-   "publicat": "2026-12-21T20:15:43.000Z"
-  },
-  {
-   "id": "e755cf18fef1",
-   "mitja": "Diario de Mallorca",
-   "font": "diariodemallorca-totes",
-   "icona": "/assets/premsa/diario-de-mallorca.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Los pediatras recomiendan retrasar al máximo el primer móvil y los juguetes conectados a Internet o IA",
-   "url": "https://www.diariodemallorca.es/sociedad/2026/12/21/pediatras-recomiendan-retrasar-maximo-primer-137728752.html",
-   "publicat": "2026-12-21T19:18:12.000Z"
-  },
-  {
-   "id": "cac1dc4ed900",
-   "mitja": "El País",
-   "font": "elpais-tec",
-   "icona": "/assets/premsa/el-pais.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "25.000 profesionales de enfermería comienzan una huelga en California por temores sobre la implementación de la IA",
-   "url": "https://elpais.com/us/2026-12-21/25000-profesionales-de-enfermeria-comienzan-una-huelga-en-california-por-temores-sobre-la-implementacion-de-la-ia.html",
-   "publicat": "2026-12-21T18:58:48.000Z"
-  },
-  {
-   "id": "49a069024ca0",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "UGT reclama una mejora sustancial de las indemnizaciones por despido a causa de la IA",
-   "url": "https://cincodias.elpais.com/companias/2026-12-21/ugt-reclama-una-mejora-sustancial-de-las-indemnizaciones-por-despido-a-causa-de-la-ia.html",
-   "publicat": "2026-12-21T18:13:39.000Z"
-  },
-  {
-   "id": "b51896aef8ec",
-   "mitja": "El Nacional",
-   "font": "elnacional",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "ChatGPT fa un pas de gegant: ja pot veure el que t'envolta i reaccionar en temps real sense que li preguntis",
-   "url": "https://www.elnacional.cat/ca/tecnologia/chatgpt-fa-pas-gegant-ja-pot-veure-envolta-reaccionar-en-temps-real-sense-preguntis_1743486_102.html",
-   "publicat": "2026-12-21T18:00:00.000Z"
-  },
-  {
-   "id": "9f8e43e81763",
-   "mitja": "Nació Digital",
-   "font": "naciodigital-totes",
-   "icona": "/assets/premsa/nacio-digital.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "OpenAI tanca un model d’IA amb «vida pròpia»: va crear una «filla» i escrivia poesia",
-   "url": "https://naciodigital.cat/next/tecnologia/openai-tanca-un-model-dia-amb-vida-propia-va-crear-una-filla-i-escrivia-poesia.html",
-   "publicat": "2026-12-21T17:48:24.000Z"
-  },
-  {
-   "id": "b58c28cce481",
-   "mitja": "Levante-EMV",
-   "font": "levante-totes",
-   "icona": "/assets/premsa/levante-emv.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "¿Y si mejor lo buscas en Google? Un estudio muestra que los buscadores apoyan mejor el aprendizaje que los chatbots de IA como ChatGPT",
-   "url": "https://www.levante-emv.com/tendencias21/2026/12/21/mejor-buscas-google-estudio-muestra-137725893.html",
-   "publicat": "2026-12-21T17:43:23.000Z"
-  },
-  {
-   "id": "0906a46e44f6",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Cristian Canton anuncia que investigará en IA aplicada a la salud para Google",
-   "url": "https://www.lavanguardia.com/vida/20261221/11714264/cristian-canton-anuncia-investigara-ia-aplicada-salud-google.html",
-   "publicat": "2026-12-21T17:31:04.000Z"
   }
  ]
 }
