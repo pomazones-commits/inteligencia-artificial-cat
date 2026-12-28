@@ -188,7 +188,7 @@ body.editorial-body{margin:0;background:var(--ed-bg);color:var(--ed-ink);font-fa
   .editorial-display{font-size:49px}
   .topic-grid,.article-related__grid,.article-sidebar,.check-grid,.principles-list,.subscribe-panel{grid-template-columns:1fr}
   .topic-feature{margin-inline:-15px}.topic-feature__image{min-height:240px}.topic-feature h2{font-size:34px}
-  .topic-card{display:grid;grid-template-columns:105px 1fr;gap:15px}.topic-card img{margin:0;aspect-ratio:4/5}.topic-card h2{font-size:22px}.topic-card>p:last-child{display:none}
+  .topic-card{display:grid;grid-template-columns:105px 1fr;gap:15px}.topic-card:not(:has(img)){grid-template-columns:minmax(0,1fr)}.topic-card img{margin:0;aspect-ratio:4/5}.topic-card h2{font-size:22px}.topic-card>p:last-child{display:none}
   .article-header h1{font-size:clamp(34px,10.6vw,48px);overflow-wrap:break-word}.article-hero-image{width:calc(100% + 30px);margin-left:-15px}
   .article-body-clean{font-size:18px}.article-related h2{font-size:38px}
   .guide-section{grid-template-columns:1fr;padding:56px 0}.guide-section__number{font-size:42px}.prompt-box pre{padding:40px 0 0}
