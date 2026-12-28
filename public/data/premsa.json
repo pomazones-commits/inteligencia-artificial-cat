@@ -1,8 +1,30 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-28T13:19:47.505Z",
+ "actualitzat": "2026-12-28T13:34:30.252Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "a52a402b5a1e",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "El primer dispositivo de OpenAI se retrasa, pero promete algo que Alexa y Google Home no pueden hacer",
+   "url": "https://cincodias.elpais.com/smartlife/gadgets/2026-12-28/el-primer-dispositivo-de-openai-se-retrasa-pero-promete-algo-que-alexa-y-google-home-no-pueden-hacer.html",
+   "publicat": "2026-12-28T13:30:00.000Z"
+  },
+  {
+   "id": "0cdeea184b48",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La mitad de los jóvenes vascos ha acudido al psicólogo y el 13 % habla de sus emociones con la IA",
+   "url": "https://www.lavanguardia.com/local/paisvasco/20261228/11718235/mitad-jovenes-vascos-acudido-psicologo-13-habla-emociones-ia.html",
+   "publicat": "2026-12-28T13:26:52.000Z"
+  },
   {
    "id": "377414f4eccc",
    "mitja": "El Nacional",
