@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Illes Balears",
+    "category": "IA I SOCIETAT",
+    "date": "28.12.2026",
+    "title": "El Govern balear farà un bessó digital dels boscos per anticipar incendis amb IA",
+    "summary": "El projecte, dins del programa europeu Floods & Droughts, té 1,56 milions d'euros per a les Illes Balears fins al 2030 i vol simular escenaris de risc per ajudar a prevenir i gestionar els focs forestals.",
+    "detail": "Els incendis forestals són un dels grans riscos de les Illes Balears, amb una massa forestal extensa, estius cada vegada més secs i molta població i activitat turística a tocar del bosc. Les administracions busquen eines que permetin anticipar on i quan el risc és més alt, i un dels camins és el bessó digital: una rèplica virtual d'un territori que integra dades reals i permet assajar què passaria en diferents situacions.\n\nEl Govern de les Illes Balears desenvoluparà un bessó digital de les superfícies forestals de l'arxipèlag, en col·laboració amb la Conselleria d'Agricultura, Pesca i Medi Natural. La iniciativa s'emmarca en el projecte europeu Floods & Droughts, que vol crear solucions d'IA generativa per ajudar les administracions a respondre als fenòmens naturals extrems; les altres regions participants hi treballen inundacions, sequeres i gestió de l'aigua. Les Balears hi tenen assignats 1.562.200 euros per al període 2026-2030, la meitat aportats per la Unió Europea i l'altra meitat pel Govern balear.\n\nL'eina ha de servir per analitzar l'estat dels boscos, simular escenaris i anticipar situacions de risc per orientar les decisions de prevenció i de gestió dels incendis. La Direcció General d'Innovació i Transformació Digital lidera dins del projecte el bloc de formació, capacitació i aprofitament dels resultats, i participa en el disseny de les eines, en el seu desplegament i en la validació en entorns reals. El consorci el coordina la regió italiana d'Emília-Romanya i el formen onze entitats de vuit regions europees.\n\nPer ara és un projecte, no una eina en funcionament. Les informacions publicades no detallen quines dades farà servir el bessó digital, quin paper concret hi tindrà la IA, ni quan estarà a punt la primera versió; el projecte dura quatre anys, fins al 30 de juny del 2030. Tampoc no s'ha explicat com s'integrarà amb els sistemes que ja fan servir els serveis d'extinció d'incendis de les Illes.",
+    "source": "Periódico de Ibiza",
+    "url": "https://www.periodicodeibiza.es/noticias/baleares/2026/12/28/2777947/gemelo-digital-para-mejorar-prevencion-gestion-incendios-forestales-islas-baleares.html",
+    "image": "./assets/govern-balear-besso-digital-boscos-incendis-ia-20261228.jpg",
+    "slug": "govern-balear-besso-digital-boscos-incendis-ia"
+  },
+  {
     "place": "Barcelona",
     "category": "IA I SOCIETAT",
     "date": "28.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.ara.cat/ciencia-medi-ambient/tecnologia/atia-cortes-experta-ia-etica-hem-preservar-caracteristiques-humans-pensament-critic-l-empatia_1_5951405.html",
     "image": "./assets/atia-cortes-bsc-ia-no-decideixi-sola-20261226.jpg",
     "slug": "atia-cortes-bsc-ia-no-decideixi-sola"
-  },
-  {
-    "place": "Catalunya",
-    "category": "IA I SOCIETAT",
-    "date": "26.12.2026",
-    "title": "El físic Ricard Solé, de la UPF, compara la IA amb un virus que ens fa més dependents",
-    "summary": "L'investigador ICREA de la Universitat Pompeu Fabra i del Santa Fe Institute avisa en una entrevista al diari «Ara» que, sense regulació, l'adopció massiva de la IA pot provocar una caiguda brusca de les capacitats cognitives i demana maneres d'«immunitzar-s'hi».",
-    "detail": "Ricard Solé és un dels científics catalans amb més projecció internacional en l'estudi dels sistemes complexos. Físic i biòleg, és investigador ICREA a la Universitat Pompeu Fabra, on dirigeix el Laboratori de Sistemes Complexos, i professor extern del Santa Fe Institute, als Estats Units. Hi treballa amb models matemàtics per entendre fenòmens tan diferents com l'origen de la vida, l'evolució dels ecosistemes o la propagació de les epidèmies.\n\nEn una entrevista publicada el dia de Nadal al diari *Ara*, Solé fa servir justament aquesta última eina per parlar de la intel·ligència artificial. La descriu com un «virus cognitiu que s'estén a una velocitat extraordinària i ens pot fer més dependents». Segons explica, en una feina amb col·legues del Santa Fe Institute, conclouen que, sense regulació, una gran part de la població adoptarà la tecnologia i patirà una caiguda brusca de les seves capacitats cognitives. Hi posa un exemple concret: hi ha programadors que deleguen tant la feina en eines com Claude o ChatGPT que, diu, «ja no saben programar», i això, segons ell, és un risc per a les infraestructures crítiques i els sistemes de control, que depenen del programari. Per això demana trobar maneres creatives d'«immunitzar-nos».\n\nL'entrevista no és un rebuig de la tecnologia. El mateix Solé considera que la IA pot ajudar molt la ciència, per exemple a explorar l'immens ventall de molècules possibles i trobar mecanismes que avui costa identificar, cosa que podria accelerar la recerca sobre l'origen de la vida, el seu camp. També hi lliga la IA amb altres crisis, com el consum energètic dels centres de dades, el canvi climàtic, la pèrdua de biodiversitat i la desigualtat, i adverteix del risc d'una societat mal informada que alimenti l'auge de l'extrema dreta. «Som en una cruïlla», resumeix: la qüestió és «aprofitar el potencial de la IA sense deixar que debiliti les capacitats humanes».\n\nCal tenir present què és i què no és aquesta peça. És una entrevista d'opinió, no la presentació d'un estudi: l'article no detalla on s'ha publicat el model epidèmic que esmenta, ni amb quines dades s'ha fet, ni de quina mida seria la caiguda cognitiva que preveu. La comparació amb un virus és una metàfora d'un científic que estudia contagis, útil per obrir el debat, però la recerca sobre l'efecte real de la IA en l'aprenentatge i el pensament crític encara és jove i dona resultats diversos. La veu de Solé s'afegeix a la de l'experta en ètica de la IA Àtia Cortés, que el mateix diari també entrevistava per Nadal amb un missatge semblant: preservar el pensament crític i l'empatia.",
-    "source": "Ara",
-    "url": "https://www.ara.cat/ciencia-medi-ambient/tecnologia/ricard-sole-fisic-bioleg-upf-intel-ligencia-artificial-virus-hi-hem-d-immunitzar_1_5950258.html",
-    "image": "./assets/ricard-sole-upf-ia-virus-cognitiu-20261226.jpg",
-    "slug": "ricard-sole-upf-ia-virus-cognitiu"
   }
 ];
