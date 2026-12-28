@@ -192,6 +192,6 @@ iacat_capcalera([
       </ul>
       <p class="seccio-nota">Les notícies, la reflexió del dia, l’anàlisi setmanal i el Quadern IA es publiquen amb la signatura <strong>Redacció IA.cat</strong>. Com es fan: <a href="/redaccio.html">Sobre IA.cat</a>.</p>
     </section>
-    <script defer src="/cerca-peces.js?v=2026122401"></script>
+    <script defer src="/cerca-peces.js?v=2026122801"></script>
 <?php
 iacat_peu();

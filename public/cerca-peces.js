@@ -1,6 +1,7 @@
 /* Cercador de peces de col·laboradors a /autors (24.12.2026).
    Busca al títol, l'autor, el càrrec, l'entradeta i el text sencer. Mateix criteri que
    l'hemeroteca (arxiu.html): sense accents, "frase entre cometes", hi han de ser tots els mots.
+   Cognoms mal escrits (28.12.2026): «serra» també troba «Sierra» (vegeu ambSemblants()).
    L'índex (peces-cerca.php) només es baixa quan algú toca el cercador. Tot amb el DOM, mai innerHTML. */
 (function () {
   var form = document.getElementById('peces-cerca');
@@ -11,7 +12,7 @@
   var estat = document.getElementById('peces-estat');
   var llista = document.getElementById('peces-resultats');
   var signatures = document.getElementById('autors-bloc');
-  var peces = null, carrega = null;
+  var peces = null, carrega = null, mots = {}, motsAutor = {};
   form.hidden = false;
 
   // Caràcter a caràcter: la llargada no canvia i les posicions serveixen per subratllar.
@@ -40,6 +41,26 @@
   }
   function hiEs(text, v) { return v.some(function (t) { return text.indexOf(t) > -1; }); }
   function totsHiSon(text, ts) { return ts.every(function (v) { return hiEs(text, v); }); }
+
+  function paraules(s) { return s.split(/[^\p{L}\p{N}\u00b7]+/u).filter(Boolean); }
+  // Una sola lletra de més, de menys, canviada o girada amb la del costat.
+  function quasiIgual(a, b) {
+    if (a === b || Math.abs(a.length - b.length) > 1) return false;
+    var i = 0, x = a.length, y = b.length;
+    while (i < x && i < y && a[i] === b[i]) i++;
+    while (x > i && y > i && a[x - 1] === b[y - 1]) { x--; y--; }
+    if (x - i <= 1 && y - i <= 1) return true;
+    return x - i === 2 && y - i === 2 && a[i] === b[i + 1] && a[i + 1] === b[i];
+  }
+  // Si un mot (5 lletres o més) no surt sencer a cap autor ni títol, s'hi afegeixen els noms
+  // d'autor que se'n separen d'una lletra i comencen igual: «serra» -> «sierra».
+  function ambSemblants(ts) {
+    return ts.map(function (v) {
+      var t = v[0];
+      if (t.length < 5 || /\s/.test(t) || mots[t]) return { v: v, prop: [] };
+      return { v: v, prop: Object.keys(motsAutor).filter(function (m) { return m[0] === t[0] && quasiIgual(t, m); }) };
+    });
+  }
 
   function el(tag, classe, text) {
     var e = document.createElement(tag);
@@ -90,6 +111,9 @@
           p.nQui = net(p.autor + ' ' + p.titol);
           p.nCap = p.nQui + ' ' + net(p.rol + ' ' + p.resum + ' ' + p.seccio);
           p.nCos = net(p.cos);
+          p.mAutor = paraules(net(p.autor));
+          p.mAutor.forEach(function (m) { motsAutor[m] = mots[m] = true; });
+          paraules(net(p.titol)).forEach(function (m) { mots[m] = true; });
         });
         peces = d.peces;
       }).catch(function (e) { carrega = null; throw e; });
@@ -137,20 +161,28 @@
       baixa().then(pinta, function () { estat.textContent = 'No s’han pogut carregar les peces. Torna-ho a provar d’aquí a un moment.'; });
       return;
     }
-    // Primer les que ho porten a l'autor o el títol; després a l'entradeta; després al text.
-    var grups = [[], [], []];
+    // Primer les que ho porten a l'autor o el títol; després les d'un autor de nom semblant;
+    // després a l'entradeta; després al text.
+    var grups = [[], [], [], []], amb = ambSemblants(ts), noms = [];
+    var hiHaProp = amb.some(function (x) { return x.prop.length > 0; });
+    function semblant(p, x) { return x.prop.some(function (m) { return p.mAutor.indexOf(m) > -1; }); }
     peces.forEach(function (p) {
       if (t && p.tema !== t) return;
-      if (totsHiSon(p.nQui, ts)) grups[0].push(p);
-      else if (totsHiSon(p.nCap, ts)) grups[1].push(p);
-      else if (totsHiSon(p.nCap + ' ' + p.nCos, ts)) grups[2].push(p);
+      // Amb noms semblants a la llista, un tros del mig d'un mot («Monserrat») va darrere.
+      if (totsHiSon(p.nQui, ts)) grups[!hiHaProp || ts.every(function (v) { return v.some(function (x) { return paraules(p.nQui).some(function (m) { return m.indexOf(x) === 0; }); }); }) ? 0 : 2].push(p);
+      else if (amb.some(function (x) { return semblant(p, x); }) && amb.every(function (x) { return semblant(p, x) || hiEs(p.nCap + ' ' + p.nCos, x.v); })) {
+        grups[1].push(p);
+        if (noms.indexOf(p.autor) < 0) noms.push(p.autor);
+      } else if (totsHiSon(p.nCap, ts)) grups[2].push(p);
+      else if (totsHiSon(p.nCap + ' ' + p.nCos, ts)) grups[3].push(p);
     });
-    var trobades = grups[0].concat(grups[1], grups[2]);
+    var trobades = grups[0].concat(grups[1], grups[2], grups[3]);
+    var tsAmb = amb.map(function (x) { return x.v.concat(x.prop); });
     estat.textContent = trobades.length
-      ? trobades.length + (trobades.length === 1 ? ' peça trobada' : ' peces trobades')
+      ? trobades.length + (trobades.length === 1 ? ' peça trobada' : ' peces trobades') + (noms.length ? ', també amb noms semblants: ' + noms.join(', ') : '')
       : 'Cap peça trobada. Prova-ho amb menys paraules o amb un altre tema.';
     llista.textContent = '';
-    trobades.forEach(function (p) { llista.appendChild(fitxa(p, ts)); });
+    trobades.forEach(function (p) { llista.appendChild(fitxa(p, grups[1].indexOf(p) > -1 ? tsAmb : ts)); });
     llista.hidden = !trobades.length;
     signatures.hidden = true;
   }
