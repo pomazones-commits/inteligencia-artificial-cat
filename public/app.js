@@ -15,7 +15,7 @@
   // fitxer vell amb el segell de l'hora en curs (12.10.2026: la tribuna nova no
   // sortia a la portada fins a l'hora següent). Puja aquesta versió (i el ?v=
   // d'app.js a index.html) cada vegada que publiquis una tribuna o un estudi.
-  const VERSIO_MANUAL = '2026122701';
+  const VERSIO_MANUAL = '2026122801';
   const MANUALS = ['./tribuna.js', './tribuna-arxiu.js', './estudis.js', './estudis-arxiu.js', './series.js', './empresa.js'];
   const loadScript = src => new Promise(resolve => {
     const script = document.createElement('script');
@@ -418,28 +418,6 @@
     }
 
     // ——— La tribuna (article d'autor, fitxer manual tribuna.js) ———
-    // Sèrie de la peça vigent (20.10.2026, «Veus de l'administració»): capçalera
-    // amb la icona i el nom de la sèrie, enllaçada a la seva pàgina, damunt de
-    // l'etiqueta de la banda (mateix estil que la marca de «Veus de CIVICAi»).
-    const marcaSerie = (item, etiqueta) => {
-      const s = item && item.serie && window.IA_SERIES ? window.IA_SERIES[item.serie] : null;
-      if (!s || !etiqueta || !etiqueta.parentNode) return;
-      const a = document.createElement('a');
-      a.className = 'veus-marca serie-marca-portada';
-      a.href = '.' + s.cami;
-      // Estil en línia: les bandes donen forma de botó a tots els <a> de dins.
-      a.style.cssText = 'display:flex;align-items:center;gap:14px;width:fit-content;padding:0;margin:0 0 18px;border:0;border-radius:0;background:none;box-shadow:none;min-height:0;color:var(--ink,#10131a);text-decoration:none';
-      const img = document.createElement('img');
-      img.src = s.logo;
-      img.alt = '';
-      img.width = 26;
-      img.height = 26;
-      img.style.cssText = 'display:block;width:26px;height:26px';
-      const nom = document.createElement('span');
-      nom.textContent = s.nom;
-      a.append(img, nom);
-      etiqueta.parentNode.insertBefore(a, etiqueta);
-    };
     // 20.10.2026: la banda #tribuna es manté a la portada (decisió d'en Rafael).
     // 29.10.2026: la peça d'aquesta banda (i les de les bandes de Veus) ja NO surt també a
     // «Les seccions»: seccions-portada.php reprodueix aquesta regla per excloure-les.
@@ -473,7 +451,6 @@
       } else if (enllacTribuna && format === 'entrevista') {
         enllacTribuna.firstChild.textContent = 'Llegir l’entrevista ';
       }
-      marcaSerie(tribuna, document.querySelector('#tribuna-eyebrow'));
       // Byline: autor · càrrec, amb l'entitat enllaçada si la peça porta org/orgUrl
       // (mateixa lògica que IAPeces.rolAmbEnllac, que la portada no carrega).
       const byline = document.querySelector('#tribuna-byline');
@@ -500,6 +477,20 @@
         } else {
           byline.appendChild(document.createTextNode(tribuna.role));
         }
+      }
+      // Peça d'una sèrie que passa per La tribuna (avui, «Veus de l'ACIA»): el rètol de la
+      // banda és sempre «La tribuna»; la sèrie es diu a sota de l'autor, en clar, i no a
+      // sobre del rètol (28.12.2026, en Rafael: els dos noms se superposaven i el de la
+      // sèrie sortia fosc sobre fosc).
+      const serieTribuna = tribuna.serie && window.IA_SERIES ? window.IA_SERIES[tribuna.serie] : null;
+      if (serieTribuna) {
+        const linia = document.createElement('p');
+        linia.className = 'tribuna-byline tribuna-serie';
+        const aSerie = document.createElement('a');
+        aSerie.href = '.' + serieTribuna.cami;
+        aSerie.textContent = serieTribuna.nom;
+        linia.append('També a la sèrie ', aSerie);
+        byline.insertAdjacentElement('afterend', linia);
       }
       if (tribuna.photo) {
         const img = document.querySelector('#tribuna-img');
