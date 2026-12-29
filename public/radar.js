@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Illes Balears",
+    "category": "IA I SOCIETAT",
+    "date": "29.12.2026",
+    "title": "L'ús de la IA a les empreses balears es duplica i arriba al 30%",
+    "summary": "L'Obsímetre de l'agència IBDigital del Govern balear calcula que el 29,96% de les empreses de les Illes Balears amb deu o més treballadors ja fan servir la IA, encara per sota de la mitjana espanyola del 33,60%.",
+    "detail": "L'Obsímetre és l'informe que mesura cada any com es digitalitzen les empreses de les Illes Balears a partir de l'enquesta de l'Institut Nacional d'Estadística sobre l'ús de les tecnologies a les empreses. Ara l'elabora l'Agència de Digitalització, Ciberseguretat i Telecomunicacions (IBDigital) del Govern balear, i l'edició que s'ha fet pública aquest dimarts dedica bona part de les conclusions a la intel·ligència artificial.\n\nSegons l'informe, l'ús de la IA a les empreses de deu o més treballadors ha passat del 14,20% al 29,96% entre el 2025 i el 2026, gairebé 16 punts més. Tot i això, encara és per sota de la mitjana espanyola, del 33,60%. Les que ja la fan servir l'apliquen sobretot a organitzar la feina administrativa i de gestió (50,89%, davant del 42,35% estatal) i al màrqueting i les vendes (44,48%, davant del 35,54%). La despesa en sistemes d'IA també ha crescut: de 2,94 milions d'euros el 2024 a 8,14 milions el 2025, gairebé el triple. A les microempreses, de menys de deu treballadors, l'ús ha pujat del 12,52% al 17,33%, també per sota de la mitjana estatal (21,36%).\n\nLa xifra confirma que la IA ha deixat de ser cosa de grans companyies en una economia dominada pel turisme i els serveis, i fa pocs dies l'institut d'estadística de les Illes ja apuntava que el 61% dels internautes balears havien fet servir la IA generativa. L'informe també mostra que les empreses de les Illes destaquen en l'ús de les xarxes socials (75,84%) i de la publicitat a internet.\n\nEl mateix document, però, assenyala febleses que poden frenar aquest salt. Només el 9,97% de les empreses té personal especialista en tecnologies de la informació, davant del 15,40% estatal, i aquesta proporció ha baixat respecte a l'any anterior (11,60%). També han retrocedit l'ús de programes de gestió empresarial i l'anàlisi de dades amb personal propi, i les mesures de ciberseguretat (85,19%) queden per sota de la mitjana (91,25%). Que una empresa digui que fa servir la IA no diu amb quina intensitat ni amb quins resultats.",
+    "source": "Canal 4 Diario / IBDigital (Govern de les Illes Balears)",
+    "url": "https://canal4diario.com/illes-balears/2026/12/29/el-uso-de-la-inteligencia-artificial-en-las-empresas-de-las-illes-balears-se-duplica-en-un-ano-y-alcanza-el-30/",
+    "image": "./assets/us-ia-empreses-balears-es-duplica-arriba-30-20261229.jpg",
+    "slug": "us-ia-empreses-balears-es-duplica-arriba-30"
+  },
+  {
     "place": "Catalunya",
     "category": "IA I SOCIETAT",
     "date": "29.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://empreses.ara.cat/innovacio/valeria-ia-catalana-gestio-laboral-contractar-24-7_1_5937550.html",
     "image": "./assets/valeria-barcelona-agent-ia-gestoria-laboral-20261227.jpg",
     "slug": "valeria-barcelona-agent-ia-gestoria-laboral"
-  },
-  {
-    "place": "Barcelona",
-    "category": "IA I SOCIETAT",
-    "date": "26.12.2026",
-    "title": "Un magistrat del TSJC alerta que les demandes massives fetes amb IA col·lapsen els jutjats",
-    "summary": "Ignasi Fernández Senespleda diu que hi ha despatxos capaços de presentar 500 o 600 demandes amb IA, i el Col·legi de l'Advocacia de Barcelona traurà una guia de bones pràctiques el 2027.",
-    "detail": "Els jutjats catalans arrosseguen des de fa anys més feina de la que poden resoldre, i la IA hi afegeix pressió. El 17 de desembre, el Col·legi de l'Advocacia de Barcelona (ICAB) ja alertava d'escrits de 150 pàgines fets amb aquestes eines. Ara és un magistrat qui posa el focus en un altre efecte: la multiplicació de les demandes.\n\nIgnasi Fernández Senespleda, magistrat mercantil de Barcelona i membre de la Sala de Govern del Tribunal Superior de Justícia de Catalunya (TSJC), explica a 3CatInfo que la IA alimenta el que anomena «la indústria de la litigació»: demandes en sèrie per reclamacions petites, com les comissions d'un compte corrent, en què el negoci no és el que recupera el client sinó les costes que paga la part que perd. «El negoci on és? A aconseguir que et tornin 70 euros de comissions o que l'advocat guanyi 3.000 euros?», es pregunta. «Hi donem resposta amb mitjans de principis del segle XXI, enfront de despatxos d'advocats que tenen la capacitat de presentar 500 o 600 demandes amb eines d'IA», afegeix. El magistrat també es queixa d'escrits cada vegada més llargs i farcits de palla, que els jutges han de llegir i contestar. Mentrestant, als jutjats encara no hi ha cap eina d'IA autoritzada oficialment.\n\nLa degana de l'ICAB, Cristina Vallejo, defensa que la IA és necessària si es fa servir bé: com a eina auxiliar, amb programes jurídics especialitzats i no genèrics, i sempre amb revisió humana. El Col·legi ofereix sis eines d'aquest tipus als col·legiats que no en tenen cap al seu despatx i, segons Vallejo, publicarà una guia de bones pràctiques el primer trimestre del 2027. El reportatge recorda dos advocats sancionats per recursos amb jurisprudència inventada: un a Galícia, amb 24 sentències falses, i un altre a les Canàries, amb 48.\n\nEl reportatge no dona cap xifra oficial de quantes demandes es presenten amb IA ni de quant han crescut a Catalunya: el que diu el magistrat és una valoració des del seu jutjat. Reclamar petites quantitats és un dret, i la IA també pot abaratir la defensa de qui no podria pagar hores de feina d'un advocat. La guia de l'ICAB encara no existeix, i no s'ha dit si la Generalitat, que gestiona els mitjans materials de la justícia a Catalunya, prepara cap eina per als jutjats.",
-    "source": "3CatInfo",
-    "url": "https://www.3cat.cat/3catinfo/la-industria-de-la-litigacio-massiva-lefecte-de-la-ia-que-pot-provocar-mes-collapse-als-jutjats/noticia/3447014",
-    "image": "./assets/magistrat-tsjc-demandes-massives-ia-jutjats-20261226.jpg",
-    "slug": "magistrat-tsjc-demandes-massives-ia-jutjats"
   }
 ];
