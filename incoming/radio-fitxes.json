@@ -1,1 +1,25 @@
-{"fitxes": [], "descartats": []}
+{
+  "fitxes": [
+    {
+      "id": "3cat-1302366",
+      "emissora": "Catalunya Ràdio",
+      "programa": "El matí de Catalunya Ràdio",
+      "programa_url": "https://www.3cat.cat/3cat/el-mati-de-catalunya-radio/",
+      "data": "2026-12-29",
+      "durada": "1 h 0 min",
+      "titol": "Carles Sierra i Rafael Vilasanjuan, sobre el pes de la IA en la ciència que ve",
+      "convidats": [
+        {"nom": "Carles Sierra", "rol": "enginyer i director de l'Institut d'Investigació en Intel·ligència Artificial del CSIC"},
+        {"nom": "Rafael Vilasanjuan", "rol": "periodista"},
+        {"nom": "Albert Vinyals", "rol": "expert en psicologia del consum"}
+      ],
+      "resum": "La franja de les deu d'El matí dedica una part a la intel·ligència artificial amb l'investigador Carles Sierra, de l'IIIA-CSIC, i el periodista Rafael Vilasanjuan, que parlen de si la IA marcarà la tendència de la recerca científica el 2027. A la mateixa hora, el programa també tracta el consumisme compulsiu amb el psicòleg del consum Albert Vinyals.",
+      "tema": "ciencia",
+      "url": "https://www.3cat.cat/3cat/el-mati-de-10-a-11-h-magazin-29122026/audio/1302366/",
+      "reproductor": {"tipus": "3cat", "id": "1302366"}
+    }
+  ],
+  "descartats": [
+    {"id": "3cat-1302369", "motiu": "És un tall de 19 minuts de la mateixa franja d'El matí (3cat-1302366), ja recollida amb fitxa pròpia; a més, la descripció curta dona un nom de convidat que no coincideix amb el de la franja sencera."}
+  ]
+}
