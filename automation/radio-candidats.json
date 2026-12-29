@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-29T11:29:09.880Z",
+  "generat": "2026-12-29T13:14:41.362Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -165,7 +165,7 @@
       "nom_web": "Tarragona Ràdio - Notícies, programes i podcasts de Tarragona",
       "icona_web": "https://www.tarragonaradio.cat/wp-content/uploads/2021/02/cropped-cropped-logo-tarragona-radio-1.png",
       "estat": "ok",
-      "audios": 1,
+      "audios": 2,
       "sobre_ia": 0
     },
     {
@@ -177,40 +177,5 @@
       "sobre_ia": 2
     }
   ],
-  "candidats": [
-    {
-      "id": "3cat-1302366",
-      "emissora": "Catalunya Ràdio",
-      "programa": "El matí de Catalunya Ràdio",
-      "programa_url": "https://www.3cat.cat/3cat/el-mati-de-catalunya-radio/",
-      "data": "2026-12-29",
-      "durada": "1 h 0 min",
-      "titol_original": "El matí, de 10 a 11 h (Magazín) - 29/12/2026",
-      "descripcio_original": "Parlem de consumisme compulsiu amb Albert Vinyals, expert en psicologia del consum, i de intel·ligència artificial amb el periodista Rafael Vilasanjuan i Carles Sierra, enginyer i dir. Institut d'Investigació en IA del CSIC.",
-      "descripcio_curta": false,
-      "ia_al_titol": false,
-      "url": "https://www.3cat.cat/3cat/el-mati-de-10-a-11-h-magazin-29122026/audio/1302366/",
-      "reproductor": {
-        "tipus": "3cat",
-        "id": "1302366"
-      }
-    },
-    {
-      "id": "3cat-1302369",
-      "emissora": "Catalunya Ràdio",
-      "programa": "El matí de Catalunya Ràdio",
-      "programa_url": "https://www.3cat.cat/3cat/el-mati-de-catalunya-radio/",
-      "data": "2026-12-29",
-      "durada": "19 min",
-      "titol_original": "La IA marcarà tendència en la ciència el 2027?",
-      "descripcio_original": "En parlem amb el periodista especialitzat en ciència Rafa Vilasanjuan i l'investigador del CSIC Carles Riera.",
-      "descripcio_curta": true,
-      "ia_al_titol": true,
-      "url": "https://www.3cat.cat/3cat/la-ia-marcara-tendencia-en-la-ciencia-el-2027/audio/1302369/",
-      "reproductor": {
-        "tipus": "3cat",
-        "id": "1302369"
-      }
-    }
-  ]
+  "candidats": []
 }
