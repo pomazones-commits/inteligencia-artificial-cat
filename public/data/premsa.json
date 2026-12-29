@@ -1,8 +1,96 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-29T17:21:08.340Z",
+ "actualitzat": "2026-12-29T21:37:37.820Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "cf99d198bde1",
+   "mitja": "Nació Digital",
+   "font": "naciodigital-totes",
+   "icona": "/assets/premsa/nacio-digital.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Aquests són els millors dies per demanar vacances el 2027 i aconseguir fins a 53 dies de descans, segons la IA",
+   "url": "https://naciodigital.cat/viure-be/escapades/aquests-son-els-millors-dies-per-demanar-vacances-el-2027-i-aconseguir-fins-a-53-dies-de-descans-segons-la-ia.html",
+   "publicat": "2026-12-29T19:25:31.000Z"
+  },
+  {
+   "id": "c1fd34cb7ca5",
+   "mitja": "El Nacional",
+   "font": "elnacional-oneconomia",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Musk, Zuckerberg i altres líders de la IA donaran explicacions sobre la seva seguretat al Congrés dels EUA",
+   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/musk-zuckerberg-liders-ia-donaran-explicacions-seguretat-congres-estats-units_1746417_102.html",
+   "publicat": "2026-12-29T19:03:00.000Z"
+  },
+  {
+   "id": "25610fedfb17",
+   "mitja": "El Nacional",
+   "font": "elnacional-oneconomia",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Google revela que dos dels seus models d'IA van patir un ciberatac per Nadal",
+   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/google-revela-dos-seus-models-ia-van-patir-ciberatac-nadal_1746405_102.html",
+   "publicat": "2026-12-29T18:39:08.000Z"
+  },
+  {
+   "id": "eada8177b1fe",
+   "mitja": "Ara",
+   "font": "ara",
+   "icona": "/assets/premsa/ara.svg",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Google admet que li han robat codis de dos models de la seva IA, Gemini",
+   "url": "https://www.ara.cat/economia/tecnologia/google-admet-li-han-robat-codis-models-seva-ia-gemini_25_5956628.html",
+   "publicat": "2026-12-29T18:21:31.000Z"
+  },
+  {
+   "id": "5ca54e6a1367",
+   "mitja": "Regió7",
+   "font": "regio7",
+   "icona": "/assets/premsa/regio7.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "L’any en què la IA ha generat tants problemes com solucions",
+   "url": "https://www.regio7.cat/catalunya-central/2026/12/29/l-any-ia-generat-tants-137918721.html",
+   "publicat": "2026-12-29T18:21:13.000Z"
+  },
+  {
+   "id": "ae7cc7dd3f32",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Google posa límits a la seva pròpia intel·ligència artificial: Gemini planta cara als ciberatacs",
+   "url": "https://www.elnacional.cat/ca/tecnologia/google-posa-limits-seva-propia-intelligencia-artificial-gemini-planta-cara-ciberatacs_1746360_102.html",
+   "publicat": "2026-12-29T18:00:00.000Z"
+  },
+  {
+   "id": "4fd56d2384b6",
+   "mitja": "elDiario.es",
+   "font": "eldiario-tec",
+   "icona": "/assets/premsa/eldiario-es.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Google revela que sufrió un ciberataque los pasados 24 y 25 de diciembre",
+   "url": "https://www.eldiario.es/tecnologia/google-revela-sufrio-ciberataque-pasados-24-25-diciembre_1_13765220.html",
+   "publicat": "2026-12-29T17:46:41.000Z"
+  },
+  {
+   "id": "0604b6751428",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Google anuncia que unos hackers le han robado código de sus modelos más recientes de IA en Navidad",
+   "url": "https://elpais.com/tecnologia/2026-12-29/google-anuncia-que-unos-hackers-le-han-robado-codigo-de-sus-modelos-mas-recientes-de-ia-en-navidad.html",
+   "publicat": "2026-12-29T17:20:33.000Z"
+  },
   {
    "id": "305a41412466",
    "mitja": "Última Hora",
@@ -15,6 +103,17 @@
    "publicat": "2026-12-29T17:02:02.000Z"
   },
   {
+   "id": "2d3dcf5df28b",
+   "mitja": "Última Hora",
+   "font": "ultimahora-totes",
+   "icona": "/assets/premsa/ultima-hora.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "El cartel ganador de las Festes de Sant Antoni abre el debate sobre el uso de la IA",
+   "url": "https://www.ultimahora.es/noticias/part-forana/2026/12/29/2778999/cartel-ganador-festes-sant-antoni-abre-debate-sobre-uso-ia.html",
+   "publicat": "2026-12-29T17:02:00.000Z"
+  },
+  {
    "id": "988475993815",
    "mitja": "El Nacional",
    "font": "elnacional-totes",
@@ -23,18 +122,18 @@
    "ambit": "catala",
    "titol": "Els bancs acceleren els seus sistemes de seguretat enfront dels ciberatacs d'IA",
    "url": "https://www.elnacional.cat/ca/tecnologia/bancs-acceleren-seus-sistemes-seguretat-enfront-ciberatacs-ia_1746351_102.html",
-   "publicat": "2026-12-29T17:01:08.000Z"
+   "publicat": "2026-12-29T17:01:00.000Z"
   },
   {
-   "id": "1da96aa066c5",
+   "id": "3589975ea08a",
    "mitja": "Última Hora",
    "font": "ultimahora-totes",
    "icona": "/assets/premsa/ultima-hora.png",
    "llengua": "es",
    "ambit": "catala",
    "titol": "Google informa del robo de código de dos modelos Gemini en un acceso no autorizado a un entorno de pruebas",
-   "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/29/2778991/google-informa-del-robo-codigo-dos-modelos-gemini-acceso-autorizado-entorno-pruebas.html",
-   "publicat": "2026-12-29T16:46:11.000Z"
+   "url": "https://www.ultimahora.es/noticias/internacional/2026/12/29/2778991/google-informa-del-robo-codigo-dos-modelos-gemini-acceso-autorizado-entorno-pruebas.html",
+   "publicat": "2026-12-29T16:46:00.000Z"
   },
   {
    "id": "9a6a30973ebb",
@@ -114,13 +213,24 @@
    "publicat": "2026-12-29T14:05:04.000Z"
   },
   {
+   "id": "dde10fbd263e",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Del \"acude a urgencias, es un infarto\" al \"no hagas nada, es solo reflujo\": un estudio destapa los peligros de preguntarle a la IA por consejos médicos",
+   "url": "https://www.levante-emv.com/sociedad/2026/12/29/peligro-consejos-medicos-ia-chatgpt-estudio-harvard-137909552.html",
+   "publicat": "2026-12-29T13:13:04.000Z"
+  },
+  {
    "id": "c0a9f9b46bc1",
    "mitja": "El Periódico",
    "font": "elperiodico-totes",
    "icona": "/assets/premsa/el-periodico.png",
    "llengua": "es",
    "ambit": "catala",
-   "titol": "Del \"acude a urgencias, es un infarto\" al \"no hagas nada, es solo reflujo\": un estudio destapa los peligros de preguntarle a la IA por consejos médicos",
+   "titol": "Del \"acude a urgencias, es un infarto\" al \"no hagas nada, es solo reflujo\": Harvard destapa los peligros de pedir consejos médicos a la IA",
    "url": "https://www.elperiodico.com/es/sociedad/20261229/peligro-consejos-medicos-ia-chatgpt-estudio-harvard-137904969",
    "publicat": "2026-12-29T13:00:22.000Z"
   },
@@ -424,6 +534,17 @@
    "publicat": "2026-12-28T13:30:00.000Z"
   },
   {
+   "id": "f4ff2262ce71",
+   "mitja": "El País",
+   "font": "elpais-tec",
+   "icona": "/assets/premsa/el-pais.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Tim Wu, jurista: “Los líderes tecnológicos se equivocaron al creer que ser amigos de Trump haría que el público les quisiera”",
+   "url": "https://elpais.com/tecnologia/2026-12-28/tim-wu-jurista-los-lideres-tecnologicos-se-equivocaron-al-creer-que-ser-amigos-de-trump-haria-que-el-publico-les-quisiera.html",
+   "publicat": "2026-12-28T13:29:43.000Z"
+  },
+  {
    "id": "0cdeea184b48",
    "mitja": "La Vanguardia",
    "font": "lavanguardia-totes",
@@ -705,7 +826,7 @@
   {
    "id": "ef52f947556b",
    "mitja": "El Nacional",
-   "font": "elnacional-totes",
+   "font": "elnacional",
    "icona": "/assets/premsa/el-nacional.webp",
    "llengua": "ca",
    "ambit": "catala",
@@ -1944,118 +2065,6 @@
    "titol": "La Comunidad lanza Modo14, una plataforma con IA para preparar la PAU en los centros públicos ante la huelga",
    "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/23/2775673/comunidad-lanza-modo14-plataforma-para-preparar-pau-centros-publicos-ante-huelga.html",
    "publicat": "2026-12-22T23:01:51.000Z"
-  },
-  {
-   "id": "cb0cfe5f9cc6",
-   "mitja": "À Punt",
-   "font": "apunt",
-   "icona": "/assets/premsa/a-punt.ico",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Anthropic oferix cent milions de dòlars per a provar hipòtesis científiques de la seua IA",
-   "url": "https://www.apuntmedia.es/noticies/societat/anthropic-oferix-cent-milions-dolars-provar-hipotesis-cientifiques-seua-ia_1_1917607.html",
-   "publicat": "2026-12-22T20:41:26.000Z"
-  },
-  {
-   "id": "7e490342dee4",
-   "mitja": "elDiario.es",
-   "font": "eldiario-tec",
-   "icona": "/assets/premsa/eldiario-es.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Por qué este 2026 ha sido el mejor año para Internet",
-   "url": "https://www.eldiario.es/tecnologia/2026-sido-mejor-ano-internet_129_13753281.html",
-   "publicat": "2026-12-22T20:30:23.000Z"
-  },
-  {
-   "id": "f004c2982fcf",
-   "mitja": "Diari de Girona",
-   "font": "diaridegirona",
-   "icona": "/assets/premsa/diari-de-girona.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "La vena vermella de l’era de la IA",
-   "url": "https://www.diaridegirona.cat/opinio/2026/12/22/vena-vermella-l-ia-137766044.html",
-   "publicat": "2026-12-22T19:57:30.000Z"
-  },
-  {
-   "id": "cc1ac4df5cc1",
-   "mitja": "Diario de Mallorca",
-   "font": "diariodemallorca-totes",
-   "icona": "/assets/premsa/diario-de-mallorca.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La nueva IA de OpenAI crea dos juegos en dos semanas y diseña un núcleo de procesador desde cero",
-   "url": "https://www.diariodemallorca.es/vida-y-estilo/tecnologia/2026/12/22/nueva-ia-openai-crea-juegos-137767905.html",
-   "publicat": "2026-12-22T19:46:40.000Z"
-  },
-  {
-   "id": "ca13fb8e9bd0",
-   "mitja": "El Nacional",
-   "font": "elnacional-oneconomia",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Anthropic ofereix 100 milions de dòlars per provar hipòtesis científiques de la seva IA",
-   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/anthropic-ofereix-100-milions-dolars-provar-hipotesis-cientifiques-ia_1744152_102.html",
-   "publicat": "2026-12-22T19:02:33.000Z"
-  },
-  {
-   "id": "9cea2d0b0a53",
-   "mitja": "3CatInfo",
-   "font": "3catinfo",
-   "icona": "/assets/premsa/3catinfo.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Es viralitza una imatge falsa, feta amb IA, de les nenes de Sant Ildefons amb vel",
-   "url": "https://www.3cat.cat/3catinfo/es-viralitza-una-imatge-falsa-feta-amb-ia-de-les-nenes-de-sant-ildefons-amb-vel/noticia/3446728",
-   "publicat": "2026-12-22T18:41:35.000Z",
-   "noticia": "imatge-falsa-ia-infants-sant-ildefons-loteria",
-   "noticiaTitol": "Corre una imatge falsa feta amb IA dels infants de la loteria de Nadal amb vel"
-  },
-  {
-   "id": "a22fefa4b680",
-   "mitja": "Información",
-   "font": "informacion-totes",
-   "icona": "/assets/premsa/informacion.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Tres jóvenes de Elche crean un proyecto con IA capaz de cambiar la vida de las personas ciegas",
-   "url": "https://www.informacion.es/elche/2026/12/22/tres-jovenes-elche-crean-proyecto-137737940.html",
-   "publicat": "2026-12-22T17:51:16.000Z"
-  },
-  {
-   "id": "7bcd3bbd705c",
-   "mitja": "elDiario.es",
-   "font": "eldiario-tec",
-   "icona": "/assets/premsa/eldiario-es.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Anthropic lanza un catálogo de hipótesis de Claude y ofrece 100 millones para que los científicos las prueben",
-   "url": "https://www.eldiario.es/tecnologia/anthropic-lanza-catalogo-hipotesis-claude-ofrece-100-millones-cientificos-prueben_1_13754642.html",
-   "publicat": "2026-12-22T17:44:42.000Z"
-  },
-  {
-   "id": "367ba65682d3",
-   "mitja": "3CatInfo",
-   "font": "3catinfo",
-   "icona": "/assets/premsa/3catinfo.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "El Congrés dels EUA aprova restringir l'exportació de xips d'IA a la Xina en ple escàndol per Nvidia",
-   "url": "https://www.3cat.cat/3catinfo/el-congres-dels-eua-aprova-restringir-lexportacio-de-xips-dia-a-la-xina-en-ple-escandol-per-nvidia/noticia/3446712",
-   "publicat": "2026-12-22T17:31:20.000Z"
-  },
-  {
-   "id": "5c4392b0754f",
-   "mitja": "Información",
-   "font": "informacion-totes",
-   "icona": "/assets/premsa/informacion.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Cuando la transparencia no llega ni por el grifo: consulte a su inteligencia artificial",
-   "url": "https://www.informacion.es/opinion/2026/12/22/transparencia-llega-grifo-consulte-inteligencia-137762961.html",
-   "publicat": "2026-12-22T17:23:58.000Z"
   }
  ]
 }
