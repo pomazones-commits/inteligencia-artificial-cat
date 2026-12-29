@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-29T17:20:06.572Z",
+  "generat": "2026-12-29T17:21:48.900Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -30,9 +30,8 @@
       "font": "3cat",
       "emissora": "Catalunya Ràdio",
       "programa": "El suplement",
-      "estat": "ok",
-      "audios": 60,
-      "sobre_ia": 1
+      "estat": "error",
+      "error": "terminated"
     },
     {
       "font": "3cat",
@@ -135,8 +134,9 @@
       "font": "wordpress",
       "emissora": "RAB Ràdio",
       "programa": "Món Digital",
-      "estat": "error",
-      "error": "fetch failed"
+      "estat": "ok",
+      "audios": 30,
+      "sobre_ia": 2
     },
     {
       "font": "wordpress",
@@ -176,5 +176,27 @@
       "sobre_ia": 2
     }
   ],
-  "candidats": []
+  "candidats": [
+    {
+      "id": "rab-23577",
+      "emissora": "RAB Ràdio",
+      "programa": "Món Digital",
+      "programa_url": "https://rab.cat/",
+      "data": "2026-12-29",
+      "durada": "",
+      "titol_original": "Intel·ligència artificial: la nova batalla pel poder mundial",
+      "descripcio_original": "L’expert argentí Javier Surasky alerta a RAB Ràdio dels riscos de dependència tecnològica, la competència pels recursos naturals i la necessitat d’una governança global de la intel·ligència artificial basada en els drets humans. IA i geopolítica, a debat a RAB Ràdio.Una intel·ligència artificial al servei dels drets humansEl risc d’una nova dependència de l’Amèrica LlatinaL’aigua …",
+      "descripcio_curta": false,
+      "ia_al_titol": true,
+      "url": "https://rab.cat/2026/12/29/javier-surasky-ia-poder-mundial/",
+      "reproductor": {
+        "tipus": "youtube",
+        "id": "2TRzkPshrPY"
+      },
+      "etiquetes_web": [
+        "MÓN",
+        "TECNOLOGIA"
+      ]
+    }
+  ]
 }
