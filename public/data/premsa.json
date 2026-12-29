@@ -1,8 +1,52 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-29T05:16:41.478Z",
+ "actualitzat": "2026-12-29T09:16:47.429Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "5d71ec8320df",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Alerta por los vídeos con IA en los que el tió, Papá Noel o los Reyes envían mensajes a los niños: “Resta un poco la ilusión o la sorpresa”",
+   "url": "https://www.lavanguardia.com/clic/20261229/11718650/alerta-videos-ia-tio-papa-noel-reyes-envian-mensajes-ninos-resta-poco-ilusion-sorpresa-epm.html",
+   "publicat": "2026-12-29T09:07:19.000Z"
+  },
+  {
+   "id": "ac31860b3886",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Menos competencia para NVIDIA y AMD: ¿podría Intel abandonar su nueva generación de GPU para juegos?",
+   "url": "https://www.levante-emv.com/vida-y-estilo/tecnologia/videojuegos/2026/12/29/nvidia-amd-intel-abandonar-nueva-generacion-gpu-juegos-137897644.html",
+   "publicat": "2026-12-29T08:44:22.000Z"
+  },
+  {
+   "id": "76e758c492b6",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Primeros cargos contra Megaspeed por tráfico ilegal de chips de Nvidia",
+   "url": "https://www.lavanguardia.com/economia/20261229/11718592/primeros-cargos-megaspeed-trafico-ilegal-chips-nvidia.html",
+   "publicat": "2026-12-29T08:22:37.000Z"
+  },
+  {
+   "id": "e948d5a0e02f",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Los gigantes tecnológicos chinos encuentran en Intel una alternativa a los chips de inteligencia artificial de Nvidia",
+   "url": "https://www.lavanguardia.com/neo/ia/20261229/11716305/gigantes-tecnologicos-chinos-encuentran-intel-alternativa-chips-inteligencia-artificial-nvidia.html",
+   "publicat": "2026-12-29T06:10:00.000Z"
+  },
   {
    "id": "045effec71d7",
    "mitja": "El Periódico",
@@ -89,7 +133,9 @@
    "ambit": "catala",
    "titol": "L'empresa catalana d'adhesius Stikets factura 11 milions d'euros gràcies a l'ajuda de la IA",
    "url": "https://www.elnacional.cat/oneconomia/ca/empreses/empresa-catalana-adhesius-stikets-factura-11-milions-euros-gracies-ajuda-ia_1745739_102.html",
-   "publicat": "2026-12-29T04:30:00.000Z"
+   "publicat": "2026-12-29T04:30:00.000Z",
+   "noticia": "stikets-preveu-facturar-11-milions-amb-assistents-ia",
+   "noticiaTitol": "L'empresa catalana Stikets preveu facturar 11 milions amb l'ajuda d'assistents d'IA propis"
   },
   {
    "id": "8bcee775b189",
@@ -2012,61 +2058,6 @@
    "titol": "OpenAI ofrece en secreto el acceso a sus modelos más potentes: la IA más peligrosa en venta por cientos de millones de dólares",
    "url": "https://www.lavanguardia.com/neo/ia/20261222/11714660/openai-secreto-acceso-modelos-potentes-ia-peligrosa-venta.html",
    "publicat": "2026-12-22T09:22:54.000Z"
-  },
-  {
-   "id": "c3f84bec90d8",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "El Congreso de Estados Unidos aprueba restricciones al comercio de chips en medio del escándalo de Nvidia",
-   "url": "https://elpais.com/internacional/2026-12-22/el-congreso-de-ee-uu-aprueba-restricciones-al-comercio-de-chips.html",
-   "publicat": "2026-12-22T09:12:54.000Z"
-  },
-  {
-   "id": "fb9721e32baa",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "El Congreso de EEUU indigna a la UE al aprobar nuevos controles a la exportación de chips tras el escándalo de Nvidia",
-   "url": "https://www.elperiodico.com/es/internacional/20261222/congreso-eeuu-aprueba-nuevos-controles-exportacion-chips-caso-nvidia-137736527",
-   "publicat": "2026-12-22T08:23:27.000Z"
-  },
-  {
-   "id": "2ca391bd74db",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Anthropic reabre temores: ya prevé una IA con capacidad de mejora sin intervención humana para mediados de 2027",
-   "url": "https://elpais.com/economia/2026-12-22/anthropic-reabre-temores-ya-preve-una-ia-con-capacidad-de-mejora-sin-intervencion-humana-para-mediados-de-2027.html",
-   "publicat": "2026-12-22T08:13:10.000Z"
-  },
-  {
-   "id": "5635b70ca450",
-   "mitja": "El Mundo",
-   "font": "elmundo-tec",
-   "icona": "/assets/premsa/el-mundo.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Anthropic actualiza sus normas para controlar mejor los grupos de agentes de IA",
-   "url": "https://www.elmundo.es/tecnologia/2026/12/22/6b2a1f5221efa0da5d8b4597.html",
-   "publicat": "2026-12-22T07:12:46.000Z"
-  },
-  {
-   "id": "55bf162edf21",
-   "mitja": "3CatInfo",
-   "font": "3catinfo",
-   "icona": "/assets/premsa/3catinfo.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "OpenAI tanca un model que va acabar escrivint poesia, creant una \"filla\" i organitzant un casament virtual",
-   "url": "https://www.3cat.cat/3catinfo/openai-tanca-un-model-que-va-acabar-escrivint-poesia-creant-una-filla-i-organitzant-un-casament-virtual/noticia/3446429",
-   "publicat": "2026-12-22T06:00:53.000Z"
   }
  ]
 }
