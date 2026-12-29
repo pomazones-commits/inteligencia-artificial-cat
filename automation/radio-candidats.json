@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-29T13:16:09.200Z",
+  "generat": "2026-12-29T17:20:06.572Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -135,9 +135,8 @@
       "font": "wordpress",
       "emissora": "RAB Ràdio",
       "programa": "Món Digital",
-      "estat": "ok",
-      "audios": 29,
-      "sobre_ia": 1
+      "estat": "error",
+      "error": "fetch failed"
     },
     {
       "font": "wordpress",
@@ -155,7 +154,7 @@
       "nom_web": "Ràdio Capital. La ràdio de l'Empordà",
       "icona_web": "https://i0.wp.com/www.radiocapital.cat/wp-content/uploads/2014/09/cropped-logo_tune_in.png?fit=512%2C512&ssl=1",
       "estat": "ok",
-      "audios": 21,
+      "audios": 22,
       "sobre_ia": 0
     },
     {
@@ -177,23 +176,5 @@
       "sobre_ia": 2
     }
   ],
-  "candidats": [
-    {
-      "id": "rtve-17377553",
-      "emissora": "Ràdio 4",
-      "programa": "La tàctica",
-      "programa_url": "https://www.rtve.es/play/audios/la-tactica/",
-      "data": "2026-12-29",
-      "durada": "57 min",
-      "titol_original": "La tele del 2027 i els detectors de la música feta amb IA",
-      "descripcio_original": "L'experta del sector audiovisual Elena Neira ens detalla de quina manera conviuran la televisió lineal amb les plataformes. Analitzem també l'anomenada \"Taxa BBC\" que els pròxims mesos podria ser un pagament universal per tots els ciutadans encara que no la mirin amb l'objectiu de mantenir la cadena pública. També parlem amb l'investigador del Departament d'Enginyeria de la UPF Martín Rocamora sobre l'estudi que han fet amb l'empresa BMAT que alerta que els detectors actual d'IA fallen molt quan les produccions musicals es barregen amb veus humanes.",
-      "descripcio_curta": false,
-      "ia_al_titol": true,
-      "url": "https://www.rtve.es/play/audios/la-tactica/tele-2027-detectors-musica-feta-ia/17377553/",
-      "reproductor": {
-        "tipus": "rtve",
-        "id": "17377553"
-      }
-    }
-  ]
+  "candidats": []
 }
