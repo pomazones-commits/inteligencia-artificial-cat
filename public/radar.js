@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Catalunya",
+    "category": "IA I SOCIETAT",
+    "date": "29.12.2026",
+    "title": "L'empresa catalana Stikets preveu facturar 11 milions amb l'ajuda d'assistents d'IA propis",
+    "summary": "La firma, que ven segells, etiquetes i adhesius personalitzats a una trentena de països, creixerà un 12% el 2026. La seva regla interna: la IA proposa i les persones decideixen.",
+    "detail": "The Stikets Company és una empresa catalana de comerç electrònic que ven productes personalitzats per a famílies: segells, adhesius, etiquetes per a la roba, ampolles, imants i material escolar. Treballa sota comanda: cada encàrrec es fabrica quan arriba, a partir del disseny que el client ha triat al web, de manera que no té estoc de producte acabat. El seu moment fort no és Nadal sinó finals d'estiu, just abans de la tornada a l'escola.\n\nSegons explica a ON ECONOMIA, l'empresa preveu tancar el 2026 amb 11 milions d'euros de vendes, un 12% més que l'any anterior. El 53% de la facturació ja ve de fora, tres punts més que el 2025, i ven a una trentena de països, amb Alemanya, França, Itàlia i Portugal entre els principals mercats. Per sostenir aquest creixement ha muntat un sistema propi d'assistents d'IA especialitzats que donen suport al màrqueting, al catàleg, a l'atenció al client, a l'anàlisi de vendes, a la logística i al seguiment de la producció: busquen dades, preparen continguts i redacten esborranys de respostes als clients.\n\nEl cas interessa perquè és el d'una pime que fa servir la IA en el dia a dia i no com a aparador. La norma de la casa és que la IA proposa i les persones decideixen: qualsevol canvi que suggereixin els assistents en els sistemes de l'empresa l'ha d'aprovar abans algú de l'equip. «La intel·ligència artificial ens ha permès créixer i guanyar agilitat sense perdre la cura per cada comanda i cada família», diu la consellera delegada, Stephanie Marko.\n\nLes xifres són les que dona l'empresa i són una previsió de tancament, no comptes auditats. La informació publicada tampoc no diu quina part del creixement es pot atribuir a la IA, quant ha costat el sistema ni com ha afectat la feina de la plantilla, així que la relació entre els assistents i les vendes és la que en fa la mateixa companyia.",
+    "source": "ON ECONOMIA (El Nacional)",
+    "url": "https://www.elnacional.cat/oneconomia/ca/empreses/empresa-catalana-adhesius-stikets-factura-11-milions-euros-gracies-ajuda-ia_1745739_102.html",
+    "image": "./assets/stikets-preveu-facturar-11-milions-amb-assistents-ia-20261229.jpg",
+    "slug": "stikets-preveu-facturar-11-milions-amb-assistents-ia"
+  },
+  {
     "place": "Illes Balears",
     "category": "IA I SOCIETAT",
     "date": "28.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.3cat.cat/3catinfo/la-industria-de-la-litigacio-massiva-lefecte-de-la-ia-que-pot-provocar-mes-collapse-als-jutjats/noticia/3447014",
     "image": "./assets/magistrat-tsjc-demandes-massives-ia-jutjats-20261226.jpg",
     "slug": "magistrat-tsjc-demandes-massives-ia-jutjats"
-  },
-  {
-    "place": "Barcelona",
-    "category": "IA I SOCIETAT",
-    "date": "26.12.2026",
-    "title": "Àtia Cortés, del BSC, vol que la IA no decideixi mai sola en medicina o justícia",
-    "summary": "La investigadora de l'Institut d'Intel·ligència Artificial del Barcelona Supercomputing Center reclama alfabetització en IA a escoles i feines i defensa preservar el pensament crític i l'empatia.",
-    "detail": "El 2026 ha estat, segons Àtia Cortés, l'any del desplegament massiu de la IA agèntica, els sistemes que no només responen preguntes sinó que executen tasques pel seu compte. Cortés és enginyera informàtica, investigadora de l'Institut d'Intel·ligència Artificial del Barcelona Supercomputing Center (BSC-CNS) i professora universitària, i s'ha especialitzat en l'ètica de la IA. Ho explica en una entrevista de Cristina Sáez publicada a l'Ara el dia de Nadal.\n\nPer a l'investigadora, el repte del 2027 és fer-ne un ús responsable. Això vol dir que la gent ha de saber quan interactua amb una IA i n'ha d'entendre els límits, com els biaixos o les falsificacions audiovisuals. Defensa que la IA ajudi en tasques concretes però que no prengui mai la decisió final, sobretot en àmbits com la medicina, les finances o la justícia. També avisa contra delegar-hi les primeres fases de la feina intel·lectual: «No s'hauria de delegar a la IA la pluja d'idees inicial, la cerca d'informació, el contrast de fonts», diu.\n\nCortés reclama alfabetització en IA i en competències digitals a les escoles i a les feines, i hi afegeix una crida contra el ritme accelerat que imposen aquestes eines: «Cal reivindicar temps, per pensar, per nodrir-nos i poder generar noves idees». Al seu parer, la pregunta de fons és quines característiques humanes volem conservar, i ella n'assenyala dues: el pensament crític i l'empatia. És una de les veus de la recerca catalana que, aquests dies de balanç, insisteixen a posar les persones al centre del debat sobre la IA.\n\nL'entrevista recull opinions i recomanacions, no cap estudi ni projecte nou del BSC, i no concreta com s'haurien d'aplicar aquestes mesures ni qui les hauria d'impulsar. És una mirada personal d'una experta en ètica, que convé llegir com a tal.",
-    "source": "Ara",
-    "url": "https://www.ara.cat/ciencia-medi-ambient/tecnologia/atia-cortes-experta-ia-etica-hem-preservar-caracteristiques-humans-pensament-critic-l-empatia_1_5951405.html",
-    "image": "./assets/atia-cortes-bsc-ia-no-decideixi-sola-20261226.jpg",
-    "slug": "atia-cortes-bsc-ia-no-decideixi-sola"
   }
 ];
