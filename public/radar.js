@@ -1,6 +1,30 @@
 window.IA_RADAR = [
   {
     "place": "Barcelona",
+    "category": "SEGURETAT",
+    "date": "30.12.2026",
+    "title": "Detenen a Barcelona el presumpte autor del ciberatac a la DGT, fet amb IA",
+    "summary": "La Guàrdia Civil l'ha arrestat en un pis de Barcelona i el jutge l'ha enviat a presó provisional. Els investigadors creuen que va fer servir una eina d'atac amb IA per automatitzar la intrusió.",
+    "detail": "La Direcció General de Trànsit (DGT) va informar el 21 de desembre d'un ciberatac que va deixar fora de servei la seu electrònica, l'aplicació miDGT i tràmits com la matriculació de vehicles o els canvis de titularitat. Fonts de la investigació situen l'inici de l'atac el 6 de desembre. La DGT va haver d'allargar els terminis administratius dels tràmits de vehicles, conductors i sancions.\n\nLa Guàrdia Civil va detenir el 29 de desembre, en un domicili de Barcelona, l'home que considera responsable de l'atac, dins de l'operació anomenada Gridlock. En l'escorcoll del pis, els agents van trobar proves que consideren determinants, i aquest dimecres el jutge de guàrdia de Barcelona n'ha ordenat l'ingrés a presó provisional sense fiança. Segons fonts citades per EFE, l'intrús va aprofitar una vulnerabilitat del servei de xat de la DGT per arribar a la xarxa interna i en va treure la base de dades de denúncies de trànsit, en més de cent fitxers comprimits. Hi han col·laborat el Centre Criptològic Nacional (CCN-CERT) i la Fiscalia de Madrid especialitzada en delictes informàtics.\n\nEl que fa singular el cas és que els investigadors hi han trobat indicis que el detingut va fer servir una eina ofensiva d'IA capaç d'automatitzar diverses fases de l'atac i de fer moltes operacions alhora, a una velocitat i un volum que una persona sola no podria assolir. És un exemple concret del que alerten aquests dies agències i empreses de seguretat: la IA abarateix els atacs i permet que una sola persona faci el que abans requeria un equip.\n\nLa investigació continua oberta i no s'ha fet públic el nom del detingut. Els investigadors no descarten que estigui relacionat amb altres atacs recents a administracions públiques o grans empreses, però de moment no n'hi ha cap confirmació, ni s'ha detallat quina eina d'IA va fer servir ni quantes persones tenen dades a la base robada.",
+    "source": "Segre (a partir d'EFE)",
+    "url": "https://www.segre.com/ca/societat/261230/detingut-barcelona-l-autor-ciberatac-dgt-amb-ia_1442066.html",
+    "image": "./assets/detingut-barcelona-ciberatac-dgt-ia-20261230.jpg",
+    "slug": "detingut-barcelona-ciberatac-dgt-ia"
+  },
+  {
+    "place": "Comunitat Valenciana",
+    "category": "IA I SOCIETAT",
+    "date": "30.12.2026",
+    "title": "El Centre Valencià de Ciberseguretat alerta que la IA facilita els atacs a serveis bàsics",
+    "summary": "L'estudi de Talaia conclou que la IA redueix el temps, el cost i els coneixements necessaris per atacar els sistemes que controlen l'electricitat, l'aigua o el transport.",
+    "detail": "Els sistemes que governen processos físics, com la distribució d'electricitat, el subministrament d'aigua o el transport, s'han connectat cada vegada més a internet. Molts funcionen, però, amb tecnologia antiga, dissenyada quan la ciberseguretat no era una prioritat, i això els fa especialment vulnerables.\n\nEl Centre Valencià de Ciberseguretat, Talaia, ha publicat l'estudi «Impacte de la IA en el panorama d'amenaces OT» (les sigles en anglès de tecnologia operacional). Segons el document, en proves fetes en entorns reals i simulats controlats, els agents d'IA van aconseguir els seus objectius amb una intervenció humana mínima i sense que calguessin coneixements avançats de ciberseguretat. El director general de Tecnologies de la Informació i les Comunicacions, Cristóbal Mollà, resumeix que la IA «redueix de manera dràstica el temps, l'esforç i els coneixements» necessaris per atacar, i que alguns models calculen que pot superar més de deu vegades la velocitat d'un atacant humà.\n\nL'informe recomana fer servir també la IA per detectar aviat els comportaments anòmals, reforçar la formació dels professionals, mantenir al dia els procediments de seguretat i fixar quins usos de la IA es permeten dins de cada organització i quina informació s'hi pot compartir, sempre amb supervisió humana, perquè aquestes eines també s'equivoquen.\n\nLa nota no detalla quants sistemes de la Comunitat Valenciana es van provar ni en quines condicions, i les xifres de velocitat i d'eficiència provenen d'estimacions de models citats a l'estudi, no de mesures pròpies publicades.",
+    "source": "VilaWeb (a partir d'EFE)",
+    "url": "https://www.vilaweb.cat/noticies/estudi-centre-valencia-ciberseguretat-alerta-risc-creixent-atacs-infrastructura-critica-intelligencia-artificial",
+    "image": "./assets/talaia-estudi-ia-atacs-sistemes-industrials-20261230.jpg",
+    "slug": "talaia-estudi-ia-atacs-sistemes-industrials"
+  },
+  {
+    "place": "Barcelona",
     "category": "IA I SOCIETAT",
     "date": "30.12.2026",
     "title": "ACTUALITZACIÓ: La candidatura de la gigafactoria d'IA de Móra la Nova ja és a Brussel·les",
@@ -70,29 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.viaempresa.cat/innovacio/govern-ha-destinat-135-milions-durant-2026-projectes-empresarials-sobre-ia_2245526_102.html",
     "image": "./assets/govern-dobla-ajuts-empreses-ia-13-milions-20261228.jpg",
     "slug": "govern-dobla-ajuts-empreses-ia-13-milions"
-  },
-  {
-    "place": "València",
-    "category": "IA I SOCIETAT",
-    "date": "27.12.2026",
-    "title": "Una IA de la UPV millora les ressonàncies del cervell sense inventar-se l'anatomia",
-    "summary": "Investigadors de l'Institut ITACA de la Universitat Politècnica de València han creat Cahal, una eina que afina les ressonàncies de baixa resolució i, en una prova, ajuda a distingir molt millor l'Alzheimer.",
-    "detail": "Moltes ressonàncies magnètiques del cervell que es fan als hospitals tenen poca resolució: són ràpides i serveixen per al diagnòstic del dia a dia, però perden detalls que serien útils per mesurar estructures petites o lesions. Hi ha eines d'IA que intenten afinar aquestes imatges, però el risc és que s'inventin el que no hi ha.\n\nEl Laboratori d'Anàlisi d'Imatge Mèdica (MIA-LAB) de l'Institut ITACA de la Universitat Politècnica de València ha presentat Cahal, una eina que augmenta la resolució de les ressonàncies clíniques i en recupera detalls anatòmics procurant no alterar l'anatomia original. El treball, signat per Sergio Morell, Ángela González i José Vicente Manjón amb un equip internacional, s'ha publicat a la revista Medical Image Analysis. En imatges de persones amb Alzheimer, la capacitat de distingir-les de les sanes (mesurada amb l'índex AUC) va passar de 0,66 amb la imatge de baixa resolució a 0,93 amb Cahal, a prop del 0,96 de les imatges originals d'alta resolució. També va conservar millor el volum de l'hipocamp i va delimitar millor les lesions de l'esclerosi múltiple.\n\nL'equip va comprovar a més que algunes eines d'IA semblants poden modificar estructures del cervell o fer desaparèixer lesions reals, un error greu en un context clínic. Cahal processa una ressonància en uns 1,5 segons, davant dels 30 d'una altra tecnologia provada. Està previst integrar-la a volBrain, la plataforma internacional d'anàlisi cerebral que desenvolupen l'ITACA-UPV, el CNRS i la Universitat de Bordeus.\n\nEls mateixos autors avisen que cal validar-la més abans de fer-la servir de manera general als hospitals. La informació prové de la nota difosa per l'agència Europa Press, que no indica l'identificador (DOI) de l'article ni el nombre de pacients de les proves, de manera que les xifres s'han de llegir com a resultats de recerca, no com a rendiment clínic. El projecte, ClinicBrain, el finança el Ministeri de Ciència i Innovació.",
-    "source": "Europa Press (Última Hora)",
-    "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/27/2777563/investigadores-upv-desarrollan-tecnologia-que-mejora-calidad-resonancias-cerebrales.html",
-    "image": "./assets/upv-cahal-ia-millora-ressonancies-cerebrals-20261227.jpg",
-    "slug": "upv-cahal-ia-millora-ressonancies-cerebrals"
-  },
-  {
-    "place": "Castelló",
-    "category": "IA I SOCIETAT",
-    "date": "27.12.2026",
-    "title": "Una empresa de Castelló ajuda amb IA els policies locals a fer la paperassa",
-    "summary": "Chatpol, creada per un inspector en excedència, ja treballa amb una trentena d'administracions, com Dénia, Altea i Monòver, i diu que redueix un 80% el temps dels tràmits.",
-    "detail": "La policia local ha d'aplicar normes de molts àmbits, del trànsit a l'urbanisme i la convivència, i cada actuació deixa una gran quantitat de documents. En un poble petit, un atestat demana el mateix procediment que en una gran ciutat, però treure una patrulla del carrer perquè l'emplení hi té conseqüències més grans. És el problema que vol resoldre Chatpol, una empresa emergent amb seu a Castelló.\n\nL'empresa la va fundar el setembre del 2025 Iván Felipe Peris, inspector de la Policia Local en excedència, i té un equip de cinc persones. Ha passat pels programes d'acceleració de Lanzadera i, segons explica al diari Información, ja treballa amb més d'una trentena d'administracions, entre les quals els ajuntaments de Dénia, Altea, Monòver i Sant Miquel de Salines, a més d'oferir formació a consistoris més grans com el d'Elx. L'eina és un assistent que només respon a partir de la normativa i els documents que s'hi han carregat, ajuda a consultar dubtes jurídics, permet dictar àudios que es converteixen en informes amb plantilles i admet imatges. Peris assegura que redueix «prop d'un 80%» el temps dedicat a la paperassa i insisteix que «hi ha d'haver supervisió humana: no parlem d'automatització».\n\nÉs un cas d'ús d'IA a l'administració local amb un objectiu molt concret: alliberar temps dels agents perquè en passin més al carrer. També apunta a un mercat on hi ha molt marge, perquè, segons el fundador, més del 70% de les plantilles no estan preparades per a aquesta tecnologia o no tenen els equips adequats, i alguns ajuntaments petits ho estan més que els mitjans o grans.\n\nLa reducció del 80% del temps és una xifra de l'empresa, sense cap avaluació independent, i no es detalla quins serveis té contractats cada ajuntament. Fer servir IA en informes policials obliga a vigilar molt la protecció de dades i els errors: l'empresa diu que compleix l'Esquema Nacional de Seguretat i que treballa amb servidors certificats de Google Cloud, però un informe policial mal redactat pot tenir conseqüències jurídiques, i la responsabilitat continua sent de l'agent que el signa.",
-    "source": "Información",
-    "url": "https://www.informacion.es/economia/2026/12/27/chatpol-ia-quiere-poner-mas-policias-calle-137836001.html",
-    "image": "./assets/chatpol-castello-ia-policies-locals-20261227.jpg",
-    "slug": "chatpol-castello-ia-policies-locals"
   }
 ];
