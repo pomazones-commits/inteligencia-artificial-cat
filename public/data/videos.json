@@ -1,6 +1,6 @@
 {
  "nota": "GENERAT per automation/scripts/recull-videos.mjs (workflow videos.yml). No l'editis a mà: per treure un vídeo, posa'n l'identificador a \"exclou\" d'automation/video-channels.json.",
- "actualitzat": "2026-12-30T17:21:49.078Z",
+ "actualitzat": "2026-12-30T18:42:59.325Z",
  "canals": 19,
  "videos": [
   {
@@ -58,6 +58,22 @@
    "noticia": "detingut-barcelona-ciberatac-dgt-ia",
    "noticiaTitol": "Detenen a Barcelona el presumpte autor del ciberatac a la DGT, fet amb IA",
    "resum": "Vídeo oficial de la Guàrdia Civil sobre la detenció a Barcelona del presumpte autor del ciberatac que va deixar fora de servei els serveis electrònics de la DGT, amb imatges de l'operació."
+  },
+  {
+   "id": "qfPmfFQisBk",
+   "titol": "Is OpenAI ready to go public? | The 8:30",
+   "canal": "Yahoo Finance",
+   "canalId": "UCEAZeUIeJs0IjQiqTCdVSIg",
+   "canalUrl": "https://www.youtube.com/@YahooFinance",
+   "grup": "relacionat",
+   "categoria": "altres",
+   "idioma": "en",
+   "publicat": "2026-12-29T17:21:49.078Z",
+   "descripcio": "OpenAI is reported to be aiming to list its shares in 2027. Our host and two guests look at the weekend report on Sam Altman's ...",
+   "miniatura": "/assets/videos/qfPmfFQisBk.jpg",
+   "noticia": "openai-prioritza-ingressos-abans-borsa",
+   "noticiaTitol": "OpenAI vol dedicar més capacitat de càlcul a feines que facturin abans de sortir a borsa",
+   "resum": "Programa de Yahoo Finance en què el presentador i dos convidats analitzen si OpenAI està preparada per sortir a borsa, amb l'objectiu de cotitzar el 2027 que s'ha publicat aquests dies. Serveix de context sobre la pressió per fer créixer els ingressos abans de la sortida a borsa."
   },
   {
    "id": "imCBoSlRSD4",
@@ -2313,30 +2329,6 @@
    "miniatura": "/assets/videos/-bVgfKB3t-g.jpg"
   },
   {
-   "id": "q3b7xJ_6svY",
-   "titol": "How coding agents like Codex are expanding Netlify’s audience",
-   "canal": "OpenAI",
-   "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
-   "grup": "empreses",
-   "categoria": "programacio",
-   "idioma": "en",
-   "publicat": "2026-12-09T18:10:59.000Z",
-   "descripcio": "Thanks to Codex and other coding agents, Netlify is onboarding an average of 95,000 new users a day. Netlify helps people publish apps on the web and keep improving them once they’re live. Co-founder and CEO Matt Biilmann says coding agents have expanded Netlify’s potential audience from 17 million ",
-   "miniatura": "/assets/videos/q3b7xJ_6svY.jpg"
-  },
-  {
-   "id": "wPoXRWqbUe4",
-   "titol": "How to Use AI to Accelerate Quantum Computing",
-   "canal": "NVIDIA",
-   "canalId": "UCHuiy8bXnmK5nisYHUd1J5g",
-   "grup": "empreses",
-   "categoria": "altres",
-   "idioma": "en",
-   "publicat": "2026-12-09T17:30:50.000Z",
-   "descripcio": "Get the latest on NVIDIA quantum computing and the broader quantum ecosystem. This GTC Washington, D.C. Spotlight Session looks at progress in quantum error correction and what it will take to move toward fault-tolerant quantum computing. Watch more GTC Washington, D.C. talks: https://www.nvidia.com",
-   "miniatura": "/assets/videos/wPoXRWqbUe4.jpg"
-  },
-  {
    "id": "azJtSOwW-cU",
    "titol": "Muse, el nou assistent personal d'IA, de Meta",
    "canal": "3CatInfo",
@@ -4223,22 +4215,6 @@
    "noticia": "ia-olors-propietats-moleculars-barreja",
    "noticiaTitol": "Una IA mostra que cada olor depèn d'una barreja diferent de propietats de la molècula",
    "resum": "Conferència TED del biofísic Luca Turin sobre la ciència de l'olor, en què defensa que el nas detecta les vibracions de les molècules i no només la seva forma. És en anglès."
-  },
-  {
-   "id": "qfPmfFQisBk",
-   "titol": "Is OpenAI ready to go public? | The 8:30",
-   "canal": "Yahoo Finance",
-   "canalId": "UCEAZeUIeJs0IjQiqTCdVSIg",
-   "canalUrl": "https://www.youtube.com/@YahooFinance",
-   "grup": "relacionat",
-   "categoria": "altres",
-   "idioma": "en",
-   "publicat": "2026-12-29T17:21:49.078Z",
-   "descripcio": "OpenAI is reported to be aiming to list its shares in 2027. Our host and two guests look at the weekend report on Sam Altman's ...",
-   "miniatura": "/assets/videos/qfPmfFQisBk.jpg",
-   "noticia": "openai-prioritza-ingressos-abans-borsa",
-   "noticiaTitol": "OpenAI vol dedicar més capacitat de càlcul a feines que facturin abans de sortir a borsa",
-   "resum": "Programa de Yahoo Finance en què el presentador i dos convidats analitzen si OpenAI està preparada per sortir a borsa, amb l'objectiu de cotitzar el 2027 que s'ha publicat aquests dies. Serveix de context sobre la pressió per fer créixer els ingressos abans de la sortida a borsa."
   }
  ]
 }
