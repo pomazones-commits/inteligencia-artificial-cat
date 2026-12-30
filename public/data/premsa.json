@@ -1,8 +1,107 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-29T21:37:37.820Z",
+ "actualitzat": "2026-12-30T05:17:15.180Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "413d968bdfbc",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La bola de cristal con IA",
+   "url": "https://www.lavanguardia.com/dinero/20261230/11719023/bola-cristal-ia.html",
+   "publicat": "2026-12-30T05:00:00.000Z"
+  },
+  {
+   "id": "6117fc7b0b34",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "‘IA’ y ‘Rodalies’, palabras del 2026 de ‘La Vanguardia’",
+   "url": "https://www.lavanguardia.com/cultura/20261230/11718425/ia-rodalies-palabras-2026-vanguardia.html",
+   "publicat": "2026-12-30T05:00:00.000Z"
+  },
+  {
+   "id": "9507a983af3e",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Ciberataques, burbuja de la IA o crisis climáticas: por dónde pueden venir los sobresaltos para el inversor en 2027",
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-30/ciberataques-burbuja-de-la-ia-o-crisis-climaticas-por-donde-pueden-venir-los-sobresaltos-para-el-inversor-en-2027.html",
+   "publicat": "2026-12-30T04:30:01.000Z"
+  },
+  {
+   "id": "b8e57595e9f8",
+   "mitja": "El País",
+   "font": "elpais-tec",
+   "icona": "/assets/premsa/el-pais.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "¿Por qué la batería del móvil dura cada vez menos si los teléfonos son más inteligentes?",
+   "url": "https://elpais.com/tecnologia/2026-12-30/por-que-la-bateria-del-movil-dura-cada-vez-menos-si-los-telefonos-son-mas-inteligentes.html",
+   "publicat": "2026-12-30T04:30:01.000Z"
+  },
+  {
+   "id": "d751c7074c97",
+   "mitja": "El Nacional",
+   "font": "elnacional-oneconomia",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "El preu de ser més productius amb la IA",
+   "url": "https://www.elnacional.cat/oneconomia/ca/opinio/preu-ser-mes-productius-ia-cristina-montanola_1746030_102.html",
+   "publicat": "2026-12-30T04:30:00.000Z"
+  },
+  {
+   "id": "1d0f5407ce4f",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "La crisis de Cuba reabre la incertidumbre sobre Taiwán, gran centro global de fabricación de chips para la IA",
+   "url": "https://elpais.com/economia/2026-12-30/la-crisis-de-cuba-reabre-la-incertidumbre-sobre-taiwan-gran-centro-global-de-fabricacion-de-chips-para-la-ia.html",
+   "publicat": "2026-12-30T04:15:00.000Z"
+  },
+  {
+   "id": "1133995dbfdf",
+   "mitja": "Diari de Tarragona",
+   "font": "diaridetarragona",
+   "icona": "/assets/premsa/diari-de-tarragona.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La gigafactoría de IA de Móra la Nova crea seis nuevas empresas para preparar su puesta en marcha",
+   "url": "https://www.diaridetarragona.com/economia/279179/gigafactoria-ia-mora-nova-crea-seis-nuevas-empresas-preparar-puesta-marcha.html",
+   "publicat": "2026-12-30T04:00:00.000Z"
+  },
+  {
+   "id": "7a829f848e4e",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La inteligencia artificial ingresa en el hospital",
+   "url": "https://www.lavanguardia.com/dinero/20261230/11717330/inteligencia-artificial-ingresa-hospital.html",
+   "publicat": "2026-12-30T01:00:00.000Z"
+  },
+  {
+   "id": "d08fa3f0169d",
+   "mitja": "Información",
+   "font": "informacion-totes",
+   "icona": "/assets/premsa/informacion.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "España presenta formalmente su candidatura para albergar la Gigafactoría de IA",
+   "url": "https://www.informacion.es/economia/2026/12/30/espana-presenta-formalmente-candidatura-albergar-137923372.html",
+   "publicat": "2026-12-29T23:15:47.000Z"
+  },
   {
    "id": "cf99d198bde1",
    "mitja": "Nació Digital",
@@ -1955,116 +2054,6 @@
    "titol": "El obispo Munilla denuncia una estafa que utiliza vídeos manipulados con IA para pedir donativos en su nombre",
    "url": "https://www.informacion.es/alicante/2026/12/23/obispo-munilla-denuncia-estafa-ia-137772642.html",
    "publicat": "2026-12-23T06:48:52.000Z"
-  },
-  {
-   "id": "186e69477e78",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Guerra púnica en la IA ('Anthropic delenda est')",
-   "url": "https://www.lavanguardia.com/vida/20261223/11715229/guerra-punica-ia-anthropic-delenda-est.html",
-   "publicat": "2026-12-23T05:00:00.000Z"
-  },
-  {
-   "id": "dd86d5dabfe6",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Llega Santa Claude: regalos elegidos y comprados totalmente por agentes de IA",
-   "url": "https://www.lavanguardia.com/neo/sociedad-neo/20261223/11711114/llega-santa-claude-regalos-elegidos-comprados-totalmente-agentes-ia.html",
-   "publicat": "2026-12-23T05:00:00.000Z"
-  },
-  {
-   "id": "dfc854c55879",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "De reaccionar ante un robo a intentar anticiparse: así está cambiando la IA los sistemas de seguridad",
-   "url": "https://www.lavanguardia.com/empresas-de-vanguardia/historias-de-exito/20261223/11693199/reaccionar-robo-intentar-anticiparse-asi-esta-cambiando-ia-sistemas-seguridad.html",
-   "publicat": "2026-12-23T05:00:00.000Z"
-  },
-  {
-   "id": "69d7b548cab1",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Lecciones europeas de las ‘nudify apps’: el ‘caso Grok’",
-   "url": "https://cincodias.elpais.com/opinion/2026-12-23/lecciones-europeas-de-las-nudify-apps-el-caso-grok.html",
-   "publicat": "2026-12-23T04:40:00.000Z"
-  },
-  {
-   "id": "f69ba644882d",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Renovables para una IA industrial en España: la propuesta ZAR-IA",
-   "url": "https://cincodias.elpais.com/opinion/2026-12-23/renovables-para-una-ia-industrial-en-espana-la-propuesta-zar-ia.html",
-   "publicat": "2026-12-23T04:40:00.000Z"
-  },
-  {
-   "id": "75952006d013",
-   "mitja": "El País",
-   "font": "elpais-tec",
-   "icona": "/assets/premsa/el-pais.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "¿Quién quiere tantos datos personales? La oleada de ciberataques provoca peligros aún desconocidos: “Vienen unos años de salvaje Oeste”",
-   "url": "https://elpais.com/tecnologia/2026-12-23/quien-quiere-tantos-datos-personales-la-oleada-de-ciberataques-provoca-peligros-aun-desconocidos-vienen-unos-anos-de-salvaje-oeste.html",
-   "publicat": "2026-12-23T04:30:01.000Z"
-  },
-  {
-   "id": "9894f3e08475",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "El Congreso de EE UU abre una guerra con China por los chips para inteligencia artificial",
-   "url": "https://elpais.com/us/2026-12-23/el-congreso-de-ee-uu-abre-una-guerra-con-china-por-los-chips-para-inteligencia-artificial.html",
-   "publicat": "2026-12-23T04:30:01.000Z"
-  },
-  {
-   "id": "5807f3d2b524",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Una educación sin adaptar es el principal freno del talento, y no la IA",
-   "url": "https://www.ultimahora.es/noticias/local/2026/12/23/2775429/educacion-adaptar-principal-freno-del-talento-ia.html",
-   "publicat": "2026-12-23T03:48:01.000Z"
-  },
-  {
-   "id": "c312e4efdace",
-   "mitja": "El Mundo",
-   "font": "elmundo-tec",
-   "icona": "/assets/premsa/el-mundo.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Una auditoría revela que los agentes de IA de Anthropic son capaces de eludir la supervisión humana",
-   "url": "https://www.elmundo.es/tecnologia/innovacion/2026/12/23/6b2b2f6621efa0a01a8b456d.html",
-   "publicat": "2026-12-23T02:19:06.000Z"
-  },
-  {
-   "id": "0dd71054ec93",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La Comunidad lanza Modo14, una plataforma con IA para preparar la PAU en los centros públicos ante la huelga",
-   "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/23/2775673/comunidad-lanza-modo14-plataforma-para-preparar-pau-centros-publicos-ante-huelga.html",
-   "publicat": "2026-12-22T23:01:51.000Z"
   }
  ]
 }
