@@ -1,8 +1,162 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-30T05:17:15.180Z",
+ "actualitzat": "2026-12-30T09:12:47.711Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "6400d77bb5c7",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "El \"GTA de Barcelona\" ja és real: un desenvolupador recrea tota la ciutat en 3D amb IA i hi pots jugar de fran",
+   "url": "https://www.elnacional.cat/ca/tecnologia/gta-barcelona-ja-es-realitat-desenvolupador-recrea-ciutat-en-3d-ia-hi-pots-jugar-franc_1746522_102.html",
+   "publicat": "2026-12-30T09:00:00.000Z"
+  },
+  {
+   "id": "4fa033009a5e",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "España presenta ante la UE la candidatura para la gigafactoría de IA en Móra la Nova",
+   "url": "https://www.lavanguardia.com/economia/20261230/11719044/espana-ue-candidatura-gigafactoria-mora-la-nova.html",
+   "publicat": "2026-12-30T08:55:31.000Z"
+  },
+  {
+   "id": "575c983ed224",
+   "mitja": "El Mundo",
+   "font": "elmundo-tec",
+   "icona": "/assets/premsa/el-mundo.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Google reporta un robo de código de su IA Gemini 4 en Nochebuena y el día de Navidad",
+   "url": "https://www.elmundo.es/tecnologia/2026/12/30/6b34c525e4d4d8b4328b4592.html",
+   "publicat": "2026-12-30T08:47:36.000Z"
+  },
+  {
+   "id": "c59b9f1a9e26",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Una IA autónoma conduce con éxito un vehículo en 30.000 viajes simulados y gana un premio en innovación",
+   "url": "https://www.levante-emv.com/tendencias21/2026/12/30/ia-autonoma-conduce-exito-vehiculo-137926504.html",
+   "publicat": "2026-12-30T08:40:58.000Z"
+  },
+  {
+   "id": "753a57de2ede",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "El Govern reivindica la \"solidez\" de la candidatura de la gigafactoría de IA en Móra la Nova y defiende su sostenibilidad ambiental",
+   "url": "https://www.elperiodico.com/es/politica/20261230/govern-reivindica-solidez-candidatura-gigafactoria-inteligencia-artificial-mora-la-nova-sostenibilidad-ambiental-137916365",
+   "publicat": "2026-12-30T08:31:06.000Z"
+  },
+  {
+   "id": "7b33701d1425",
+   "mitja": "VilaWeb",
+   "font": "vilaweb",
+   "icona": "/assets/premsa/vilaweb.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Móra la Nova presenta la candidatura per acollir una gigafactoria europea d’intel·ligència artificial",
+   "url": "https://www.vilaweb.cat/noticies/mora-nova-candidatura-gigafactoria-ia",
+   "publicat": "2026-12-30T08:22:43.000Z"
+  },
+  {
+   "id": "45cabd24a45a",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Las Bolsas desafían las dudas sobre la IA antes de despedir el año",
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-30/la-bolsa-y-el-ibex-35.html",
+   "publicat": "2026-12-30T08:07:17.000Z"
+  },
+  {
+   "id": "b783757d3cdf",
+   "mitja": "El Nacional",
+   "font": "elnacional-oneconomia",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "La candidatura de Móra la Nova formalitza el seu desig d'acollir la gigafactoria d'IA",
+   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/candidatura-mora-nova-formalitza-seu-desig-acollir-gigafactoria-ia_1746516_102.html",
+   "publicat": "2026-12-30T08:01:00.000Z"
+  },
+  {
+   "id": "dccbd860f99a",
+   "mitja": "Diari de Tarragona",
+   "font": "diaridetarragona",
+   "icona": "/assets/premsa/diari-de-tarragona.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "España presenta su candidatura para que Móra la Nova tenga una de las gigafactorías de IA en Europa",
+   "url": "https://www.diaridetarragona.com/economia/279180/espana-presenta-candidatura-mora-nova-acoja-gigafactorias-ia-europa.html",
+   "publicat": "2026-12-30T07:50:28.000Z"
+  },
+  {
+   "id": "f568f325f87c",
+   "mitja": "Ara",
+   "font": "ara",
+   "icona": "/assets/premsa/ara.svg",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Espanya presenta la candidatura per a la gigafactoria d’IA de Móra la Nova",
+   "url": "https://www.ara.cat/economia/tecnologia/espanya-presenta-candidatura-gigafactoria-d-ia-mora-nova_1_5956941.html",
+   "publicat": "2026-12-30T07:37:07.000Z"
+  },
+  {
+   "id": "d40e556174ee",
+   "mitja": "Regió7",
+   "font": "regio7",
+   "icona": "/assets/premsa/regio7.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Google admet un ciberatac per Nadal i el robatori de codis de la seva IA Gemini",
+   "url": "https://www.regio7.cat/economia/2026/12/30/google-admet-ciberatac-per-nadal-137925370.html",
+   "publicat": "2026-12-30T07:10:26.000Z"
+  },
+  {
+   "id": "a38bdf9caf4f",
+   "mitja": "3CatInfo",
+   "font": "3catinfo",
+   "icona": "/assets/premsa/3catinfo.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Es presenta oficialment la candidatura de Móra la Nova per acollir una gigafactoria d'IA",
+   "url": "https://www.3cat.cat/3catinfo/es-presenta-oficialment-la-candidatura-de-mora-la-nova-per-acollir-una-gigafactoria-dia/noticia/3447426",
+   "publicat": "2026-12-30T06:56:25.000Z"
+  },
+  {
+   "id": "cbc09e2172ef",
+   "mitja": "Ara Balears",
+   "font": "arabalears",
+   "icona": "/assets/premsa/ara-balears.svg",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Conte de Nad(IA)l",
+   "url": "https://www.arabalears.cat/opinio/conte-nad-ia-l-miquel-angel-maria_129_5952778.html",
+   "publicat": "2026-12-30T06:45:51.000Z"
+  },
+  {
+   "id": "b33dca2c5cd6",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "\"Con la entrada de la IA, conviene salvar el oficio aprendido por el camino\"",
+   "url": "https://www.elperiodico.com/es/entre-todos/participacion/entrada-ia-salvar-oficio-soledad-barbero-carta-lector-137882590",
+   "publicat": "2026-12-30T05:45:23.000Z"
+  },
   {
    "id": "413d968bdfbc",
    "mitja": "La Vanguardia",
@@ -98,7 +252,7 @@
    "icona": "/assets/premsa/informacion.png",
    "llengua": "es",
    "ambit": "catala",
-   "titol": "España presenta formalmente su candidatura para albergar la Gigafactoría de IA",
+   "titol": "España formaliza su candidatura para liderar la transformación de la IA con la gigafactoría en Móra la Nova",
    "url": "https://www.informacion.es/economia/2026/12/30/espana-presenta-formalmente-candidatura-albergar-137923372.html",
    "publicat": "2026-12-29T23:15:47.000Z"
   },
@@ -133,7 +287,7 @@
    "ambit": "catala",
    "titol": "Google revela que dos dels seus models d'IA van patir un ciberatac per Nadal",
    "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/google-revela-dos-seus-models-ia-van-patir-ciberatac-nadal_1746405_102.html",
-   "publicat": "2026-12-29T18:39:08.000Z"
+   "publicat": "2026-12-29T18:39:00.000Z"
   },
   {
    "id": "eada8177b1fe",
@@ -343,6 +497,17 @@
    "titol": "WhatsApp es protegeix amb xifratge postquàntic davant l'amenaça de la IA",
    "url": "https://www.3cat.cat/3catinfo/whatsapp-es-protegeix-amb-xifratge-postquantic-davant-lamenaca-de-la-ia/noticia/3447409",
    "publicat": "2026-12-29T12:59:35.000Z"
+  },
+  {
+   "id": "4aa7bd293d47",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "José Viña, experto en longevidad: “La IA nos va a ayudar mucho si se usa con sabiduría”",
+   "url": "https://www.lavanguardia.com/vivo/longevity/20261229/11718837/jose-vina-experto-longevidad-inteligencia-artificial-ayudar-sabiduria-brl.html",
+   "publicat": "2026-12-29T12:18:44.000Z"
   },
   {
    "id": "f3741c81537b",
@@ -1999,61 +2164,6 @@
    "titol": "El obispo Munilla denuncia que una web fraudulenta usa su imagen manipulada con IA para pedir donaciones",
    "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/23/2775755/obispo-munilla-denuncia-una-web-fraudulenta-usa-imagen-manipulada-para-pedir-donaciones.html",
    "publicat": "2026-12-23T09:41:52.000Z"
-  },
-  {
-   "id": "d5ccfc6fe13a",
-   "mitja": "El Nacional",
-   "font": "elnacional",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "El rival més estrany de Siri es diu Jarvis: una funda per a l'iPhone amb IA que usa les teves apps",
-   "url": "https://www.elnacional.cat/ca/tecnologia/rival-mes-estrany-siri-es-diu-jarvis-funda-iphone-ia-promet-fer-servir-teves-aplicacions-tu_1744233_102.html",
-   "publicat": "2026-12-23T09:00:00.000Z"
-  },
-  {
-   "id": "faf66ef36be5",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Jensen Huang, CEO de Nvidia: “Vamos a construir una de las mayores empresas del mundo por ingresos”",
-   "url": "https://elpais.com/economia/2026-12-23/jensen-huang-ceo-de-nvidia-vamos-a-construir-una-de-las-mayores-empresas-del-mundo-por-ingresos.html",
-   "publicat": "2026-12-23T08:53:19.000Z"
-  },
-  {
-   "id": "e3e86abdd5d4",
-   "mitja": "Levante-EMV",
-   "font": "levante-totes",
-   "icona": "/assets/premsa/levante-emv.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Desarrollan agentes de IA para perseguir y atrapar a ciberdelincuentes",
-   "url": "https://www.levante-emv.com/tendencias21/2026/12/23/desarrollan-agentes-ia-perseguir-atrapar-137775231.html",
-   "publicat": "2026-12-23T08:40:12.000Z"
-  },
-  {
-   "id": "872f3bb5eb64",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Estados Unidos encuentra chips de Nvidia en drones de guerra de Irán",
-   "url": "https://www.elperiodico.com/es/internacional/20261223/estados-unidos-encuentra-chips-nvidia-drones-guerra-iran-contrabando-137774260",
-   "publicat": "2026-12-23T08:16:32.000Z"
-  },
-  {
-   "id": "5bdcd3822556",
-   "mitja": "Información",
-   "font": "informacion-totes",
-   "icona": "/assets/premsa/informacion.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "El obispo Munilla denuncia una estafa que utiliza vídeos manipulados con IA para pedir donativos en su nombre",
-   "url": "https://www.informacion.es/alicante/2026/12/23/obispo-munilla-denuncia-estafa-ia-137772642.html",
-   "publicat": "2026-12-23T06:48:52.000Z"
   }
  ]
 }
