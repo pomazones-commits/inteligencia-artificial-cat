@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-30T05:16:12.433Z",
+  "generat": "2026-12-30T09:11:41.960Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -24,7 +24,7 @@
       "programa": "El matí de Catalunya Ràdio",
       "estat": "ok",
       "audios": 60,
-      "sobre_ia": 3
+      "sobre_ia": 4
     },
     {
       "font": "3cat",
@@ -177,5 +177,23 @@
       "sobre_ia": 2
     }
   ],
-  "candidats": []
+  "candidats": [
+    {
+      "id": "3cat-1302435",
+      "emissora": "Catalunya Ràdio",
+      "programa": "El matí de Catalunya Ràdio",
+      "programa_url": "https://www.3cat.cat/3cat/el-mati-de-catalunya-radio/",
+      "data": "2026-12-30",
+      "durada": "7 min",
+      "titol_original": "La data d'investidura de Núñez Feijóo, i Móra la Nova, candidata a acollir la gran gigafactoria d'IA",
+      "descripcio_original": "Els titulars per arrencar el dia.",
+      "descripcio_curta": true,
+      "ia_al_titol": true,
+      "url": "https://www.3cat.cat/3cat/la-data-dinvestidura-de-nunez-feijoo-i-mora-la-nova-candidata-a-acollir-la-gran/audio/1302435/",
+      "reproductor": {
+        "tipus": "3cat",
+        "id": "1302435"
+      }
+    }
+  ]
 }
