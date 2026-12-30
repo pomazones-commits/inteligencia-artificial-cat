@@ -1,5 +1,29 @@
 window.IA_RADAR = [
   {
+    "place": "Barcelona",
+    "category": "IA I SOCIETAT",
+    "date": "30.12.2026",
+    "title": "ACTUALITZACIÓ: La candidatura de la gigafactoria d'IA de Móra la Nova ja és a Brussel·les",
+    "summary": "El consorci format per l'Estat, Telefónica, ACS i el Santander ha registrat la proposta davant EuroHPC hores abans que acabi el termini, aquest dimecres a les 17.00.",
+    "detail": "La Unió Europea vol finançar fins a set gigafactories d'intel·ligència artificial, grans centres de càlcul per entrenar models, a través de l'empresa comuna EuroHPC. Després de dues pròrrogues, el termini per presentar-hi les candidatures acaba aquest dimecres, 30 de desembre, a les 17.00. La proposta espanyola té la seu principal al polígon del Molló de Móra la Nova, a la Ribera d'Ebre, i en les darreres setmanes ha superat el planejament urbanístic i la venda dels terrenys.\n\nFonts de la candidatura han confirmat a Canal TE que la proposta ja està registrada davant Europa. Opta al lot 2 de la convocatòria, el de les infraestructures més grans, amb instal·lacions de fins a 100.000 acceleradors d'IA. Darrere hi ha una estructura publicoprivada amb el Ministeri per a la Transformació Digital, a través de la Societat Espanyola per a la Transformació Tecnològica (SETT), i Telefónica, ACS i el Banco Santander com a socis principals, a més de MasOrange, Nvidia, la catalana Submer i Multiverse Computing. La Generalitat ha encarregat a l'Incasòl vendre directament uns 132.000 metres quadrats a la societat que gestionarà el projecte.\n\nÉs la infraestructura tecnològica més gran que s'ha plantejat mai a les Terres de l'Ebre, i els seus impulsors l'han xifrat en fins a 5.000 milions d'euros d'inversió. Per a Catalunya representaria tenir a casa una de les poques màquines europees capaces d'entrenar models d'IA de primer nivell, al costat del MareNostrum 5 del Barcelona Supercomputing Center.\n\nRegistrar la candidatura no vol dir guanyar-la. Espanya competeix amb altres estats, com Alemanya, per un dels grans projectes, i EuroHPC no decidirà fins als primers mesos del 2027. Tampoc no està garantit que tota la inversió anunciada arribi: el finançament europeu depèn en part del pròxim pressupost comunitari, i la quantitat final de diners públics i privats encara s'ha de concretar.",
+    "source": "Canal TE",
+    "url": "https://canalte.cat/actualitat/economia/la-candidatura-de-la-gigafactoria-dia-de-mora-la-nova-ja-ha-estat-registrada-davant-europa/",
+    "image": "./assets/gigafactoria-ia-mora-la-nova-registrada-europa-20261230.jpg",
+    "slug": "gigafactoria-ia-mora-la-nova-registrada-europa"
+  },
+  {
+    "place": "Mallorca",
+    "category": "IA I SOCIETAT",
+    "date": "30.12.2026",
+    "title": "El batle de Muro nega que el cartell de Sant Antoni s'hagi fet amb IA",
+    "summary": "Miquel Porquer defensa que la imatge guanyadora és obra del fotògraf Guillem Mayol, després que diversos usuaris de les xarxes en qüestionessin l'origen.",
+    "detail": "Les festes de Sant Antoni, al gener, són de les més populars de Mallorca, i a Muro el cartell de cada any és tot un esdeveniment. L'Ajuntament va presentar el 24 de desembre la imatge guanyadora per a les festes del 2027, una fotografia de Guillem Mayol titulada «Cor de pedra, ànima de festa».\n\nPocs dies després, diversos usuaris de les xarxes socials van posar en dubte que la imatge s'hagués fet sense intel·ligència artificial. El batle de Muro, Miquel Porquer, ha respost en declaracions a Europa Press que el cartell no presenta cap indici d'haver estat fet amb IA, que és obra de Mayol i que no hi ha cap polèmica real sobre com s'ha fet. També ha dit que està «molt content» amb l'obra triada, que segons ell «representa els valors del municipi».\n\nEl cas mostra un debat que es repeteix als concursos de cartells i de fotografia: ara que els generadors d'imatges fan fotos molt versemblants, qualsevol obra pot quedar sota sospita, i els organitzadors es veuen obligats a defensar-ne l'autoria. Molts concursos ja inclouen a les bases normes sobre l'ús de la IA.\n\nNo s'ha fet públic cap peritatge ni cap prova tècnica en un sentit o en l'altre: hi ha la paraula de l'Ajuntament contra els dubtes expressats a les xarxes. Tampoc no hi ha cap eina que pugui determinar amb certesa si una fotografia s'ha retocat o generat amb IA.",
+    "source": "Ara Balears",
+    "url": "https://www.arabalears.cat/societat/batle-muro-nega-cartell-sant-antoni-s-hagi-fet-intel-ligencia-artificial_1_5956455.html",
+    "image": "./assets/batle-muro-nega-cartell-sant-antoni-ia-20261230.jpg",
+    "slug": "batle-muro-nega-cartell-sant-antoni-ia"
+  },
+  {
     "place": "Illes Balears",
     "category": "IA I SOCIETAT",
     "date": "29.12.2026",
@@ -70,29 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.informacion.es/economia/2026/12/27/chatpol-ia-quiere-poner-mas-policias-calle-137836001.html",
     "image": "./assets/chatpol-castello-ia-policies-locals-20261227.jpg",
     "slug": "chatpol-castello-ia-policies-locals"
-  },
-  {
-    "place": "Illes Balears",
-    "category": "IA I SOCIETAT",
-    "date": "27.12.2026",
-    "title": "Sis de cada deu internautes de les Illes Balears ja fan servir la IA generativa",
-    "summary": "El 61% dels usuaris d'internet de les Illes han fet servir una eina d'IA generativa en els últims tres mesos, cinc punts per sobre de la mitjana espanyola, segons dades de l'INE.",
-    "detail": "L'ús de la intel·ligència artificial generativa s'ha estès a una velocitat que poques tecnologies havien tingut, i les estadístiques oficials ja en recullen l'abast. El diari dBalears ha publicat aquest 26 de desembre l'Obsímetre, una anàlisi dels hàbits digitals de les llars a partir de dades de l'Institut Nacional d'Estadística (INE), amb les xifres de les Illes Balears.\n\nSegons aquestes dades, el 61% dels usuaris d'internet de les Illes han fet servir alguna eina d'IA generativa en els últims tres mesos, davant del 56,1% del conjunt de l'Estat. Un any abans eren el 43,9%, de manera que l'ús ha crescut 17,1 punts. El 53,9% la fa servir per a qüestions personals, el 33,6% a la feina i el 25,8% per estudiar, tres percentatges per sobre de la mitjana estatal. Les Illes també superen la mitjana en connexió diària a internet (95,4% de la població de 16 a 74 anys) i en competències digitals avançades (44,8%).\n\nLes xifres situen les Balears entre els territoris on la IA ha entrat més de pressa a la vida quotidiana, i no només a la feina: la majoria de l'ús és personal. El mateix estudi apunta un risc associat: el 72,9% dels internautes de les Illes diuen haver trobat informació falsa o dubtosa a la xarxa, i el 34% reconeix que l'ha vista sense comprovar si era certa, en tots dos casos per sobre de la mitjana estatal.\n\nLes dades mesuren si algú ha fet servir una eina d'IA, no amb quina freqüència ni per a què exactament, i es basen en les respostes d'una enquesta. La informació publicada tampoc no detalla l'ús per edats ni per illes, de manera que no permet saber si el creixement és igual a Mallorca, Menorca, Eivissa i Formentera.",
-    "source": "dBalears",
-    "url": "https://www.dbalears.cat/balears/balears/2026/12/26/425227/sis-cada-deu-usuaris-internet-les-illes-balears-utilitzen-intel-ligencia-artificial.html",
-    "image": "./assets/balears-sis-de-cada-deu-internautes-ia-20261227.jpg",
-    "slug": "balears-sis-de-cada-deu-internautes-ia"
-  },
-  {
-    "place": "Barcelona",
-    "category": "IA I SOCIETAT",
-    "date": "27.12.2026",
-    "title": "Valeria, una empresa de Barcelona, fa amb un agent d'IA la feina d'una gestoria laboral",
-    "summary": "La jove empresa barcelonina tramita contractes amb la Seguretat Social i calcula nòmines amb un agent d'IA supervisat per experts. Diu que ja té un centenar de clients i 2 milions d'euros de facturació.",
-    "detail": "La gestió laboral —donar d'alta els treballadors, preparar els contractes, fer les nòmines— és una feina de molta paperassa que la majoria de petites empreses deixen en mans d'una gestoria. Per a negocis amb molta rotació de personal, com la restauració o el repartiment, cada contractació urgent pot ser un coll d'ampolla. És el problema que diu resoldre Valeria, una jove empresa de Barcelona de la qual parla aquest 26 de desembre el diari Ara.\n\nSegons explica el seu conseller delegat i cofundador, Pau Laporte, que abans havia dirigit les operacions d'una cuina fantasma comprada després per Glovo, Valeria ha construït un agent d'IA que permet a les empreses contractar sense passar per un gestor. L'agent recull les dades necessàries, es connecta al sistema RED de la Seguretat Social i prepara i omple la documentació; el client hi accedeix des d'un portal web o per WhatsApp, i un equip d'experts laborals supervisa el procés. L'empresa també ofereix un programa de nòmines que avisa el responsable quan hi ha dades errònies o que falten. Valeria, fundada per Laporte amb Sergio Morales i Carlos Saiz, diu que té un centenar de clients, més de 50 treballadors i uns 2 milions d'euros de facturació, i aspira a arribar als 10 milions i als 400 clients el 2027.\n\nEl cas és un exemple de com els agents d'IA comencen a entrar en tasques administratives regulades, on un error té conseqüències legals per a l'empresa i per al treballador. Laporte defensa que el seu és «un producte molt determinista» que «no al·lucina», i el fet que hi hagi experts humans validant els tràmits és precisament el que pot fer-lo acceptable en un àmbit tan sensible.\n\nLes xifres i les previsions són de la mateixa empresa i no s'han verificat de manera independent, i l'article no informa de finançament extern. Tampoc no hi ha dades públiques sobre la taxa d'errors de l'agent ni sobre qui en respon quan un tràmit surt malament. La pregunta de fons, que planteja el mateix diari, és si les empreses confiaran a una IA una feina tan delicada com la contractació del seu personal.",
-    "source": "Ara",
-    "url": "https://empreses.ara.cat/innovacio/valeria-ia-catalana-gestio-laboral-contractar-24-7_1_5937550.html",
-    "image": "./assets/valeria-barcelona-agent-ia-gestoria-laboral-20261227.jpg",
-    "slug": "valeria-barcelona-agent-ia-gestoria-laboral"
   }
 ];
