@@ -1,8 +1,173 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-30T09:12:47.711Z",
+ "actualitzat": "2026-12-30T12:20:51.512Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "444133af1f9c",
+   "mitja": "El País",
+   "font": "elpais-tec",
+   "icona": "/assets/premsa/el-pais.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "El jefe de IA de Meta califica de “retrasados” a los humanos y vaticina que la tecnología terminará por suplantarlos",
+   "url": "https://elpais.com/us/2026-12-30/el-jefe-de-ia-de-meta-califica-de-retrasados-a-los-humanos-y-vaticina-que-la-tecnologia-terminara-por-suplantarlos.html",
+   "publicat": "2026-12-30T11:45:46.000Z"
+  },
+  {
+   "id": "9cc1c823469d",
+   "mitja": "VilaWeb",
+   "font": "vilaweb",
+   "icona": "/assets/premsa/vilaweb.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Un estudi del Centre Valencià de Ciberseguretat alerta que la IA facilita i accelera els ciberatacs",
+   "url": "https://www.vilaweb.cat/noticies/estudi-centre-valencia-ciberseguretat-alerta-risc-creixent-atacs-infrastructura-critica-intelligencia-artificial",
+   "publicat": "2026-12-30T11:34:02.000Z"
+  },
+  {
+   "id": "216f83aaee8d",
+   "mitja": "Ara",
+   "font": "ara",
+   "icona": "/assets/premsa/ara.svg",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Els demòcrates portaran al Congrés els grans executius tecnològics per regular la IA",
+   "url": "https://www.ara.cat/economia/tecnologia/democrates-portaran-congres-grans-executius-tecnologics-regular-ia_25_5957026.html",
+   "publicat": "2026-12-30T11:07:33.000Z"
+  },
+  {
+   "id": "14271b989d34",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "El director de IA de Meta llama “estúpidos” a los humanos y asegura que la inteligencia artificial acabará sustituyéndolos",
+   "url": "https://www.lavanguardia.com/neo/sociedad-neo/20261230/11719378/jefe-ia-meta-estupidos-humanos-inteligencia-artificial-sustituyendolos.html",
+   "publicat": "2026-12-30T10:53:15.000Z"
+  },
+  {
+   "id": "c39e9c40be06",
+   "mitja": "Diari de Tarragona",
+   "font": "diaridetarragona",
+   "icona": "/assets/premsa/diari-de-tarragona.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Illa reivindica la candidatura de Móra la Nova per acoger una de las gigafactorías europeas de IA",
+   "url": "https://www.diaridetarragona.com/economia/279229/illa-reivindica-candidatura-mora-nova-per-acoger-gigafactorias-europeas-ia.html",
+   "publicat": "2026-12-30T10:53:15.000Z"
+  },
+  {
+   "id": "7c90e808a956",
+   "mitja": "elDiario.es",
+   "font": "eldiario-tec",
+   "icona": "/assets/premsa/eldiario-es.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "El jefe de IA de Meta llama \"retrasados\" a los humanos y vaticina que los gigantes tecnológicos dominarán la economía",
+   "url": "https://www.eldiario.es/tecnologia/jefe-ia-meta-llama-retrasados-humanos-vaticina-grandes-tecnologicos-dominaran-economia_1_13765844.html",
+   "publicat": "2026-12-30T10:42:42.000Z"
+  },
+  {
+   "id": "d92a32bfd8cd",
+   "mitja": "À Punt",
+   "font": "apunt",
+   "icona": "/assets/premsa/a-punt.ico",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Orelleres, vespreig, corona solar o IA generativa, entre les paraules més destacades del 2026 de l’AVL",
+   "url": "https://www.apuntmedia.es/noticies/societat/orelleres-vespreig-corona-solar-ia-generativa-paraules-destacades-2026-l-avl_1_1918997.html",
+   "publicat": "2026-12-30T10:31:08.000Z"
+  },
+  {
+   "id": "90021e97e7d8",
+   "mitja": "Diario de Mallorca",
+   "font": "diariodemallorca-totes",
+   "icona": "/assets/premsa/diario-de-mallorca.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "El jefe de IA de Meta se disculpa tras filtrarse una grabación en la que califica a los humanos de \"retrasados\"",
+   "url": "https://www.diariodemallorca.es/internacional/2026/12/30/jefe-ia-meta-disculpa-alexandr-wang-humanos-retrasados-137929753.html",
+   "publicat": "2026-12-30T10:24:25.000Z"
+  },
+  {
+   "id": "adcb05821ba5",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "El termómetro planetario se sale del mapa: 2027 apunta al récord absoluto de calor mientras la energía y la IA tensan la red",
+   "url": "https://www.levante-emv.com/tendencias21/2026/12/30/termometro-planetario-sale-mapa-2027-137929462.html",
+   "publicat": "2026-12-30T10:18:12.000Z"
+  },
+  {
+   "id": "f4a5731599d7",
+   "mitja": "Segre",
+   "font": "segre",
+   "icona": "/assets/premsa/segre.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Del Black Friday als agents d’IA: així venen les botigues des del mòbil aquest Nadal",
+   "url": "https://www.segre.com/ca/vint-dos/261230/black-friday-als-agents-d-ia-aixi-venen-les-botigues-des-mobil-aquest-nadal_1442151.html",
+   "publicat": "2026-12-30T10:12:25.000Z"
+  },
+  {
+   "id": "a2e93fc145ab",
+   "mitja": "Segre",
+   "font": "segre",
+   "icona": "/assets/premsa/segre.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "2027 o l’any de la IA invisible (però rendible)",
+   "url": "https://www.segre.com/ca/vint-dos/261230/2027-l-any-ia-invisible-rendible_1442150.html",
+   "publicat": "2026-12-30T10:02:12.000Z"
+  },
+  {
+   "id": "d250fb6eb4f2",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Peluches, muñecas y coches que hablan con IA: ¿son un buen regalo de Reyes?",
+   "url": "https://www.lavanguardia.com/clic/20261230/11719345/peluches-munecas-coches-hablan-ia-son-buen-regalo-reyes-epm.html",
+   "publicat": "2026-12-30T10:01:58.000Z"
+  },
+  {
+   "id": "283ba36f4e7c",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Mustafa Suleyman, CEO de Microsoft AI, prevé cómo será el desarrollo de la IA en 2027: “Tendremos que colaborar más con China”",
+   "url": "https://www.lavanguardia.com/neo/ia/20261230/11719357/mustafa-suleyman-ceo-microsoft-ai-preve-desarrollo-ia-2027-colaborar-china.html",
+   "publicat": "2026-12-30T09:56:54.000Z"
+  },
+  {
+   "id": "fa90d9ba485a",
+   "mitja": "elDiario.es",
+   "font": "eldiario-tec",
+   "icona": "/assets/premsa/eldiario-es.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "España propone que Móra la Nova acoja la gigafactoría de IA europea y deja en el aire la sede compartida con Madrid",
+   "url": "https://www.eldiario.es/tecnologia/espana-propone-mora-nova-acoja-gigafactoria-ia-europea-deja-aire-sede-compartida-madrid_1_13765893.html",
+   "publicat": "2026-12-30T09:44:39.000Z"
+  },
+  {
+   "id": "8efec83b4f07",
+   "mitja": "Última Hora",
+   "font": "ultimahora-totes",
+   "icona": "/assets/premsa/ultima-hora.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Presentada la candidatura de Móra la Nova (Tarragona) para acoger la gigafactoría de IA de la UE",
+   "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/30/2779281/presentada-candidatura-mora-nova-tarragona-para-acoger-gigafactoria-ue.html",
+   "publicat": "2026-12-30T09:24:32.000Z"
+  },
   {
    "id": "6400d77bb5c7",
    "mitja": "El Nacional",
@@ -10,9 +175,20 @@
    "icona": "/assets/premsa/el-nacional.webp",
    "llengua": "ca",
    "ambit": "catala",
-   "titol": "El \"GTA de Barcelona\" ja és real: un desenvolupador recrea tota la ciutat en 3D amb IA i hi pots jugar de fran",
+   "titol": "El \"GTA Barcelona\" ja és real: un desenvolupador recrea tota la ciutat en 3D amb IA i hi pots jugar de franc",
    "url": "https://www.elnacional.cat/ca/tecnologia/gta-barcelona-ja-es-realitat-desenvolupador-recrea-ciutat-en-3d-ia-hi-pots-jugar-franc_1746522_102.html",
    "publicat": "2026-12-30T09:00:00.000Z"
+  },
+  {
+   "id": "9fc51dde7f5c",
+   "mitja": "Segre",
+   "font": "segre",
+   "icona": "/assets/premsa/segre.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Detingut a Barcelona l'autor del ciberatac a la DGT amb IA",
+   "url": "https://www.segre.com/ca/societat/261230/detingut-barcelona-l-autor-ciberatac-dgt-amb-ia_1442066.html",
+   "publicat": "2026-12-30T08:57:48.000Z"
   },
   {
    "id": "4fa033009a5e",
@@ -48,24 +224,13 @@
    "publicat": "2026-12-30T08:40:58.000Z"
   },
   {
-   "id": "753a57de2ede",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "El Govern reivindica la \"solidez\" de la candidatura de la gigafactoría de IA en Móra la Nova y defiende su sostenibilidad ambiental",
-   "url": "https://www.elperiodico.com/es/politica/20261230/govern-reivindica-solidez-candidatura-gigafactoria-inteligencia-artificial-mora-la-nova-sostenibilidad-ambiental-137916365",
-   "publicat": "2026-12-30T08:31:06.000Z"
-  },
-  {
    "id": "7b33701d1425",
    "mitja": "VilaWeb",
    "font": "vilaweb",
    "icona": "/assets/premsa/vilaweb.png",
    "llengua": "ca",
    "ambit": "catala",
-   "titol": "Móra la Nova presenta la candidatura per acollir una gigafactoria europea d’intel·ligència artificial",
+   "titol": "Móra la Nova presenta la candidatura per a una gigafactoria europea d’intel·ligència artificial",
    "url": "https://www.vilaweb.cat/noticies/mora-nova-candidatura-gigafactoria-ia",
    "publicat": "2026-12-30T08:22:43.000Z"
   },
@@ -114,6 +279,17 @@
    "publicat": "2026-12-30T07:37:07.000Z"
   },
   {
+   "id": "66c749bb53c7",
+   "mitja": "El Periódico",
+   "font": "elperiodico",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "El Govern reivindica la «solidesa» de la candidatura de la gigafactoria d’IA a Móra la Nova i defensa la seva sostenibilitat ambiental",
+   "url": "https://www.elperiodico.cat/politica/20261230/govern-reivindica-solidesa-candidatura-gigafactoria-intelligencia-artificial-mora-nova-sostenibilitat-ambiental-137916365",
+   "publicat": "2026-12-30T07:31:06.000Z"
+  },
+  {
    "id": "d40e556174ee",
    "mitja": "Regió7",
    "font": "regio7",
@@ -131,7 +307,7 @@
    "icona": "/assets/premsa/3catinfo.png",
    "llengua": "ca",
    "ambit": "catala",
-   "titol": "Es presenta oficialment la candidatura de Móra la Nova per acollir una gigafactoria d'IA",
+   "titol": "Presentada oficialment la candidatura de Móra la Nova per acollir una gigafactoria d'IA, que deixa en l'aire l'opció de Madrid",
    "url": "https://www.3cat.cat/3catinfo/es-presenta-oficialment-la-candidatura-de-mora-la-nova-per-acollir-una-gigafactoria-dia/noticia/3447426",
    "publicat": "2026-12-30T06:56:25.000Z"
   },
@@ -255,6 +431,17 @@
    "titol": "España formaliza su candidatura para liderar la transformación de la IA con la gigafactoría en Móra la Nova",
    "url": "https://www.informacion.es/economia/2026/12/30/espana-presenta-formalmente-candidatura-albergar-137923372.html",
    "publicat": "2026-12-29T23:15:47.000Z"
+  },
+  {
+   "id": "36daa6210453",
+   "mitja": "El Periódico",
+   "font": "elperiodico",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Espanya formalitza la seva candidatura per liderar la transformació de la IA amb la gigafactoria de Móra la Nova",
+   "url": "https://www.elperiodico.cat/economia/20261230/espanya-formalitza-la-seva-candidatura-137923401",
+   "publicat": "2026-12-29T22:15:47.000Z"
   },
   {
    "id": "cf99d198bde1",
@@ -2107,63 +2294,6 @@
    "titol": "L'AVL crea una nova secció centrada en les xarxes socials: \"Volem ajudar perquè la IA parle valencià\"",
    "url": "https://www.levante-emv.com/en-valencia/2026/12/23/lavl-crea-nova-seccio-centrada-137787173.html",
    "publicat": "2026-12-23T12:34:32.000Z"
-  },
-  {
-   "id": "0f5ebce40058",
-   "mitja": "Levante-EMV",
-   "font": "levante-totes",
-   "icona": "/assets/premsa/levante-emv.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La AVL crea una nueva sección centrada en las redes sociales: \"Queremos ayudar a que la IA hable valenciano\"",
-   "url": "https://www.levante-emv.com/comunitat-valenciana/2026/12/23/avl-crea-nueva-seccion-centrada-137785242.html",
-   "publicat": "2026-12-23T11:50:48.000Z"
-  },
-  {
-   "id": "98cf5863889b",
-   "mitja": "Diari de Tarragona",
-   "font": "diaridetarragona",
-   "icona": "/assets/premsa/diari-de-tarragona.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "El Hospital Joan XXIII y la URV desarrollan una IA que anticipa el riesgo de neumonía",
-   "url": "https://www.diaridetarragona.com/tarragona/278893/hospital-joan-xxiii-urv-desarrollan-ia-anticipa-riesgo-neumonia.html",
-   "publicat": "2026-12-23T10:43:11.000Z"
-  },
-  {
-   "id": "12baad9beed8",
-   "mitja": "Alicante Plaza",
-   "font": "alicanteplaza",
-   "icona": "/assets/premsa/alicante-plaza.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "COMUNITAT VALENCIANA | El obispo Munilla denuncia una web falsa que usa su imagen manipulada con IA para pedir donaciones",
-   "url": "https://alicanteplaza.es/alicanteplaza/comunitat-valenciana/el-obispo-munilla-denuncia-una-web-falsa-que-usa-su-imagen-manipulada-con-ia-para-pedir-donaciones",
-   "publicat": "2026-12-23T10:15:00.000Z"
-  },
-  {
-   "id": "285b736134a2",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La AVL se reestructura con una nueva sección centrada en lo digital: \"Queremos ayudar a que la IA hable valenciano\"",
-   "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/23/2775803/avl-reestructura-una-nueva-seccion-centrada-digital-queremos-ayudar-hable-valenciano.html",
-   "publicat": "2026-12-23T10:14:49.000Z",
-   "noticia": "avl-seccio-digital-ia-normativa",
-   "noticiaTitol": "L'Acadèmia Valenciana de la Llengua crea una secció perquè la IA en segueixi la normativa"
-  },
-  {
-   "id": "0cb5835486b2",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "El obispo Munilla denuncia que una web fraudulenta usa su imagen manipulada con IA para pedir donaciones",
-   "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/23/2775755/obispo-munilla-denuncia-una-web-fraudulenta-usa-imagen-manipulada-para-pedir-donaciones.html",
-   "publicat": "2026-12-23T09:41:52.000Z"
   }
  ]
 }
