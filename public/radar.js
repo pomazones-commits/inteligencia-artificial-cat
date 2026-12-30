@@ -1,6 +1,18 @@
 window.IA_RADAR = [
   {
     "place": "Barcelona",
+    "category": "IA I SOCIETAT",
+    "date": "30.12.2026",
+    "title": "Un programador recrea Barcelona en un joc en 3D gratuït fet amb ajuda de la IA",
+    "summary": "«Volta» permet recórrer la ciutat amb Bicing, en metro o volant com un colom. El seu autor diu que el va construir repartint la feina entre diversos agents d'IA i aprofitant les dades públiques de la ciutat.",
+    "detail": "Fer un videojoc de món obert ambientat en una ciutat real ha estat fins ara feina d'estudis amb centenars de treballadors i anys de desenvolupament. Els agents d'IA que escriuen codi estan canviant aquesta escala, i Barcelona n'acaba de tenir un exemple: un programador ha publicat «Volta», una recreació en 3D de la ciutat que es juga directament al navegador, sense baixar res i de franc.\n\nEl joc, que El Nacional compara amb la saga «GTA», permet conduir, agafar una bicicleta del Bicing per la Rambla, fer servir el metro amb els horaris publicats o volar per sobre de la ciutat convertit en colom. Segons el repositori públic del projecte, la ciutat està dividida en 593 zones, té 127 edificis emblemàtics modelats a part, com la Casa Batlló o la Sagrada Família, i 216 estacions de metro. Està fet a partir de dades obertes: el Cadastre per als edificis, l'Institut Cartogràfic i Geològic de Catalunya per al relleu, Open Data BCN de l'Ajuntament per a botigues, arbres i estacions de Bicing, TMB, AMB i FGC per al transport, i OpenStreetMap per als carrers. El codi és lliure, amb llicència MIT, i el joc admet diversos jugadors alhora.\n\nEl que el fa notícia és com es va construir. Segons el que l'autor, Jan Carbonell, va explicar a la xarxa X i recull El Nacional, va repartir la feina entre diversos agents d'IA, cadascun encarregat d'una zona de la ciutat, i el projecte va consumir uns 12.000 milions d'unitats de text processades pels models i uns 5.600 dòlars en crèdits d'ús. És una mostra de com les dades públiques d'una ciutat, combinades amb aquestes eines, permeten ara a una sola persona fer en poc temps un projecte que abans requeria un equip sencer.\n\nCal matisar-ho: les xifres de cost i el paper exacte de la IA són les que dona el mateix autor, i el repositori no detalla quins models va fer servir. El joc, a més, encara no està adaptat per a mòbils ni tauletes i només funciona amb ordinador. Tampoc no és una eina oficial de la ciutat: aprofita les dades obertes municipals, però és un projecte personal.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.cat/ca/tecnologia/gta-barcelona-ja-es-realitat-desenvolupador-recrea-ciutat-en-3d-ia-hi-pots-jugar-franc_1746522_102.html",
+    "image": "./assets/volta-joc-barcelona-3d-fet-amb-ia-20261230.jpg",
+    "slug": "volta-joc-barcelona-3d-fet-amb-ia"
+  },
+  {
+    "place": "Barcelona",
     "category": "SEGURETAT",
     "date": "30.12.2026",
     "title": "Detenen a Barcelona el presumpte autor del ciberatac a la DGT, fet amb IA",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.periodicodeibiza.es/noticias/baleares/2026/12/28/2777947/gemelo-digital-para-mejorar-prevencion-gestion-incendios-forestales-islas-baleares.html",
     "image": "./assets/govern-balear-besso-digital-boscos-incendis-ia-20261228.jpg",
     "slug": "govern-balear-besso-digital-boscos-incendis-ia"
-  },
-  {
-    "place": "Barcelona",
-    "category": "IA I SOCIETAT",
-    "date": "28.12.2026",
-    "title": "El Govern dobla els ajuts a empreses per fer servir la IA: 13,5 milions el 2026",
-    "summary": "Els diners, gestionats per ACCIÓ, han anat a 251 projectes, més del doble dels sis milions del 2025, i una cinquantena faran proves en centres com el BSC, Eurecat o el CVC.",
-    "detail": "Fer servir la intel·ligència artificial a l'empresa demana diners, temps i coneixement, i sovint les pimes no saben per on començar. La Generalitat té diverses línies d'ajut, gestionades per l'agència per a la competitivitat de l'empresa, ACCIÓ, per ajudar-les a fer el primer diagnòstic, a incorporar la tecnologia o a fer-ne recerca pròpia.\n\nSegons un comunicat del Govern d'aquest dilluns que recull Via Empresa, el 2026 aquestes línies han destinat 13,5 milions d'euros a 251 projectes empresarials per explorar o incorporar la IA, més del doble dels sis milions que s'hi van dedicar el 2025. El gruix ha anat a projectes de recerca i desenvolupament de les empreses (21 iniciatives i 4,8 milions) i a l'adopció de tecnologia (54 iniciatives i 4,6 milions). Les més nombroses són les de diagnòstic i exploració, 156 iniciatives amb 3,1 milions en total, i una vintena d'empreses emergents i de nova creació han rebut gairebé un milió, sobretot a través de la convocatòria del Fons de Transició Nuclear.\n\nLes xifres donen una idea de l'escala de l'adopció de la IA a l'empresa catalana: la majoria de projectes són petits i de primer contacte, amb uns 20.000 euros de mitjana en el cas dels diagnòstics. A més, 49 dels 251 projectes, un 20%, també formen part de les actuacions del Digital Innovation Hub de Catalunya (DIH4CAT) per al 2026-2028, i podran fer proves de concepte, pilots i prototips en infraestructures de recerca i tecnologia com el Barcelona Supercomputing Center, Eurecat, Leitat, el Centre de Visió per Computador, l'ICN2 o l'ICFO. El DIH4CAT té un pressupost inicial d'11 milions per al 2027 i el 2028.\n\nEl comunicat no diu quines empreses n'han rebut els ajuts ni de quins sectors són, ni tampoc quants d'aquests projectes han acabat amb la IA funcionant de debò a l'empresa. Un ajut de diagnòstic és un primer pas, no una implantació, i caldrà esperar els resultats dels pilots per saber quin impacte real tenen aquests diners.",
-    "source": "Via Empresa",
-    "url": "https://www.viaempresa.cat/innovacio/govern-ha-destinat-135-milions-durant-2026-projectes-empresarials-sobre-ia_2245526_102.html",
-    "image": "./assets/govern-dobla-ajuts-empreses-ia-13-milions-20261228.jpg",
-    "slug": "govern-dobla-ajuts-empreses-ia-13-milions"
   }
 ];
