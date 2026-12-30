@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-29T19:00:46.123Z",
+  "generat": "2026-12-30T00:55:16.593Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -16,7 +16,7 @@
       "programa": "Catalunya nit",
       "estat": "ok",
       "audios": 60,
-      "sobre_ia": 2
+      "sobre_ia": 3
     },
     {
       "font": "3cat",
@@ -72,7 +72,7 @@
       "programa": "La tarda de Ràdio 4",
       "estat": "ok",
       "audios": 60,
-      "sobre_ia": 2
+      "sobre_ia": 1
     },
     {
       "font": "rtve",
@@ -135,8 +135,9 @@
       "font": "wordpress",
       "emissora": "RAB Ràdio",
       "programa": "Món Digital",
-      "estat": "error",
-      "error": "fetch failed"
+      "estat": "ok",
+      "audios": 30,
+      "sobre_ia": 2
     },
     {
       "font": "wordpress",
@@ -197,6 +198,23 @@
         "MÓN",
         "TECNOLOGIA"
       ]
+    },
+    {
+      "id": "3cat-1302411",
+      "emissora": "Catalunya Ràdio",
+      "programa": "Catalunya nit",
+      "programa_url": "https://www.3cat.cat/3cat/catalunya-nit/",
+      "data": "2026-12-21",
+      "durada": "7 min",
+      "titol_original": "Embolic a la IA: de millorar un xip a organitzar un casament virtual",
+      "descripcio_original": "La intel·ligència artificial es troba en constant evolució i amb Román Orús, expert en IA a l'ONU, analitzem l'últim incident que ha tingut OpenAI. Orús també ens avança cap a on anirà aquesta tecnologia el 2027.",
+      "descripcio_curta": false,
+      "ia_al_titol": true,
+      "url": "https://www.3cat.cat/3cat/embolic-a-la-ia-de-millorar-un-xip-a-organitzar-un-casament-virtual/audio/1302411/",
+      "reproductor": {
+        "tipus": "3cat",
+        "id": "1302411"
+      }
     }
   ]
 }
