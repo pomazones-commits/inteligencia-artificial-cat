@@ -1,8 +1,30 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-30T12:20:51.512Z",
+ "actualitzat": "2026-12-30T13:15:37.233Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "774d95717650",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "España presenta la candidatura de Móra la Nova para la gigafactoría de IA y deja abierta la opción de Madrid",
+   "url": "https://elpais.com/economia/2026-12-30/espana-propone-mora-la-nova-para-la-gigafactoria-de-ia-y-deja-abierta-la-opcion-de-madrid.html",
+   "publicat": "2026-12-30T12:56:48.000Z"
+  },
+  {
+   "id": "4306d805e7e4",
+   "mitja": "Diario de Mallorca",
+   "font": "diariodemallorca-totes",
+   "icona": "/assets/premsa/diario-de-mallorca.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "José Miguel Rosell, CEO de S2Grupo: “La IA agéntica es lo que nos ha complicado la existencia en materia de ciberseguridad este último año”",
+   "url": "https://www.diariodemallorca.es/sociedad/2026/12/30/jose-miguel-rosell-ceo-s2grupo-137936582.html",
+   "publicat": "2026-12-30T11:59:43.000Z"
+  },
   {
    "id": "444133af1f9c",
    "mitja": "El País",
@@ -169,6 +191,17 @@
    "publicat": "2026-12-30T09:24:32.000Z"
   },
   {
+   "id": "c8458ac2788d",
+   "mitja": "El Periódico",
+   "font": "elperiodico",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "El cap d'IA de Meta es disculpa després que es filtri una gravació en què qualifica els humans de «retardats»",
+   "url": "https://www.elperiodico.cat/internacional/20261230/el-cap-d-ia-de-137929749",
+   "publicat": "2026-12-30T09:24:25.000Z"
+  },
+  {
    "id": "6400d77bb5c7",
    "mitja": "El Nacional",
    "font": "elnacional-totes",
@@ -180,6 +213,17 @@
    "publicat": "2026-12-30T09:00:00.000Z"
   },
   {
+   "id": "000e8ef6cef4",
+   "mitja": "Segre",
+   "font": "segre",
+   "icona": "/assets/premsa/segre.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Presó provisional i sense fiança per a l'autor del ciberatac a la DGT amb IA",
+   "url": "https://www.segre.com/ca/societat/261230/preso-provisional-i-sense-fianca-per-a-lautor-del-ciberatac-a-la-dgt-amb-ia_1442066.html",
+   "publicat": "2026-12-30T08:57:48.000Z"
+  },
+  {
    "id": "9fc51dde7f5c",
    "mitja": "Segre",
    "font": "segre",
@@ -188,7 +232,9 @@
    "ambit": "catala",
    "titol": "Detingut a Barcelona l'autor del ciberatac a la DGT amb IA",
    "url": "https://www.segre.com/ca/societat/261230/detingut-barcelona-l-autor-ciberatac-dgt-amb-ia_1442066.html",
-   "publicat": "2026-12-30T08:57:48.000Z"
+   "publicat": "2026-12-30T08:57:48.000Z",
+   "noticia": "detingut-barcelona-ciberatac-dgt-ia",
+   "noticiaTitol": "Detenen a Barcelona el presumpte autor del ciberatac a la DGT, fet amb IA"
   },
   {
    "id": "4fa033009a5e",
@@ -522,9 +568,9 @@
   },
   {
    "id": "0604b6751428",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
+   "mitja": "El País",
+   "font": "elpais-tec",
+   "icona": "/assets/premsa/el-pais.png",
    "llengua": "es",
    "ambit": "estatal",
    "titol": "Google anuncia que unos hackers le han robado código de sus modelos más recientes de IA en Navidad",
@@ -2261,39 +2307,6 @@
    "publicat": "2026-12-23T13:59:13.000Z",
    "noticia": "bisbe-oriola-alacant-estafa-videos-ia",
    "noticiaTitol": "El bisbe d'Oriola-Alacant denuncia una web que demana diners amb vídeos seus manipulats amb IA"
-  },
-  {
-   "id": "dccaab678e78",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "El nuevo sistema de seguridad de Google DeepMind reduce cuatro veces los ataques con éxito a agentes de IA",
-   "url": "https://www.ultimahora.es/noticias/tecnologia-videojuegos/2026/12/23/2775967/nuevo-sistema-seguridad-google-deepmind-reduce-cuatro-veces-ataques-exito-agentes-ia.html",
-   "publicat": "2026-12-23T12:39:00.000Z"
-  },
-  {
-   "id": "42f988924028",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "El 83% de las grandes empresas españolas detecta más ciberataques con IA, pero solo el 17% ha adaptado sus defensas",
-   "url": "https://cincodias.elpais.com/companias/2026-12-23/el-83-de-las-grandes-empresas-espanolas-detecta-mas-ciberataques-con-ia-pero-solo-el-17-ha-adaptado-sus-defensas.html",
-   "publicat": "2026-12-23T12:34:45.000Z"
-  },
-  {
-   "id": "963d597c02e3",
-   "mitja": "Levante-EMV",
-   "font": "levante-totes",
-   "icona": "/assets/premsa/levante-emv.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "L'AVL crea una nova secció centrada en les xarxes socials: \"Volem ajudar perquè la IA parle valencià\"",
-   "url": "https://www.levante-emv.com/en-valencia/2026/12/23/lavl-crea-nova-seccio-centrada-137787173.html",
-   "publicat": "2026-12-23T12:34:32.000Z"
   }
  ]
 }
