@@ -1,8 +1,64 @@
 {
  "nota": "GENERAT per automation/scripts/recull-videos.mjs (workflow videos.yml). No l'editis a mà: per treure un vídeo, posa'n l'identificador a \"exclou\" d'automation/video-channels.json.",
- "actualitzat": "2026-12-30T13:18:58.443Z",
+ "actualitzat": "2026-12-30T17:17:54.308Z",
  "canals": 19,
  "videos": [
+  {
+   "id": "16vlWPXqB6E",
+   "titol": "Móra la Nova, candidata per acollir una de les gigafactories d'IA que promou la UE",
+   "canal": "3CatInfo",
+   "canalId": "UCKseJ43xWvnywQzl6kYbf0g",
+   "grup": "catala",
+   "categoria": "models",
+   "idioma": "ca",
+   "publicat": "2026-12-30T15:54:17.000Z",
+   "descripcio": "Es tracta d'una macroinfraestructura per entrenar i desplegar models avançats d'intel·ligència artificial Subscriu-te al canal oficial de 3CatInfo a YouTube i no et perdis l'actualitat de Catalunya i el món: 👉https://www.youtube.com/@3catinfo?sub_confirmation=1 Vols rebre cada setmana el butlletí g",
+   "miniatura": "/assets/videos/16vlWPXqB6E.jpg"
+  },
+  {
+   "id": "GQzf5MAX2Co",
+   "titol": "Presó preventiva per al detingut pel ciberatac contra la DGT",
+   "canal": "3CatInfo",
+   "canalId": "UCKseJ43xWvnywQzl6kYbf0g",
+   "grup": "catala",
+   "categoria": "societat",
+   "idioma": "ca",
+   "publicat": "2026-12-30T15:11:33.000Z",
+   "descripcio": "L'informàtic hauria utilitzat la intel·ligència artificial i podria estar al darrere també de molts altres atacs informàtics. Subscriu-te al canal oficial de 3CatInfo a YouTube i no et perdis l'actualitat de Catalunya i el món: 👉https://www.youtube.com/@3catinfo?sub_confirmation=1 Vols rebre cada s",
+   "miniatura": "/assets/videos/GQzf5MAX2Co.jpg"
+  },
+  {
+   "id": "U251-N_GdOI",
+   "titol": "Hackers steal code for two Gemini AI models in cyberattack on Google",
+   "canal": "CNBC Television",
+   "canalId": "UCrp_UI8XtuYfpiqluWLD7Lw",
+   "canalUrl": "https://www.youtube.com/@CNBCtelevision",
+   "grup": "relacionat",
+   "categoria": "programacio",
+   "idioma": "en",
+   "publicat": "2026-12-30T13:18:58.443Z",
+   "descripcio": "CNBC's Kate Rooney reports on the latest cyberattack on Google, resulting in the attacker obtaining copies of code for two of ...",
+   "miniatura": "/assets/videos/U251-N_GdOI.jpg",
+   "noticia": "alphabet-notifica-sec-robatori-codi-gemini",
+   "noticiaTitol": "ACTUALITZACIÓ: Alphabet notifica al regulador borsari dels EUA el robatori de codi de Gemini",
+   "resum": "Informació de la cadena CNBC sobre l'atac a Google en què es van copiar fragments de codi de dos models Gemini. Repassa què ha explicat l'empresa i el que ha comunicat Alphabet al regulador borsari."
+  },
+  {
+   "id": "XTzxBkiddd0",
+   "titol": "La Guardia Civil detiene al presunto autor del ciberataque que afectó a los servicios de la DGT",
+   "canal": "Guardia Civil",
+   "canalId": "UC6awebmNxJRT3gIMJcQgXjw",
+   "canalUrl": "https://www.youtube.com/@GuardiaCivil062",
+   "grup": "relacionat",
+   "categoria": "societat",
+   "idioma": "es",
+   "publicat": "2026-12-30T13:18:58.443Z",
+   "descripcio": "GuardiaCivil #miDGT #DGT #Detenido #Ciberataque #CentroCriptológicoNacional #CCN-CERT #Criminalidad La Guardia Civil, ...",
+   "miniatura": "/assets/videos/XTzxBkiddd0.jpg",
+   "noticia": "detingut-barcelona-ciberatac-dgt-ia",
+   "noticiaTitol": "Detenen a Barcelona el presumpte autor del ciberatac a la DGT, fet amb IA",
+   "resum": "Vídeo oficial de la Guàrdia Civil sobre la detenció a Barcelona del presumpte autor del ciberatac que va deixar fora de servei els serveis electrònics de la DGT, amb imatges de l'operació."
+  },
   {
    "id": "imCBoSlRSD4",
    "titol": "Singapore charges Megaspeed with conspiracy to transfer S$210 million worth of Nvidia chips",
@@ -2281,18 +2337,6 @@
    "miniatura": "/assets/videos/wPoXRWqbUe4.jpg"
   },
   {
-   "id": "dZ47mLPSqGY",
-   "titol": "Why Most Drug Candidates Fail, and How AI Can Help | NVIDIA AI Podcast",
-   "canal": "NVIDIA",
-   "canalId": "UCHuiy8bXnmK5nisYHUd1J5g",
-   "grup": "empreses",
-   "categoria": "salut",
-   "idioma": "en",
-   "publicat": "2026-12-09T16:15:32.000Z",
-   "descripcio": "Boltz co-founder and CEO Gabriele Corso joins the NVIDIA AI Podcast at GTC Berlin to explain how open source AI models are speeding up drug discovery. He covers why most drugs still fail in clinical trials, how protein-folding models work, and why we might one day do the clinical trials on the model",
-   "miniatura": "/assets/videos/dZ47mLPSqGY.jpg"
-  },
-  {
    "id": "azJtSOwW-cU",
    "titol": "Muse, el nou assistent personal d'IA, de Meta",
    "canal": "3CatInfo",
@@ -4179,38 +4223,6 @@
    "noticia": "ia-olors-propietats-moleculars-barreja",
    "noticiaTitol": "Una IA mostra que cada olor depèn d'una barreja diferent de propietats de la molècula",
    "resum": "Conferència TED del biofísic Luca Turin sobre la ciència de l'olor, en què defensa que el nas detecta les vibracions de les molècules i no només la seva forma. És en anglès."
-  },
-  {
-   "id": "U251-N_GdOI",
-   "titol": "Hackers steal code for two Gemini AI models in cyberattack on Google",
-   "canal": "CNBC Television",
-   "canalId": "UCrp_UI8XtuYfpiqluWLD7Lw",
-   "canalUrl": "https://www.youtube.com/@CNBCtelevision",
-   "grup": "relacionat",
-   "categoria": "programacio",
-   "idioma": "en",
-   "publicat": "2026-12-30T13:18:58.443Z",
-   "descripcio": "CNBC's Kate Rooney reports on the latest cyberattack on Google, resulting in the attacker obtaining copies of code for two of ...",
-   "miniatura": "/assets/videos/U251-N_GdOI.jpg",
-   "noticia": "alphabet-notifica-sec-robatori-codi-gemini",
-   "noticiaTitol": "ACTUALITZACIÓ: Alphabet notifica al regulador borsari dels EUA el robatori de codi de Gemini",
-   "resum": "Informació de la cadena CNBC sobre l'atac a Google en què es van copiar fragments de codi de dos models Gemini. Repassa què ha explicat l'empresa i el que ha comunicat Alphabet al regulador borsari."
-  },
-  {
-   "id": "XTzxBkiddd0",
-   "titol": "La Guardia Civil detiene al presunto autor del ciberataque que afectó a los servicios de la DGT",
-   "canal": "Guardia Civil",
-   "canalId": "UC6awebmNxJRT3gIMJcQgXjw",
-   "canalUrl": "https://www.youtube.com/@GuardiaCivil062",
-   "grup": "relacionat",
-   "categoria": "societat",
-   "idioma": "es",
-   "publicat": "2026-12-30T13:18:58.443Z",
-   "descripcio": "GuardiaCivil #miDGT #DGT #Detenido #Ciberataque #CentroCriptológicoNacional #CCN-CERT #Criminalidad La Guardia Civil, ...",
-   "miniatura": "/assets/videos/XTzxBkiddd0.jpg",
-   "noticia": "detingut-barcelona-ciberatac-dgt-ia",
-   "noticiaTitol": "Detenen a Barcelona el presumpte autor del ciberatac a la DGT, fet amb IA",
-   "resum": "Vídeo oficial de la Guàrdia Civil sobre la detenció a Barcelona del presumpte autor del ciberatac que va deixar fora de servei els serveis electrònics de la DGT, amb imatges de l'operació."
   }
  ]
 }
