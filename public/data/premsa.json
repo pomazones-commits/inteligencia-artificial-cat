@@ -1,8 +1,41 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-30T17:19:00.533Z",
+ "actualitzat": "2026-12-30T19:56:16.943Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "dc8a82d3c26f",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Gemini se prepara para dar un salto de calidad y funcionar sin conexión a Internet",
+   "url": "https://cincodias.elpais.com/smartlife/lifestyle/2026-12-30/gemini-se-prepara-para-dar-un-salto-de-calidad-y-funcionar-sin-conexion-a-internet.html",
+   "publicat": "2026-12-30T19:30:00.000Z"
+  },
+  {
+   "id": "882afe930d36",
+   "mitja": "Ara",
+   "font": "ara",
+   "icona": "/assets/premsa/ara.svg",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Un dels caps de Meta assegura que els humans són “retardats” i que seran substituïts per la intel·ligència artificial",
+   "url": "https://www.ara.cat/economia/tecnologia/dels-caps-meta-assegura-humans-son-retardats-seran-substituits-intel-ligencia-artificial_1_5957311.html",
+   "publicat": "2026-12-30T17:47:44.000Z"
+  },
+  {
+   "id": "5a27f2cc63a6",
+   "mitja": "elDiario.es",
+   "font": "eldiario-tec",
+   "icona": "/assets/premsa/eldiario-es.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Elon Musk copió en secreto a Anthropic para entrenar a su IA hasta que le pillaron",
+   "url": "https://www.eldiario.es/tecnologia/elon-musk-copio-secreto-anthropic-entrenar-ia-le-pillaron_1_13767203.html",
+   "publicat": "2026-12-30T17:31:17.000Z"
+  },
   {
    "id": "0006aac558e0",
    "mitja": "Regió7",
@@ -2285,28 +2318,6 @@
    "titol": "La IA y los ‘negros literarios’",
    "url": "https://www.ultimahora.es/opinion/tribuna/2026/12/24/2776293/negros-literarios.html",
    "publicat": "2026-12-24T03:48:01.000Z"
-  },
-  {
-   "id": "d661cb226929",
-   "mitja": "El Nacional",
-   "font": "elnacional",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "El CEO d'Anthropic veu Claude com un golden retriever: \"Vol que pensis que s'ha portat bé\"",
-   "url": "https://www.elnacional.cat/ca/tecnologia/ceo-anthropic-veu-claude-com-golden-retriever-vol-pensis-portat-be_1744617_102.html",
-   "publicat": "2026-12-23T18:00:00.000Z"
-  },
-  {
-   "id": "586e82f320c1",
-   "mitja": "elDiario.es",
-   "font": "eldiario-tec",
-   "icona": "/assets/premsa/eldiario-es.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "La primera gran evaluación externa de Anthropic desvela que sus modelos de IA sabotean y mienten a sus creadores más de lo que pensaban",
-   "url": "https://www.eldiario.es/tecnologia/primera-gran-evaluacion-externa-anthropic-desvela-modelos-ia-sabotean-mienten-creadores-pensaban_1_13757029.html",
-   "publicat": "2026-12-23T17:25:26.000Z"
   }
  ]
 }
