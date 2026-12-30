@@ -1,9 +1,69 @@
 {
   "editionDate": "2026-12-30",
-  "updatedAt": "2026-12-30T05:16:15.989Z",
-  "batches": 1,
+  "updatedAt": "2026-12-30T09:11:47.000Z",
+  "batches": 2,
   "target": 20,
   "items": [
+    {
+      "category": "EMPRESES",
+      "read": "4 MIN",
+      "slug": "openai-prioritza-ingressos-abans-borsa",
+      "title": "OpenAI posa els ingressos per davant del nombre d'usuaris abans de sortir a borsa",
+      "excerpt": "Greg Brockman ha dit a la plantilla que la xifra de negoci serà a partir d'ara l'indicador més important, segons el Financial Times. L'empresa vol sortir a borsa el primer semestre del 2027.",
+      "sourceName": "The Decoder (a partir del Financial Times)",
+      "sourceUrl": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+      "sourceDate": "29 de desembre de 2026",
+      "body": "OpenAI es prepara per sortir a borsa i canvia la manera de mesurar-se. Durant anys, el creixement del nombre d'usuaris de ChatGPT havia estat la xifra que l'empresa ensenyava amb més orgull. Ara, segons el Financial Times, que cita fonts coneixedores i una nota interna del president de la companyia, Greg Brockman, la prioritat passa a ser el que factura.\n\n«El nostre indicador de negoci més important seran els ingressos», va escriure Brockman a la plantilla, segons el diari britànic, que afegeix que el nombre d'usuaris queda en un segon pla. L'empresa també demana als equips que facin servir la capacitat de càlcul de manera més eficient, perquè una part més gran pugui anar a feines que generin diners. Per al 2027, OpenAI compta amb models especialitzats, la publicitat i xips propis, i vol vendre més a través de Microsoft, Amazon i Google, els seus socis al núvol. La sortida a borsa continua prevista per al primer semestre del 2027: al juny ja va confirmar que n'havia presentat la sol·licitud de manera confidencial.\n\nEl gir importa perquè la valoració que s'atribueix a OpenAI, uns 1,25 bilions de dòlars, ha despertat dubtes entre alguns inversors, que també qüestionen el rumb de l'empresa després de la sortida de diversos directius. Anthropic, la seva gran rival, ja va fer aquest camí: va sortir a borsa a finals de novembre i, des d'aleshores, la seva valoració ha passat d'1,5 a uns 2,1 bilions de dòlars, amb oscil·lacions fortes.\n\nCal llegir la informació amb prudència: la nota de Brockman no s'ha fet pública i el que se'n sap ve de la reconstrucció del Financial Times. OpenAI no ha detallat quins productes o serveis rebran menys recursos de càlcul, ni si el canvi afectarà l'accés gratuït a ChatGPT.",
+      "image": "./assets/openai-prioritza-ingressos-abans-borsa-20261230.jpg"
+    },
+    {
+      "category": "POLÍTICA",
+      "read": "4 MIN",
+      "slug": "corea-empresa-mixta-model-ia-frontera",
+      "title": "Corea del Sud crearà una empresa de 9 bilions de wons per competir amb OpenAI",
+      "excerpt": "El govern aportarà 4,64 bilions de wons fins al 2030 a una empresa mixta, amb almenys un 70% de capital privat, que haurà de construir un model d'IA de primer nivell.",
+      "sourceName": "The Korea Times",
+      "sourceUrl": "https://www.koreatimes.co.kr/business/tech-science/20261230/korea-to-invest-at-least-676-bil-to-set-up-frontier-ai-model-developer",
+      "sourceDate": "30 de desembre de 2026",
+      "body": "Corea del Sud vol tenir un model d'intel·ligència artificial propi de primera línia, comparable als que fan OpenAI i Anthropic. El govern considera aquesta tecnologia un actiu estratègic, com ja la tracten els Estats Units i la Xina, i avisa que quedar-se enrere tindria conseqüències greus per a l'economia i la societat del país.\n\nEl Ministeri de Ciència i TIC, dirigit pel viceprimer ministre Bae Kyung-hoon, va aprovar dimecres un pla per crear una empresa mixta, pública i privada, amb una inversió mínima de 9 bilions de wons (uns 6.760 milions de dòlars). L'estat hi posarà 4,64 bilions fins al 2030 i les entitats públiques no podran tenir més del 30% del capital; la resta serà privada. Si el consorci l'encapçala una gran empresa, haurà d'invertir 6,97 bilions de wons fins al 2030; si són pimes, n'hi haurà prou amb igualar l'aportació pública. Els candidats han de demostrar que tenen 10.000 processadors gràfics Vera Rubin de Nvidia, dades d'entrenament i la capacitat tècnica de fer models d'almenys 2 bilions de paràmetres. Les sol·licituds es poden presentar fins al 31 de març, i la creació de l'empresa s'anunciarà al juliol.\n\nEl pla posa condicions per protegir la tecnologia: l'empresa no es podrà fusionar amb altres companyies, ni traslladar la seu a l'estranger, ni transferir-hi la tecnologia clau. Els models més avançats només s'oferiran a través d'una interfície de programació (API), sense publicar-ne els paràmetres, mentre que els més petits que superin una verificació de seguretat es publicaran en obert per a ús comercial. «Ha arribat l'hora d'anar més enllà de desenvolupar models propis i assegurar-nos capacitats d'IA de frontera», va dir Bae.\n\nLa iniciativa substitueix i amplia el programa de models sobirans que el país ja tenia en marxa, i arriba en un moment en què construir un model de primer nivell costa cada vegada més. La xifra pública, tot i ser elevada, és petita al costat del que inverteixen cada any les grans empreses nord-americanes, i encara no se sap quins grups empresarials s'hi presentaran ni si podran aconseguir a temps els xips que es demanen.",
+      "image": "./assets/corea-empresa-mixta-model-ia-frontera-20261230.jpg"
+    },
+    {
+      "category": "SALUT",
+      "read": "4 MIN",
+      "slug": "ia-greix-cor-risc-cardiovascular-tac",
+      "title": "Una IA mesura el greix del voltant del cor en TAC rutinaris per detectar risc cardíac",
+      "excerpt": "Un sistema de Mass General Brigham, provat amb més de 28.000 persones i publicat a «Radiology», relaciona aquest greix amb les plaques a les artèries i la mort cardiovascular.",
+      "sourceName": "Radiology (Mass General Brigham, via Medical Xpress)",
+      "sourceUrl": "https://medicalxpress.com/news/2026-12-ai-fat-heart-uncover-cardiovascular.html",
+      "sourceDate": "29 de desembre de 2026",
+      "body": "El greix que envolta el cor i les artèries coronàries fa temps que interessa els cardiòlegs, perquè s'associa a la inflamació i a la malaltia coronària. El problema és que mesurar-lo a mà en una tomografia computada (TAC) és lent i exigeix experiència, i les eines automàtiques que hi havia fins ara tenien limitacions. Per això, encara no forma part de la pràctica clínica habitual.\n\nUn equip de l'Institut del Cor i dels Vasos de Mass General Brigham, a Boston, amb Ibrahim Hadzic i Jan M. Brendel com a primers autors i la supervisió de Borek Foldyna, ha publicat a la revista «Radiology» un sistema d'IA que mesura automàticament dos tipus de greix: l'epicàrdic, que envolta el cor, i el perivascular, que envolta les artèries. El fa servir en TAC sense contrast, de les que es fan per altres motius, sense cap prova ni radiació addicional. L'han provat amb més de 28.000 participants de quatre grans estudis, amb símptomes de malaltia cardíaca i sense. El sistema va poder analitzar el 99,6% de les imatges, les seves mesures van coincidir molt amb les dels experts i es van associar amb l'acumulació de plaques a les artèries. En dos dels grups que es van seguir durant anys, també es van associar amb la mort per causes cardiovasculars.\n\nEl sistema no mesura només la quantitat de greix, sinó també com es veu a la imatge. Segons els autors, aquest aspecte podria donar pistes sobre la inflamació local. Si es confirma, podria ajudar a afinar la valoració del risc cardiovascular amb proves que molts pacients ja es fan, i fins i tot a comprovar si els fàrmacs antiinflamatoris fan efecte. L'eina és d'accés obert.\n\nEls mateixos autors diuen que cal validar-la en estudis prospectius abans de fer-la servir a la consulta. La relació entre l'aspecte del greix a la imatge i la inflamació és, de moment, una hipòtesi, i haver trobat una associació amb la malaltia no demostra que el sistema millori el diagnòstic ni el tractament dels pacients. L'article de divulgació no detalla les xifres de risc de cada grup.",
+      "image": "./assets/ia-greix-cor-risc-cardiovascular-tac-20261230.jpg"
+    },
+    {
+      "category": "ROBÒTICA",
+      "read": "4 MIN",
+      "slug": "xpeng-robots-humanoides-iron-beneficis",
+      "title": "El fundador d'XPeng creu que els seus robots humanoides donaran més beneficis que els cotxes",
+      "excerpt": "He Xiaopeng espera que el robot IRON, que el fabricant xinès començarà a produir en sèrie al gener, superi en beneficis el negoci de l'automòbil d'aquí a tres o quatre anys.",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "sourceDate": "29 de desembre de 2026",
+      "body": "Els fabricants xinesos de cotxes elèctrics s'han llançat a fer robots humanoides, convençuts que la tecnologia dels vehicles autònoms els dona avantatge. XPeng, amb seu a Canton, hi treballa des del 2018 i ja n'ha fet diverses generacions, de quatre potes i bípedes.\n\nEn una entrevista amb TechCrunch, el fundador i conseller delegat, He Xiaopeng, ha dit que espera que el negoci dels robots humanoides doni més beneficis que el dels cotxes d'aquí a tres o quatre anys. El seu robot, IRON, es començarà a fabricar en sèrie al gener del 2027, i ha de fer tasques quotidianes sense que ningú el controli a distància ni li hagi programat cada pas. Segons He, el 75% de la tecnologia dels cotxes es pot aprofitar per als robots: la navegació, la manera d'evitar obstacles, els xips d'IA que dissenya la mateixa empresa i els models que combinen visió, llenguatge i acció, tot i que les dades d'entrenament són diferents. Primer el vendran a empreses, per rebre visitants o atendre clients en botigues, farmàcies i museus, i més endavant al públic. L'objectiu és que parli de 30 a 40 llengües sense connexió durant el primer trimestre del 2027.\n\nLa declaració il·lustra fins a quin punt els robots humanoides s'han convertit en una nova cursa a la Xina, amb Unitree i AgiBot com a competidors i Tesla als Estats Units. He presenta els robots com el tercer motor de creixement de l'empresa, després dels cotxes i l'expansió internacional, i preveu que en vint anys desapareguin molts llocs de feina rutinaris, cosa que, segons ell, podria permetre treballar menys hores.\n\nDe moment, és una previsió del mateix fundador, no un resultat. L'empresa no ha donat preus ni xifres de producció, i He reconeix que el maquinari d'un robot és més difícil que el d'un cotxe: les entregues no començaran poques setmanes després d'iniciar la producció en sèrie, com passa amb els vehicles.",
+      "image": "./assets/xpeng-robots-humanoides-iron-beneficis-20261230.jpg"
+    },
+    {
+      "category": "CIBERSEGURETAT",
+      "read": "4 MIN",
+      "slug": "bytedance-ui-tars-forat-agents-explotat",
+      "title": "Uns atacants aprofiten un forat greu en unes eines d'agents d'IA de ByteDance",
+      "excerpt": "Els servidors del projecte obert UI-TARS-desktop deixen executar ordres sense contrasenya, i el paquet que s'instal·la encara porta l'error tot i que el codi es va corregir al juliol.",
+      "sourceName": "Unite.AI (a partir de Pluto Security)",
+      "sourceUrl": "https://www.unite.ai/pluto-security-details-exploited-command-execution-flaw-in-ui-tars/",
+      "sourceDate": "28 de desembre de 2026",
+      "body": "Els agents d'IA que fan anar l'ordinador necessiten eines que els deixin executar ordres, llegir i escriure fitxers o controlar el navegador. UI-TARS-desktop, un projecte de codi obert de ByteDance, l'empresa propietària de TikTok, en reparteix unes quantes en forma de servidors que segueixen el protocol MCP, l'estàndard més estès per connectar agents amb eines.\n\nL'empresa de seguretat Pluto Security ha alertat que uns atacants ja aprofiten un error greu d'aquests servidors quan funcionen per HTTP. L'ajuda del programa deia que només acceptaven connexions del mateix ordinador, però en realitat les acceptaven des de qualsevol xarxa, i sense cap contrasenya. Com que una de les eines passa el que rep directament a la línia d'ordres, n'hi ha prou amb una sola petició per executar programes amb els permisos de qui ha engegat el servidor. VulnCheck l'ha inclòs a la seva llista de vulnerabilitats explotades, amb la puntuació màxima de gravetat, 10 sobre 10. Pluto Security ho va comunicar a ByteDance en privat el juny; el codi es va corregir l'1 de juliol, però la versió corregida no s'ha publicat mai a npm, el repositori d'on se'n baixen els paquets, i el projecte es va arxivar el 9 de novembre. Pluto diu que ByteDance no va respondre cap dels seus avisos.\n\nEl cas il·lustra un risc que creix amb els agents: les eines que els donen accés a l'ordinador són també una porta d'entrada per als atacants. Segons Pluto, entre la publicació de l'avís i el 26 de desembre el paquet afectat es va baixar més de 86.000 vegades, i la setmana més recent que van comprovar, gairebé vuit de cada deu descàrregues encara eren de la versió vulnerable. A més, la versió corregida i la vulnerable porten el mateix número, la 1.2.4, de manera que el número no permet distingir-les.\n\nPluto recomana fer servir aquestes eines només en mode local, sense port de xarxa; trobar-ne totes les còpies instal·lades i considerar compromès qualsevol ordinador on el servidor hagi estat accessible des de la xarxa, i canviar-ne les claus i les credencials d'accés. No s'ha fet públic quants atacs hi ha hagut ni contra qui, i hi ha un segon error, relacionat amb les adreces de xarxa, que encara no està corregit ni al codi font.",
+      "image": "./assets/bytedance-ui-tars-forat-agents-explotat-20261230.jpg"
+    },
     {
       "category": "EMPRESES",
       "read": "4 MIN",
