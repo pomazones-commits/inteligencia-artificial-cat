@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-30T11:05:56.550Z",
+  "generat": "2026-12-30T13:14:26.315Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -155,7 +155,7 @@
       "nom_web": "Ràdio Capital. La ràdio de l'Empordà",
       "icona_web": "https://i0.wp.com/www.radiocapital.cat/wp-content/uploads/2014/09/cropped-logo_tune_in.png?fit=512%2C512&ssl=1",
       "estat": "ok",
-      "audios": 21,
+      "audios": 20,
       "sobre_ia": 0
     },
     {
@@ -165,7 +165,7 @@
       "nom_web": "Tarragona Ràdio - Notícies, programes i podcasts de Tarragona",
       "icona_web": "https://www.tarragonaradio.cat/wp-content/uploads/2021/02/cropped-cropped-logo-tarragona-radio-1.png",
       "estat": "ok",
-      "audios": 2,
+      "audios": 6,
       "sobre_ia": 0
     },
     {
@@ -177,57 +177,5 @@
       "sobre_ia": 2
     }
   ],
-  "candidats": [
-    {
-      "id": "3cat-1302434",
-      "emissora": "Catalunya Ràdio",
-      "programa": "El matí de Catalunya Ràdio",
-      "programa_url": "https://www.3cat.cat/3cat/el-mati-de-catalunya-radio/",
-      "data": "2026-12-30",
-      "durada": "1 h 0 min",
-      "titol_original": "El matí, de 8 a 9 h (Els bàsics) - 30/12/2026",
-      "descripcio_original": "El debat d'investidura de Feijóo serà el 12 i el 13 de gener, la candidatura de Móra la Nova per acollir una gigafactoria d'IA ja és oficial i detenen un hacker de 21 anys pel ciberatac a la DGT.",
-      "descripcio_curta": false,
-      "ia_al_titol": false,
-      "url": "https://www.3cat.cat/3cat/el-mati-de-8-a-9-h-els-basics-30122026/audio/1302434/",
-      "reproductor": {
-        "tipus": "3cat",
-        "id": "1302434"
-      }
-    },
-    {
-      "id": "3cat-1302435",
-      "emissora": "Catalunya Ràdio",
-      "programa": "El matí de Catalunya Ràdio",
-      "programa_url": "https://www.3cat.cat/3cat/el-mati-de-catalunya-radio/",
-      "data": "2026-12-30",
-      "durada": "7 min",
-      "titol_original": "La data d'investidura de Núñez Feijóo, i Móra la Nova, candidata a acollir la gran gigafactoria d'IA",
-      "descripcio_original": "Els titulars per arrencar el dia.",
-      "descripcio_curta": true,
-      "ia_al_titol": true,
-      "url": "https://www.3cat.cat/3cat/la-data-dinvestidura-de-nunez-feijoo-i-mora-la-nova-candidata-a-acollir-la-gran/audio/1302435/",
-      "reproductor": {
-        "tipus": "3cat",
-        "id": "1302435"
-      }
-    },
-    {
-      "id": "3cat-1302441",
-      "emissora": "Catalunya Ràdio",
-      "programa": "El matí de Catalunya Ràdio",
-      "programa_url": "https://www.3cat.cat/3cat/el-mati-de-catalunya-radio/",
-      "data": "2026-12-30",
-      "durada": "48 min",
-      "titol_original": "La investidura de Feijóo, la gigafactoria d'IA i la detenció del \"hacker\" de la DGT",
-      "descripcio_original": "El debat d'investidura d'Alberto Núñez Feijóo serà el 12 i 13 gener. Vox li garanteix els vots per arribar a La Moncloa, però encara negocia la seva possible incorporació al futur govern. Pel PSOE, un govern de PP i Vox posa en perill la democràcia. Mentrestant, Móra la Nova, a la Ribera d'Ebre, ja és formalment candidata a acollir una de les grans gigafactories europees d'intel·ligència artificial. El govern espanyol va presentar, finalment, ahir, un dia abans que s'esgotés el termini, la candidatura espanyola, que té una segona seu a Madrid. I la Guàrdia Civil ha detingut a Barcelona un ciutadà xinès de 21 anys com a presumpte responsable del ciberatac a la Direcció General de Trànsit que manté bloquejats bona part dels serveis telemàtics de l'organisme. Segons ha avançat ElDiario.es, els agents han trobat dades de la DGT i eines d'IA per piratejar al domicili del jove.",
-      "descripcio_curta": false,
-      "ia_al_titol": true,
-      "url": "https://www.3cat.cat/3cat/la-investidura-de-feijoo-la-gigafactoria-dia-i-la-detencio-del-hacker-de-la-dgt/audio/1302441/",
-      "reproductor": {
-        "tipus": "3cat",
-        "id": "1302441"
-      }
-    }
-  ]
+  "candidats": []
 }
