@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Catalunya",
+    "category": "IA I SOCIETAT",
+    "date": "31.12.2026",
+    "title": "Telegram allibera un reconeixement de veu que funciona al mòbil sense connexió",
+    "summary": "TinyASR transcriu la parla en més de 70 llengües amb models de poc més de 30 MB que funcionen dins del dispositiu. És de codi obert, però el català no és a la llista de llengües.",
+    "detail": "El reconeixement automàtic de la parla converteix la veu en text i el fan servir els subtítols, els dictats i les transcripcions de missatges de veu. La majoria de serveis envien l'àudio a servidors externs, amb el que això suposa per a la privacitat. Els sistemes que funcionen dins del mòbil existeixen, però solen ser grans o menys precisos, i depenen de les eines d'Apple o de Google.\n\nTelegram ha publicat a Hugging Face TinyASR, una biblioteca de reconeixement de veu amb models per a més de 70 llengües, cadascun d'entre 30 i 38 MB, que funcionen sense connexió i consumeixen uns 100 MB de memòria. Transcriu en directe, posa signes de puntuació i majúscules, marca el moment de cada paraula i parteix els textos llargs en paràgrafs. Inclou també un detector de llengua per a 78 idiomes. Segons la fitxa, el codi i els models es distribueixen amb la llicència oberta Apache 2.0, i funciona en mòbils, ordinadors i navegadors.\n\nPer a desenvolupadors d'aplicacions, és una alternativa gratuïta i oberta a les eines dels grans fabricants, i permet transcriure veu sense que surti del telèfon. Telegram la compara amb els sistemes d'Apple i de Google en proves públiques i diu que és competitiva en moltes llengües, tot i que no en totes: en anglès, per exemple, el sistema d'Apple treu un resultat una mica millor.\n\nLes xifres de precisió són de la mateixa empresa i encara no hi ha avaluacions independents àmplies. El català no apareix entre les llengües de la taula de resultats, on sí que hi ha el castellà, el portuguès o l'islandès, i la fitxa no en dona la llista completa. Algunes informacions han atribuït a la biblioteca una llicència diferent, més restrictiva; la fitxa oficial parla d'Apache 2.0.",
+    "source": "Telegram (Hugging Face)",
+    "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+    "image": "./assets/telegram-allibera-tinyasr-reconeixement-de-veu-20261231.jpg",
+    "slug": "telegram-allibera-tinyasr-reconeixement-de-veu"
+  },
+  {
     "place": "Barcelona",
     "category": "IA I SOCIETAT",
     "date": "30.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://www.elnacional.cat/oneconomia/ca/empreses/empresa-catalana-adhesius-stikets-factura-11-milions-euros-gracies-ajuda-ia_1745739_102.html",
     "image": "./assets/stikets-preveu-facturar-11-milions-amb-assistents-ia-20261229.jpg",
     "slug": "stikets-preveu-facturar-11-milions-amb-assistents-ia"
-  },
-  {
-    "place": "Illes Balears",
-    "category": "IA I SOCIETAT",
-    "date": "28.12.2026",
-    "title": "El Govern balear farà un bessó digital dels boscos per anticipar incendis amb IA",
-    "summary": "El projecte, dins del programa europeu Floods & Droughts, té 1,56 milions d'euros per a les Illes Balears fins al 2030 i vol simular escenaris de risc per ajudar a prevenir i gestionar els focs forestals.",
-    "detail": "Els incendis forestals són un dels grans riscos de les Illes Balears, amb una massa forestal extensa, estius cada vegada més secs i molta població i activitat turística a tocar del bosc. Les administracions busquen eines que permetin anticipar on i quan el risc és més alt, i un dels camins és el bessó digital: una rèplica virtual d'un territori que integra dades reals i permet assajar què passaria en diferents situacions.\n\nEl Govern de les Illes Balears desenvoluparà un bessó digital de les superfícies forestals de l'arxipèlag, en col·laboració amb la Conselleria d'Agricultura, Pesca i Medi Natural. La iniciativa s'emmarca en el projecte europeu Floods & Droughts, que vol crear solucions d'IA generativa per ajudar les administracions a respondre als fenòmens naturals extrems; les altres regions participants hi treballen inundacions, sequeres i gestió de l'aigua. Les Balears hi tenen assignats 1.562.200 euros per al període 2026-2030, la meitat aportats per la Unió Europea i l'altra meitat pel Govern balear.\n\nL'eina ha de servir per analitzar l'estat dels boscos, simular escenaris i anticipar situacions de risc per orientar les decisions de prevenció i de gestió dels incendis. La Direcció General d'Innovació i Transformació Digital lidera dins del projecte el bloc de formació, capacitació i aprofitament dels resultats, i participa en el disseny de les eines, en el seu desplegament i en la validació en entorns reals. El consorci el coordina la regió italiana d'Emília-Romanya i el formen onze entitats de vuit regions europees.\n\nPer ara és un projecte, no una eina en funcionament. Les informacions publicades no detallen quines dades farà servir el bessó digital, quin paper concret hi tindrà la IA, ni quan estarà a punt la primera versió; el projecte dura quatre anys, fins al 30 de juny del 2030. Tampoc no s'ha explicat com s'integrarà amb els sistemes que ja fan servir els serveis d'extinció d'incendis de les Illes.",
-    "source": "Periódico de Ibiza",
-    "url": "https://www.periodicodeibiza.es/noticias/baleares/2026/12/28/2777947/gemelo-digital-para-mejorar-prevencion-gestion-incendios-forestales-islas-baleares.html",
-    "image": "./assets/govern-balear-besso-digital-boscos-incendis-ia-20261228.jpg",
-    "slug": "govern-balear-besso-digital-boscos-incendis-ia"
   }
 ];
