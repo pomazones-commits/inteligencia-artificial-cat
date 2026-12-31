@@ -1,8 +1,74 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-31T05:20:31.545Z",
+ "actualitzat": "2026-12-31T09:14:24.347Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "c5d8a8d44b0e",
+   "mitja": "VilaWeb",
+   "font": "vilaweb",
+   "icona": "/assets/premsa/vilaweb.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "‘Volta’, el videojoc fet amb IA que converteix Barcelona en una mena de ‘GTA’",
+   "url": "https://www.vilaweb.cat/noticies/volta-videojoc-ia-barcelona-gta",
+   "publicat": "2026-12-31T09:14:22.000Z"
+  },
+  {
+   "id": "72ebe7841915",
+   "mitja": "Información",
+   "font": "informacion",
+   "icona": "/assets/premsa/informacion.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Un hacker aprovechó la Navidad para robar información de dos modelos de IA de Google",
+   "url": "https://www.informacion.es/tendencias21/2026/12/31/hacker-aprovecho-navidad-robar-informacion-137953560.html",
+   "publicat": "2026-12-31T08:40:41.000Z"
+  },
+  {
+   "id": "a4f713b6f239",
+   "mitja": "À Punt",
+   "font": "apunt",
+   "icona": "/assets/premsa/a-punt.ico",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "31.12.2026 | La IA per al benestar emocional",
+   "url": "https://www.apuntmedia.es/programes/codi-valencia/31-12-2026-ia-benestar-emocional_135_1919033.html",
+   "publicat": "2026-12-31T08:00:41.000Z"
+  },
+  {
+   "id": "6abdc025c497",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "El perill d'Artex i la IA: qualsevol amb pocs coneixements d'informàtica pot convertir-se en hacker?",
+   "url": "https://www.elnacional.cat/ca/societat/perill-artex-ia-qualsevol-pocs-coneixements-informatica-pot-convertir-se-en-hacker_1746867_102.html",
+   "publicat": "2026-12-31T07:44:23.000Z"
+  },
+  {
+   "id": "067716929564",
+   "mitja": "Diario de Mallorca",
+   "font": "diariodemallorca-totes",
+   "icona": "/assets/premsa/diario-de-mallorca.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "IA i creació musical",
+   "url": "https://www.diariodemallorca.es/bellver/2026/12/31/ia-creacio-musical-137945047.html",
+   "publicat": "2026-12-31T06:30:54.000Z"
+  },
+  {
+   "id": "1a8537635847",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Anthropic, en el punt de mira: un usuari descobreix un rastrejador ocult a l'aplicació de Claude",
+   "url": "https://www.elnacional.cat/ca/tecnologia/anthropic-en-punt-mira-usuari-descobreix-rastrejador-ocult-aplicacio-claude_1746858_102.html",
+   "publicat": "2026-12-31T06:00:00.000Z"
+  },
   {
    "id": "64db3e2b3fec",
    "mitja": "La Vanguardia",
@@ -32,7 +98,7 @@
    "icona": "/assets/premsa/la-vanguardia.webp",
    "llengua": "es",
    "ambit": "catala",
-   "titol": "El 'boom' de las postales navideñas hechas con IA: entre la fascinación y el 'cringe' tecnológico",
+   "titol": "El 'boom' de las postales navideñas hechas con IA: entre la fascinación tecnológica y el 'cringe'",
    "url": "https://www.lavanguardia.com/vivo/20261231/11719377/boom-felicitaciones-navidad-ia-fascinacion-cringe-tecnologico.html",
    "publicat": "2026-12-31T05:05:00.000Z"
   },
@@ -2307,61 +2373,6 @@
    "titol": "Encierran a 16 inteligencias artificiales en 22 “universos falsos” para ver si son capaces de descubrir sus leyes físicas",
    "url": "https://www.levante-emv.com/tendencias21/2026/12/24/encierran-16-inteligencias-artificiales-22-137809578.html",
    "publicat": "2026-12-24T10:18:05.000Z"
-  },
-  {
-   "id": "d4a73fe7f9ad",
-   "mitja": "elDiario.es",
-   "font": "eldiario-tec",
-   "icona": "/assets/premsa/eldiario-es.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Endesa denuncia el ciberataque a uno de sus proveedores y el robo de datos y números de teléfono de sus clientes",
-   "url": "https://www.eldiario.es/tecnologia/endesa-denuncia-ciberataque-proveedores-robo-datos-numeros-telefono-clientes_1_13757707.html",
-   "publicat": "2026-12-24T09:12:54.000Z"
-  },
-  {
-   "id": "143dd13fa2a5",
-   "mitja": "El Nacional",
-   "font": "elnacional-oneconomia",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Així et salva la IA els àpats de Nadal",
-   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/aixi-salva-ia-apats-nadal_1744791_102.html",
-   "publicat": "2026-12-24T08:37:05.000Z"
-  },
-  {
-   "id": "6e1bf7c096b3",
-   "mitja": "El Nacional",
-   "font": "elnacional",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Si tens un Mac una mica antic, et quedaràs sense ChatGPT",
-   "url": "https://www.elnacional.cat/ca/tecnologia/si-tens-mac-mica-antic-quedaras-sense-chatgpt_1744767_102.html",
-   "publicat": "2026-12-24T08:05:00.000Z"
-  },
-  {
-   "id": "04184b3b6658",
-   "mitja": "À Punt",
-   "font": "apunt",
-   "icona": "/assets/premsa/a-punt.ico",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "IA de quilòmetre zero | Episodi 4",
-   "url": "https://www.apuntmedia.es/programes/codi-valencia/ia-quilometre-zero-episodi-4_135_1913057.html",
-   "publicat": "2026-12-24T08:00:32.000Z"
-  },
-  {
-   "id": "73f96aeaa47c",
-   "mitja": "Las Provincias",
-   "font": "lasprovincias",
-   "icona": "/assets/premsa/las-provincias.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Varios modelos de inteligencia artificial igualan la precisión de radiólogos expertos al evaluar el cáncer de próstata",
-   "url": "https://www.lasprovincias.es/sociedad/varios-modelos-inteligencia-artificial-rlt_med-20261224071227-nt.html",
-   "publicat": "2026-12-24T07:00:27.000Z"
   }
  ]
 }
