@@ -1,8 +1,41 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-31T13:17:16.756Z",
+ "actualitzat": "2026-12-31T17:16:20.574Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "f36b30cdb901",
+   "mitja": "Información",
+   "font": "informacion-totes",
+   "icona": "/assets/premsa/informacion.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Joaquín Pedreño recrea toda Alicante en un videojuego de mundo abierto: \"La IA hace el trabajo. La validación y la idea siguen siendo tuyas\"",
+   "url": "https://www.informacion.es/alicante/2026/12/31/joaquin-pedreno-recrea-alicante-videojuego-137961329.html",
+   "publicat": "2026-12-31T15:14:03.000Z"
+  },
+  {
+   "id": "ae579e8a84c5",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La IA pasa de conversar a actuar en 2026",
+   "url": "https://www.elperiodico.com/es/economia/20261231/ia-pasa-conversar-actuar-2026-137902665",
+   "publicat": "2026-12-31T15:00:39.000Z"
+  },
+  {
+   "id": "34da121d7376",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Ahora puedes crear tu propia aplicación para el iPhone con ChatGPT sin saber programar",
+   "url": "https://cincodias.elpais.com/smartlife/lifestyle/2026-12-31/ahora-puedes-crear-tu-propia-aplicacion-para-el-iphone-con-chatgpt-sin-saber-programar.html",
+   "publicat": "2026-12-31T14:30:00.000Z"
+  },
   {
    "id": "511210c3412b",
    "mitja": "El Nacional",
@@ -967,7 +1000,7 @@
   {
    "id": "988475993815",
    "mitja": "El Nacional",
-   "font": "elnacional-totes",
+   "font": "elnacional",
    "icona": "/assets/premsa/el-nacional.webp",
    "llengua": "ca",
    "ambit": "catala",
@@ -2338,39 +2371,6 @@
    "titol": "La IA da buenos consejos médicos… hasta que el paciente se resiste a obedecerlos: “Respeto tu decisión de quedarte en casa”",
    "url": "https://elpais.com/ciencia/2026-12-24/la-ia-da-buenos-consejos-medicos-hasta-que-el-paciente-se-resiste-a-obedecerlos-respeto-tu-decision-de-quedarte-en-casa.html",
    "publicat": "2026-12-24T19:00:00.000Z"
-  },
-  {
-   "id": "d532c986fc55",
-   "mitja": "Ara",
-   "font": "ara",
-   "icona": "/assets/premsa/ara.svg",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "L’onada de ciberatacs inaugura la “nova època” de la IA",
-   "url": "https://www.ara.cat/economia/tecnologia/l-onada-ciberatacs-inaugura-nova-epoca-ia_1_5952474.html",
-   "publicat": "2026-12-24T15:01:25.000Z"
-  },
-  {
-   "id": "31f706dfb7a9",
-   "mitja": "El Nacional",
-   "font": "elnacional",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Anthropic tem el potencial de la seva pròpia IA i els matemàtics esclaten: \"Això fa que Opus 5.6 sigui inútil\"",
-   "url": "https://www.elnacional.cat/ca/tecnologia/anthropic-tem-potencial-seva-propia-ia-matematics-esclaten-aixo-fa-opus-56-sigui-inutil_1744998_102.html",
-   "publicat": "2026-12-24T14:00:00.000Z"
-  },
-  {
-   "id": "4cad59fdca8a",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "La IA tuerceversos",
-   "url": "https://www.elperiodico.com/es/opinion/20261224/ia-tuerceversos-openai-articulo-joan-canete-bayle-137814181",
-   "publicat": "2026-12-24T13:32:55.000Z"
   }
  ]
 }
