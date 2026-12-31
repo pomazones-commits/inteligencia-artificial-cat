@@ -1,32 +1,33 @@
 window.IA_REFLEXIO_DIARIA = {
-  "date": "2026-12-30",
-  "title": "L'ús de la IA corre més que les normes que l'han d'acompanyar",
-  "dek": "De la Xina a Corea, el volum d'ús es dispara, i les administracions i les empreses responen amb pautes d'urgència i retocs a les condicions.",
+  "date": "2026-12-31",
+  "title": "L'any acaba amb més feina feta per la IA que gent per revisar-la",
+  "dek": "Un tribunal, una revista mèdica i un grup de matemàtics s'enfronten el mateix dia a la mateixa pregunta: qui comprova el que la màquina ha produït.",
   "body": [
-    "La xifra que millor resumeix el penúltim dia de l'any no ve de cap laboratori, sinó de dues administracions. A la Xina, l'Administració Nacional de Dades diu que l'ús diari de la IA s'ha doblat en cinc mesos, empès pels agents i el vídeo. A Corea del Sud, una sola aplicació d'agents que truquen en nom dels usuaris s'ha multiplicat per cinquanta entre l'octubre i el desembre. Són dos països i dues mesures diferents, però apunten cap al mateix lloc: la IA ja no creix només en capacitat, sinó sobretot en volum d'ús, i aquest volum comença a arribar a llocs que no estaven preparats per rebre'l.",
-    "La resposta més reveladora és la coreana. El govern no ha prohibit res: ha publicat unes pautes d'urgència que permeten als treballadors dels telèfons públics penjar a un agent que no s'identifica, que insisteix o que insulta, i que impedeixen fer per aquesta via les gestions que exigeixen identificar la persona. És una norma petita, pensada per protegir qui atén el telèfon, però mostra com és el problema: serveis dissenyats per a persones que de sobte reben peticions automàtiques en massa. El mateix govern admet que les qüestions de fons, com qui respon del que fa un agent, queden per a l'any que ve.",
-    "Les empreses també ajusten les regles a mesura que avancen. Anthropic deixa de garantir per defecte que no conservarà les converses de moltes empreses amb el seu model més potent i passa a guardar-les trenta dies, per poder vigilar-ne els abusos. OpenAI, segons el Financial Times, vol destinar més capacitat de càlcul a les feines que facturen abans de sortir a borsa. En tots dos casos, les condicions d'ús es reescriuen sobre la marxa en funció del risc i del negoci, i qui en depèn les ha de revisar cada poques setmanes. Al mateix temps, Alphabet ha comunicat al regulador borsari dels Estats Units el robatori de codi de Gemini.",
-    "El que no és tan nou és la llista de forats. Mistral admet un intrús als espais de treball dels seus agents de programació, unes eines obertes de ByteDance tenen un error greu que ja s'està aprofitant, la Guàrdia Civil ha detingut a Barcelona el presumpte autor d'un atac a la DGT fet amb IA, i el centre valencià Talaia alerta que aquestes eines abaraten els atacs als sistemes que controlen l'aigua o l'electricitat. Aquí el fil és continuïtat, no novetat: confirma el que dèiem ahir. La revisió de 12.987 articles sobre seguretat de la IA publicada a «Artificial Intelligence Review» hi afegeix una dada incòmoda: la recerca sobre la seguretat dels agents que actuen sols tot just comença.",
-    "La tendència que s'insinua, doncs, és la d'una tecnologia que es fa servir més de pressa del que s'escriuen les seves normes, i en què les primeres regles arriben en forma de pautes, condicions de servei i avisos als inversors, no de lleis. També hi ha l'altra cara: un sol programador ha pogut recrear Barcelona en un joc en 3D repartint la feina entre agents i aprofitant les dades obertes de la ciutat, i els ajuts del Govern a empreses que adopten la IA s'han doblat. Demà caldrà mirar si altres països copien el model coreà i si les empreses que depenen de Claude o de Gemini demanen garanties més estables per al 2027."
+    "L'últim dia del 2026 ha deixat una imatge que travessa àmbits molt allunyats. A Delhi, l'Alt Tribunal ha anul·lat una condemna de 10,8 milions de rupies contra la companyia que opera Akasa Air perquè el jutjat mercantil havia fet servir la IA «sense aplicar-hi el seu criteri»: la sentència atribuïa a una mateixa resolució del Tribunal Suprem dues tesis contradictòries. Als Estats Units, la revista NEJM AI anuncia que el 2027 passarà de dos revisors externs a un i que els editors buscaran errors estadístics amb diversos sistemes d'IA. I a internet, un autor anònim ha penjat 18 milions de línies de codi que diuen demostrar una part central del programa de Langlands.",
+    "El fil comú no és la potència de la IA, sinó el coll d'ampolla que crea al seu darrere. La màquina ja produeix sentències, revisions i demostracions a un ritme que ningú no pot llegir amb calma, i la pregunta del dia és qui ho comprova i com. Les respostes són diferents. El tribunal indi exigeix que el jutge segueixi el procés de prop. NEJM AI posa normes concretes: llegir primer el text sense ajuda, consultar més d'un sistema i mantenir la decisió en mans humanes. Al cas de Langlands, les comprovacions informàtiques del matemàtic del MIT Andrew Sutherland no hi troben errors, però el significat del resultat encara s'ha de revisar.",
+    "La notícia de la crítica a Anthropic hi afegeix el matís que faltava. Tres investigadors de Harvard i Stanford sostenen que una de les hipòtesis biològiques del programa «Claude Conjectures» demana a un enzim capacitats que cap experiment no li ha vist i passa per alt on són les proteïnes dins la cèl·lula. No demostren que sigui falsa, però mostren que revisar el que proposa una IA demana tant d'ofici com fer-ho. Fins i tot la retirada discreta, per part de Netflix, d'un pla de David Fincher que semblava generat per IA diu una cosa semblant: el públic ja fa de revisor, i les plataformes en prenen nota sense dir res.",
+    "Mentrestant, la seguretat continua marcant el to dels últims dies. Cinc agències nord-americanes han dit quins algorismes de xifratge cal substituir primer, Dario Amodei explica que Anthropic va resistir els atacs que a Google van acabar amb codi de Gemini copiat —i admet que va ser en part sort—, i a l'Àsia bancs com DBS i Standard Chartered alenteixen les transferències o suspenen la banca en línia. És la continuació del que dèiem fa dos dies, quan la IA ja valia prou per robar-la: avui la novetat és que la defensa comença a tenir un cost visible per a l'usuari corrent, en forma d'esperes i de serveis aturats.",
+    "Demà canvia el calendari i també les regles. A Nova York entra en vigor la llei RAISE, que obliga els grans laboratoris a publicar un pla de seguretat i a avisar en 72 hores dels incidents greus, i a Califòrnia queda prohibida la IA que dedueix les emocions dels treballadors. Totes dues lleis tenen el mateix punt de partida que les notícies del dia: no limiten el que la IA sap fer, sinó que obliguen algú a respondre del que fa. La investigació del New York Times sobre els enginyers de SpaceX que entrenaven Grok amb respostes de Claude recorda, de passada, que entre empreses aquesta responsabilitat tampoc no està gens clara.",
+    "El que caldrà mirar a partir de demà és si aquestes respostes aguanten la pressió del volum. Les prediccions de Mustafa Suleyman per al 2027, que inclouen un sistema que s'escapa del control humà, són això, prediccions, i convé llegir-les com a tals. Més concret és el que ja ha passat avui: un tribunal que desfà una sentència, una revista que redistribueix la feina dels revisors i uns matemàtics que comproven línia a línia. Si el 2026 ha estat l'any en què la IA s'ha posat a produir, el 2027 apunta a ser el de decidir qui signa, i amb quin temps, el que produeix."
   ],
   "signals": [
     {
-      "title": "Corea del Sud permet que els funcionaris pengin el telèfon als agents d'IA",
-      "slug": "corea-sud-pautes-trucades-agents-ia-serveis-publics"
+      "title": "L'Alt Tribunal de Delhi anul·la una sentència feta amb IA sense que el jutge la revisés",
+      "slug": "tribunal-delhi-anulla-sentencia-ia"
     },
     {
-      "title": "L'ús diari d'IA a la Xina es dobla en cinc mesos, segons el govern",
-      "slug": "xina-us-diari-ia-es-dobla-cinc-mesos"
+      "title": "La revista mèdica NEJM AI incorporarà la IA a la revisió de tots els manuscrits",
+      "slug": "nejm-ai-revisio-per-parells-amb-ia"
     },
     {
-      "title": "Anthropic guardarà 30 dies les converses amb Claude Opus 5.6 de moltes empreses",
-      "slug": "anthropic-retencio-30-dies-opus-5-6"
+      "title": "Investigadors de Harvard i Stanford posen en dubte una hipòtesi biològica de Claude",
+      "slug": "critiquen-hipotesi-biologia-claude-anthropic"
     },
     {
-      "title": "Un mapa de 12.987 articles mostra cap on gira la recerca sobre seguretat de la IA",
-      "slug": "mapa-recerca-seguretat-ia-12987-articles"
+      "title": "Nova York comença a exigir als grans laboratoris d'IA que informin dels incidents greus",
+      "slug": "nova-york-llei-raise-seguretat-ia-entra-en-vigor"
     }
   ],
   "read": "3 MIN",
-  "words": 554
+  "words": 661
 };

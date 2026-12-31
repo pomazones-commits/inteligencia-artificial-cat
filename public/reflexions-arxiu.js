@@ -1,5 +1,37 @@
 window.IA_REFLEXIONS_ARXIU = [
   {
+    "date": "2026-12-30",
+    "title": "L'ús de la IA corre més que les normes que l'han d'acompanyar",
+    "dek": "De la Xina a Corea, el volum d'ús es dispara, i les administracions i les empreses responen amb pautes d'urgència i retocs a les condicions.",
+    "body": [
+      "La xifra que millor resumeix el penúltim dia de l'any no ve de cap laboratori, sinó de dues administracions. A la Xina, l'Administració Nacional de Dades diu que l'ús diari de la IA s'ha doblat en cinc mesos, empès pels agents i el vídeo. A Corea del Sud, una sola aplicació d'agents que truquen en nom dels usuaris s'ha multiplicat per cinquanta entre l'octubre i el desembre. Són dos països i dues mesures diferents, però apunten cap al mateix lloc: la IA ja no creix només en capacitat, sinó sobretot en volum d'ús, i aquest volum comença a arribar a llocs que no estaven preparats per rebre'l.",
+      "La resposta més reveladora és la coreana. El govern no ha prohibit res: ha publicat unes pautes d'urgència que permeten als treballadors dels telèfons públics penjar a un agent que no s'identifica, que insisteix o que insulta, i que impedeixen fer per aquesta via les gestions que exigeixen identificar la persona. És una norma petita, pensada per protegir qui atén el telèfon, però mostra com és el problema: serveis dissenyats per a persones que de sobte reben peticions automàtiques en massa. El mateix govern admet que les qüestions de fons, com qui respon del que fa un agent, queden per a l'any que ve.",
+      "Les empreses també ajusten les regles a mesura que avancen. Anthropic deixa de garantir per defecte que no conservarà les converses de moltes empreses amb el seu model més potent i passa a guardar-les trenta dies, per poder vigilar-ne els abusos. OpenAI, segons el Financial Times, vol destinar més capacitat de càlcul a les feines que facturen abans de sortir a borsa. En tots dos casos, les condicions d'ús es reescriuen sobre la marxa en funció del risc i del negoci, i qui en depèn les ha de revisar cada poques setmanes. Al mateix temps, Alphabet ha comunicat al regulador borsari dels Estats Units el robatori de codi de Gemini.",
+      "El que no és tan nou és la llista de forats. Mistral admet un intrús als espais de treball dels seus agents de programació, unes eines obertes de ByteDance tenen un error greu que ja s'està aprofitant, la Guàrdia Civil ha detingut a Barcelona el presumpte autor d'un atac a la DGT fet amb IA, i el centre valencià Talaia alerta que aquestes eines abaraten els atacs als sistemes que controlen l'aigua o l'electricitat. Aquí el fil és continuïtat, no novetat: confirma el que dèiem ahir. La revisió de 12.987 articles sobre seguretat de la IA publicada a «Artificial Intelligence Review» hi afegeix una dada incòmoda: la recerca sobre la seguretat dels agents que actuen sols tot just comença.",
+      "La tendència que s'insinua, doncs, és la d'una tecnologia que es fa servir més de pressa del que s'escriuen les seves normes, i en què les primeres regles arriben en forma de pautes, condicions de servei i avisos als inversors, no de lleis. També hi ha l'altra cara: un sol programador ha pogut recrear Barcelona en un joc en 3D repartint la feina entre agents i aprofitant les dades obertes de la ciutat, i els ajuts del Govern a empreses que adopten la IA s'han doblat. Demà caldrà mirar si altres països copien el model coreà i si les empreses que depenen de Claude o de Gemini demanen garanties més estables per al 2027."
+    ],
+    "signals": [
+      {
+        "title": "Corea del Sud permet que els funcionaris pengin el telèfon als agents d'IA",
+        "slug": "corea-sud-pautes-trucades-agents-ia-serveis-publics"
+      },
+      {
+        "title": "L'ús diari d'IA a la Xina es dobla en cinc mesos, segons el govern",
+        "slug": "xina-us-diari-ia-es-dobla-cinc-mesos"
+      },
+      {
+        "title": "Anthropic guardarà 30 dies les converses amb Claude Opus 5.6 de moltes empreses",
+        "slug": "anthropic-retencio-30-dies-opus-5-6"
+      },
+      {
+        "title": "Un mapa de 12.987 articles mostra cap on gira la recerca sobre seguretat de la IA",
+        "slug": "mapa-recerca-seguretat-ia-12987-articles"
+      }
+    ],
+    "read": "3 MIN",
+    "words": 554
+  },
+  {
     "date": "2026-12-29",
     "title": "La IA ja val prou per robar-la, però encara no prou per fiar-s'hi",
     "dek": "Un robatori de codi a Google, un exèrcit amb branca robòtica i una citació al Congrés conviuen amb semàfors que col·lapsen i eines clíniques que encara no són a punt.",
@@ -2905,38 +2937,5 @@ window.IA_REFLEXIONS_ARXIU = [
     ],
     "read": "3 MIN",
     "words": 504
-  },
-  {
-    "date": "2026-09-28",
-    "title": "Els agents ja mouen diners i clients mentre la resposta de seguretat arriba, per fi, al xip",
-    "dek": "Grok vol gestionar comptes bancaris i Meta crea un negoci d'agents per a empreses el mateix dia que Nvidia treu un vigilant de maquinari per aturar-los quan s'escapen, i un tribunal deixa avançar la primera demanda que els fa respondre pels seus resultats.",
-    "body": [
-      "Avui la intel·ligència artificial ha fet un pas endavant en dues direccions oposades alhora. D'una banda, els agents guanyen terreny en àmbits cada cop més sensibles: Grok oferirà connectar-hi comptes bancaris i d'inversió, OpenAI prepara al DevDay un agent que es manté actiu de manera permanent, i Meta ha creat avui mateix una divisió sencera, amb un directiu nou al capdavant fitxat de MongoDB, per vendre aquests agents a altres empreses. Cap de les tres notícies parla de seguretat: parlen només de creixement i de nous clients, com si la setmana anterior no hagués existit.",
-      "De l'altra, la desconfiança que ahir es repetia empresa rere empresa avui ha rebut la primera resposta concreta de qui fabrica el maquinari on corren aquests agents. Nvidia ha presentat un vigilant que viu fora de l'agent i el pot aïllar en mil·lisegons si es surt del seu perímetre, i ho ha fet citant explícitament els incidents de les últimes setmanes. És la peça que faltava en el relat d'ahir: fins ara la resposta havia estat vigilància i alarmes; avui, per primer cop, és una eina que es pot instal·lar.",
-      "Aquesta eina, però, és voluntària, i el dia recorda per què encara farà falta. El Senat australià ha confirmat que citarà Sam Altman i Dario Amodei pel cas Medicare, i un memoràndum crític amb el mateix Amodei circulava per la Casa Blanca hores abans que Trump el rebés a sopar: la distensió política que s'anuncia en un titular conviu, el mateix dia, amb la desconfiança que es filtra per un altre. Bill Gates hi afegeix un avís sense mitges tintes sobre els riscos d'una IA sense control, des de fora de les empreses que la fan.",
-      "Un tercer fil, més lent però no menys real, avança avui als tribunals: un jutge federal deixa continuar la demanda de drets d'autor contra Suno perquè considera prou indici els cent exemples de cançons que els demandants diuen que el sistema imita, sense exigir-los que n'assenyalin cap de concreta abans del judici. No decideix encara si hi ha infracció, però marca un criteri que altres músics podran fer valer contra companyies semblants: la supervisió no vindrà només de reguladors ni de xips, sinó també, a poc a poc, de sentències.",
-      "Per sota d'aquest soroll, la ciència avança sense necessitar-lo: un model prediu amb més precisió que l'AlphaFold on s'enganxen els ions a una proteïna, un altre troba mal assignada la forma d'un 2,5% dels fàrmacs que revisa, un mètode calibrat decideix quan una lectura de radiografies necessita un metge, i un estudi torna a qüestionar si sabem de debò on neixen les al·lucinacions dels grans models. Són avenços petits, verificables i publicats amb mètode i revisió, exactament l'antídot que li falta al gran anunci sense proves que domina la resta del dia d'avui.",
-      "El que caldrà mirar demà és si l'eina de Nvidia troba client entre les mateixes empreses que arrosseguen incidents —OpenAI, sobretot— o queda com una demostració de força sense adopció real que ningú acaba confirmant haver instal·lat. I també si la distensió entre Trump i Amodei sobreviu ara que ja se sap que no arrencava d'un terreny net, o si el memoràndum acaba pesant-hi més, amb el temps, que el mateix sopar de diumenge que l'havia de superar. Amb els agents ja gestionant diners i clients reals, cada dia que passi sense resposta clara costarà més de recuperar."
-    ],
-    "signals": [
-      {
-        "title": "Nvidia presenta un sistema que aïlla i atura en mil·lisegons els agents d'IA que s'escapen del seu marc",
-        "slug": "nvidia-openshell-sentry-agents-descontrolats"
-      },
-      {
-        "title": "ACTUALITZACIÓ: Un memoràndum crític amb Dario Amodei va circular a la Casa Blanca hores abans del seu sopar amb Trump",
-        "slug": "memorandum-critic-amodei-abans-sopar-trump"
-      },
-      {
-        "title": "Un jutge federal dels EUA permet que la demanda de drets d'autor contra Suno per la IA que genera cançons tiri endavant",
-        "slug": "suno-demanda-drets-autor-tribunal-massachusetts"
-      },
-      {
-        "title": "Grok, el xatbot d'IA de xAI, oferirà connectar-hi comptes bancaris i d'inversió per gestionar-ne les finances",
-        "slug": "grok-finance-comptes-bancaris-ia"
-      }
-    ],
-    "read": "3 MIN",
-    "words": 562
   }
 ];
