@@ -1,8 +1,30 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-31T12:45:25.737Z",
+ "actualitzat": "2026-12-31T13:17:16.756Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "511210c3412b",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Jack Clark, cofundador d'Anthropic, anticipa un 2027 frenètic per a la IA: \"Serà com deu vegades aquest any\"",
+   "url": "https://www.elnacional.cat/ca/tecnologia/jack-clark-cofundador-anthropic-anticipa-2027-frenetic-ia-sera-com-deu-vegades-aquest-any_1747026_102.html",
+   "publicat": "2026-12-31T13:00:00.000Z"
+  },
+  {
+   "id": "b07971e03f62",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Pillan a Claude recopilando datos de los ordenadores sin avisar y Anthropic se ve obligada a dar explicaciones",
+   "url": "https://cincodias.elpais.com/smartlife/lifestyle/2026-12-31/pillan-a-claude-recopilando-datos-de-los-ordenadores-sin-avisar-y-anthropic-se-ve-obligada-a-dar-explicaciones.html",
+   "publicat": "2026-12-31T12:45:00.000Z"
+  },
   {
    "id": "be2c52fe30c0",
    "mitja": "El Periódico",
@@ -219,7 +241,7 @@
    "icona": "/assets/premsa/cinco-dias.png",
    "llengua": "es",
    "ambit": "estatal",
-   "titol": "Petróleo, inflación y dudas en la IA: las Bolsas sortean un campo de minas para cerrar 2026 en positivo",
+   "titol": "El Ibex cierra con una subida del 12,8% un año marcado por la crisis petrolera, la inflación y las dudas en la IA",
    "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/petroleo-inflacion-y-dudas-en-la-ia-las-bolsas-sortean-un-campo-de-minas-para-cerrar-2026-en-positivo.html",
    "publicat": "2026-12-31T04:25:00.000Z"
   },
