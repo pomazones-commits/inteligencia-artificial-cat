@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-30T17:19:08.289Z",
+  "generat": "2026-12-31T00:35:10.520Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -48,7 +48,7 @@
       "programa": "La tàctica",
       "estat": "ok",
       "audios": 60,
-      "sobre_ia": 1
+      "sobre_ia": 2
     },
     {
       "font": "rtve",
@@ -72,7 +72,7 @@
       "programa": "La tarda de Ràdio 4",
       "estat": "ok",
       "audios": 60,
-      "sobre_ia": 2
+      "sobre_ia": 1
     },
     {
       "font": "rtve",
@@ -136,7 +136,7 @@
       "emissora": "RAB Ràdio",
       "programa": "Món Digital",
       "estat": "ok",
-      "audios": 30,
+      "audios": 27,
       "sobre_ia": 2
     },
     {
@@ -193,6 +193,23 @@
       "reproductor": {
         "tipus": "rtve",
         "id": "17379489"
+      }
+    },
+    {
+      "id": "rtve-17379582",
+      "emissora": "Ràdio 4",
+      "programa": "La tàctica",
+      "programa_url": "https://www.rtve.es/play/audios/la-tactica/",
+      "data": "2026-12-30",
+      "durada": "55 min",
+      "titol_original": "Especial onada de Ciberatacs a Catalunya",
+      "descripcio_original": "Fem una ronda d'experts i expertes per saber què està passant i què podem fer per protegir-nos. La directora de l'Agència de Ciberseguretat de Catalunya, Laura Caballero, ens presenta l'assistent detector d'estafes. El Doctor Ramón López de Màntaras fa una crida a desconnectar la IA general per evitar els atacs a nivell global. També parlem amb el secretari general del COETTC, David Ferré, i la que s'ha considera la millor CISO de l'any, Olga Forné.",
+      "descripcio_curta": false,
+      "ia_al_titol": false,
+      "url": "https://www.rtve.es/play/audios/la-tactica/especial-onada-ciberatacs-catalunya/17379582/",
+      "reproductor": {
+        "tipus": "rtve",
+        "id": "17379582"
       }
     }
   ]
