@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-31T00:35:10.520Z",
+  "generat": "2026-12-31T05:19:31.501Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -135,9 +135,8 @@
       "font": "wordpress",
       "emissora": "RAB Ràdio",
       "programa": "Món Digital",
-      "estat": "ok",
-      "audios": 27,
-      "sobre_ia": 2
+      "estat": "error",
+      "error": "fetch failed"
     },
     {
       "font": "wordpress",
@@ -177,40 +176,5 @@
       "sobre_ia": 2
     }
   ],
-  "candidats": [
-    {
-      "id": "rtve-17379489",
-      "emissora": "Ràdio 4",
-      "programa": "La tarda de Ràdio 4",
-      "programa_url": "https://www.rtve.es/play/audios/la-tarda-de-radio-4/",
-      "data": "2026-12-30",
-      "durada": "55 min",
-      "titol_original": "Primera hora: Les 4 de la tarda i les vacances de Nadal dels famosos",
-      "descripcio_original": "Obrim La Tarda de Ràdio 4 amb la detenció a Barcelona del presumpte responsable del ciberatac a la DGT: un jove de 20 anys que hauria utilitzat la intel·ligència artificial. Analitzem fins a quin punt aquesta tecnologia facilita els ciberatacs i posa en risc les nostres dades, en parlem amb Carlos Fragoso, expert en ciberseguretat. A més, seguim parlant de IA perquè Móra la Nova, un municipi de les Terres de l’Ebre podria convertir-se en un dels motors tecnològics d’Europa. També parlem de la inflació: els preus tanquen el 2026 amb una pujada del 3,5%, mig punt menys que al novembre, però amb una inflació mitjana anual del 3,6%. I acomiadem l'any repassant les grans apocalipsis anunciades per al 2026 que mai no han arribat. Per què ens agrada tant anunciar la fi del món? Què hi tenen a veure les xarxes socials i les teories conspiratives? És dimecres i toca repassar les portades de la premsa del cor. La nostra col·laboradora Vanessa Hogarth ens porta les escapades nadalenques dels famosos, les noves parelles que han debutat als Globe Soccer Awards i els estilismes de luxe de Georgina Rodríguez, Inés García i Ester Expósito. També parlem de les festes més familiars, d'alguns missatges emotius i del discurs viral de Marta Torné, que no celebra el cap d’any.",
-      "descripcio_curta": false,
-      "ia_al_titol": false,
-      "url": "https://www.rtve.es/play/audios/la-tarda-de-radio-4/tarda-radio-4-primera-hora-les-4-tarda-les-vacances-nadal-dels-famosos/17379489/",
-      "reproductor": {
-        "tipus": "rtve",
-        "id": "17379489"
-      }
-    },
-    {
-      "id": "rtve-17379582",
-      "emissora": "Ràdio 4",
-      "programa": "La tàctica",
-      "programa_url": "https://www.rtve.es/play/audios/la-tactica/",
-      "data": "2026-12-30",
-      "durada": "55 min",
-      "titol_original": "Especial onada de Ciberatacs a Catalunya",
-      "descripcio_original": "Fem una ronda d'experts i expertes per saber què està passant i què podem fer per protegir-nos. La directora de l'Agència de Ciberseguretat de Catalunya, Laura Caballero, ens presenta l'assistent detector d'estafes. El Doctor Ramón López de Màntaras fa una crida a desconnectar la IA general per evitar els atacs a nivell global. També parlem amb el secretari general del COETTC, David Ferré, i la que s'ha considera la millor CISO de l'any, Olga Forné.",
-      "descripcio_curta": false,
-      "ia_al_titol": false,
-      "url": "https://www.rtve.es/play/audios/la-tactica/especial-onada-ciberatacs-catalunya/17379582/",
-      "reproductor": {
-        "tipus": "rtve",
-        "id": "17379582"
-      }
-    }
-  ]
+  "candidats": []
 }
