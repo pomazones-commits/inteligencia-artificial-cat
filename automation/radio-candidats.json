@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-31T11:26:19.623Z",
+  "generat": "2026-12-31T13:16:19.471Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -128,8 +128,8 @@
       "programa": "",
       "resultats": 4,
       "estat": "ok",
-      "audios": 1,
-      "sobre_ia": 1
+      "audios": 0,
+      "sobre_ia": 0
     },
     {
       "font": "wordpress",
@@ -155,7 +155,7 @@
       "nom_web": "Ràdio Capital. La ràdio de l'Empordà",
       "icona_web": "https://i0.wp.com/www.radiocapital.cat/wp-content/uploads/2014/09/cropped-logo_tune_in.png?fit=512%2C512&ssl=1",
       "estat": "ok",
-      "audios": 21,
+      "audios": 22,
       "sobre_ia": 0
     },
     {
@@ -177,55 +177,5 @@
       "sobre_ia": 3
     }
   ],
-  "candidats": [
-    {
-      "id": "3cat-1302522",
-      "emissora": "Catalunya Ràdio",
-      "programa": "El matí de Catalunya Ràdio",
-      "programa_url": "https://www.3cat.cat/3cat/el-mati-de-catalunya-radio/",
-      "data": "2026-12-31",
-      "durada": "26 min",
-      "titol_original": "Què implicaria per a Móra la Nova tenir la gigafactoria europea d'IA?",
-      "descripcio_original": "En parlem amb l'alcalde de Móra la Nova, Jesús Álvarez, i el membre de la plataforma Aturem la Gigafactoria d'IA Aleix Carbó.",
-      "descripcio_curta": true,
-      "ia_al_titol": true,
-      "url": "https://www.3cat.cat/3cat/que-implicaria-per-a-mora-la-nova-tenir-la-gigafactoria-europea-dia/audio/1302522/",
-      "reproductor": {
-        "tipus": "3cat",
-        "id": "1302522"
-      }
-    },
-    {
-      "id": "apunt-1919033",
-      "emissora": "À Punt Ràdio",
-      "programa": "Codi valencia",
-      "programa_url": "https://www.apuntmedia.es/programes/codi-valencia/",
-      "data": "2026-12-31",
-      "durada": "",
-      "titol_original": "La IA per al benestar emocional",
-      "descripcio_original": "Cada vegada parlem més amb màquines, però poques vegades ens preguntem com hauria de ser eixa conversa perquè ens faça bé. Mario Pérez dirigix yeshcube, un centre valencià que crea tecnologia pensada per a les persones, i hi ha desenvolupat Somia, una IA per al benestar emocional.",
-      "descripcio_curta": false,
-      "ia_al_titol": true,
-      "url": "https://www.apuntmedia.es/programes/codi-valencia/31-12-2026-ia-benestar-emocional_135_1919033.html",
-      "reproductor": {
-        "tipus": "enllac"
-      }
-    },
-    {
-      "id": "rna-1958180",
-      "emissora": "Ràdio Nacional d'Andorra",
-      "programa": "Avui serà un bon dia",
-      "programa_url": "https://www.rtva.ad/programes/avui-sera-un-bon-dia",
-      "data": "2026-12-31",
-      "durada": "",
-      "titol_original": "Eric Risco - Avui serà un bon dia - 31/12/2026",
-      "descripcio_original": "La IA i la tecnologia. I el Risco al mig.",
-      "descripcio_curta": true,
-      "ia_al_titol": false,
-      "url": "https://www.rtva.ad/programes/eric-risco-avui-sera-un-bon-dia-31-12-2026",
-      "reproductor": {
-        "tipus": "enllac"
-      }
-    }
-  ]
+  "candidats": []
 }
