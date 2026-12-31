@@ -1,1 +1,40 @@
-{"fitxes": [], "descartats": []}
+{
+  "fitxes": [
+    {
+      "id": "rtve-17379582",
+      "emissora": "Ràdio 4",
+      "programa": "La tàctica",
+      "programa_url": "https://www.rtve.es/play/audios/la-tactica/",
+      "data": "2026-12-30",
+      "durada": "55 min",
+      "titol": "Experts catalans en ciberseguretat davant l'onada d'atacs amb IA",
+      "convidats": [
+        {"nom": "Laura Caballero", "rol": "directora de l'Agència de Ciberseguretat de Catalunya"},
+        {"nom": "Ramon López de Mántaras", "rol": "investigador en intel·ligència artificial"},
+        {"nom": "David Ferré", "rol": "secretari general del COETTC"},
+        {"nom": "Olga Forné", "rol": "CISO, considerada la millor de l'any"}
+      ],
+      "resum": "Programa especial sobre l'onada de ciberatacs a Catalunya amb una ronda d'experts. La directora de l'Agència de Ciberseguretat presenta l'assistent que ajuda a detectar estafes, Ramon López de Mántaras demana desconnectar la IA general per evitar atacs a escala global, i també hi intervenen el secretari general del COETTC i una responsable de seguretat informàtica reconeguda enguany.",
+      "tema": "seguretat",
+      "url": "https://www.rtve.es/play/audios/la-tactica/especial-onada-ciberatacs-catalunya/17379582/",
+      "reproductor": {"tipus": "rtve", "id": "17379582"}
+    },
+    {
+      "id": "rtve-17379489",
+      "emissora": "Ràdio 4",
+      "programa": "La tarda de Ràdio 4",
+      "programa_url": "https://www.rtve.es/play/audios/la-tarda-de-radio-4/",
+      "data": "2026-12-30",
+      "durada": "55 min",
+      "titol": "Fins a quin punt la IA facilita els ciberatacs, arran del cas de la DGT",
+      "convidats": [
+        {"nom": "Carlos Fragoso", "rol": "expert en ciberseguretat"}
+      ],
+      "resum": "La tarda de Ràdio 4 obre amb la detenció a Barcelona del jove de 20 anys acusat del ciberatac a la DGT, que hauria fet servir la intel·ligència artificial. L'expert Carlos Fragoso analitza com aquesta tecnologia facilita els atacs i posa en risc les dades personals. El programa també parla de la candidatura de Móra la Nova per acollir una gigafactoria europea d'IA.",
+      "tema": "seguretat",
+      "url": "https://www.rtve.es/play/audios/la-tarda-de-radio-4/tarda-radio-4-primera-hora-les-4-tarda-les-vacances-nadal-dels-famosos/17379489/",
+      "reproductor": {"tipus": "rtve", "id": "17379489"}
+    }
+  ],
+  "descartats": []
+}
