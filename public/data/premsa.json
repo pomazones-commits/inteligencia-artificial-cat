@@ -1,8 +1,19 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-30T19:56:16.943Z",
+ "actualitzat": "2026-12-31T01:22:09.209Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "e6398bc1ac5b",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Sobrevivir a la IA",
+   "url": "https://www.lavanguardia.com/opinion/20261231/11716705/ia-trabajo-manual-programadores.html",
+   "publicat": "2026-12-30T23:10:00.000Z"
+  },
   {
    "id": "dc8a82d3c26f",
    "mitja": "Cinco Días",
