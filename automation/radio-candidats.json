@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-31T05:19:31.501Z",
+  "generat": "2026-12-31T09:13:09.707Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -126,17 +126,18 @@
       "font": "apunt",
       "emissora": "À Punt Ràdio",
       "programa": "",
-      "resultats": 3,
+      "resultats": 4,
       "estat": "ok",
-      "audios": 0,
-      "sobre_ia": 0
+      "audios": 1,
+      "sobre_ia": 1
     },
     {
       "font": "wordpress",
       "emissora": "RAB Ràdio",
       "programa": "Món Digital",
-      "estat": "error",
-      "error": "fetch failed"
+      "estat": "ok",
+      "audios": 27,
+      "sobre_ia": 2
     },
     {
       "font": "wordpress",
@@ -176,5 +177,22 @@
       "sobre_ia": 2
     }
   ],
-  "candidats": []
+  "candidats": [
+    {
+      "id": "apunt-1919033",
+      "emissora": "À Punt Ràdio",
+      "programa": "Codi valencia",
+      "programa_url": "https://www.apuntmedia.es/programes/codi-valencia/",
+      "data": "2026-12-31",
+      "durada": "",
+      "titol_original": "La IA per al benestar emocional",
+      "descripcio_original": "Cada vegada parlem més amb màquines, però poques vegades ens preguntem com hauria de ser eixa conversa perquè ens faça bé. Mario Pérez dirigix yeshcube, un centre valencià que crea tecnologia pensada per a les persones, i hi ha desenvolupat Somia, una IA per al benestar emocional.",
+      "descripcio_curta": false,
+      "ia_al_titol": true,
+      "url": "https://www.apuntmedia.es/programes/codi-valencia/31-12-2026-ia-benestar-emocional_135_1919033.html",
+      "reproductor": {
+        "tipus": "enllac"
+      }
+    }
+  ]
 }
