@@ -1,8 +1,30 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2027-01-01T17:17:43.844Z",
+ "actualitzat": "2027-01-01T21:29:44.425Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "9170a9aeb5bd",
+   "mitja": "elDiario.es",
+   "font": "eldiario-tec",
+   "icona": "/assets/premsa/eldiario-es.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "La IA abandona su espacio de confort: la euforia bursátil cede el paso al riesgo por su factura billonaria",
+   "url": "https://www.eldiario.es/economia/ia-abandona-espacio-confort-euforia-bursatil-cede-paso-riesgo-factura-billonaria_129_13762465.html",
+   "publicat": "2027-01-01T20:54:36.000Z"
+  },
+  {
+   "id": "a2a9f7c61239",
+   "mitja": "Ara",
+   "font": "ara",
+   "icona": "/assets/premsa/ara.svg",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "La IA posa els usuaris en alerta davant els ciberatacs: “L’any 2027 augmentaran”",
+   "url": "https://www.ara.cat/economia/finances-personals/ia-posa-usuaris-alerta-davant-ciberatacs-l-any-2027-augmentaran_1_5957341.html",
+   "publicat": "2027-01-01T18:01:00.000Z"
+  },
   {
    "id": "b715e2020659",
    "mitja": "El Periódico",
@@ -2255,28 +2277,6 @@
    "titol": "La falta de electricidad amenaza con desenchufar la fiebre de la IA",
    "url": "https://cincodias.elpais.com/opinion/2026-12-26/la-falta-de-electricidad-amenaza-con-desenchufar-la-fiebre-de-la-ia.html",
    "publicat": "2026-12-26T04:40:00.000Z"
-  },
-  {
-   "id": "ab9d11c5998e",
-   "mitja": "Diario de Mallorca",
-   "font": "diariodemallorca-totes",
-   "icona": "/assets/premsa/diario-de-mallorca.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Negra previsión sobre los ciberataques con IA: 642.500 millones en pérdidas hasta 2030 si no se actúa a tiempo",
-   "url": "https://www.diariodemallorca.es/nacional/2026/12/25/inquietante-prevision-oleada-ciberataques-ia-perdidas-millones-euros-137829944.html",
-   "publicat": "2026-12-25T18:16:12.000Z"
-  },
-  {
-   "id": "3dd787f639af",
-   "mitja": "3CatInfo",
-   "font": "3catinfo",
-   "icona": "/assets/premsa/3catinfo.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Carles III alerta sobre la IA en el discurs de Nadal: \"Que no eclipsi la llum de la humanitat\"",
-   "url": "https://www.3cat.cat/3catinfo/carles-iii-alerta-sobre-la-ia-en-el-discurs-de-nadal-que-no-eclipsi-la-llum-de-la-humanitat/noticia/3447108",
-   "publicat": "2026-12-25T17:17:50.000Z"
   }
  ]
 }
