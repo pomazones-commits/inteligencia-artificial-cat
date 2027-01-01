@@ -1,8 +1,52 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2027-01-01T01:42:20.635Z",
+ "actualitzat": "2027-01-01T05:16:57.328Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "b5868e95c283",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-tec",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La IA empuja a las empresas a recuperar antiguos métodos de búsqueda de talento",
+   "url": "https://www.lavanguardia.com/tecnologia/20270101/11719365/inteligencia-artificial-ia-reclutamiento-empresas-curriculums.html",
+   "publicat": "2027-01-01T05:00:00.000Z"
+  },
+  {
+   "id": "24197e66b95c",
+   "mitja": "El Nacional",
+   "font": "elnacional-oneconomia",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "2026: l'any que vam començar a delegar a la IA i un final de traca",
+   "url": "https://www.elnacional.cat/oneconomia/ca/on-ia/2026-any-vam-comencar-delegar-ia-final-traca_1745553_102.html",
+   "publicat": "2027-01-01T04:30:00.000Z"
+  },
+  {
+   "id": "e6f37d1fc7a6",
+   "mitja": "El Nacional",
+   "font": "elnacional-oneconomia",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "El desembre sorprenent de la intel·ligència artificial",
+   "url": "https://www.elnacional.cat/oneconomia/ca/opinio/desembre-sorprenent-intelligencia-artificial-mookie-tenembaum_1746879_102.html",
+   "publicat": "2027-01-01T04:30:00.000Z"
+  },
+  {
+   "id": "e5434f819303",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "La IA provoca la mayor avalancha financiera de la historia con un futuro incierto de cara a 2027",
+   "url": "https://elpais.com/economia/2027-01-01/la-ia-provoca-la-mayor-avalancha-financiera-de-la-historia-con-un-futuro-incierto-de-cara-a-2027.html",
+   "publicat": "2027-01-01T04:15:00.000Z"
+  },
   {
    "id": "ac289a6aa1f1",
    "mitja": "Última Hora",
@@ -13,6 +57,17 @@
    "titol": "Wall Street cierra 2026 en positivo en un año marcado por la guerra y la IA",
    "url": "https://www.ultimahora.es/noticias/internacional/2026/12/31/2780247/wall-street-cierra-2026-positivo-ano-marcado-por-guerra-ia.html",
    "publicat": "2026-12-31T22:02:20.000Z"
+  },
+  {
+   "id": "4b189b251189",
+   "mitja": "VilaWeb",
+   "font": "vilaweb",
+   "icona": "/assets/premsa/vilaweb.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "El 2026, la IA ha fet més vulnerables els nostres diners",
+   "url": "https://www.vilaweb.cat/noticies/confirmat-la-ia-aquest-2026-ens-ha-fet-a-tots-mes-vulnerables",
+   "publicat": "2026-12-31T19:40:05.000Z"
   },
   {
    "id": "90100d668211",
@@ -2259,74 +2314,6 @@
    "titol": "¿Por qué la inteligencia artificial nos recomienda unos destinos y no otros?",
    "url": "https://www.lavanguardia.com/magazine/viajes/20261225/11715565/inteligencia-artificial-recomienda-destinos-motivos.html",
    "publicat": "2026-12-25T06:00:00.000Z"
-  },
-  {
-   "id": "0d596a7067e8",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "El jefe de Anthropic tiene un caballo como asesor: “Suena disparatado, pero es eficaz”",
-   "url": "https://www.lavanguardia.com/vida/20261225/11716061/jefe-anthropic-dario-amodei-inteligencia-artificial-ia.html",
-   "publicat": "2026-12-25T05:00:00.000Z"
-  },
-  {
-   "id": "3e668341ec41",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "“Los riesgos ya están apareciendo”: las 7 medidas de Bill Gates para controlar a la IA",
-   "url": "https://www.lavanguardia.com/neo/ia/20261225/11710745/riesgos-apareciendo-7-medidas-bill-gates-controlar-ia.html",
-   "publicat": "2026-12-25T05:00:00.000Z"
-  },
-  {
-   "id": "883bc3d63cad",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "2027, el año de la verdad para las inversiones en IA",
-   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-25/2027-el-ano-de-la-verdad-para-las-inversiones-en-ia.html",
-   "publicat": "2026-12-25T04:30:00.000Z"
-  },
-  {
-   "id": "becf9358647c",
-   "mitja": "El Nacional",
-   "font": "elnacional-oneconomia",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "L'idioma que la intel·ligència artificial diu que va inventar",
-   "url": "https://www.elnacional.cat/oneconomia/ca/opinio/idioma-intelligencia-artificial-diu-va-inventar_1744944_102.html",
-   "publicat": "2026-12-25T04:30:00.000Z"
-  },
-  {
-   "id": "8a9fba182d35",
-   "mitja": "Segre",
-   "font": "segre",
-   "icona": "/assets/premsa/segre.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Que la IA no sigui un llop per a l’home",
-   "url": "https://www.segre.com/ca/opinio/editorial/261225/que-la-ia-no-sigui-un-llop-per-a-lhome_1439246.html",
-   "publicat": "2026-12-25T04:20:54.000Z"
-  },
-  {
-   "id": "9930dbe92b38",
-   "mitja": "Última Hora",
-   "font": "ultimahora-totes",
-   "icona": "/assets/premsa/ultima-hora.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Un joven de Alcúdia crea con inteligencia artificial una aplicación gratuita para comunicarse con personas sordas",
-   "url": "https://www.ultimahora.es/noticias/part-forana/2026/12/25/2776375/joven-alcudia-crea-inteligencia-artificial-aplicacion-gratuita-para-comunicarse-personas-sordas.html",
-   "publicat": "2026-12-25T03:48:01.000Z",
-   "noticia": "alcudia-jove-app-ia-llengua-signes",
-   "noticiaTitol": "Un jove d'Alcúdia crea una aplicació gratuïta d'IA que tradueix la llengua de signes"
   }
  ]
 }
