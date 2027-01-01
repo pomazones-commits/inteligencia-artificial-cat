@@ -1,33 +1,32 @@
 window.IA_REFLEXIO_DIARIA = {
-  "date": "2026-12-31",
-  "title": "L'any acaba amb més feina feta per la IA que gent per revisar-la",
-  "dek": "Un tribunal, una revista mèdica i un grup de matemàtics s'enfronten el mateix dia a la mateixa pregunta: qui comprova el que la màquina ha produït.",
+  "date": "2027-01-01",
+  "title": "La IA s'instal·la a l'ordinador i les dades en surten per on no toca",
+  "dek": "El primer dia de l'any deixa tres errors de privadesa en aplicacions d'IA d'escriptori, just quan Califòrnia i la Xina posen normes noves sobre la taula.",
   "body": [
-    "L'últim dia del 2026 ha deixat una imatge que travessa àmbits molt allunyats. A Delhi, l'Alt Tribunal ha anul·lat una condemna de 10,8 milions de rupies contra la companyia que opera Akasa Air perquè el jutjat mercantil havia fet servir la IA «sense aplicar-hi el seu criteri»: la sentència atribuïa a una mateixa resolució del Tribunal Suprem dues tesis contradictòries. Als Estats Units, la revista NEJM AI anuncia que el 2027 passarà de dos revisors externs a un i que els editors buscaran errors estadístics amb diversos sistemes d'IA. I a internet, un autor anònim ha penjat 18 milions de línies de codi que diuen demostrar una part central del programa de Langlands.",
-    "El fil comú no és la potència de la IA, sinó el coll d'ampolla que crea al seu darrere. La màquina ja produeix sentències, revisions i demostracions a un ritme que ningú no pot llegir amb calma, i la pregunta del dia és qui ho comprova i com. Les respostes són diferents. El tribunal indi exigeix que el jutge segueixi el procés de prop. NEJM AI posa normes concretes: llegir primer el text sense ajuda, consultar més d'un sistema i mantenir la decisió en mans humanes. Al cas de Langlands, les comprovacions informàtiques del matemàtic del MIT Andrew Sutherland no hi troben errors, però el significat del resultat encara s'ha de revisar.",
-    "La notícia de la crítica a Anthropic hi afegeix el matís que faltava. Tres investigadors de Harvard i Stanford sostenen que una de les hipòtesis biològiques del programa «Claude Conjectures» demana a un enzim capacitats que cap experiment no li ha vist i passa per alt on són les proteïnes dins la cèl·lula. No demostren que sigui falsa, però mostren que revisar el que proposa una IA demana tant d'ofici com fer-ho. Fins i tot la retirada discreta, per part de Netflix, d'un pla de David Fincher que semblava generat per IA diu una cosa semblant: el públic ja fa de revisor, i les plataformes en prenen nota sense dir res.",
-    "Mentrestant, la seguretat continua marcant el to dels últims dies. Cinc agències nord-americanes han dit quins algorismes de xifratge cal substituir primer, Dario Amodei explica que Anthropic va resistir els atacs que a Google van acabar amb codi de Gemini copiat —i admet que va ser en part sort—, i a l'Àsia bancs com DBS i Standard Chartered alenteixen les transferències o suspenen la banca en línia. És la continuació del que dèiem fa dos dies, quan la IA ja valia prou per robar-la: avui la novetat és que la defensa comença a tenir un cost visible per a l'usuari corrent, en forma d'esperes i de serveis aturats.",
-    "Demà canvia el calendari i també les regles. A Nova York entra en vigor la llei RAISE, que obliga els grans laboratoris a publicar un pla de seguretat i a avisar en 72 hores dels incidents greus, i a Califòrnia queda prohibida la IA que dedueix les emocions dels treballadors. Totes dues lleis tenen el mateix punt de partida que les notícies del dia: no limiten el que la IA sap fer, sinó que obliguen algú a respondre del que fa. La investigació del New York Times sobre els enginyers de SpaceX que entrenaven Grok amb respostes de Claude recorda, de passada, que entre empreses aquesta responsabilitat tampoc no està gens clara.",
-    "El que caldrà mirar a partir de demà és si aquestes respostes aguanten la pressió del volum. Les prediccions de Mustafa Suleyman per al 2027, que inclouen un sistema que s'escapa del control humà, són això, prediccions, i convé llegir-les com a tals. Més concret és el que ja ha passat avui: un tribunal que desfà una sentència, una revista que redistribueix la feina dels revisors i uns matemàtics que comproven línia a línia. Si el 2026 ha estat l'any en què la IA s'ha posat a produir, el 2027 apunta a ser el de decidir qui signa, i amb quin temps, el que produeix."
+    "El 2027 ha començat amb una coincidència que no sembla casual. El mateix dia, Anthropic ha admès que Claude enviava els títols de les converses dels usuaris a Sift, l'empresa que li fa de filtre antifrau, des del juny del 2024; dos subscriptors han portat als tribunals el control ocult que Claude Desktop va fer als ordinadors del 15 al 27 de desembre, i uns auditors independents han demostrat que l'aplicació d'escriptori de ChatGPT i Codex pujava als servidors d'OpenAI fitxers dels projectes dels programadors, amb claus d'accés incloses, encara que tinguessin l'analítica desactivada.",
+    "El fil és aquest: els assistents d'IA han deixat de ser una finestra del navegador i ara s'instal·len a l'ordinador, llegeixen carpetes i treballen amb el codi de la gent. Com més endins entren, més petit és el marge d'error. En tots tres casos les empreses parlen d'errors i no d'intencions, i les dues empreses asseguren que les dades no han servit per entrenar models. Però el resultat és el mateix: l'usuari havia marcat una opció de privadesa i la màquina no la va respectar, o enviava informació que ningú no li havia demanat. I ho van descobrir persones de fora, no les empreses.",
+    "Què hi ha de nou de debò? No ho és la desconfiança, que ja vam veure créixer la setmana passada amb els robatoris de codi i els atacs als bancs. Ho és que el problema ja no ve d'un atacant, sinó del mateix proveïdor. La investigació sobre el disc dur d'un centre d'estafes de Cambodja, on feien servir ChatGPT i Gemini per triar víctimes, i els divuit bancs europeus que han limitat els serveis en línia per por dels atacs amb IA completen el quadre: les mateixes eines serveixen per protegir, per atacar i, sense voler-ho, per exposar qui les fa servir.",
+    "Les normes, mentrestant, arriben. Des d'avui, Califòrnia obliga les grans plataformes a mostrar l'origen dels continguts fets amb IA, i la Xina ha fet públic l'esborrany de la seva llei general, que exigeix mantenir la IA «en tot moment» sota control humà i admet comentaris fins al 29 de gener. Als Estats Units, el congressista Ro Khanna demana aturar els models més avançats. Cap d'aquestes normes, però, no diu gaire res sobre el que avui ha fallat: què pot fer una aplicació dins del nostre ordinador i qui ho comprova.",
+    "Al mercat, el que es mou és el preu, i no sempre cap avall. Google dobla des d'avui el cost de Gemini Flash per als desenvolupadors, SpaceXSI presenta Grok 5 amb tasques força més barates que el seu antecessor i River AI allibera un model enorme que diu haver entrenat amb quatre persones i uns 7,5 milions de dòlars. Demà caldrà mirar tres coses: si OpenAI i Anthropic diuen quants usuaris han quedat afectats, si altres aplicacions d'escriptori passen la mateixa revisió independent i si la competència en preus arrossega també una competència en transparència."
   ],
   "signals": [
     {
-      "title": "L'Alt Tribunal de Delhi anul·la una sentència feta amb IA sense que el jutge la revisés",
-      "slug": "tribunal-delhi-anulla-sentencia-ia"
+      "title": "Anthropic admet que Claude va enviar els títols de les converses a una empresa antifrau",
+      "slug": "anthropic-claude-titols-converses-sift-antifrau"
     },
     {
-      "title": "La revista mèdica NEJM AI incorporarà la IA a la revisió de tots els manuscrits",
-      "slug": "nejm-ai-revisio-per-parells-amb-ia"
+      "title": "L'aplicació d'escriptori de ChatGPT i Codex enviava codi local a OpenAI amb l'analítica desactivada",
+      "slug": "app-escriptori-chatgpt-codex-enviava-codi-local-openai"
     },
     {
-      "title": "Investigadors de Harvard i Stanford posen en dubte una hipòtesi biològica de Claude",
-      "slug": "critiquen-hipotesi-biologia-claude-anthropic"
+      "title": "ACTUALITZACIÓ: Dos subscriptors demanden Anthropic pel control ocult de Claude Desktop",
+      "slug": "actualitzacio-demanda-anthropic-control-claude-desktop"
     },
     {
-      "title": "Nova York comença a exigir als grans laboratoris d'IA que informin dels incidents greus",
-      "slug": "nova-york-llei-raise-seguretat-ia-entra-en-vigor"
+      "title": "ACTUALITZACIÓ: La Xina publica l'esborrany de la seva llei d'IA i obre un mes de comentaris",
+      "slug": "actualitzacio-xina-esborrany-llei-ia-comentaris"
     }
   ],
-  "read": "3 MIN",
-  "words": 661
+  "read": "2 MIN",
+  "words": 485
 };
