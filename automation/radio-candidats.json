@@ -1,5 +1,5 @@
 {
-  "generat": "2027-01-01T00:52:33.137Z",
+  "generat": "2027-01-01T05:16:39.849Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -56,7 +56,7 @@
       "programa": "L'altra ràdio",
       "estat": "ok",
       "audios": 60,
-      "sobre_ia": 1
+      "sobre_ia": 2
     },
     {
       "font": "rtve",
@@ -177,5 +177,23 @@
       "sobre_ia": 3
     }
   ],
-  "candidats": []
+  "candidats": [
+    {
+      "id": "rtve-17352234",
+      "emissora": "Ràdio 4",
+      "programa": "L'altra ràdio",
+      "programa_url": "https://www.rtve.es/play/audios/laltra-radio/",
+      "data": "2027-01-01",
+      "durada": "57 min",
+      "titol_original": "La intel·ligència artificial al servei de l'economia circular",
+      "descripcio_original": "Javier Otero i Marcos Montero, responsables d’Intel·ligència Artificial i Transformació Digital de Think UPC. expliquen com pot ajudar la intel·ligència artificial a millorar i fer realitat l’economia circular, el model de producció i consum que vol aprofitar al màxim els recursos materials en allargar la vida dels productes de consum. (Imatge creada amb el programari d’IA Gemini).",
+      "descripcio_curta": false,
+      "ia_al_titol": true,
+      "url": "https://www.rtve.es/play/audios/laltra-radio/intel-ligencia-artificial-servei-leconomia-circular/17352234/",
+      "reproductor": {
+        "tipus": "rtve",
+        "id": "17352234"
+      }
+    }
+  ]
 }
