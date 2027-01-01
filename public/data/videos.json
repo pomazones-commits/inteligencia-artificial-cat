@@ -1,6 +1,6 @@
 {
  "nota": "GENERAT per automation/scripts/recull-videos.mjs (workflow videos.yml). No l'editis a mà: per treure un vídeo, posa'n l'identificador a \"exclou\" d'automation/video-channels.json.",
- "actualitzat": "2027-01-01T09:14:10.278Z",
+ "actualitzat": "2027-01-01T09:16:41.161Z",
  "canals": 19,
  "videos": [
   {
@@ -4335,6 +4335,22 @@
    "noticia": "ia-olors-propietats-moleculars-barreja",
    "noticiaTitol": "Una IA mostra que cada olor depèn d'una barreja diferent de propietats de la molècula",
    "resum": "Conferència TED del biofísic Luca Turin sobre la ciència de l'olor, en què defensa que el nas detecta les vibracions de les molècules i no només la seva forma. És en anglès."
+  },
+  {
+   "id": "hKw6cRKcqzY",
+   "titol": "Inside The Startup Launching AI Data Centers Into Space",
+   "canal": "Y Combinator",
+   "canalId": "UCcefcZRL2oaA_uBNeo5UOWg",
+   "canalUrl": "https://www.youtube.com/@ycombinator",
+   "grup": "relacionat",
+   "categoria": "maquinari",
+   "idioma": "en",
+   "publicat": "2026-01-01T09:16:41.161Z",
+   "descripcio": "Starcloud recently made history by launching a satellite with an NVIDIA H100 into orbit — the first time a GPU that powerful has ...",
+   "miniatura": "/assets/videos/hKw6cRKcqzY.jpg",
+   "noticia": "fcc-autoritza-starcloud-88000-satellits-centre-dades",
+   "noticiaTitol": "Els EUA autoritzen Starcloud a posar en òrbita 88.000 satèl·lits que faran de centre de dades",
+   "resum": "Reportatge de Y Combinator sobre Starcloud, l'empresa emergent que vol portar centres de dades d'IA a l'òrbita, fet arran del llançament del seu primer satèl·lit amb un xip H100 de Nvidia. Els responsables de l'empresa hi expliquen el projecte."
   }
  ]
 }
