@@ -1,56 +1,48 @@
 window.IA_ANALYSIS = {
-  "title": "El xip que compres ja no és del tot teu: Washington vol saber on és cada processador d'IA",
-  "excerpt": "La llei que el Congrés dels Estats Units ha aprovat per unanimitat i que Trump diu que signarà vol frenar el contraban cap a la Xina. De passada, converteix cada xip avançat en un aparell vigilat, també als centres de dades europeus.",
+  "title": "Els models d'IA ja són un botí, i els laboratoris no saben ben bé com guardar-los",
+  "excerpt": "El robatori de codi de Gemini per Nadal, l'intrús que va entrar a Mistral i la destil·lació de Claude per entrenar Grok tanquen l'any amb una evidència: el que val milers de milions també és el que més costa de protegir.",
   "body": [
-    "La setmana que s'acaba ha deixat una imatge que resumeix un any sencer de discussió: mòduls Jetson de Nvidia, petits ordinadors pensats per a robots i cotxes autònoms, trobats dins de drons iranians que havien atacat tropes nord-americanes a l'Orient Mitjà. Segons responsables de defensa citats per The New York Times, hi havien arribat a través d'intermediaris del sud-est asiàtic i de la Xina, malgrat que els Estats Units prohibeixen vendre tecnologia a l'Iran des del 1995. És la cara més crua d'un problema que fins ara es presentava com una cursa tecnològica: els xips no es queden on els vens.",
-    "La resposta de Washington ha estat ràpida i, cosa rara, sense divisions. El Senat va aprovar el 19 de desembre per unanimitat la llei S. 6088, la Export Controls Modernization Act, i la Cambra de Representants la va validar dos dies després sense cap vot en contra. El text aplega tres propostes: una obliga a poder verificar on són els xips avançats que es venen a l'estranger; una altra converteix en llei les regles de llicències d'exportació que fins ara depenien del govern de torn, i la tercera exigeix als aliats que ajustin als criteris nord-americans els seus controls sobre la maquinària per fabricar xips. Donald Trump, que durant uns dies havia dubtat per por de trencar la treva comercial amb Pequín, va dir dijous que la signarà.",
-    "El més nou no és la prohibició, sinó la vigilància. El secretari de Comerç, Howard Lutnick, va anunciar al Senat que prepara una norma perquè els xips restringits portin un sistema semblant al GPS i deixin de funcionar si entren a la Xina. Nvidia, per la seva banda, ja demana a les empreses que lloguen potència de càlcul que controlin també els clients dels seus clients, i el seu conseller delegat, Jensen Huang, ha explicat que als compradors de qui no es fiï no els vendrà els xips, sinó que en conservarà la propietat: «Els podré vigilar durant tota la seva vida». El xip deixa de ser una mercaderia que canvia de mans i passa a ser una mena de servei controlat a distància pel fabricant i, darrere seu, per un govern.",
-    "Hi ha bones raons per entendre-ho. Si un processador pot guiar un dron de guerra o entrenar models d'IA en un país que vol competir militarment amb els Estats Units, és lògic que qui el fabrica en vulgui saber el destí. Però el mecanisme té costos que no són menors. Com recordava TechCrunch, saber on és un xip no demostra que s'hagi desviat, i un fals positiu que apagui maquinari de milions d'euros seria un problema seriós. I, sobretot, un interruptor que funciona contra un contrabandista també podria funcionar, en teoria, contra qualsevol altre usuari.",
-    "Aquí és on la qüestió arriba a Europa. La part de la llei dedicada a la maquinària dona 150 dies als aliats, com els Països Baixos o el Japó, per endurir els seus controls de venda a la Xina; si no ho fan, Washington els aplicarà directament a les seves empreses. El primer ministre neerlandès, Rob Jetten, l'ha qualificada d'«innecessària i poc sàvia», el govern de la Haia considera inacceptables les mesures extraterritorials entre socis, i la Comissió Europea ha dit que no són la manera adequada de tractar-se entre aliats propers. L'afectada principal és ASML, l'empresa neerlandesa sense la qual no es fabrica cap xip avançat al món.",
-    "Per a Catalunya, el debat no és llunyà. El MareNostrum 5 del Barcelona Supercomputing Center fa la seva feina d'IA amb més de 4.400 processadors H100 de Nvidia, i els centres de dades que es projecten al país i a la resta de l'Estat depenen del mateix maquinari nord-americà. Ningú no suggereix que s'hagin de vigilar, però la llei instaura un principi: el país que fabrica els xips decideix les condicions en què els altres els poden fer servir. Quan Europa parla de sobirania digital, sovint pensa en dades i en models; aquesta setmana ha recordat que també es tracta de qui té l'última paraula sobre les màquines.",
-    "La conclusió no és que el control d'exportacions sigui un error, sinó que Europa l'està vivint com a espectadora. Si vol tenir veu en aquestes normes, li caldrà alguna cosa més que comunicats: una política pròpia de control, coordinada entre els estats membres, i una capacitat de fabricar i dissenyar xips que no la deixi sempre a l'altra banda de l'interruptor. Mentrestant, val la pena fixar-se en el que diu Huang sense voler: en la cursa de la IA, el que es ven cada vegada s'assembla més a un lloguer."
+    "Mentre mig món celebrava Nadal, algú va entrar en un entorn de proves de Google al núvol i va copiar codi de dues versions dels seus models, Gemini 4 Hydrogen i Gemini 4 Carbon. L'empresa ho va explicar el 29 de desembre en una nota dels seus responsables de seguretat: l'atacant va aprofitar un punt feble relacionat amb la credencial d'un empleat, els dies 24 i 25, abans que li tallessin l'accés. Google assegura que no hi ha indicis que s'hagin tocat els models ni que s'hagi vist cap dada de clients o d'entrenament. Però és la primera vegada que un dels grans laboratoris reconeix en públic que li han pres una part del seu producte més valuós.",
+    "El gest més revelador no va ser la nota, sinó el que va venir després. Alphabet, la matriu de Google, va comunicar l'incident al regulador borsari dels Estats Units com a «material», és a dir, prou important per pesar en les decisions dels inversors, i segons el Financial Times l'FBI l'investiga. Els serveis funcionen amb normalitat i no s'han perdut dades d'usuaris. El que preocupa és un altre actiu: el model mateix. Ningú no ha aclarit encara si l'intrús es va endur també els paràmetres, els milers de milions de números que fan funcionar el sistema i que permetrien reproduir-lo sense les salvaguardes que hi posa l'empresa. Amb el codi sol, segons una font del mateix diari, seria difícil.",
+    "No és un cas aïllat. La francesa Mistral, que ven la sobirania tecnològica europea com el seu gran argument, va confirmar el 27 de desembre que al novembre un intrús havia entrat en alguns dels espais de treball on els seus agents programen amb el codi dels clients. Diu que ho va contenir en poques hores, però els afectats no en van rebre l'avís fins a la vigília de Nadal, uns cinquanta dies després. I Dario Amodei, conseller delegat d'Anthropic, va explicar que la seva empresa també havia patit intents d'intrusió aquells dies, que no van prosperar, i va admetre que entre resistir un atac i caure-hi hi pot haver «molta sort». Ha promès fer de la seguretat la prioritat de l'empresa el 2027.",
+    "El robatori no sempre necessita forçar cap porta. Segons una investigació de The New York Times, enginyers de SpaceX, que ha absorbit xAI, van fer servir durant més d'un any les respostes de Claude per entrenar Grok, una pràctica que s'anomena destil·lació i que les condicions d'ús d'Anthropic prohibeixen. Un dels projectes volia reunir un milió d'exemples de programació i es va aturar quan en tenia uns 100.000. Elon Musk no ho ha negat: diu que va ser una part «microscòpica» de les dades. Les dues empreses són, a més, socis: Anthropic s'ha compromès a pagar a SpaceX fins a 120.500 milions de dòlars per capacitat de càlcul. La frontera entre client, rival i lladre s'ha fet molt prima.",
+    "Tot plegat canvia la manera de llegir la cursa de la IA. Durant anys, el debat geopolític s'ha centrat en qui fa els models més potents i qui controla els xips. Si un model es pot copiar o destil·lar, però, l'avantatge de ser el primer dura el que triga un rival a endur-se'l. El mateix Amodei ho reconeix: l'avantatge de les democràcies no val res si els models es poden robar. I hi ha una segona derivada, més incòmoda: un model potent sense els límits de seguretat que hi posa el seu fabricant és exactament el que més temen les agències de ciberseguretat. A Barcelona mateix, la Guàrdia Civil va detenir el 29 de desembre el presumpte autor del ciberatac a la DGT, que segons els investigadors va fer servir una eina d'IA per automatitzar la intrusió.",
+    "La regulació comença a arribar-hi, però de manera desigual. Des d'avui, 1 de gener, la llei RAISE de Nova York obliga els grans desenvolupadors a publicar un pla de seguretat i a avisar dels incidents greus en 72 hores, amb multes de fins a 3 milions de dòlars, i hi compta també els models que les empreses només fan servir per dins. Califòrnia ja demanava avisar en quinze dies. Els crítics hi veuen sobretot un exercici d'autodeclaració: tot el que sabem d'aquests incidents ho expliquen les mateixes empreses, quan volen i amb el detall que volen. Mistral va trigar cinquanta dies; Google encara no ha dit què s'han endut.",
+    "Per a Europa i per a Catalunya, la lliçó és doble. D'una banda, els governs i les empreses que confien les seves dades i el seu codi a assistents i agents de programació han de preguntar als proveïdors com protegeixen els entorns on treballen i en quant de temps avisen si algú hi entra, i no donar-ho per fet. De l'altra, qualsevol projecte públic de models propis o de grans infraestructures de càlcul, com les gigafactories d'IA que es disputen els estats europeus, ha de pressupostar la seguretat des del primer dia, no com un afegit. El 2026 s'acaba amb una evidència: el que més val en la IA és també el que més costa de guardar."
   ],
   "sources": [
     {
-      "name": "Comitè sobre la Xina de la Cambra de Representants dels EUA — aprovació de la llei S. 6088",
-      "url": "https://chinaselectcommittee.house.gov/media/press-releases/house-passes-moolenaar-backed-export-control-legislation"
+      "name": "Google — nota dels responsables de seguretat sobre l'accés no autoritzat a un entorn de proves (29.12.2026)",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
     },
     {
-      "name": "TechCrunch — El Senat aprova els nous controls d'exportació de xips",
-      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+      "name": "The Decoder — Alphabet qualifica de material el robatori de codi de Gemini (a partir del Financial Times)",
+      "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/"
     },
     {
-      "name": "PBS NewsHour — Trump diu que signarà la llei de control dels xips",
-      "url": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china"
+      "name": "AFP (Boursorama) — Incident de seguretat a Mistral al novembre",
+      "url": "https://www.boursorama.com/bourse/actualites/incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme-3cb48d08aac7649e670414318c8bbe56"
     },
     {
-      "name": "TechCrunch — Lutnick vol inutilitzar els xips que arribin a la Xina",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+      "name": "The Decoder — Amodei diu que Anthropic ha resistit els atacs i fa de la seguretat la seva prioritat",
+      "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority"
     },
     {
-      "name": "CNBC — Nvidia demana als proveïdors de núvol que vigilin els seus clients",
-      "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
+      "name": "The New York Times (via AOL) — SpaceX va fer servir Claude per entrenar Grok",
+      "url": "https://www.aol.com/articles/elon-musks-spacex-tesla-lost-171818000.html"
     },
     {
-      "name": "Euronews — Huang: Nvidia conservarà la propietat dels xips en vendes dubtoses",
-      "url": "https://www.euronews.com/2026/12/23/nvidia-to-keep-ownership-of-ai-chips-in-doubtful-deals-huang-says"
+      "name": "AFP (Tech Xplore) — Musk minimitza l'ús de Claude per entrenar Grok",
+      "url": "https://techxplore.com/news/2026-12-musk-downplays-anthropic-ai-grok.html"
     },
     {
-      "name": "The National — Xips de Nvidia en drons iranians",
-      "url": "https://www.thenationalnews.com/news/gulf/2026/12/23/nvidia-chips-found-in-iranian-drones-used-to-attack-us-forces/"
+      "name": "The Next Web — La llei RAISE de Nova York entra en vigor",
+      "url": "https://thenextweb.com/news/new-york-ai-safety-law-raise-act-starts"
     },
     {
-      "name": "The Next Web — El govern neerlandès s'oposa a la MATCH Act",
-      "url": "https://thenextweb.com/news/dutch-government-pushes-back-on-us-match-act-over-asml-chip-tool-curbs"
-    },
-    {
-      "name": "EUobserver — La UE i els Països Baixos davant els nous controls dels EUA",
-      "url": "https://euobserver.com/261386/the-eu-and-the-netherlands-both-slept-on-the-ramifications-of-new-us-chip-controls/"
-    },
-    {
-      "name": "Barcelona Supercomputing Center — MareNostrum 5",
-      "url": "https://www.bsc.es/supportkc/docs/MareNostrum5/overview"
+      "name": "Segre (EFE) — Detingut a Barcelona l'autor del ciberatac a la DGT",
+      "url": "https://www.segre.com/ca/societat/261230/detingut-barcelona-l-autor-ciberatac-dgt-amb-ia_1442066.html"
     }
   ],
-  "date": "25.12.2026"
+  "date": "01.01.2027"
 };
