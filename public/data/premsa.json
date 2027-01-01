@@ -1,8 +1,52 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2027-01-01T13:15:34.056Z",
+ "actualitzat": "2027-01-01T17:17:43.844Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "b715e2020659",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "El Parlament encara el año de su milenario pendiente de aprobar el plan de igualdad y desplegar la IA",
+   "url": "https://www.elperiodico.com/es/politica/20270101/cataluna-parlament-retos-ia-plan-genero-discriminacion-racismo-137872967",
+   "publicat": "2027-01-01T17:00:22.000Z"
+  },
+  {
+   "id": "aa361130a586",
+   "mitja": "El Mundo",
+   "font": "elmundo-tec",
+   "icona": "/assets/premsa/el-mundo.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Anthropic envió durante dos años y medio los títulos de las conversaciones de Claude a una empresa de detección de fraude",
+   "url": "https://www.elmundo.es/tecnologia/2027/01/01/6b37d2f9e4d4d80d558b4597.html",
+   "publicat": "2027-01-01T16:24:07.000Z"
+  },
+  {
+   "id": "7f8122a161e4",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Anthropic revisará sus prácticas de datos tras los últimos ataques",
+   "url": "https://www.lavanguardia.com/vida/20270101/11720575/anthropic-revisara-practicas-datos-ultimos-ataques.html",
+   "publicat": "2027-01-01T16:19:29.000Z"
+  },
+  {
+   "id": "113181305ec5",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "El enigma de la conciencia de la IA",
+   "url": "https://www.lavanguardia.com/internacional/vanguardia-dossier/revista/20270101/11708008/enigma-conciencia-ia.html",
+   "publicat": "2027-01-01T15:02:51.000Z"
+  },
   {
    "id": "37b67f86330f",
    "mitja": "Información",
@@ -479,7 +523,7 @@
   {
    "id": "1d7e8340966b",
    "mitja": "El Nacional",
-   "font": "elnacional-totes",
+   "font": "elnacional",
    "icona": "/assets/premsa/el-nacional.webp",
    "llengua": "ca",
    "ambit": "catala",
@@ -2233,65 +2277,6 @@
    "titol": "Carles III alerta sobre la IA en el discurs de Nadal: \"Que no eclipsi la llum de la humanitat\"",
    "url": "https://www.3cat.cat/3catinfo/carles-iii-alerta-sobre-la-ia-en-el-discurs-de-nadal-que-no-eclipsi-la-llum-de-la-humanitat/noticia/3447108",
    "publicat": "2026-12-25T17:17:50.000Z"
-  },
-  {
-   "id": "36e0a1c0b7b9",
-   "mitja": "El Periódico",
-   "font": "elperiodico",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Negra previsió sobre els ciberatacs amb IA: 642.500 milions en pèrdues fins al 2030 si no s’actua a temps",
-   "url": "https://www.elperiodico.cat/politica/20261225/inquietant-previsio-onada-ciberatacs-ia-perdues-milions-euros-137828610",
-   "publicat": "2026-12-25T16:15:27.000Z"
-  },
-  {
-   "id": "a3450bba3200",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Carlos III, en su discurso de Navidad: La IA nunca debe eclipsar \"la luz de la humanidad\"",
-   "url": "https://www.elperiodico.com/es/politica/20261225/carlos-iii-discurso-navidad-ia-rey-reino-unido-inteligencia-artificial-137827766",
-   "publicat": "2026-12-25T16:06:54.000Z"
-  },
-  {
-   "id": "a66375054022",
-   "mitja": "Ara",
-   "font": "ara",
-   "icona": "/assets/premsa/ara.svg",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Àtia Cortés, experta en IA i ètica: “Hem de preservar les característiques que ens fan humans: el pensament crític i l’empatia”",
-   "url": "https://www.ara.cat/ciencia-medi-ambient/tecnologia/atia-cortes-experta-ia-etica-hem-preservar-caracteristiques-humans-pensament-critic-l-empatia_1_5951405.html",
-   "publicat": "2026-12-25T15:41:58.000Z",
-   "noticia": "atia-cortes-bsc-ia-no-decideixi-sola",
-   "noticiaTitol": "Àtia Cortés, del BSC, vol que la IA no decideixi mai sola en medicina o justícia"
-  },
-  {
-   "id": "9108b2cf78b6",
-   "mitja": "Ara",
-   "font": "ara",
-   "icona": "/assets/premsa/ara.svg",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Ricard Solé, físic i biòleg de la UPF: “La intel·ligència artificial és un virus i ens hi hem d’immunitzar”",
-   "url": "https://www.ara.cat/ciencia-medi-ambient/tecnologia/ricard-sole-fisic-bioleg-upf-intel-ligencia-artificial-virus-hi-hem-d-immunitzar_1_5950258.html",
-   "publicat": "2026-12-25T15:40:35.000Z",
-   "noticia": "ricard-sole-upf-ia-virus-cognitiu",
-   "noticiaTitol": "El físic Ricard Solé, de la UPF, compara la IA amb un virus que ens fa més dependents"
-  },
-  {
-   "id": "1fb2411782aa",
-   "mitja": "Ara",
-   "font": "ara",
-   "icona": "/assets/premsa/ara.svg",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Els èxits de la ciència del 2026, l’any que la IA ho ha canviat tot",
-   "url": "https://www.ara.cat/ciencia-medi-ambient/exits-ciencia-2026-l-any-ia-ho-canviat_1_5952867.html",
-   "publicat": "2026-12-25T15:39:53.000Z"
   }
  ]
 }

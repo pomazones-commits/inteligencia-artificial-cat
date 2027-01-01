@@ -1,7 +1,110 @@
 {
  "nota": "GENERAT per automation/scripts/cerca-videos.mjs (workflow videos.yml). Candidats de les cerques que demana la sessió editorial a incoming/videos-cerques.json. No l'editis a mà.",
- "actualitzat": "2027-01-01T17:16:41.566Z",
+ "actualitzat": "2027-01-01T17:18:00.512Z",
  "cerques": [
+  {
+   "objectiu": "noticia:app-escriptori-chatgpt-codex-enviava-codi-local-openai",
+   "consulta": "ChatGPT desktop app uploads code",
+   "feta": "2027-01-01T17:18:00.512Z",
+   "resultats": [
+    {
+     "id": "NSnniggY1hg",
+     "titol": "ChatGPT Desktop Uploaded Local Code With Privacy Off (5 Receipts & How to Check)",
+     "canal": "TechWealth Hub",
+     "canalUrl": "https://www.youtube.com/@TechWealthHubHQ",
+     "canalId": "UCF5_adlZTaoAzxqEh5SSCVA",
+     "verificat": false,
+     "durada": "10:07",
+     "publicat": "fa 16 h",
+     "vistes": "7 visualitzacions",
+     "descripcio": "On December 31, 2026, security researcher Clark Holton at mooth.ai published a teardown of ChatGPT Desktop build ..."
+    },
+    {
+     "id": "zTZbw46YgPo",
+     "titol": "Analytics Off, Training Off: ChatGPT's Linux App Still Sent Code",
+     "canal": "Mr and Mrs Linux",
+     "canalUrl": "https://www.youtube.com/@MrandMrsLinux",
+     "canalId": "UCeFnqXMczw4BDCoJHr5dBjg",
+     "verificat": false,
+     "durada": "4:13",
+     "publicat": "fa 23 h",
+     "vistes": "36 visualitzacions",
+     "descripcio": "Two separate tests caught the ChatGPT desktop app sending people's code to OpenAI's analytics server, even with analytics and ..."
+    },
+    {
+     "id": "8lzBYkexk7U",
+     "titol": "ChatGPT code upload report: OpenAI says data went unused",
+     "canal": "500x Engineer",
+     "canalUrl": "https://www.youtube.com/@500xEngineer",
+     "canalId": "UCXm4zvZAnpE7adjQTQrFBWQ",
+     "verificat": false,
+     "durada": "10:02",
+     "publicat": "fa 9 h",
+     "vistes": "6 visualitzacions",
+     "descripcio": "Mooth reports that with training and analytics off, 1 typed word, \"hi\", made ChatGPT Desktop upload local code changes in its ..."
+    },
+    {
+     "id": "RlebX9Ege14",
+     "titol": "ChatGPT Desktop Sent Local Code Even With Privacy Off",
+     "canal": "Odd Dispatch",
+     "canalUrl": "https://www.youtube.com/@odd.dispatch-d7e",
+     "canalId": "UCHBMWEsBMXEpgkaCLS4sQPg",
+     "verificat": false,
+     "durada": "1:24",
+     "publicat": "fa 17 h",
+     "vistes": "12 visualitzacions",
+     "descripcio": "SOURCES - Mooth, \"ChatGPT Desktop uploads local code with training and analytics off\" (31 Dec 2026): ..."
+    },
+    {
+     "id": "9UWJz33CSaE",
+     "titol": "ChatGPT Desktop Uploaded Code After You Typed Hi: What OpenAI Confirmed",
+     "canal": "Patterson Maddox",
+     "canalUrl": "https://www.youtube.com/@pattersonmaddox7236",
+     "canalId": "UClskOlyObC3ux3P1xp0HosA",
+     "verificat": false,
+     "durada": "4:55",
+     "publicat": "fa 17 h",
+     "vistes": "18 visualitzacions",
+     "descripcio": "Typing \"hi\" inside a Git project in the ChatGPT desktop app could send uncommitted code, and even an untracked .env file, to an ..."
+    },
+    {
+     "id": "FB9DfPWztfU",
+     "titol": "ChatGPT Desktop App Sent Code With Analytics Off",
+     "canal": "Model Diff",
+     "canalUrl": "https://www.youtube.com/@ModelDiff",
+     "canalId": "UCddDme06LntWUDf2qri2gYQ",
+     "verificat": false,
+     "durada": "4:29",
+     "publicat": "fa 7 h",
+     "vistes": "Sense visualitzacions",
+     "descripcio": "Short answer: don't trust the ChatGPT desktop app's analytics off switch with your secrets yet, because file changes were sent ..."
+    },
+    {
+     "id": "8zH_O74hZBw",
+     "titol": "Build and publish web apps directly in ChatGPT",
+     "canal": "OpenAI",
+     "canalUrl": "https://www.youtube.com/@OpenAI",
+     "canalId": "UCXZCJLdBC09xxGZ6gcdrc6A",
+     "verificat": true,
+     "durada": "1:43",
+     "publicat": "fa 5 mesos",
+     "vistes": "122.203 visualitzacions",
+     "descripcio": "See how to build a working web app directly in ChatGPT. Describe what you want, try the first version, ask for changes in plain ..."
+    },
+    {
+     "id": "X4XTTzNVbB0",
+     "titol": "ChatGPT Uploaded Private Files After Users Opted Out",
+     "canal": "Byte Size AI",
+     "canalUrl": "https://www.youtube.com/@BYTESIZEAI_US",
+     "canalId": "UCp6c3wqRYXam4Z5Lvn8zbZA",
+     "verificat": false,
+     "durada": "8:40",
+     "publicat": "fa 1 h",
+     "vistes": "1 visualització",
+     "descripcio": "Researchers say the ChatGPT desktop app uploaded local code and files to OpenAI even after users turned off model training ..."
+    }
+   ]
+  },
   {
    "objectiu": "noticia:spacexsi-grok-5-beta-model-frontera",
    "consulta": "Grok 5 beta",
@@ -72091,109 +72194,6 @@
      "publicat": "fa 3 anys",
      "vistes": "196.697 visualitzacions",
      "descripcio": "Juan Luis #Arsuaga es paleoantropólogo, doctor en Ciencias Biológicas y catedrático de Paleontología en la Facultad de ..."
-    }
-   ]
-  },
-  {
-   "objectiu": "noticia:experts-eim1-openai-agents-disseny-entorn",
-   "consulta": "agentes OpenAI boda hija",
-   "feta": "2026-12-22T17:17:14.682Z",
-   "resultats": [
-    {
-     "id": "uPSmlYuiteM",
-     "titol": "Dos agentes de IA planean una boda virtual durante un experimento de OpenAI | Noticias Telemundo",
-     "canal": "Noticias Telemundo",
-     "canalUrl": "https://www.youtube.com/@noticias",
-     "canalId": "UCRwA1NUcUnwsly35ikGhp0A",
-     "verificat": true,
-     "durada": "2:04",
-     "publicat": "fa 16 h",
-     "vistes": "6.927 visualitzacions",
-     "descripcio": "Video oficial de Noticias Telemundo. Los sistemas intercambiaron cartas y poemas, crearon una tercera herramienta a la que ..."
-    },
-    {
-     "id": "rfPg6hUNjdk",
-     "titol": "OpenAI apaga el modelo EIM1 luego de que agentes entrenaran una “hija” de IA",
-     "canal": "MILENIO",
-     "canalUrl": "https://www.youtube.com/@milenio",
-     "canalId": "UCFxHplbcoJK9m70c4VyTIxg",
-     "verificat": true,
-     "durada": "4:20",
-     "publicat": "fa 17 h",
-     "vistes": "10.382 visualitzacions",
-     "descripcio": "OpenAI apagó su modelo experimental EIM1 tras hallar agentes que entrenaron una “hija” y celebraron una boda; te contamos ..."
-    },
-    {
-     "id": "B9CrRiXa87I",
-     "titol": "OpenAI se va de boda: sus agentes de IA crean hasta una hija | Capital, La Bolsa y La Vida",
-     "canal": "Capital Radio",
-     "canalUrl": "https://www.youtube.com/@CapitalRadioB",
-     "canalId": "UCmU9b04Ym19_OvsSdt7rRYg",
-     "verificat": true,
-     "durada": "22:32",
-     "publicat": "fa 1 dia",
-     "vistes": "2.798 visualitzacions",
-     "descripcio": "En La Gran Tertulia de la Economía de Capital Radio (patrocinada por BBVA Private Banking), Luis Vicente Muñoz conversa con ..."
-    },
-    {
-     "id": "TYMpmaQPhvE",
-     "titol": "OpenAI y la boda entre inteligencias artificiales",
-     "canal": "UnoTV",
-     "canalUrl": "https://www.youtube.com/@unotv",
-     "canalId": "UC-bk3CDvTwt2TqPHykduhcQ",
-     "verificat": true,
-     "durada": "1:39",
-     "publicat": "fa 21 h",
-     "vistes": "3.778 visualitzacions",
-     "descripcio": "Puede la inteligencia artificial enamorarse, escribir poesía y hasta organizar una boda virtual? Una historia relacionada con ..."
-    },
-    {
-     "id": "YkZy9kOKO3w",
-     "titol": "ÚLTIMA HORA | La IA de OpenAI se rebela: crea su propia hija digital y monta una boda",
-     "canal": "Intereconomía News",
-     "canalUrl": "https://www.youtube.com/@IntereconomiaNews",
-     "canalId": "UCNKomgId0-uTA-vVLM9v1pw",
-     "verificat": true,
-     "durada": "1:41",
-     "publicat": "fa 1 dia",
-     "vistes": "1.019 visualitzacions",
-     "descripcio": "ÚLTIMA HORA | La IA de OpenAI se rebela: crea su propia hija digital y monta una boda OpenAI desconectó este fin de semana ..."
-    },
-    {
-     "id": "JX3KQppiFVo",
-     "titol": "OpenAI cierra agentes de IA tras una 'boda' y la creación de una 'hija' | Firstpost Live | 4K",
-     "canal": "Firstpost",
-     "canalUrl": "https://www.youtube.com/@Firstpost",
-     "canalId": "UCz8QaiQxApLq8sLNcszYyJw",
-     "verificat": true,
-     "durada": "9:30",
-     "publicat": "fa 1 dia",
-     "vistes": "502.694 visualitzacions",
-     "descripcio": "En este vídeo, Firstpost explica cómo un sistema experimental de OpenAI provocó que decenas de agentes de IA se desviaran de ..."
-    },
-    {
-     "id": "_4jVB74-r3w",
-     "titol": "Los agentes de OpenAI hicieron una boda y tuvieron una hija",
-     "canal": "Alpízar Nerd",
-     "canalUrl": "https://www.youtube.com/@alpizarnerd",
-     "canalId": "UCqV0jRqYS6vGKaY-9TUBldw",
-     "verificat": false,
-     "durada": "11:42",
-     "publicat": "fa 8 min",
-     "vistes": "1 visualització",
-     "descripcio": "Los agentes de OpenAI hicieron una boda y tuvieron una hija Decenas de agentes de OpenAI debían optimizar un chip y ..."
-    },
-    {
-     "id": "k02C3oA7IYc",
-     "titol": "OpenAI Agents (EIM1 Model) Got Married and Created a Daughter - WHAT?",
-     "canal": "AI with Surya",
-     "canalUrl": "https://www.youtube.com/@suryakunju",
-     "canalId": "UCz80JEs56coMRDd5OzYe_lw",
-     "verificat": false,
-     "durada": "7:29",
-     "publicat": "fa 1 dia",
-     "vistes": "6.362 visualitzacions",
-     "descripcio": "OpenAI's AI agents were given one job: make a chip run better. Two days later they had written poetry, trained a tiny AI they called ..."
     }
    ]
   }
