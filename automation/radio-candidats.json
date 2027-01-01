@@ -1,5 +1,5 @@
 {
-  "generat": "2027-01-01T09:13:31.831Z",
+  "generat": "2027-01-01T11:40:21.323Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -135,9 +135,8 @@
       "font": "wordpress",
       "emissora": "RAB Ràdio",
       "programa": "Món Digital",
-      "estat": "ok",
-      "audios": 27,
-      "sobre_ia": 2
+      "estat": "error",
+      "error": "fetch failed"
     },
     {
       "font": "wordpress",
