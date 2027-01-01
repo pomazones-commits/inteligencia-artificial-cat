@@ -1,8 +1,19 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2027-01-01T05:16:57.328Z",
+ "actualitzat": "2027-01-01T09:14:51.173Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "cd20e74c71a6",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Danny Boyle: \"Si dejamos la prensa en manos de periodistas generados con la IA, la verdad será destruida por completo\"",
+   "url": "https://www.elperiodico.com/es/ocio-y-cultura/20270101/danny-boyle-prensa-the-sun-ink-ia-137939211",
+   "publicat": "2027-01-01T06:00:33.000Z"
+  },
   {
    "id": "b5868e95c283",
    "mitja": "La Vanguardia",
@@ -65,7 +76,7 @@
    "icona": "/assets/premsa/vilaweb.png",
    "llengua": "ca",
    "ambit": "catala",
-   "titol": "El 2026, la IA ha fet més vulnerables els nostres diners",
+   "titol": "Com la IA ha fet més vulnerables els nostres diners",
    "url": "https://www.vilaweb.cat/noticies/confirmat-la-ia-aquest-2026-ens-ha-fet-a-tots-mes-vulnerables",
    "publicat": "2026-12-31T19:40:05.000Z"
   },
@@ -677,7 +688,7 @@
   {
    "id": "6400d77bb5c7",
    "mitja": "El Nacional",
-   "font": "elnacional-totes",
+   "font": "elnacional",
    "icona": "/assets/premsa/el-nacional.webp",
    "llengua": "ca",
    "ambit": "catala",
@@ -2270,50 +2281,6 @@
    "titol": "El Papa da la voz de alarma sobre la inteligencia artificial en la misa de Navidad",
    "url": "https://www.lavanguardia.com/internacional/20261225/11716978/papa-da-voz-alarma-sobre-inteligencia-artificial-misa-navidad.html",
    "publicat": "2026-12-25T10:35:05.000Z"
-  },
-  {
-   "id": "dd0173e25251",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Trump asegura que firmará la ley para restringir la exportación de chips avanzados de IA",
-   "url": "https://www.elperiodico.com/es/internacional/20261225/trump-asegura-firmara-ley-restringir-137822211",
-   "publicat": "2026-12-25T08:57:41.000Z"
-  },
-  {
-   "id": "ebebdf5a8257",
-   "mitja": "Segre",
-   "font": "segre",
-   "icona": "/assets/premsa/segre.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Ana Lavedán: «El valor humà cura allà on la IA no arriba»",
-   "url": "https://www.segre.com/ca/vint-dos/261225/ana-lavedan-el-valor-hum-cura-all-on-la-ia-no-arriba_1439085.html",
-   "publicat": "2026-12-25T07:00:00.000Z"
-  },
-  {
-   "id": "96a19d3c6a99",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "“Los modelos ya son más inteligentes que las personas”: Sam Altman, CEO de OpenAI, propone una agencia de la IA para establecer normas y controlarla",
-   "url": "https://www.lavanguardia.com/neo/ia/20261225/11716329/sam-altman-ceo-openai-agencia-ia-normas-modelos-inteligentes-personas.html",
-   "publicat": "2026-12-25T06:50:00.000Z"
-  },
-  {
-   "id": "f628d5d95955",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "¿Por qué la inteligencia artificial nos recomienda unos destinos y no otros?",
-   "url": "https://www.lavanguardia.com/magazine/viajes/20261225/11715565/inteligencia-artificial-recomienda-destinos-motivos.html",
-   "publicat": "2026-12-25T06:00:00.000Z"
   }
  ]
 }
