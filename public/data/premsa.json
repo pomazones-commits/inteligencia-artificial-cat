@@ -1,8 +1,19 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2026-12-31T20:16:09.334Z",
+ "actualitzat": "2027-01-01T01:42:20.635Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "ac289a6aa1f1",
+   "mitja": "Última Hora",
+   "font": "ultimahora-totes",
+   "icona": "/assets/premsa/ultima-hora.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Wall Street cierra 2026 en positivo en un año marcado por la guerra y la IA",
+   "url": "https://www.ultimahora.es/noticias/internacional/2026/12/31/2780247/wall-street-cierra-2026-positivo-ano-marcado-por-guerra-ia.html",
+   "publicat": "2026-12-31T22:02:20.000Z"
+  },
   {
    "id": "90100d668211",
    "mitja": "Levante-EMV",
@@ -2316,39 +2327,6 @@
    "publicat": "2026-12-25T03:48:01.000Z",
    "noticia": "alcudia-jove-app-ia-llengua-signes",
    "noticiaTitol": "Un jove d'Alcúdia crea una aplicació gratuïta d'IA que tradueix la llengua de signes"
-  },
-  {
-   "id": "00b184df63f6",
-   "mitja": "El Periódico",
-   "font": "elperiodico",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "La IA torceversos",
-   "url": "https://www.elperiodico.cat/opinio/20261225/ia-torceversos-137820031",
-   "publicat": "2026-12-25T00:14:07.000Z"
-  },
-  {
-   "id": "1025d54678ac",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "¿Y si la IA se autodestruye?",
-   "url": "https://www.lavanguardia.com/opinion/20261225/11716091/ia-autodestruye.html",
-   "publicat": "2026-12-24T23:30:00.000Z"
-  },
-  {
-   "id": "050c68788fca",
-   "mitja": "El Periódico",
-   "font": "elperiodico",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Els ciberatacs amb IA podrien causar pèrdues de 642.500 milions en 4 anys",
-   "url": "https://www.elperiodico.cat/politica/20261225/els-ciberatacs-amb-ia-podrien-137819882",
-   "publicat": "2026-12-24T22:10:01.000Z"
   }
  ]
 }
