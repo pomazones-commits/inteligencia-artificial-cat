@@ -1,8 +1,30 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2027-01-01T09:14:51.173Z",
+ "actualitzat": "2027-01-01T13:15:34.056Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "37b67f86330f",
+   "mitja": "Información",
+   "font": "informacion-totes",
+   "icona": "/assets/premsa/informacion.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La inteligencia artificial se convierte en compañera de escritura de Javier Terrés en una trilogía de ciencia ficción",
+   "url": "https://www.informacion.es/cultura/2027/01/01/oriolano-javier-terres-escribe-simetria-trilogia-ciencia-ficcion-ayuda-inteligencia-artificial-137938035.html",
+   "publicat": "2027-01-01T11:00:11.000Z"
+  },
+  {
+   "id": "aab1c3d6fcd3",
+   "mitja": "VilaWeb",
+   "font": "vilaweb",
+   "icona": "/assets/premsa/vilaweb.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "La Xina vol sotmetre la intel·ligència artificial a controls estrictes per evitar-ne els “riscs extrems”",
+   "url": "https://www.vilaweb.cat/noticies/xina-llei-intelligencia-artificial-riscs-extrems",
+   "publicat": "2027-01-01T09:16:30.000Z"
+  },
   {
    "id": "cd20e74c71a6",
    "mitja": "El Periódico",
@@ -2270,17 +2292,6 @@
    "titol": "Els èxits de la ciència del 2026, l’any que la IA ho ha canviat tot",
    "url": "https://www.ara.cat/ciencia-medi-ambient/exits-ciencia-2026-l-any-ia-ho-canviat_1_5952867.html",
    "publicat": "2026-12-25T15:39:53.000Z"
-  },
-  {
-   "id": "739c467ca4e9",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "El Papa da la voz de alarma sobre la inteligencia artificial en la misa de Navidad",
-   "url": "https://www.lavanguardia.com/internacional/20261225/11716978/papa-da-voz-alarma-sobre-inteligencia-artificial-misa-navidad.html",
-   "publicat": "2026-12-25T10:35:05.000Z"
   }
  ]
 }
