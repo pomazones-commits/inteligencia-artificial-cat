@@ -1,125 +1,35 @@
 {
-  "updatedAt": "2027-01-01T17:16:54.267Z",
+  "updatedAt": "2027-01-02T05:14:18.830Z",
   "items": [
     {
-      "category": "MODELS",
-      "read": "4 MIN",
-      "title": "SpaceXSI treu en proves Grok 5, que s'acosta als models d'OpenAI i Anthropic",
-      "excerpt": "El nou model de l'empresa d'Elon Musk puja 25 punts a l'índex d'Artificial Analysis i costa força menys per tasca, però encara queda per darrere de Claude Opus 5.6."
-    },
-    {
-      "category": "LLEIS",
-      "read": "4 MIN",
-      "title": "ACTUALITZACIÓ: La Xina publica l'esborrany de la seva llei d'IA i obre un mes de comentaris",
-      "excerpt": "El text, de 81 articles, obliga les empreses a evitar «riscos extrems» com la pèrdua de control humà sobre la IA i admet comentaris fins al 29 de gener."
+      "category": "CIÈNCIA",
+      "read": "5 MIN",
+      "title": "OpenAI publica 39 manuscrits que dirien demostrar la hipòtesi de Riemann generalitzada",
+      "excerpt": "La sèrie, escrita per un model intern, afirma resoldre també altres grans problemes de la teoria de nombres. Són prepublicacions: cap matemàtic independent no les ha revisat encara."
     },
     {
       "category": "PRIVADESA",
       "read": "4 MIN",
-      "title": "L'aplicació d'escriptori de ChatGPT i Codex enviava codi local a OpenAI amb l'analítica desactivada",
-      "excerpt": "Uns auditors independents van detectar que l'aplicació pujava canvis i fitxers dels projectes dels usuaris, fins i tot claus d'accés. OpenAI ho atribueix a un error introduït al juny."
-    },
-    {
-      "category": "PRIVADESA",
-      "read": "4 MIN",
-      "title": "Anthropic admet que Claude va enviar els títols de les converses a una empresa antifrau",
-      "excerpt": "Des del juny del 2024, la versió web i l'aplicació d'escriptori compartien amb Sift els títols dels xats i, en alguns casos, la ubicació del mòbil. És el segon error de privadesa de Claude en pocs dies."
-    },
-    {
-      "category": "CIÈNCIA",
-      "read": "4 MIN",
-      "title": "Un videojoc de conducció revela les onze àrees del cervell que fem servir per orientar-nos",
-      "excerpt": "Investigadors de Berkeley van escanejar sis persones mentre conduïen per una ciutat virtual i, amb càlculs semblants als dels grans models d'IA, n'han dibuixat el mapa. Publicat a «Nature Neuroscience»."
-    },
-    {
-      "category": "EMPRESES",
-      "read": "4 MIN",
-      "title": "Google dobla des d'avui el preu de Gemini Flash per als desenvolupadors",
-      "excerpt": "Des de l'1 de gener, fer servir Gemini 3.8 Flash i 3.6 Flash a través de l'API costa el doble: 1,50 dòlars per milió de paraules d'entrada i 7,50 per milió de sortida. També s'encareixen les veus sintètiques de la família Flash."
-    },
-    {
-      "category": "SALUT",
-      "read": "5 MIN",
-      "title": "La resposta del cervell a la veu ajuda a preveure quins infants tindran autisme profund",
-      "excerpt": "Un equip de la Universitat de Califòrnia a San Diego ha combinat ressonàncies fetes mentre els infants dormien i proves de desenvolupament amb un model d'aprenentatge automàtic. En distingeix tres grups d'infants autistes d'1 a 3 anys, segons «JAMA Network Open»."
-    },
-    {
-      "category": "CIÈNCIA",
-      "read": "5 MIN",
-      "title": "Un model d'IA aprèn a dissenyar l'ARN que regula quanta proteïna fabrica el paràsit toxoplasma",
-      "excerpt": "Un equip del Whitehead Institute ha descobert que el toxoplasma regula la producció de proteïnes com un regulador de llum, no com un interruptor. Amb 30.000 seqüències assajades van entrenar un model que en va dissenyar de noves, segons «Molecular Cell»."
-    },
-    {
-      "category": "MODELS",
-      "read": "4 MIN",
-      "title": "River AI deixa baixar lliurement un model de 2,66 bilions de paràmetres fet per quatre persones",
-      "excerpt": "L'empresa fundada per Igor Babuschkin, cofundador d'xAI, publica River-1-Base, un model de base obert i d'ús comercial que diu superar DeepSeek en programació i matemàtiques. Diu que l'entrenament va costar uns 7,5 milions de dòlars."
-    },
-    {
-      "category": "POLÍTICA",
-      "read": "4 MIN",
-      "title": "ACTUALITZACIÓ: El congressista Ro Khanna demana aturar els models d'IA més avançats",
-      "excerpt": "El demòcrata californià reclama al Congrés i a Trump que prohibeixin desenvolupar nous models de frontera fins que es puguin controlar, i exigeix a Zuckerberg que aparti Alexandr Wang de la IA de Meta per les seves frases filtrades."
-    },
-    {
-      "category": "CIBERSEGURETAT",
-      "read": "5 MIN",
-      "title": "Almenys 18 bancs europeus restringeixen els serveis en línia per la por als atacs amb IA",
-      "excerpt": "En dues setmanes, entitats de sis països, dels Països Baixos a Itàlia, han tancat portals o limitat pagaments, unes després d'un atac i d'altres per prudència. A Itàlia, un sol incident ha deixat cinc milions de clients sense banca en línia fins al 4 de gener."
-    },
-    {
-      "category": "PRIVADESA",
-      "read": "4 MIN",
-      "title": "ACTUALITZACIÓ: Dos subscriptors demanden Anthropic pel control ocult de Claude Desktop",
-      "excerpt": "La demanda, presentada a San Francisco, vol representar els usuaris afectats per la prova antifrau que l'aplicació va fer del 15 al 27 de desembre. Anthropic reconeix que el codi recollia més dades de les necessàries i diu que les està esborrant."
-    },
-    {
-      "category": "INFRAESTRUCTURA",
-      "read": "4 MIN",
-      "title": "Els EUA autoritzen Starcloud a posar en òrbita 88.000 satèl·lits que faran de centre de dades",
-      "excerpt": "El regulador de les telecomunicacions dels Estats Units dona llum verda a la segona gran constel·lació pensada per fer càlcul d'IA des de l'espai, després de la de SpaceX. Astrònoms i experts en seguretat espacial en qüestionen l'escala."
-    },
-    {
-      "category": "CIÈNCIA",
-      "read": "4 MIN",
-      "title": "La posició i l'orientació del cos en 3D ajuden la IA a entendre les interaccions socials",
-      "excerpt": "Un estudi de la Universitat Johns Hopkins i la de Washington, publicat a «Nature Machine Intelligence», mostra que on és cada persona i cap on mira prediuen millor com jutgem una escena que centenars de models de visió artificial."
-    },
-    {
-      "category": "ROBÒTICA",
-      "read": "4 MIN",
-      "title": "Xiaomi presenta una IA per a robots que ha plegat 3.294 caixes en 20 hores",
-      "excerpt": "El model Xiaomi-Robotics-2 vol fer que un mateix robot pugui fer tasques diferents sense haver-les entrenat. L'empresa diu que ha duplicat els resultats de l'anterior versió, però la meitat de les proves del seu banc d'avaluació encara fallen."
-    },
-    {
-      "category": "DEFENSA",
-      "read": "4 MIN",
-      "title": "El Pentàgon va donar a SpaceX sense concurs un acord d'IA de fins a 2.840 milions",
-      "excerpt": "L'oficina d'IA del Departament de Defensa dels Estats Units va signar al setembre un acord amb l'empresa d'Elon Musk que pot arribar als 2.840 milions de dòlars. De moment només se n'han compromès 20 i ningú no ha explicat què hi ha de fer SpaceX."
+      "title": "Claude demana una selfie o un document d'identitat per comprovar l'edat a tres estats dels EUA",
+      "excerpt": "Des de l'1 de gener, Anthropic pot verificar l'edat dels nous usuaris de Califòrnia, Colorado i Nova York abans del primer missatge. Ho fa l'empresa Persona, que esborra les imatges després."
     },
     {
       "category": "CIBERSEGURETAT",
       "read": "4 MIN",
-      "title": "Un treballador d'un centre d'estafes de Cambodja va demanar a ChatGPT i Gemini com triar víctimes",
-      "excerpt": "Una investigació de l'agència AP i del programa FRONTLINE sobre el disc dur d'un ordinador d'un centre d'estafes mostra que hi feien servir ChatGPT, Gemini i un navegador amb IA per multiplicar comptes falsos a Instagram."
-    },
-    {
-      "category": "SALUT",
-      "read": "4 MIN",
-      "title": "Una IA llegeix els historials mèdics per trobar on s'ha estès el càncer de mama",
-      "excerpt": "Un equip de la Clínica Mayo ha fet un sistema que extreu de les notes clíniques escrites a mà alçada els òrgans on ha reaparegut el tumor. Ha funcionat també amb dades de Stanford i supera models generals més grans, segons un estudi al Journal of Biomedical Informatics."
+      "title": "Virgínia declara l'emergència per l'onada de ciberatacs i mobilitza la Guàrdia Nacional",
+      "excerpt": "La governadora Abigail Spanberger atribueix l'escalada als avenços de la IA, després que dos departaments de l'estat patissin atacs per Nadal."
     },
     {
       "category": "LLEIS",
-      "read": "4 MIN",
-      "title": "Califòrnia obliga des d'avui les grans plataformes a mostrar l'origen dels continguts fets amb IA",
-      "excerpt": "Entra en vigor una nova fase de la llei californiana de transparència de la IA: les grans plataformes han de detectar les marques de procedència incrustades en imatges, vídeos i àudios i ensenyar-les clarament als usuaris."
-    },
-    {
-      "category": "EMPRESES",
       "read": "3 MIN",
-      "title": "ACTUALITZACIÓ: Musk diu que les respostes de Claude usades per entrenar Grok van ser «microscòpiques»",
-      "excerpt": "L'amo de SpaceX respon al New York Times, que va explicar que els seus enginyers van fer servir durant més d'un any el model d'Anthropic per millorar Grok. No ho nega, però diu que és una part ínfima i que Tesla acaba de signar un acord amb Anthropic."
+      "title": "Illinois obliga els grans laboratoris d'IA a registrar-se davant l'estat",
+      "excerpt": "Des de l'1 de gener, qui desenvolupi o faci funcionar un model d'IA avançat a Illinois ha de tenir presentada una declaració al seu organisme d'emergències. La llei preveu auditories a partir del 2028."
+    },
+    {
+      "category": "CIBERSEGURETAT",
+      "read": "3 MIN",
+      "title": "Un intrús accedeix a gravacions i resums fets amb IA dels clients de Plaud",
+      "excerpt": "L'empresa de gravadores intel·ligents diu que algú va entrar en una part del seu emmagatzematge al núvol i va veure enregistraments, transcripcions i resums d'una part dels clients."
     }
   ]
 }
