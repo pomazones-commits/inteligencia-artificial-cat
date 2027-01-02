@@ -1,5 +1,5 @@
 /* Adreces fixes de les peces editorials (24.09.2026).
-   Contracte públic: window.IAPeces = { slug, ids, cami, url, canonica, posicio, rolAmbEnllac }.
+   Contracte públic: window.IAPeces = { slug, ids, cami, url, canonica, posicio, rolAmbEnllac, relleuTribuna }.
 
    Cada peça de «La tribuna», «Estudis», l'anàlisi, el Quadern IA i la
    reflexió del dia (i, des del 15.10.2026, «Veus d'empresa», /empresa/<id>) té una adreça que no canvia mai: /tribuna/<id>,
@@ -162,5 +162,27 @@
     el.appendChild(document.createTextNode(rol.slice(i + org.length)));
   }
 
-  window.IAPeces = { slug: slug, ids: ids, cami: cami, url: url, canonica: canonica, posicio: posicio, rolAmbEnllac: rolAmbEnllac };
+  // Relleu de «La tribuna» (02.01.2027, decisió d'en Rafael): un article o un estudi hi és
+  // 2 dies (o els de "portada_dies", si en té més). Si després no n'hi ha cap de nou, la
+  // banda mostra una entrevista de «Converses»: la més recent que ja ha sortit de la seva
+  // banda (d'un dia anterior al de l'última), perquè cap peça surti dues vegades a la
+  // portada, i sempre que sigui posterior a l'article. Retorna l'entrevista o null.
+  // ⚠️ Mateixa regla a seccions_relleu_tribuna() de seccions-portada.php.
+  var TRIBUNA_DIES = 2;
+  function relleuTribuna(destacada, llistaTribuna, ara) {
+    var dataPeca = iso(destacada && destacada.date);
+    if (!dataPeca) return null;
+    var avui = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Madrid', year: 'numeric', month: '2-digit', day: '2-digit' }).format(ara || new Date());
+    var dies = Math.round((Date.parse(avui) - Date.parse(dataPeca)) / 864e5);
+    if (dies < Math.max(TRIBUNA_DIES, Number(destacada.portada_dies) || 0)) return null;
+    var converses = (llistaTribuna || []).filter(function (p) { return p && p.title && p.serie === 'converses' && iso(p.date); });
+    var ultima = converses.reduce(function (m, p) { return iso(p.date) > m ? iso(p.date) : m; }, '');
+    return converses.reduce(function (millor, p) {
+      var d = iso(p.date);
+      if (d >= ultima || d <= dataPeca) return millor;
+      return !millor || d > iso(millor.date) ? p : millor;
+    }, null);
+  }
+
+  window.IAPeces = { relleuTribuna: relleuTribuna, slug: slug, ids: ids, cami: cami, url: url, canonica: canonica, posicio: posicio, rolAmbEnllac: rolAmbEnllac };
 })();

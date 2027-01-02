@@ -15,7 +15,7 @@
   <title>Arxiu de la tribuna · intel·ligència artificial.cat</title>
   <link rel="stylesheet" href="/fonts.css?v=2026112601">
   <link rel="stylesheet" href="./editorial.css?v=2026112602">
-  <script src="./peces.js?v=2026100101b"></script>
+  <script src="./peces.js?v=2027010201b"></script>
   <script defer src="./shared.js?v=2026120601"></script>
   <style>
     .arxiu-serie { margin: 18px 0 0; }
@@ -75,6 +75,8 @@
       var vigent = [window.IA_TRIBUNA, window.IA_ESTUDI].filter(function (p) {
         return p && p.title && ['veus-de-civicai', 'veus-de-l-administracio', 'converses'].indexOf(p.serie) < 0;
       }).reduce(function (a, b) { return a && clauData(a) >= clauData(b) ? a : b; }, null);
+      // 02.01.2027: o l'entrevista que la relleva quan no hi ha cap article nou.
+      if (window.IAPeces && window.IAPeces.relleuTribuna) vigent = window.IAPeces.relleuTribuna(vigent, window.IA_TRIBUNA_ARXIU || []) || vigent;
       llistaFixa.forEach(function (t, i) {
         if (t && t.title) entrades.push({ t: t, url: cami(t) || (i ? './tribuna.html?arxiu=' + (i - 1) : './tribuna.html'), vigent: t === vigent });
       });

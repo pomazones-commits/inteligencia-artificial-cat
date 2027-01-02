@@ -102,6 +102,32 @@ function seccions_clau(array $peca): string
     return $peca['tipus'] . '/' . $peca['id'];
 }
 
+// Relleu de «La tribuna» (02.01.2027, decisió d'en Rafael). ⚠️ Mateixa regla que
+// IAPeces.relleuTribuna (peces.js): si l'article o l'estudi ja ha fet 2 dies (o els de
+// "portada_dies") i no n'hi ha cap de nou, la banda mostra l'entrevista de «Converses»
+// més recent que ja ha sortit de la seva banda, si és posterior a l'article.
+const SECCIONS_TRIBUNA_DIES = 2;
+
+function seccions_dies_tribuna(array $peca): int
+{
+    return max(SECCIONS_TRIBUNA_DIES, (int) ($peca['item']['portada_dies'] ?? 0));
+}
+
+function seccions_relleu_tribuna(array $totes, ?array $destacada): ?array
+{
+    if (!$destacada || (string) $destacada['dataIso'] === '' || round(seccions_dies($destacada)) < seccions_dies_tribuna($destacada)) { return null; }
+    $converses = array_values(array_filter($totes, static fn(array $p): bool => $p['tipus'] === 'tribuna'
+        && (int) ($p['idx'] ?? 0) >= 0 && ($p['item']['serie'] ?? '') === 'converses' && (string) $p['dataIso'] !== ''));
+    if (!$converses) { return null; }
+    $ultima = max(array_column($converses, 'dataIso'));
+    $millor = null;
+    foreach ($converses as $p) {
+        if ($p['dataIso'] >= $ultima || $p['dataIso'] <= $destacada['dataIso']) { continue; }
+        if ($millor === null || $p['dataIso'] > $millor['dataIso']) { $millor = $p; }
+    }
+    return $millor;
+}
+
 // Peces que app.js ja pinta en una altra banda de la portada (mateixa regla).
 function seccions_a_la_portada(array $totes): array
 {
@@ -121,7 +147,7 @@ function seccions_a_la_portada(array $totes): array
     foreach ($vigents as $p) {
         if ($destacada === null || strcmp($p['dataIso'], $destacada['dataIso']) > 0) { $destacada = $p; }
     }
-    $marca($destacada);
+    $marca(seccions_relleu_tribuna($totes, $destacada) ?? $destacada);
 
     // Veus de CIVICAi: la columna d'en Sanromà i la darrera d'un altre membre (< 30 dies).
     $veus = array_values(array_filter($totes, static fn(array $p): bool =>
@@ -178,11 +204,11 @@ function seccions_dates_sortida(array $totes): array
         'converses' => [static fn(array $p): bool => $signada($p) && $serie($p) === 'converses', true, true],
     ];
     $sortida = [];
-    foreach ($bandes as $banda) {
-        [$filtre, $caduca] = $banda;
+    foreach ($bandes as $banda => $regla) {
+        [$filtre, $caduca] = $regla;
         // Converses: dues del mateix dia surten juntes a la banda (11.12.2026), i cap no
         // en «surt» fins que arriba una conversa d'un dia posterior.
-        $estricte = $banda[2] ?? false;
+        $estricte = $regla[2] ?? false;
         $llista = array_values(array_filter($totes, $filtre));
         usort($llista, static fn(array $a, array $b): int => strcmp((string) $a['dataIso'], (string) $b['dataIso']));
         foreach ($llista as $i => $p) {
@@ -196,6 +222,13 @@ function seccions_dates_sortida(array $totes): array
             if ($caduca) {
                 $limit = (new DateTimeImmutable($dia, new DateTimeZone('Europe/Madrid')))
                     ->modify('+' . (SECCIONS_DIES_BANDA + 1) . ' days')->format('Y-m-d');
+                if ($fi === null || $limit < $fi) { $fi = $limit; }
+            }
+            // 02.01.2027: un article també surt de «La tribuna» quan ha fet els seus dies i el
+            // relleva una entrevista. (Si no n'hi ha cap, continua a la banda i no es repeteix.)
+            if ($banda === 'tribuna') {
+                $limit = (new DateTimeImmutable($dia, new DateTimeZone('Europe/Madrid')))
+                    ->modify('+' . seccions_dies_tribuna($p) . ' days')->format('Y-m-d');
                 if ($fi === null || $limit < $fi) { $fi = $limit; }
             }
             if ($fi !== null) { $sortida[seccions_clau($p)] = $fi; }

@@ -15,7 +15,7 @@
   // fitxer vell amb el segell de l'hora en curs (12.10.2026: la tribuna nova no
   // sortia a la portada fins a l'hora següent). Puja aquesta versió (i el ?v=
   // d'app.js a index.html) cada vegada que publiquis una tribuna o un estudi.
-  const VERSIO_MANUAL = '2027010201';
+  const VERSIO_MANUAL = '2027010202';
   const MANUALS = ['./tribuna.js', './tribuna-arxiu.js', './estudis.js', './estudis-arxiu.js', './series.js', './empresa.js'];
   const loadScript = src => new Promise(resolve => {
     const script = document.createElement('script');
@@ -436,8 +436,10 @@
     const candidatesTribuna = [window.IA_TRIBUNA, window.IA_ESTUDI]
       .filter((p) => p && p.title && !esAdministracio(p) && !esConversa(p) && p.serie !== 'veus-de-civicai');
     const destacada = candidatesTribuna.reduce((a, b) => (a && clauDataPortada(a.date) >= clauDataPortada(b.date) ? a : b), null);
-    if (destacada && document.querySelector('#tribuna')) {
-      const tribuna = destacada;
+    // 02.01.2027 (decisió d'en Rafael): si l'article o l'estudi ja ha fet els seus 2 dies i no
+    // n'hi ha cap de nou, la banda mostra l'entrevista que acaba de sortir de «Converses».
+    // La regla és a IAPeces.relleuTribuna (peces.js); cal esperar l'arxiu per saber-ho.
+    const pintaTribuna = (tribuna) => {
       const esEstudi = tribuna === window.IA_ESTUDI;
       const band = document.querySelector('#tribuna');
       document.querySelector('#tribuna-title').textContent = tribuna.title;
@@ -509,8 +511,17 @@
         const llista = esEstudi
           ? [window.IA_ESTUDI].concat(window.IA_ESTUDIS_ARXIU || [])
           : [window.IA_TRIBUNA].concat(window.IA_TRIBUNA_ARXIU || []);
-        const cami = window.IAPeces && window.IAPeces.cami(esEstudi ? 'estudis' : 'tribuna', tribuna, llista);
+        // L'arxiu s'ha pogut tornar a carregar (objectes nous): es busca per títol i data.
+        const vigent = llista.find((p) => p && p.title === tribuna.title && p.date === tribuna.date);
+        const cami = window.IAPeces && window.IAPeces.cami(esEstudi ? 'estudis' : 'tribuna', vigent, llista);
         if (cami && enllacTribuna) enllacTribuna.href = cami;
+      });
+    };
+    if (destacada && document.querySelector('#tribuna')) {
+      Promise.all([loadScript('./tribuna-arxiu.js'), loadScript('./peces.js')]).then(() => {
+        const relleu = window.IAPeces && window.IAPeces.relleuTribuna
+          ? window.IAPeces.relleuTribuna(destacada, window.IA_TRIBUNA_ARXIU || []) : null;
+        pintaTribuna(relleu || destacada);
       });
     }
 

@@ -72,7 +72,7 @@
   <script src="./tribuna-arxiu.js?v=2027010206p"></script>
   <script src="./estudis.js?v=2026122806p"></script>
   <script src="./series.js?v=2026102002c"></script>
-  <script src="./peces.js?v=2026112401b"></script>
+  <script src="./peces.js?v=2027010201b"></script>
   <script src="./lector.js?v=2026102201b"></script>
   <script src="./video.js?v=2026121305a"></script>
   <script>
@@ -91,6 +91,15 @@
       // app.js: la més recent de les dues vigents, sense les sèries amb banda pròpia).
       var est = window.IA_ESTUDI;
       var clauData = function (p) { return String((p && p.date) || '').split('.').reverse().join(''); };
+      // 02.01.2027: si l'article ja ha fet els seus dies i no n'hi ha cap de nou, «La tribuna»
+      // la té una entrevista (IAPeces.relleuTribuna, mateixa regla que la portada).
+      if (forcat === null && !esArxivada && window.IAPeces && window.IAPeces.relleuTribuna) {
+        var estValid = est && est.title && ['veus-de-civicai', 'veus-de-l-administracio', 'converses'].indexOf(est.serie) < 0;
+        var destacada = estValid && (!t || clauData(est) > clauData(t)) ? est : t;
+        var relleu = window.IAPeces.relleuTribuna(destacada, arxiu);
+        var camiRelleu = relleu && window.IAPeces.cami('tribuna', relleu, [window.IA_TRIBUNA].concat(arxiu));
+        if (camiRelleu) { location.replace(camiRelleu); return; }
+      }
       if (forcat === null && !esArxivada && est && est.title &&
           ['veus-de-civicai', 'veus-de-l-administracio', 'converses'].indexOf(est.serie) < 0 &&
           (!t || clauData(est) > clauData(t))) {
