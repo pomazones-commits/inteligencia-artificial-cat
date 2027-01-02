@@ -1,8 +1,85 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2027-01-01T21:29:44.425Z",
+ "actualitzat": "2027-01-02T05:15:12.680Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "9c47f3fe174b",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "El megateri i el tigre de dents de sabre del Paleontològic es passen a la intel·ligència artificial",
+   "url": "https://www.levante-emv.com/cultura/2027/01/02/megateri-tigre-dents-sabre-paleontologic-137976501.html",
+   "publicat": "2027-01-02T05:00:51.000Z"
+  },
+  {
+   "id": "0f4d3cb61557",
+   "mitja": "Levante-EMV",
+   "font": "levante-totes",
+   "icona": "/assets/premsa/levante-emv.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Cultura excluye de las ayudas a las editoriales los libros elaborados con inteligencia artificial",
+   "url": "https://www.levante-emv.com/cultura/2027/01/02/cultura-excluye-ayudas-editoriales-libros-137973107.html",
+   "publicat": "2027-01-02T05:00:50.000Z"
+  },
+  {
+   "id": "29c8c7c973aa",
+   "mitja": "Cinco Días",
+   "font": "cincodias",
+   "icona": "/assets/premsa/cinco-dias.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Las 100 mayores empresas del mundo: la caída de Nvidia devuelve a Apple a lo más alto",
+   "url": "https://elpais.com/economia/2027-01-02/las-100-mayores-empresas-del-mundo-la-caida-de-nvidia-devuelve-a-apple-a-lo-mas-alto.html",
+   "publicat": "2027-01-02T04:45:00.000Z"
+  },
+  {
+   "id": "8b9c54ec48ea",
+   "mitja": "El País",
+   "font": "elpais-tec",
+   "icona": "/assets/premsa/el-pais.png",
+   "llengua": "es",
+   "ambit": "estatal",
+   "titol": "Lo más leído en Tecnología en 2026 y qué desastres podría traer el 2027",
+   "url": "https://elpais.com/tecnologia/2027-01-02/lo-mas-leido-en-tecnologia-en-2026-y-que-desastres-podria-traer-el-2027.html",
+   "publicat": "2027-01-02T04:30:01.000Z"
+  },
+  {
+   "id": "3e58db84fa56",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Cómo la IA analiza letras de canciones: “En la música española, la urbana es la más misógina”",
+   "url": "https://www.lavanguardia.com/local/valencia/20270102/11720118/como-ia-analiza-letras-canciones-musica-espanola-urbana-mas-misogina.html",
+   "publicat": "2027-01-02T04:15:00.000Z"
+  },
+  {
+   "id": "5209e66de2b3",
+   "mitja": "El Punt Avui",
+   "font": "elpuntavui-societat",
+   "icona": "/assets/premsa/el-punt-avui.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Tothom pendent de la IA",
+   "url": "https://www.elpuntavui.cat/societat/article/5-societat/2702330-tothom-pendent-de-la-ia.html",
+   "publicat": "2027-01-02T01:00:00.000Z"
+  },
+  {
+   "id": "87686ed556cb",
+   "mitja": "Las Provincias",
+   "font": "lasprovincias",
+   "icona": "/assets/premsa/las-provincias.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La IA hace más peligrosos a los 'hackers'",
+   "url": "https://www.lasprovincias.es/comunitat/ia-peligrosos-hackers-20261231000334-nt.html",
+   "publicat": "2027-01-01T23:05:33.000Z"
+  },
   {
    "id": "9170a9aeb5bd",
    "mitja": "elDiario.es",
@@ -424,7 +501,7 @@
   {
    "id": "d6a4855d6d96",
    "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
+   "font": "lavanguardia",
    "icona": "/assets/premsa/la-vanguardia.webp",
    "llengua": "es",
    "ambit": "catala",
@@ -2233,50 +2310,6 @@
    "titol": "Ciberataques en España y en el mundo, en directo: última hora de las empresas afectadas, robo de datos e inteligencia artificial",
    "url": "https://www.elperiodico.com/es/economia/20261226/ciberataques-espana-ultima-hora-directo-137660590",
    "publicat": "2026-12-26T05:46:00.000Z"
-  },
-  {
-   "id": "b15fa18f4614",
-   "mitja": "Levante-EMV",
-   "font": "levante-totes",
-   "icona": "/assets/premsa/levante-emv.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "El año de la IA y la flojera de liderazgos",
-   "url": "https://www.levante-emv.com/opinion/2026/12/26/ano-ia-flojera-liderazgos-137828566.html",
-   "publicat": "2026-12-26T05:01:22.000Z"
-  },
-  {
-   "id": "3691970dc7fd",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Jane Mann, experta de Cambridge: “Ante la IA, hay que tomar apuntes a mano y leer en papel”",
-   "url": "https://www.lavanguardia.com/vida/20261226/11715999/jane-mann-experta-cambridge-ia-hay-tomar-apuntes-mano-leer-papel.html",
-   "publicat": "2026-12-26T05:00:00.000Z"
-  },
-  {
-   "id": "004c89ca086a",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Mecenas de la IA, asesor de Trump y promotor de ‘chatbots’ pornográficos: ¿Quién es Marc Andreessen?",
-   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-26/mecenas-de-la-ia-asesor-de-trump-y-promotor-de-chatbots-pornograficos-quien-es-marc-andreessen.html",
-   "publicat": "2026-12-26T04:45:00.000Z"
-  },
-  {
-   "id": "fde776e6d9af",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "La falta de electricidad amenaza con desenchufar la fiebre de la IA",
-   "url": "https://cincodias.elpais.com/opinion/2026-12-26/la-falta-de-electricidad-amenaza-con-desenchufar-la-fiebre-de-la-ia.html",
-   "publicat": "2026-12-26T04:40:00.000Z"
   }
  ]
 }
