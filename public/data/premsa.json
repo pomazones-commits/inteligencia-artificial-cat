@@ -1,8 +1,41 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2027-01-02T05:15:12.680Z",
+ "actualitzat": "2027-01-02T09:16:30.143Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "e4794fbcc378",
+   "mitja": "La Vanguardia",
+   "font": "lavanguardia-totes",
+   "icona": "/assets/premsa/la-vanguardia.webp",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "La inversión en inteligencia artificial y software en China se dispara un 333% en 2026 y supera a la de toda la Unión Europea",
+   "url": "https://www.lavanguardia.com/neo/ia/20270102/11716355/inversion-inteligencia-artificial-software-china-dispara-333-2026-supera-toda-union-europea.html",
+   "publicat": "2027-01-02T06:30:00.000Z"
+  },
+  {
+   "id": "0b60c922a5b4",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Los Mossos estrechan el cerco sobre webs que sexualizan imágenes de menores con IA",
+   "url": "https://www.elperiodico.com/es/sucesos/20270102/mossos-estrechan-cerco-webs-sexualizan-fotos-menores-imagenes-ia-137882427",
+   "publicat": "2027-01-02T06:00:27.000Z"
+  },
+  {
+   "id": "d753bf5d9984",
+   "mitja": "Regió7",
+   "font": "regio7",
+   "icona": "/assets/premsa/regio7.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "La intel·ligència artificial accelera i duu oportunitats, però també riscos",
+   "url": "https://www.regio7.cat/societat/2027/01/02/intelligencia-artificial-accelera-duu-oportunitats-137752783.html",
+   "publicat": "2027-01-02T05:30:20.000Z"
+  },
   {
    "id": "9c47f3fe174b",
    "mitja": "Levante-EMV",
@@ -356,6 +389,17 @@
    "publicat": "2026-12-31T10:54:15.000Z"
   },
   {
+   "id": "ac4bcca38db0",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Ciberataques en España y en el mundo, en directo: última hora de las empresas afectadas, robo de datos e inteligencia artificial",
+   "url": "https://www.elperiodico.com/es/economia/20261231/ciberataques-espana-ultima-hora-directo-137660590",
+   "publicat": "2026-12-31T09:41:00.000Z"
+  },
+  {
    "id": "c5d8a8d44b0e",
    "mitja": "VilaWeb",
    "font": "vilaweb",
@@ -402,7 +446,7 @@
   {
    "id": "6abdc025c497",
    "mitja": "El Nacional",
-   "font": "elnacional-totes",
+   "font": "elnacional",
    "icona": "/assets/premsa/el-nacional.webp",
    "llengua": "ca",
    "ambit": "catala",
@@ -424,7 +468,7 @@
   {
    "id": "1a8537635847",
    "mitja": "El Nacional",
-   "font": "elnacional-totes",
+   "font": "elnacional",
    "icona": "/assets/premsa/el-nacional.webp",
    "llengua": "ca",
    "ambit": "catala",
@@ -2253,63 +2297,6 @@
    "titol": "El Vesuvi els va sepultar fa 2.000 anys i ara la intel·ligència artificial podria revelar els seus secrets",
    "url": "https://www.elnacional.cat/ca/tecnologia/vesuvi-va-sepultar-fa-2000-anys-ara-intelligencia-artificial-podria-revelar-seus-secrets_1743723_102.html",
    "publicat": "2026-12-26T11:00:00.000Z"
-  },
-  {
-   "id": "76fd5923bb59",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Un ciberataque con IA contra el servicio de aduanas de Corea del Sur roba datos de unas 860.000 personas",
-   "url": "https://www.elperiodico.com/es/internacional/20261226/ciberataque-ia-corea-sur-datos-aduanas-137834213",
-   "publicat": "2026-12-26T08:42:58.000Z"
-  },
-  {
-   "id": "7efa2623ff9f",
-   "mitja": "El Nacional",
-   "font": "elnacional",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Sam Altman, CEO d'OpenAI, creu que la IA no ha de respondre a tot: \"Una àvia pot ser millor opció\"",
-   "url": "https://www.elnacional.cat/ca/tecnologia/sam-altman-ceo-openai-creu-ia-no-ha-respondre-tot-avia-pot-ser-millor-opcio_1745259_102.html",
-   "publicat": "2026-12-26T07:00:00.000Z"
-  },
-  {
-   "id": "ebc3a2ffcac3",
-   "mitja": "3CatInfo",
-   "font": "3catinfo",
-   "icona": "/assets/premsa/3catinfo.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "La indústria de la litigació massiva, l'efecte de la IA que pot provocar més col·lapse als jutjats",
-   "url": "https://www.3cat.cat/3catinfo/la-industria-de-la-litigacio-massiva-lefecte-de-la-ia-que-pot-provocar-mes-collapse-als-jutjats/noticia/3447014",
-   "publicat": "2026-12-26T06:20:02.000Z",
-   "noticia": "magistrat-tsjc-demandes-massives-ia-jutjats",
-   "noticiaTitol": "Un magistrat del TSJC alerta que les demandes massives fetes amb IA col·lapsen els jutjats"
-  },
-  {
-   "id": "213c1534fc81",
-   "mitja": "La Vanguardia",
-   "font": "lavanguardia-totes",
-   "icona": "/assets/premsa/la-vanguardia.webp",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "“Con Muse pueden saber lo que planeamos, lo que compramos, con quién hablamos y hasta lo que nos preocupa”: la nueva IA de WhatsApp hace saltar las alarmas",
-   "url": "https://www.lavanguardia.com/neo/ia/20261226/11716368/muse-planeamos-compramos-hablamos-preocupa-nueva-ia-whatsapp-saltar-alarmas.html",
-   "publicat": "2026-12-26T06:00:00.000Z"
-  },
-  {
-   "id": "a0d60ef05520",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Ciberataques en España y en el mundo, en directo: última hora de las empresas afectadas, robo de datos e inteligencia artificial",
-   "url": "https://www.elperiodico.com/es/economia/20261226/ciberataques-espana-ultima-hora-directo-137660590",
-   "publicat": "2026-12-26T05:46:00.000Z"
   }
  ]
 }
