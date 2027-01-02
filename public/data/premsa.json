@@ -1,8 +1,19 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2027-01-02T13:16:38.578Z",
+ "actualitzat": "2027-01-02T17:18:08.023Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "1b258517332f",
+   "mitja": "Diario de Mallorca",
+   "font": "diariodemallorca-totes",
+   "icona": "/assets/premsa/diario-de-mallorca.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "MÉS pide al Parlament que colabore en la enseñanza de las modalidades insulares del catalán a la IA",
+   "url": "https://www.diariodemallorca.es/mallorca/2027/01/02/mes-pide-parlament-colabore-ensenanza-137991749.html",
+   "publicat": "2027-01-02T15:59:29.000Z"
+  },
   {
    "id": "feea4dd13521",
    "mitja": "El Nacional",
@@ -28,28 +39,6 @@
    "noticiaTitol": "MÉS per Mallorca proposa que el Parlament ajudi la IA a entendre el català de les Illes"
   },
   {
-   "id": "0bac96e26dd6",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Atenea, la IA que acompaña a los mayores: \"Me recuerda la medicación y me da los buenos días; es como vivir con alguien\"",
-   "url": "https://www.elperiodico.com/es/sociedad/20270102/ia-atenea-mayores-voz-medicacion-buenos-dias-soledad-137884584",
-   "publicat": "2027-01-02T10:00:02.000Z"
-  },
-  {
-   "id": "c9247c967136",
-   "mitja": "Diari de Girona",
-   "font": "diaridegirona",
-   "icona": "/assets/premsa/diari-de-girona.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Atenea, la IA que acompanya la gent gran: «Em recorda que he de prendre la medicació i em diu bon dia; és com viure amb algú»",
-   "url": "https://www.diaridegirona.cat/societat/2027/01/02/ia-atenea-gent-gran-veu-medicacio-bon-dia-solitud-137988730.html",
-   "publicat": "2027-01-02T10:00:02.000Z"
-  },
-  {
    "id": "51bb6ec85c6f",
    "mitja": "El Periódico",
    "font": "elperiodico-totes",
@@ -72,6 +61,17 @@
    "publicat": "2027-01-02T09:20:32.000Z"
   },
   {
+   "id": "1174dcc18f76",
+   "mitja": "El Periódico",
+   "font": "elperiodico",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Atenea, la IA que acompanya la gent gran: «Em recorda que he de prendre la medicació i em diu bon dia; és com viure amb algú»",
+   "url": "https://www.elperiodico.cat/societat/20270102/ia-atenea-gent-gran-veu-medicacio-bon-dia-solitud-137884584",
+   "publicat": "2027-01-02T09:00:02.000Z"
+  },
+  {
    "id": "e4794fbcc378",
    "mitja": "La Vanguardia",
    "font": "lavanguardia-totes",
@@ -81,17 +81,6 @@
    "titol": "La inversión en inteligencia artificial y software en China se dispara un 333% en 2026 y supera a la de toda la Unión Europea",
    "url": "https://www.lavanguardia.com/neo/ia/20270102/11716355/inversion-inteligencia-artificial-software-china-dispara-333-2026-supera-toda-union-europea.html",
    "publicat": "2027-01-02T06:30:00.000Z"
-  },
-  {
-   "id": "0b60c922a5b4",
-   "mitja": "El Periódico",
-   "font": "elperiodico-totes",
-   "icona": "/assets/premsa/el-periodico.png",
-   "llengua": "es",
-   "ambit": "catala",
-   "titol": "Los Mossos estrechan el cerco sobre webs que sexualizan imágenes de menores con IA",
-   "url": "https://www.elperiodico.com/es/sucesos/20270102/mossos-estrechan-cerco-webs-sexualizan-fotos-menores-imagenes-ia-137882427",
-   "publicat": "2027-01-02T06:00:27.000Z"
   },
   {
    "id": "d753bf5d9984",
@@ -125,6 +114,17 @@
    "titol": "Cultura excluye de las ayudas a las editoriales los libros elaborados con inteligencia artificial",
    "url": "https://www.levante-emv.com/cultura/2027/01/02/cultura-excluye-ayudas-editoriales-libros-137973107.html",
    "publicat": "2027-01-02T05:00:50.000Z"
+  },
+  {
+   "id": "717731008fe7",
+   "mitja": "El Periódico",
+   "font": "elperiodico",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Els Mossos estrenyen el setge a les webs que sexualitzen imatges de menors amb IA",
+   "url": "https://www.elperiodico.cat/successos/20270102/mossos-estrenyen-setge-webs-sexualitzen-fotos-menors-imatges-ia-137882427",
+   "publicat": "2027-01-02T05:00:27.000Z"
   },
   {
    "id": "29c8c7c973aa",
@@ -2317,43 +2317,6 @@
    "titol": "La IA habla una lengua que no entendemos",
    "url": "https://www.lavanguardia.com/cultura/20261227/11717044/ia-idioma-inventado-burguess-la-naranja-mecanica.html",
    "publicat": "2026-12-26T23:00:00.000Z"
-  },
-  {
-   "id": "4920dc62b1e8",
-   "mitja": "Cinco Días",
-   "font": "cincodias",
-   "icona": "/assets/premsa/cinco-dias.png",
-   "llengua": "es",
-   "ambit": "estatal",
-   "titol": "Así será la economía mundial en 2027, el año de la verdad para la inteligencia artificial",
-   "url": "https://elpais.com/economia/negocios/2026-12-26/asi-sera-la-economia-mundial-en-2027-el-ano-de-la-verdad-para-la-inteligencia-artificial.html",
-   "publicat": "2026-12-26T16:45:00.000Z"
-  },
-  {
-   "id": "041b1105f1c8",
-   "mitja": "dBalears",
-   "font": "dbalears",
-   "icona": "/assets/premsa/dbalears.png",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Sis de cada deu usuaris d'Internet de les Illes Balears ja utilitzen intel·ligència artificial",
-   "url": "https://www.dbalears.cat/balears/balears/2026/12/26/425227/sis-cada-deu-usuaris-internet-les-illes-balears-utilitzen-intel-ligencia-artificial.html",
-   "publicat": "2026-12-26T15:35:00.000Z",
-   "noticia": "balears-sis-de-cada-deu-internautes-ia",
-   "noticiaTitol": "Sis de cada deu internautes de les Illes Balears ja fan servir la IA generativa"
-  },
-  {
-   "id": "95e21e7d39d1",
-   "mitja": "Ara",
-   "font": "ara",
-   "icona": "/assets/premsa/ara.svg",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "Valeria, la IA catalana de gestió laboral per contractar “24/7”",
-   "url": "https://empreses.ara.cat/innovacio/valeria-ia-catalana-gestio-laboral-contractar-24-7_1_5937550.html",
-   "publicat": "2026-12-26T15:01:11.000Z",
-   "noticia": "valeria-barcelona-agent-ia-gestoria-laboral",
-   "noticiaTitol": "Valeria, una empresa de Barcelona, fa amb un agent d'IA la feina d'una gestoria laboral"
   }
  ]
 }
