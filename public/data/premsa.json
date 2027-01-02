@@ -1,8 +1,63 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2027-01-02T09:16:30.143Z",
+ "actualitzat": "2027-01-02T11:48:26.383Z",
  "fonts": 44,
  "articles": [
+  {
+   "id": "feea4dd13521",
+   "mitja": "El Nacional",
+   "font": "elnacional-totes",
+   "icona": "/assets/premsa/el-nacional.webp",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Els caps i la IA a la feina: poden utilitzar-la i desconfiar dels qui fan el mateix",
+   "url": "https://www.elnacional.cat/ca/tecnologia/caps-ia-feina-poden-utilitzar-la-desconfiar-qui-fan-mateix_1746564_102.html",
+   "publicat": "2027-01-02T11:00:00.000Z"
+  },
+  {
+   "id": "0093eb84774b",
+   "mitja": "dBalears",
+   "font": "dbalears",
+   "icona": "/assets/premsa/dbalears.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Proposen que el Parlament contribueixi a fer que la intel·ligència artificial «entengui el català» de totes les Illes",
+   "url": "https://www.dbalears.cat/balears/llengua/2027/01/02/425367/proposen-parlament-contribueixi-fer-intel-ligencia-artificial-entengui-catala-totes-les-illes.html",
+   "publicat": "2027-01-02T10:02:00.000Z"
+  },
+  {
+   "id": "0bac96e26dd6",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "Atenea, la IA que acompaña a los mayores: \"Me recuerda la medicación y me da los buenos días; es como vivir con alguien\"",
+   "url": "https://www.elperiodico.com/es/sociedad/20270102/ia-atenea-mayores-voz-medicacion-buenos-dias-soledad-137884584",
+   "publicat": "2027-01-02T10:00:02.000Z"
+  },
+  {
+   "id": "51bb6ec85c6f",
+   "mitja": "El Periódico",
+   "font": "elperiodico-totes",
+   "icona": "/assets/premsa/el-periodico.png",
+   "llengua": "es",
+   "ambit": "catala",
+   "titol": "De detectar caídas a anticipar problemas de salud: la revolución de la IA para envejecer en casa",
+   "url": "https://www.elperiodico.com/es/sociedad/20270102/ia-caidas-salud-soledad-envejecimiento-envejecer-casa-autonomia-dependencia-137813753",
+   "publicat": "2027-01-02T10:00:01.000Z"
+  },
+  {
+   "id": "99d9be7303bb",
+   "mitja": "Ara Balears",
+   "font": "arabalears",
+   "icona": "/assets/premsa/ara-balears.svg",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "MÉS vol que la IA aprengui a parlar el català de les quatre illes",
+   "url": "https://www.arabalears.cat/politica/mes-vol-ia-aprengui-parlar-catala-quatre-illes_1_5958906.html",
+   "publicat": "2027-01-02T09:20:32.000Z"
+  },
   {
    "id": "e4794fbcc378",
    "mitja": "La Vanguardia",
@@ -2286,17 +2341,6 @@
    "publicat": "2026-12-26T15:01:11.000Z",
    "noticia": "valeria-barcelona-agent-ia-gestoria-laboral",
    "noticiaTitol": "Valeria, una empresa de Barcelona, fa amb un agent d'IA la feina d'una gestoria laboral"
-  },
-  {
-   "id": "b8f8dbac02f2",
-   "mitja": "El Nacional",
-   "font": "elnacional",
-   "icona": "/assets/premsa/el-nacional.webp",
-   "llengua": "ca",
-   "ambit": "catala",
-   "titol": "El Vesuvi els va sepultar fa 2.000 anys i ara la intel·ligència artificial podria revelar els seus secrets",
-   "url": "https://www.elnacional.cat/ca/tecnologia/vesuvi-va-sepultar-fa-2000-anys-ara-intelligencia-artificial-podria-revelar-seus-secrets_1743723_102.html",
-   "publicat": "2026-12-26T11:00:00.000Z"
   }
  ]
 }
