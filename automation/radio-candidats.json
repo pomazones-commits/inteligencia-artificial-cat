@@ -1,5 +1,5 @@
 {
-  "generat": "2027-01-01T17:17:45.272Z",
+  "generat": "2027-01-02T05:15:09.443Z",
   "finestra_dies": 21,
   "fonts": [
     {
@@ -8,7 +8,7 @@
       "programa": "Revolució 4.0",
       "estat": "ok",
       "audios": 60,
-      "sobre_ia": 8
+      "sobre_ia": 9
     },
     {
       "font": "3cat",
@@ -136,7 +136,7 @@
       "emissora": "RAB Ràdio",
       "programa": "Món Digital",
       "estat": "ok",
-      "audios": 27,
+      "audios": 26,
       "sobre_ia": 2
     },
     {
@@ -155,7 +155,7 @@
       "nom_web": "Ràdio Capital. La ràdio de l'Empordà",
       "icona_web": "https://i0.wp.com/www.radiocapital.cat/wp-content/uploads/2014/09/cropped-logo_tune_in.png?fit=512%2C512&ssl=1",
       "estat": "ok",
-      "audios": 23,
+      "audios": 24,
       "sobre_ia": 0
     },
     {
@@ -177,5 +177,23 @@
       "sobre_ia": 3
     }
   ],
-  "candidats": []
+  "candidats": [
+    {
+      "id": "3cat-1302309",
+      "emissora": "Catalunya Ràdio",
+      "programa": "Revolució 4.0",
+      "programa_url": "https://www.3cat.cat/3cat/revolucio/",
+      "data": "2027-01-02",
+      "durada": "56 min",
+      "titol_original": "Per ser més feliços, hem de desconnectar del món digital i abaixar el ritme",
+      "descripcio_original": "El \"Revolució 4.0\", presentat i dirigit per Xantal Llavina, conversa amb David Bueno, neurocientífic, i Rafael Santandreu, psicòleg, sobre si la tecnologia i la intel·ligència artificial ens fan més feliços i com la hiperconnexió i les xarxes socials afecten el nostre benestar emocional. Xantal Llavina també conversa amb Sara Preciado, CEO i cofundadora de MoAskin Therapeutics, sobre els avenços en biotecnologia i els nous tractaments per a malalties de la pell, i amb Cristina Pacheco, responsable de LIDERA de Barcelona Activa, sobre els reptes de les dones emprenedores i l'accés al finançament. A més, Edu Fusté repassa els anuncis nadalencs que han marcat diferents generacions. Finalment, Roger Comas, director de negoci de Nexus Geographics, explica com la tecnologia i les dades poden ajudar a gestionar els fluxos turístics i avançar cap a un turisme més sostenible.",
+      "descripcio_curta": false,
+      "ia_al_titol": false,
+      "url": "https://www.3cat.cat/3cat/per-ser-mes-felicos-hem-de-desconnectar-del-mon-digital-i-baixar-el-ritme/audio/1302309/",
+      "reproductor": {
+        "tipus": "3cat",
+        "id": "1302309"
+      }
+    }
+  ]
 }
