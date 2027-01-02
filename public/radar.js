@@ -1,5 +1,17 @@
 window.IA_RADAR = [
   {
+    "place": "Mallorca",
+    "category": "IA I SOCIETAT",
+    "date": "02.01.2027",
+    "title": "MÉS per Mallorca proposa que el Parlament ajudi la IA a entendre el català de les Illes",
+    "summary": "Una proposició no de llei demana cedir al Projecte Aina les gravacions dels plens i les comissions perquè els sistemes de veu reconeguin el parlar de Mallorca, Menorca, Eivissa i Formentera.",
+    "detail": "Els assistents de veu i els programes de transcripció automàtica aprenen a entendre una llengua a partir de moltes hores de gent parlant-la. En català, el Projecte Aina, impulsat per la Generalitat de Catalunya i desenvolupat pel Barcelona Supercomputing Center (BSC), reuneix aquestes dades per garantir que la llengua sigui present a les tecnologies digitals i a la IA. Però les varietats insulars hi surten poc: segons MÉS per Mallorca, només representen al voltant de l'1% de les aportacions a Common Voice, la plataforma oberta on voluntaris graven la seva veu.\n\nEl diputat Lluís Apesteguia ha registrat al Parlament de les Illes Balears una proposició no de llei perquè la cambra posi a disposició del Projecte Aina les gravacions dels plens i de les comissions i les transcripcions del Diari de Sessions, de manera que els sistemes d'IA aprenguin a reconèixer el català de Mallorca, Menorca, Eivissa i Formentera. La proposta fixa que, en tres mesos, la Mesa del Parlament signi un conveni amb el BSC que protegeixi les dades personals, exclogui usos com la suplantació d'identitat o la clonació de veus i publiqui els recursos resultants amb llicència oberta. També demana que el Parlament adopti de mica en mica eines de transcripció i subtitulació automàtiques en català, sempre amb supervisió humana, i que el Govern, la UIB, els consells insulars i els ajuntaments s'afegeixin al projecte.\n\nSi la IA no reconeix bé la manera de parlar de les Illes, qui parla així pot acabar canviant de llengua o de registre per fer-se entendre per una màquina. Apesteguia defensa que la IA ha d'entendre «el català de totes les illes» perquè tothom hi pugui parlar amb naturalitat. Les sessions parlamentàries són una font abundant de veu en català insular, amb parlants de tots els territoris i de moltes edats, i ja transcrita.\n\nDe moment és una iniciativa d'un grup de l'oposició, i una proposició no de llei no obliga el Govern ni la cambra: primer ha de ser debatuda i aprovada. Tampoc no hi ha cap acord amb el BSC, i caldrà resoldre com s'aplica la protecció de dades a la veu dels diputats i de les persones que compareixen a les comissions.",
+    "source": "dBalears",
+    "url": "https://www.dbalears.cat/balears/llengua/2027/01/02/425367/proposen-parlament-contribueixi-fer-intel-ligencia-artificial-entengui-catala-totes-les-illes.html",
+    "image": "./assets/mes-mallorca-parlament-ia-entengui-catala-illes-20270102.jpg",
+    "slug": "mes-mallorca-parlament-ia-entengui-catala-illes"
+  },
+  {
     "place": "Catalunya",
     "category": "IA I SOCIETAT",
     "date": "31.12.2026",
@@ -82,17 +94,5 @@ window.IA_RADAR = [
     "url": "https://canal4diario.com/illes-balears/2026/12/29/el-uso-de-la-inteligencia-artificial-en-las-empresas-de-las-illes-balears-se-duplica-en-un-ano-y-alcanza-el-30/",
     "image": "./assets/us-ia-empreses-balears-es-duplica-arriba-30-20261229.jpg",
     "slug": "us-ia-empreses-balears-es-duplica-arriba-30"
-  },
-  {
-    "place": "Catalunya",
-    "category": "IA I SOCIETAT",
-    "date": "29.12.2026",
-    "title": "L'empresa catalana Stikets preveu facturar 11 milions amb l'ajuda d'assistents d'IA propis",
-    "summary": "La firma, que ven segells, etiquetes i adhesius personalitzats a una trentena de països, creixerà un 12% el 2026. La seva regla interna: la IA proposa i les persones decideixen.",
-    "detail": "The Stikets Company és una empresa catalana de comerç electrònic que ven productes personalitzats per a famílies: segells, adhesius, etiquetes per a la roba, ampolles, imants i material escolar. Treballa sota comanda: cada encàrrec es fabrica quan arriba, a partir del disseny que el client ha triat al web, de manera que no té estoc de producte acabat. El seu moment fort no és Nadal sinó finals d'estiu, just abans de la tornada a l'escola.\n\nSegons explica a ON ECONOMIA, l'empresa preveu tancar el 2026 amb 11 milions d'euros de vendes, un 12% més que l'any anterior. El 53% de la facturació ja ve de fora, tres punts més que el 2025, i ven a una trentena de països, amb Alemanya, França, Itàlia i Portugal entre els principals mercats. Per sostenir aquest creixement ha muntat un sistema propi d'assistents d'IA especialitzats que donen suport al màrqueting, al catàleg, a l'atenció al client, a l'anàlisi de vendes, a la logística i al seguiment de la producció: busquen dades, preparen continguts i redacten esborranys de respostes als clients.\n\nEl cas interessa perquè és el d'una pime que fa servir la IA en el dia a dia i no com a aparador. La norma de la casa és que la IA proposa i les persones decideixen: qualsevol canvi que suggereixin els assistents en els sistemes de l'empresa l'ha d'aprovar abans algú de l'equip. «La intel·ligència artificial ens ha permès créixer i guanyar agilitat sense perdre la cura per cada comanda i cada família», diu la consellera delegada, Stephanie Marko.\n\nLes xifres són les que dona l'empresa i són una previsió de tancament, no comptes auditats. La informació publicada tampoc no diu quina part del creixement es pot atribuir a la IA, quant ha costat el sistema ni com ha afectat la feina de la plantilla, així que la relació entre els assistents i les vendes és la que en fa la mateixa companyia.",
-    "source": "ON ECONOMIA (El Nacional)",
-    "url": "https://www.elnacional.cat/oneconomia/ca/empreses/empresa-catalana-adhesius-stikets-factura-11-milions-euros-gracies-ajuda-ia_1745739_102.html",
-    "image": "./assets/stikets-preveu-facturar-11-milions-amb-assistents-ia-20261229.jpg",
-    "slug": "stikets-preveu-facturar-11-milions-amb-assistents-ia"
   }
 ];
