@@ -1,6 +1,6 @@
 {
  "nota": "GENERAT per automation/scripts/recull-premsa.mjs (workflow premsa.yml). No l'editis a mà: per treure una peça, posa'n l'adreça a \"exclou\" d'automation/press-sources.json; per destacar-ne una, incoming/premsa-destacats.json.",
- "actualitzat": "2027-01-02T11:48:26.383Z",
+ "actualitzat": "2027-01-02T13:16:38.578Z",
  "fonts": 44,
  "articles": [
   {
@@ -23,7 +23,9 @@
    "ambit": "catala",
    "titol": "Proposen que el Parlament contribueixi a fer que la intel·ligència artificial «entengui el català» de totes les Illes",
    "url": "https://www.dbalears.cat/balears/llengua/2027/01/02/425367/proposen-parlament-contribueixi-fer-intel-ligencia-artificial-entengui-catala-totes-les-illes.html",
-   "publicat": "2027-01-02T10:02:00.000Z"
+   "publicat": "2027-01-02T10:02:00.000Z",
+   "noticia": "mes-mallorca-parlament-ia-entengui-catala-illes",
+   "noticiaTitol": "MÉS per Mallorca proposa que el Parlament ajudi la IA a entendre el català de les Illes"
   },
   {
    "id": "0bac96e26dd6",
@@ -34,6 +36,17 @@
    "ambit": "catala",
    "titol": "Atenea, la IA que acompaña a los mayores: \"Me recuerda la medicación y me da los buenos días; es como vivir con alguien\"",
    "url": "https://www.elperiodico.com/es/sociedad/20270102/ia-atenea-mayores-voz-medicacion-buenos-dias-soledad-137884584",
+   "publicat": "2027-01-02T10:00:02.000Z"
+  },
+  {
+   "id": "c9247c967136",
+   "mitja": "Diari de Girona",
+   "font": "diaridegirona",
+   "icona": "/assets/premsa/diari-de-girona.png",
+   "llengua": "ca",
+   "ambit": "catala",
+   "titol": "Atenea, la IA que acompanya la gent gran: «Em recorda que he de prendre la medicació i em diu bon dia; és com viure amb algú»",
+   "url": "https://www.diaridegirona.cat/societat/2027/01/02/ia-atenea-gent-gran-veu-medicacio-bon-dia-solitud-137988730.html",
    "publicat": "2027-01-02T10:00:02.000Z"
   },
   {
@@ -380,7 +393,7 @@
   {
    "id": "511210c3412b",
    "mitja": "El Nacional",
-   "font": "elnacional-totes",
+   "font": "elnacional",
    "icona": "/assets/premsa/el-nacional.webp",
    "llengua": "ca",
    "ambit": "catala",
