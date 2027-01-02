@@ -1,8 +1,24 @@
 {
  "nota": "GENERAT per automation/scripts/recull-videos.mjs (workflow videos.yml). No l'editis a mà: per treure un vídeo, posa'n l'identificador a \"exclou\" d'automation/video-channels.json.",
- "actualitzat": "2027-01-02T05:19:46.392Z",
+ "actualitzat": "2027-01-02T05:55:19.406Z",
  "canals": 19,
  "videos": [
+  {
+   "id": "dRF9dR-KqAk",
+   "titol": "Virginia’s governor declares state of emergency over cyber threats",
+   "canal": "NBC News",
+   "canalId": "UCeY0bbntWzzVIaj2z3QigXg",
+   "canalUrl": "https://www.youtube.com/@NBCNews",
+   "grup": "relacionat",
+   "categoria": "societat",
+   "idioma": "en",
+   "publicat": "2027-01-01T05:19:46.392Z",
+   "descripcio": "Virginia governor Abigail Spanberger declared a state of emergency over “escalating cyber threats.” It's the fifth state this month ...",
+   "miniatura": "/assets/videos/dRF9dR-KqAk.jpg",
+   "noticia": "virginia-emergencia-ciberatacs-guardia-nacional",
+   "noticiaTitol": "Virgínia declara l'emergència per l'onada de ciberatacs i mobilitza la Guàrdia Nacional",
+   "resum": "Peça breu d'NBC News sobre la declaració d'emergència de la governadora de Virgínia, Abigail Spanberger, per l'escalada d'amenaces informàtiques. Segons la descripció del vídeo, Virgínia és el cinquè estat que fa aquest pas el desembre."
+  },
   {
    "id": "JntGYlJmx_U",
    "titol": "Les borses el 2026: sobreviuen a la guerra de l'Iran i als dubtes sobre la IA",
@@ -4195,22 +4211,6 @@
    "noticia": "ia-olors-propietats-moleculars-barreja",
    "noticiaTitol": "Una IA mostra que cada olor depèn d'una barreja diferent de propietats de la molècula",
    "resum": "Conferència TED del biofísic Luca Turin sobre la ciència de l'olor, en què defensa que el nas detecta les vibracions de les molècules i no només la seva forma. És en anglès."
-  },
-  {
-   "id": "dRF9dR-KqAk",
-   "titol": "Virginia’s governor declares state of emergency over cyber threats",
-   "canal": "NBC News",
-   "canalId": "UCeY0bbntWzzVIaj2z3QigXg",
-   "canalUrl": "https://www.youtube.com/@NBCNews",
-   "grup": "relacionat",
-   "categoria": "societat",
-   "idioma": "en",
-   "publicat": "2027-01-01T05:19:46.392Z",
-   "descripcio": "Virginia governor Abigail Spanberger declared a state of emergency over “escalating cyber threats.” It's the fifth state this month ...",
-   "miniatura": "/assets/videos/dRF9dR-KqAk.jpg",
-   "noticia": "virginia-emergencia-ciberatacs-guardia-nacional",
-   "noticiaTitol": "Virgínia declara l'emergència per l'onada de ciberatacs i mobilitza la Guàrdia Nacional",
-   "resum": "Peça breu d'NBC News sobre la declaració d'emergència de la governadora de Virgínia, Abigail Spanberger, per l'escalada d'amenaces informàtiques. Segons la descripció del vídeo, Virgínia és el cinquè estat que fa aquest pas el desembre."
   }
  ]
 }
